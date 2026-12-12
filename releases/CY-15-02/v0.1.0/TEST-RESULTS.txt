@@ -1,0 +1,7 @@
+NULLIFY CY-15-02 v0.1.0
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC
+
+12 tests passed from source and clean extraction. Tests cover creating and verifying a transfer,
+deterministic bytes, no replacement, preserved original bytes, independent ZIP digest checks,
+changed contents, extra members, escaping paths, symlinks, invalid UTC dates, no source-path
+disclosure in the manifest and CLI attribution. Two release ZIP builds matched byte for byte.

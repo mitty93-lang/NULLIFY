@@ -1,0 +1,7 @@
+{
+  "case": "EXAMPLE-01",
+  "prepared_by": "response-team",
+  "intended_recipient": "review-team",
+  "prepared_at": "2026-12-12T18:45:00Z",
+  "items": [{"id":"note-01","path":"example-note.txt"},{"id":"log-01","path":"example-log.txt"}]
+}
