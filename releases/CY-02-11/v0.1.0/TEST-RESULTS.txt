@@ -1,0 +1,15 @@
+Command: python -m unittest -v test_tool
+test_added (test_tool.T.test_added) ... ok
+test_arch (test_tool.T.test_arch) ... ok
+test_bad (test_tool.T.test_bad) ... ok
+test_change (test_tool.T.test_change) ... ok
+test_cli (test_tool.T.test_cli) ... ok
+test_incomplete (test_tool.T.test_incomplete) ... ok
+test_match (test_tool.T.test_match) ... ok
+test_real_inventory (test_tool.T.test_real_inventory) ... ok
+test_removed (test_tool.T.test_removed) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.936s
+
+OK

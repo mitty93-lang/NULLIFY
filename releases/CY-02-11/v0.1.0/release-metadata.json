@@ -1,0 +1,34 @@
+{
+  "id": "CY-02-11",
+  "name": "NULLIFY Debian Package Baseline Review",
+  "version": "0.1.0",
+  "date": "2026-12-12",
+  "creator": {
+    "name": "Adam Joseph Rivers",
+    "jobTitle": "CEO & Founder",
+    "organization": "Synthicsoft Labs LLC"
+  },
+  "publisher": "Synthicsoft Labs LLC",
+  "development_assistance": "ChatGPT",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "repository": "https://github.com/mitty93-lang/NULLIFY",
+  "runtime": "Python 3.10+ standard library",
+  "keywords": [
+    "Debian",
+    "dpkg-query",
+    "package inventory",
+    "patch management",
+    "configuration drift"
+  ],
+  "scope": "Offline comparison of real dpkg package inventory exports for exact installed-version changes, additions, removals, and incomplete package states. Does not establish CVE exposure, version ordering or patch eligibility. No package installation, network requests or host modification.",
+  "references": [
+    "https://manpages.debian.org/trixie/dpkg/dpkg-query.1.en.html",
+    "https://longtable-a5b628e84c-665382-hub.deed.page/"
+  ],
+  "methodology": [
+    "RIVERS",
+    "KAIROS",
+    "ATHOS",
+    "ALETHEIA"
+  ]
+}
