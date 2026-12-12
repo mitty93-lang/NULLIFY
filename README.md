@@ -236,3 +236,7 @@ Read the [incident report index](docs/automation-incident-register.md) for dated
 - **CSV Column Mask and Tokenize (CY-11-08) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/main/releases/CY-11-08/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/main/releases/CY-11-08/NULLIFY-CY-11-08-v0.1.0.zip) · 11/11 tests passed; mask or tokenize selected CSV columns.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.26.json)
+
+- **npm Lockfile SBOM Exporter (CY-09-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/290fd29c027ff8fec1b6dc061fbfe05cafd3c82d/releases/CY-09-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/290fd29c027ff8fec1b6dc061fbfe05cafd3c82d/releases/CY-09-01/NULLIFY-CY-09-01-v0.1.0.zip) · 9/9 tests passed; offline CycloneDX component inventory.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.27.json)
