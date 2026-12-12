@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-02-09",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-12T14:47:09.766Z",
+  "build_tests": {
+    "passed": 10,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "de0f58e5028b2fa9f7c78572792784b80f2bd36b9e18b16a85e05ccf0ee1bc83",
+  "archive_git_blob": "56df0e1db0b402d1052370a1e32edba006ed5fc9",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/44073a55ac78650a179db994d5018c55da3a3d52/releases/CY-02-09/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/44073a55ac78650a179db994d5018c55da3a3d52/releases/CY-02-09/NULLIFY-CY-02-09-v0.1.0.zip",
+  "artifact_commit": "44073a55ac78650a179db994d5018c55da3a3d52",
+  "catalogue": "catalogue/manifest-v0.1.31.json",
+  "expected_base_commit": "a47d6aa3d2018b405bcae0236b5d77ee1da14b43",
+  "category": "Device health and compliance",
+  "purpose": "Check local device-management exports against operator-declared required controls and evidence age; report violations, missing fields, and stale or future records separately."
+}
