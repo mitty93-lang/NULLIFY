@@ -1,0 +1,20 @@
+Command: python -m unittest -v test_tool
+test_archive_symlink (test_tool.T.test_archive_symlink) ... ok
+test_cli (test_tool.T.test_cli) ... ok
+test_cli_bad (test_tool.T.test_cli_bad) ... ok
+test_cli_missing (test_tool.T.test_cli_missing) ... ok
+test_collision (test_tool.T.test_collision) ... ok
+test_directory (test_tool.T.test_directory) ... ok
+test_empty (test_tool.T.test_empty) ... ok
+test_match (test_tool.T.test_match) ... ok
+test_mismatch (test_tool.T.test_mismatch) ... ok
+test_missing (test_tool.T.test_missing) ... ok
+test_nested (test_tool.T.test_nested) ... ok
+test_size (test_tool.T.test_size) ... ok
+test_symlink (test_tool.T.test_symlink) ... ok
+test_unsafe (test_tool.T.test_unsafe) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 2.505s
+
+OK
