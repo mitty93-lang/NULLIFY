@@ -30,3 +30,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **File Integrity Monitor (CY-02-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/f242cc58857384774373cedabc4f2aad71f75fc7/releases/CY-02-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/f242cc58857384774373cedabc4f2aad71f75fc7/releases/CY-02-04/NULLIFY-CY-02-04-v0.1.0.zip) · 11/11 tests passed; local SHA-256 drift assessment.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.7.json)
+
+- **BMC Management Protocol Review (CY-01-07) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/f139f43f98b11464a5503f4c78341e3b63399211/releases/CY-01-07/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/f139f43f98b11464a5503f4c78341e3b63399211/releases/CY-01-07/NULLIFY-CY-01-07-v0.1.0.zip) · 13/13 tests passed; offline Redfish configuration review.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.8.json)
