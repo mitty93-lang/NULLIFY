@@ -1,0 +1,7 @@
+NULLIFY CY-12-06 v0.1.0
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC
+
+12 tests passed in source and from clean extraction. Coverage includes per-group windows,
+threshold crossing, rearming, inclusive and microsecond boundary tests, exact types, absent
+matches, unsorted and duplicate events, bounded rules/state, and CLI attribution and atomic
+failure behavior. The benign connectivity sample emits two alerts. Two release ZIPs matched.

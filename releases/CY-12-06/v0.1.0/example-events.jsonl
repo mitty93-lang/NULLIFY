@@ -1,0 +1,6 @@
+{"id":"event-1","ts":"2026-12-12T18:00:00Z","fields":{"state":"offline","site":"branch-a"}}
+{"id":"event-2","ts":"2026-12-12T18:00:20Z","fields":{"state":"offline","site":"branch-b"}}
+{"id":"event-3","ts":"2026-12-12T18:01:00Z","fields":{"state":"offline","site":"branch-a"}}
+{"id":"event-4","ts":"2026-12-12T18:01:20Z","fields":{"state":"healthy","site":"branch-a"}}
+{"id":"event-5","ts":"2026-12-12T18:03:00Z","fields":{"state":"offline","site":"branch-a"}}
+{"id":"event-6","ts":"2026-12-12T18:03:40Z","fields":{"state":"offline","site":"branch-a"}}
