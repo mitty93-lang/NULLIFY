@@ -1,0 +1,12 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "NULLIFY Keycloak Realm Policy Gate",
+  "version": "0.1.0",
+  "description": "Check declared identity defaults in a local Keycloak realm export.",
+  "codeRepository": "https://github.com/mitty93-lang/NULLIFY",
+  "author": {
+    "@type": "Person",
+    "name": "Adam Joseph Rivers"
+  }
+}

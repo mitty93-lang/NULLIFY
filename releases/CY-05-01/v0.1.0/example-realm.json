@@ -1,0 +1,7 @@
+{
+  "realm":"fictional-customer-demo",
+  "sslRequired":"all",
+  "bruteForceProtected":true,
+  "registrationAllowed":false,
+  "verifyEmail":true
+}

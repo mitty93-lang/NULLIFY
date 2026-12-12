@@ -1,0 +1,13 @@
+test_boolean_not_coerced (test_realm_gate.Tests.test_boolean_not_coerced) ... ok
+test_cli_exit_states (test_realm_gate.Tests.test_cli_exit_states) ... ok
+test_closed_profile (test_realm_gate.Tests.test_closed_profile) ... ok
+test_duplicate_json_keys (test_realm_gate.Tests.test_duplicate_json_keys) ... ok
+test_many_realms_and_redaction (test_realm_gate.Tests.test_many_realms_and_redaction) ... ok
+test_missing_is_not_defaulted (test_realm_gate.Tests.test_missing_is_not_defaulted) ... ok
+test_open_profile (test_realm_gate.Tests.test_open_profile) ... ok
+test_tls_literal_and_policy (test_realm_gate.Tests.test_tls_literal_and_policy) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.165s
+
+OK
