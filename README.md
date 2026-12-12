@@ -280,3 +280,7 @@ Read the [incident report index](docs/automation-incident-register.md) for dated
 - **Entitlement Review Queue (CY-04-10) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/d8a9f3ec85037c44b3c68674816adddf82c7c755/releases/CY-04-10/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/d8a9f3ec85037c44b3c68674816adddf82c7c755/releases/CY-04-10/NULLIFY-CY-04-10-v0.1.0.zip) · 12/12 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.37.json)
+
+- **Asset Dependency Graph Exporter (CY-13-09) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/9ce0b4e465501a12bad5a1086b3e3275325f06f5/releases/CY-13-09/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/9ce0b4e465501a12bad5a1086b3e3275325f06f5/releases/CY-13-09/NULLIFY-CY-13-09-v0.1.0.zip) · 12/12 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.38.json)

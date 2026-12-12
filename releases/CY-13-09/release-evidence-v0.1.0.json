@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-13-09",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-12T18:16:52.116Z",
+  "build_tests": {
+    "passed": 12,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "7bcec3686df31e44779f36b392ff51e2840dbac39ab29e162f9c5d5bf918bf78",
+  "archive_git_blob": "51035a7aaa16d11e2058fe8956d5a17b565364a2",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/9ce0b4e465501a12bad5a1086b3e3275325f06f5/releases/CY-13-09/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/9ce0b4e465501a12bad5a1086b3e3275325f06f5/releases/CY-13-09/NULLIFY-CY-13-09-v0.1.0.zip",
+  "artifact_commit": "9ce0b4e465501a12bad5a1086b3e3275325f06f5",
+  "catalogue": "catalogue/manifest-v0.1.38.json",
+  "expected_base_commit": "2849dc6ec3486747914e1e278feccdd3a9e7d2e0",
+  "category": "Dependency and exposure graphing",
+  "purpose": "Converts a declared asset and dependency inventory into portable directed GraphML with exposure attributes and input file provenance."
+}
