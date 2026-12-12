@@ -1,0 +1,20 @@
+NULLIFY
+Copyright (c) 2026 Synthicsoft Labs LLC
+
+Project creator: Adam Joseph Rivers
+Professional identification: CEO & Founder, Synthicsoft Labs LLC
+Publishing organization: Synthicsoft Labs LLC
+Project: NULLIFY — free, open-source defensive cybersecurity R&D
+Canonical repository: https://github.com/mitty93-lang/NULLIFY
+Project website: https://nullify-416d51bcf961.deed.page/
+Research methodology: RIVERS / Long Table, ATHOS, KAIROS and ALETHEIA
+Development assistance: ChatGPT, as identified in individual release records.
+
+Preserve applicable copyright, license and attribution notices in accordance with the license governing each component. Existing third-party notices and contributor credits remain intact.
+
+The primary repository license is Apache-2.0. LICENSE-MIT and LICENSE-AAL are additional release-specific templates, not cumulative restrictions or automatic relicensing of existing works.
+
+LICENSE-AAL is an unsigned, populated Attribution Assurance License (SPDX: AAL) template. Before applying it to a new release, the authorized rights holder must confirm copyright ownership and supply the required verifiable GPG signature; the applicable executable must implement the license's launch-time attribution. No such signature is represented by this template.
+
+AAL template source: https://opensource.org/license/aal
+Original template: Edwin A. Suominen; dedicated to the public domain by its author.
