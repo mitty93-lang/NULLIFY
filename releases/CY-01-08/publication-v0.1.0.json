@@ -1,0 +1,19 @@
+{
+  "id": "CY-01-08",
+  "commit": "2b8a22d880227ae00959a7f6656ba41965fee2a8",
+  "status": "partial_pilot_tested",
+  "publication": "public_pilot_source",
+  "artifact": "suppliercheck.py; README.md",
+  "version": "0.1.0",
+  "public_url": "https://github.com/mitty93-lang/NULLIFY/tree/2b8a22d880227ae00959a7f6656ba41965fee2a8/releases/CY-01-08/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/2b8a22d880227ae00959a7f6656ba41965fee2a8/releases/CY-01-08/NULLIFY-CY-01-08-v0.1.0.zip",
+  "package_sha256": "5b87b07bf4d1862286998b594e2e15d5d5e8770f27564a269d7b53c15bec23e7",
+  "tests": "14 executed tests passed using local evidence documents",
+  "coverage": "Component traceability record and evidence digest verification; no counterfeit or supplier authenticity certification",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "package_integrity": "14/14 source and ZIP blobs matched; deterministic repeated build",
+  "indexing_status": "not submitted",
+  "repository_visibility": "public",
+  "anonymous_access": "not independently tested",
+  "tagged_release": "not created"
+}
