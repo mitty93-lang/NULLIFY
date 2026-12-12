@@ -1,0 +1,33 @@
+{
+  "name": "NULLIFY Firmware Inventory Drift Check",
+  "version": "0.1.0",
+  "datePublished": "2026-12-12",
+  "description": "Compare real fwupdmgr JSON inventory exports against a trusted same-device baseline.",
+  "catalogue_ids": [
+    "CY-01-06"
+  ],
+  "project_creator": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "publisher": "Synthicsoft Labs LLC",
+  "development_assistance": "ChatGPT",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "repository": "https://github.com/mitty93-lang/NULLIFY",
+  "keywords": [
+    "firmware inventory",
+    "fwupd",
+    "firmware version drift",
+    "platform trust",
+    "baseline comparison"
+  ],
+  "runtime": "Python 3.9+ standard library",
+  "scope": "Firmware version equality only; no version ordering, CVE lookup or update authentication. Use a baseline from the same authorized system and fwupd version; a changed DeviceId may appear as added/missing. JSON can contain sensitive inventory information; keep actual evidence local.",
+  "references": [
+    "https://github.com/fwupd/fwupd/blob/main/src/fwupdmgr.md",
+    "https://www.nist.gov/publications/platform-firmware-resiliency-guidelines"
+  ],
+  "methodology": [
+    "RIVERS Long Table",
+    "KAIROS",
+    "ATHOS",
+    "ALETHEIA"
+  ]
+}

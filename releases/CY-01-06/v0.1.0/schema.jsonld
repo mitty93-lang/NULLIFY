@@ -1,0 +1,24 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "NULLIFY Firmware Inventory Drift Check",
+  "description": "Compare real fwupdmgr JSON inventory exports against a trusted same-device baseline.",
+  "codeRepository": "https://github.com/mitty93-lang/NULLIFY",
+  "version": "0.1.0",
+  "datePublished": "2026-12-12",
+  "creator": {
+    "@type": "Person",
+    "name": "Adam Joseph Rivers",
+    "affiliation": {
+      "@type": "Organization",
+      "name": "Synthicsoft Labs LLC"
+    }
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Synthicsoft Labs LLC"
+  },
+  "license": "https://github.com/mitty93-lang/NULLIFY/blob/main/LICENSE-NULLIFY-ATTRIBUTION",
+  "programmingLanguage": "Python",
+  "keywords": "firmware inventory, fwupd, firmware version drift, platform trust, baseline comparison"
+}

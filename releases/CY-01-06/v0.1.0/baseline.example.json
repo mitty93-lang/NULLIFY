@@ -1,0 +1,8 @@
+{
+  "Devices": [
+    {
+      "DeviceId": "example-device",
+      "Version": "1.0"
+    }
+  ]
+}

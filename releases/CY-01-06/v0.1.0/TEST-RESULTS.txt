@@ -1,0 +1,20 @@
+Executed with 3.13.5
+Command: python -m unittest -v test_tool
+test_add_missing (test_tool.Tests.test_add_missing) ... ok
+test_changed (test_tool.Tests.test_changed) ... ok
+test_cli_drift (test_tool.Tests.test_cli_drift) ... ok
+test_cli_invalid (test_tool.Tests.test_cli_invalid) ... ok
+test_cli_match (test_tool.Tests.test_cli_match) ... ok
+test_duplicate (test_tool.Tests.test_duplicate) ... ok
+test_duplicate_json (test_tool.Tests.test_duplicate_json) ... ok
+test_empty (test_tool.Tests.test_empty) ... ok
+test_load (test_tool.Tests.test_load) ... ok
+test_match (test_tool.Tests.test_match) ... ok
+test_missing_version (test_tool.Tests.test_missing_version) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 2.451s
+
+OK
+
+Fixtures are synthetic; no physical hardware qualification claimed.
