@@ -42,3 +42,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **Debian Package Baseline Review (CY-02-11) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/30778312156cc58279586a84fad2016e5d982582/releases/CY-02-11/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/30778312156cc58279586a84fad2016e5d982582/releases/CY-02-11/NULLIFY-CY-02-11-v0.1.0.zip) · 9/9 tests passed; Debian inventory baseline comparison.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.10.json)
+
+- **Systemd Service Hardening Review (CY-02-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/00e4e93a16d0f1b96654527533c608b7c443774b/releases/CY-02-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/00e4e93a16d0f1b96654527533c608b7c443774b/releases/CY-02-05/NULLIFY-CY-02-05-v0.1.0.zip) · 12/12 tests passed; offline service hardening review.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.11.json)
