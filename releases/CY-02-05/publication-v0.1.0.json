@@ -1,0 +1,19 @@
+{
+  "id": "CY-02-05",
+  "commit": "00e4e93a16d0f1b96654527533c608b7c443774b",
+  "status": "partial_pilot_tested",
+  "publication": "public_pilot_source",
+  "artifact": "servicecheck.py; README.md",
+  "version": "0.1.0",
+  "public_url": "https://github.com/mitty93-lang/NULLIFY/tree/00e4e93a16d0f1b96654527533c608b7c443774b/releases/CY-02-05/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/00e4e93a16d0f1b96654527533c608b7c443774b/releases/CY-02-05/NULLIFY-CY-02-05-v0.1.0.zip",
+  "package_sha256": "cea48162df16881cb80b36663a2d6b2457ceea88e8f3237c148ec6ce1ff5f7f3",
+  "tests": "12 executed unit/CLI tests passed",
+  "coverage": "Offline systemd property review against selected hardening baseline; no live sandbox verification",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "package_integrity": "14/14 source and ZIP blobs matched; deterministic repeated build",
+  "indexing_status": "not submitted",
+  "repository_visibility": "public",
+  "anonymous_access": "not independently tested",
+  "tagged_release": "not created"
+}
