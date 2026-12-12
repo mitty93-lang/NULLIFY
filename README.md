@@ -160,3 +160,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **BMC Management Protocol Review (CY-01-07) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/f139f43f98b11464a5503f4c78341e3b63399211/releases/CY-01-07/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/f139f43f98b11464a5503f4c78341e3b63399211/releases/CY-01-07/NULLIFY-CY-01-07-v0.1.0.zip) · 13/13 tests passed; offline Redfish configuration review.
 
 [Current catalogue](catalogue/manifest-v0.1.8.json)
+
+- **VM Isolation Configuration Review (CY-01-10) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/e1b3293d8fccc45f0cfea052ce79970a3e50d076/releases/CY-01-10/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/e1b3293d8fccc45f0cfea052ce79970a3e50d076/releases/CY-01-10/NULLIFY-CY-01-10-v0.1.0.zip) · 13/13 tests passed; libvirt XML policy review.
+
+[Current catalogue](catalogue/manifest-v0.1.9.json)
