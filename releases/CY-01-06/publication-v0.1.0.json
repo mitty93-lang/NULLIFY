@@ -1,0 +1,19 @@
+{
+  "id": "CY-01-06",
+  "version": "0.1.0",
+  "commit": "e5f16613115f0b164c6cb2237dde7a976ef8e2ff",
+  "status": "partial_pilot_tested",
+  "publication": "public_pilot_source",
+  "artifact": "fwinventory.py; README.md",
+  "public_url": "https://github.com/mitty93-lang/NULLIFY/tree/e5f16613115f0b164c6cb2237dde7a976ef8e2ff/releases/CY-01-06/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/e5f16613115f0b164c6cb2237dde7a976ef8e2ff/releases/CY-01-06/NULLIFY-CY-01-06-v0.1.0.zip",
+  "package_sha256": "2949ef294e7cabbcb66ce1c1e32ac2ea08323bdc079adfbdc993b7b3205f8005",
+  "tests": "11 executed unit/CLI tests passed; synthetic fixtures",
+  "coverage": "Offline fwupd inventory comparison; match, changed, missing, added; not full update assurance",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "package_integrity": "16/16 source and ZIP blobs matched; deterministic repeat build",
+  "indexing_status": "not submitted",
+  "repository_visibility": "public",
+  "anonymous_access": "not independently tested",
+  "tagged_release": "not created"
+}
