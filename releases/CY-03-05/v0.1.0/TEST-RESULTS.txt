@@ -1,0 +1,11 @@
+NULLIFY Segmentation Policy Comparator v0.1.0 — CY-03-05
+2026-12-12 UTC
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC
+
+10 tests passed. The interval subtraction was compared to independent set
+difference on all 1,024 ordered pairs of subsets of a five-port universe.
+Additional tests checked direction, protocol, merged ranges, empty inputs,
+invalid types and ranges, repeated JSON keys, and all CLI exit states. The
+synthetic export produced two unexpected permissions and one missing permission.
+The package build repeats the suite from an extracted ZIP and compares the
+bytes of independently rebuilt archives. No network endpoints were contacted.

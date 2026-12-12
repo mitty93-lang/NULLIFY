@@ -1,0 +1,7 @@
+{
+  "schema": "nullify.zone-permissions.v1",
+  "effective_allows": [
+    {"source": "frontend", "destination": "backend", "protocol": "tcp", "ports": [443, 444]},
+    {"source": "frontend", "destination": "resolver", "protocol": "tcp", "ports": [53, 53]}
+  ]
+}
