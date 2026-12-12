@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-15-07",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-12T13:47:32.365Z",
+  "build_tests": {
+    "passed": 9,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "78c00f24a41642548425f677c6f5ca4981bad4be163723ee995c9f69c6e790a1",
+  "archive_git_blob": "1d869bd7e7a177adbf53ebf1c3ca8822ca7d83c1",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/c2a8b3b1c777abb8fd085de5e3d6d129f9e9357e/releases/CY-15-07/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/c2a8b3b1c777abb8fd085de5e3d6d129f9e9357e/releases/CY-15-07/NULLIFY-CY-15-07-v0.1.0.zip",
+  "artifact_commit": "c2a8b3b1c777abb8fd085de5e3d6d129f9e9357e",
+  "catalogue": "catalogue/manifest-v0.1.29.json",
+  "expected_base_commit": "804604805eeb09efdba4b89ed99127acb9159984",
+  "category": "Immutable, isolated and tested backups",
+  "purpose": "Verify bytes of a local restored file and check declared retention, recorded isolation and restore-test recency."
+}

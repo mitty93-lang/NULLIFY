@@ -114,3 +114,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **Keycloak Realm Policy Gate (CY-05-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/d772ad293b133f24889e744b66c53841cc4022e8/releases/CY-05-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/d772ad293b133f24889e744b66c53841cc4022e8/releases/CY-05-01/NULLIFY-CY-05-01-v0.1.0.zip) · 8/8 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.28.json)
+
+- **Backup Restore Evidence Verifier (CY-15-07) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/c2a8b3b1c777abb8fd085de5e3d6d129f9e9357e/releases/CY-15-07/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/c2a8b3b1c777abb8fd085de5e3d6d129f9e9357e/releases/CY-15-07/NULLIFY-CY-15-07-v0.1.0.zip) · 9/9 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.29.json)
