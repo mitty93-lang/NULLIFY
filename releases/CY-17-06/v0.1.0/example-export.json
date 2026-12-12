@@ -1,0 +1,26 @@
+{
+  "schema": "nullify.public-certificates.v1",
+  "certificates": [
+    {
+      "device_id": "device-a",
+      "certificate_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "spki_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "not_before": "2026-01-01T12:00:00Z",
+      "not_after": "2026-12-19T12:00:00Z"
+    },
+    {
+      "device_id": "device-b",
+      "certificate_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "spki_sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "not_before": "2026-01-01T12:00:00Z",
+      "not_after": "2026-12-12T12:00:00Z"
+    },
+    {
+      "device_id": "device-c",
+      "certificate_sha256": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "spki_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "not_before": "2026-01-01T12:00:00Z",
+      "not_after": "2027-12-12T12:00:00Z"
+    }
+  ]
+}

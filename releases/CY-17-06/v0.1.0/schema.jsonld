@@ -1,0 +1,12 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "NULLIFY Fleet Certificate Inventory Gate",
+  "version": "0.1.0",
+  "description": "Reconcile public certificate metadata with an approved IoT fleet roster.",
+  "codeRepository": "https://github.com/mitty93-lang/NULLIFY",
+  "author": {
+    "@type": "Person",
+    "name": "Adam Joseph Rivers"
+  }
+}

@@ -1,0 +1,11 @@
+NULLIFY Fleet Certificate Inventory Gate v0.1.0 — CY-17-06
+2026-12-12 UTC
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC
+
+10 tests passed for the input format, rollover, active identity sharing,
+unknown devices, expiry and time boundaries, inconsistent fingerprints,
+and the actual CLI. The fixture showed one rostered device without a current
+certificate, one certificate nearing expiry and one public key shared by two
+rostered devices. The fixture used fictitious digests and no private keys.
+The archive qualification repeats the tests from clean extraction, verifies
+member checksums and compares two byte-identical build outputs.

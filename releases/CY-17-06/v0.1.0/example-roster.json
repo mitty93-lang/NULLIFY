@@ -1,0 +1,8 @@
+{
+  "schema": "nullify.iot-roster.v1",
+  "devices": [
+    "device-a",
+    "device-b",
+    "device-c"
+  ]
+}
