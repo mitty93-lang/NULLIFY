@@ -1,0 +1,19 @@
+{
+  "id": "CY-13-01",
+  "commit": "9c1808a785daf795754b57a19efc53067bb3465e",
+  "status": "partial_pilot_tested",
+  "publication": "public_pilot_source",
+  "artifact": "assetreview.py; README.md",
+  "version": "0.1.0",
+  "public_url": "https://github.com/mitty93-lang/NULLIFY/tree/9c1808a785daf795754b57a19efc53067bb3465e/releases/CY-13-01/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/9c1808a785daf795754b57a19efc53067bb3465e/releases/CY-13-01/NULLIFY-CY-13-01-v0.1.0.zip",
+  "package_sha256": "5fddde6dd43c37e068fc543a49d41b88c07bd1ec95f748b6cf4870fd7c32fb64",
+  "tests": "10 executed unit/CLI tests passed",
+  "coverage": "Offline reconciliation of authorized local CSV inventory exports; not active asset discovery",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "package_integrity": "14/14 source and ZIP blobs matched; deterministic repeated build",
+  "indexing_status": "not submitted",
+  "repository_visibility": "public",
+  "anonymous_access": "not independently tested",
+  "tagged_release": "not created"
+}
