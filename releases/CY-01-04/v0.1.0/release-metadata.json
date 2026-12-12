@@ -1,0 +1,33 @@
+{
+  "name": "NULLIFY TPM PCR Baseline Check",
+  "version": "0.1.0",
+  "datePublished": "2026-12-12",
+  "description": "Compare saved TPM PCR measurement exports against trusted same-platform reference values.",
+  "catalogue_ids": [
+    "CY-01-04"
+  ],
+  "project_creator": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "publisher": "Synthicsoft Labs LLC",
+  "development_assistance": "ChatGPT",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "repository": "https://github.com/mitty93-lang/NULLIFY",
+  "keywords": [
+    "TPM 2.0",
+    "PCR measurements",
+    "measured boot",
+    "platform integrity",
+    "baseline verification"
+  ],
+  "runtime": "Python 3.9+ standard library",
+  "scope": "Supports the documented tpm2_pcrread bank/index/value subset, not general YAML. PCR drift can follow legitimate updates or configuration changes. No TPM quote validation, nonce verification, event-log replay or remote attestation. Do not treat a match as evidence of absence of compromise. Compare identical selections and use a trusted acquisition and baseline.",
+  "references": [
+    "https://tpm2-tools.readthedocs.io/en/stable/man/tpm2_pcrread.1/",
+    "https://www.nist.gov/publications/platform-firmware-resiliency-guidelines"
+  ],
+  "methodology": [
+    "RIVERS Long Table",
+    "KAIROS",
+    "ATHOS",
+    "ALETHEIA"
+  ]
+}
