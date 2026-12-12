@@ -1,0 +1,38 @@
+{
+  "name": "NULLIFY Secure Boot State Check",
+  "version": "0.1.0",
+  "dateReleased": "2026-12-12",
+  "creator": {
+    "name": "Adam Joseph Rivers",
+    "role": "CEO & Founder; project creator"
+  },
+  "publisher": "Synthicsoft Labs LLC",
+  "development_assistance": "ChatGPT automated implementation and testing",
+  "initiative": "NULLIFY",
+  "methodology": [
+    "RIVERS Long Table",
+    "ATHOS",
+    "KAIROS",
+    "ALETHEIA"
+  ],
+  "catalogue_ids": [
+    "CY-01-02",
+    "OF-01-02"
+  ],
+  "coverage": "partial secure boot state evidence; no measured boot or attestation",
+  "license": "MIT",
+  "runtime": "Python 3.9+",
+  "platform": "Linux live; exported evidence cross-platform",
+  "keywords": [
+    "UEFI Secure Boot",
+    "SetupMode",
+    "efivarfs",
+    "firmware evidence",
+    "platform trust",
+    "defensive cybersecurity"
+  ],
+  "repository": "https://github.com/mitty93-lang/NULLIFY",
+  "source": "https://github.com/mitty93-lang/NULLIFY/tree/main/releases/CY-01-02/v0.1.0",
+  "network_required": false,
+  "test_evidence": "12 unittest cases including 3 CLI exit paths; synthetic fixtures only"
+}
