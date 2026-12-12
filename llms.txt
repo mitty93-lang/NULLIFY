@@ -22,3 +22,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **Firmware Inventory Drift Check (CY-01-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/e5f16613115f0b164c6cb2237dde7a976ef8e2ff/releases/CY-01-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/e5f16613115f0b164c6cb2237dde7a976ef8e2ff/releases/CY-01-06/NULLIFY-CY-01-06-v0.1.0.zip) · 11/11 tests passed; offline fwupd inventory comparison.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.5.json)
+
+- **TPM PCR Baseline Check (CY-01-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/beccd08b1af63300d37c23f92407f48faa1c2951/releases/CY-01-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/beccd08b1af63300d37c23f92407f48faa1c2951/releases/CY-01-04/NULLIFY-CY-01-04-v0.1.0.zip) · 12/12 tests passed; offline TPM measurement baseline comparison.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.6.json)
