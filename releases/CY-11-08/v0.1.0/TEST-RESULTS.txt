@@ -1,0 +1,16 @@
+test_cli_counts_and_preserves_original (test_csv_mask.Tests.test_cli_counts_and_preserves_original) ... ok
+test_cli_rolls_back_bad_row (test_csv_mask.Tests.test_cli_rolls_back_bad_row) ... ok
+test_cli_token (test_csv_mask.Tests.test_cli_token) ... ok
+test_invalid_key_length (test_csv_mask.Tests.test_invalid_key_length) ... ok
+test_join_tokens (test_csv_mask.Tests.test_join_tokens) ... ok
+test_mask_and_blank (test_csv_mask.Tests.test_mask_and_blank) ... ok
+test_quoted_fields (test_csv_mask.Tests.test_quoted_fields) ... ok
+test_rejects_bad_headers (test_csv_mask.Tests.test_rejects_bad_headers) ... ok
+test_rejects_duplicate_select (test_csv_mask.Tests.test_rejects_duplicate_select) ... ok
+test_rejects_missing_column (test_csv_mask.Tests.test_rejects_missing_column) ... ok
+test_token_stability_and_domains (test_csv_mask.Tests.test_token_stability_and_domains) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.217s
+
+OK

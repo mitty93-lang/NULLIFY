@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-11-08",
+  "version": "0.1.0",
+  "build_tests": {
+    "passed": 11,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "b4f323e4330cc02b48c5a2fac43da5928c68b6a6bb43789534c2f1bb8e175096",
+  "archive_git_blob": "729702d39837adaa117a15706b1eb5e77e901157",
+  "source_and_package_paths": {
+    "source": "releases/CY-11-08/v0.1.0",
+    "zip": "releases/CY-11-08/NULLIFY-CY-11-08-v0.1.0.zip"
+  },
+  "catalogue": "catalogue/manifest-v0.1.26.json",
+  "expected_base_commit": "bf598a1ed49b7272d2f8fc799724ac892d443d20",
+  "category": "Tokenization and masking",
+  "purpose": "Mask or pseudonymize selected CSV columns in a new file"
+}
