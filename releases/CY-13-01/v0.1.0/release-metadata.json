@@ -1,0 +1,33 @@
+{
+  "id": "CY-13-01",
+  "name": "NULLIFY Asset Inventory Reconciliation",
+  "version": "0.1.0",
+  "date": "2026-12-12",
+  "creator": {
+    "name": "Adam Joseph Rivers",
+    "jobTitle": "CEO & Founder",
+    "organization": "Synthicsoft Labs LLC"
+  },
+  "publisher": "Synthicsoft Labs LLC",
+  "development_assistance": "ChatGPT",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "repository": "https://github.com/mitty93-lang/NULLIFY",
+  "runtime": "Python 3.10+ standard library",
+  "keywords": [
+    "asset inventory",
+    "reconciliation",
+    "CSF ID.AM",
+    "asset governance",
+    "CSV"
+  ],
+  "scope": "Read-only comparison of existing asset inventories, identifying additions, omissions, ownership or classification changes and missing metadata. No active discovery, identity inference, network scanning or compliance certification. Supports NIST CSF ID.AM inventory management.",
+  "references": [
+    "https://csrc.nist.gov/projects/cybersecurity-framework/filters"
+  ],
+  "methodology": [
+    "RIVERS",
+    "KAIROS",
+    "ATHOS",
+    "ALETHEIA"
+  ]
+}

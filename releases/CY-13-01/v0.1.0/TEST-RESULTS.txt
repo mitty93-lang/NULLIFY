@@ -1,0 +1,16 @@
+Command: python -m unittest -v test_tool
+test_added (test_tool.Test.test_added) ... ok
+test_changed (test_tool.Test.test_changed) ... ok
+test_cli (test_tool.Test.test_cli) ... ok
+test_cli_change (test_tool.Test.test_cli_change) ... ok
+test_cli_error (test_tool.Test.test_cli_error) ... ok
+test_duplicate (test_tool.Test.test_duplicate) ... ok
+test_header (test_tool.Test.test_header) ... ok
+test_incomplete (test_tool.Test.test_incomplete) ... ok
+test_missing (test_tool.Test.test_missing) ... ok
+test_same (test_tool.Test.test_same) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 2.687s
+
+OK
