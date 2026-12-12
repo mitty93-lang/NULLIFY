@@ -134,3 +134,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **Indicator Feed Reconciler (CY-14-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/a3ed24fba6122a80c04283062dd3a8bbcd07fdef/releases/CY-14-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/a3ed24fba6122a80c04283062dd3a8bbcd07fdef/releases/CY-14-02/NULLIFY-CY-14-02-v0.1.0.zip) · 10/10 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.33.json)
+
+- **Fleet Certificate Inventory Gate (CY-17-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/1fa0dd432b90e4c628d7ceae3bb1d3b540229bf1/releases/CY-17-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/1fa0dd432b90e4c628d7ceae3bb1d3b540229bf1/releases/CY-17-06/NULLIFY-CY-17-06-v0.1.0.zip) · 10/10 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.34.json)
