@@ -1,0 +1,12 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "NULLIFY Asset Dependency Graph Exporter",
+  "version": "0.1.0",
+  "description": "Export a GraphML topology from a local asset and declared dependency inventory.",
+  "codeRepository": "https://github.com/mitty93-lang/NULLIFY",
+  "author": {
+    "@type": "Person",
+    "name": "Adam Joseph Rivers"
+  }
+}

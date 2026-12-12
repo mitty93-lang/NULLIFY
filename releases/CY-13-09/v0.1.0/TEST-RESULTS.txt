@@ -1,0 +1,8 @@
+NULLIFY CY-13-09 v0.1.0
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC
+
+Twelve tests passed from source and clean extraction. Coverage includes a directed graph,
+exact exposure labels and source hash, XML escaping, parallel relationships, stable XML IDs,
+unknown endpoints, duplicate edges/keys, invalid XML text and CLI/error behavior.
+NetworkX 3.6.1 independently loaded the generated sample as a directed four-node,
+three-edge graph. NetworkX is not a runtime dependency. Two ZIP builds matched.

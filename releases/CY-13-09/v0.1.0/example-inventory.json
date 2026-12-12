@@ -1,0 +1,13 @@
+{
+  "assets": [
+    {"id":"store","label":"Record Store","owner":"data-team","exposure":"internal"},
+    {"id":"checkout","label":"Checkout & Orders","owner":"commerce-team","exposure":"external"},
+    {"id":"partner/catalog","label":"Partner Catalogue","owner":"vendor-team","exposure":"partner"},
+    {"id":"archive","label":"Archive","owner":"data-team","exposure":"unrecorded"}
+  ],
+  "dependencies": [
+    {"from":"checkout","to":"store","relationship":"stores","evidence":"CMDB-001"},
+    {"from":"checkout","to":"partner/catalog","relationship":"queries","evidence":"CMDB-002"},
+    {"from":"store","to":"archive","relationship":"archives","evidence":"CMDB-003"}
+  ]
+}

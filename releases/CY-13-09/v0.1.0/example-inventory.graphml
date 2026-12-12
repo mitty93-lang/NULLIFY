@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns">
+  <key id="attribution" for="graph" attr.name="attribution" attr.type="string" />
+  <key id="inventory_sha256" for="graph" attr.name="inventory_sha256" attr.type="string" />
+  <key id="asset_id" for="node" attr.name="asset_id" attr.type="string" />
+  <key id="label" for="node" attr.name="label" attr.type="string" />
+  <key id="owner" for="node" attr.name="owner" attr.type="string" />
+  <key id="exposure" for="node" attr.name="exposure" attr.type="string" />
+  <key id="relationship" for="edge" attr.name="relationship" attr.type="string" />
+  <key id="evidence" for="edge" attr.name="evidence" attr.type="string" />
+  <graph id="asset_dependencies" edgedefault="directed">
+    <data key="attribution">Adam Joseph Rivers, CEO &amp; Founder, Synthicsoft Labs LLC</data>
+    <data key="inventory_sha256">4bfdf2424f848d6c4e9984cd0336919deb99ad713e509720c16980967b938f5c</data>
+    <node id="n0">
+      <data key="asset_id">archive</data>
+      <data key="label">Archive</data>
+      <data key="owner">data-team</data>
+      <data key="exposure">unrecorded</data>
+    </node>
+    <node id="n1">
+      <data key="asset_id">checkout</data>
+      <data key="label">Checkout &amp; Orders</data>
+      <data key="owner">commerce-team</data>
+      <data key="exposure">external</data>
+    </node>
+    <node id="n2">
+      <data key="asset_id">partner/catalog</data>
+      <data key="label">Partner Catalogue</data>
+      <data key="owner">vendor-team</data>
+      <data key="exposure">partner</data>
+    </node>
+    <node id="n3">
+      <data key="asset_id">store</data>
+      <data key="label">Record Store</data>
+      <data key="owner">data-team</data>
+      <data key="exposure">internal</data>
+    </node>
+    <edge id="e0" source="n1" target="n2">
+      <data key="relationship">queries</data>
+      <data key="evidence">CMDB-002</data>
+    </edge>
+    <edge id="e1" source="n1" target="n3">
+      <data key="relationship">stores</data>
+      <data key="evidence">CMDB-001</data>
+    </edge>
+    <edge id="e2" source="n3" target="n0">
+      <data key="relationship">archives</data>
+      <data key="evidence">CMDB-003</data>
+    </edge>
+  </graph>
+</graphml>
