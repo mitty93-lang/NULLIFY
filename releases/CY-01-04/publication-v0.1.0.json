@@ -1,0 +1,19 @@
+{
+  "id": "CY-01-04",
+  "version": "0.1.0",
+  "commit": "beccd08b1af63300d37c23f92407f48faa1c2951",
+  "status": "partial_pilot_tested",
+  "publication": "public_pilot_source",
+  "artifact": "pcrbaseline.py; README.md",
+  "public_url": "https://github.com/mitty93-lang/NULLIFY/tree/beccd08b1af63300d37c23f92407f48faa1c2951/releases/CY-01-04/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/beccd08b1af63300d37c23f92407f48faa1c2951/releases/CY-01-04/NULLIFY-CY-01-04-v0.1.0.zip",
+  "package_sha256": "bb77a9b9abb3489679b2e627e2ad5a5ebf620ab0a113334fcad069891334811f",
+  "tests": "12 executed unit/CLI tests passed; synthetic fixtures",
+  "coverage": "Offline TPM PCR baseline comparison; no remote attestation, nonce or quote verification",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "package_integrity": "16/16 source and ZIP blobs matched; deterministic repeat build",
+  "indexing_status": "not submitted",
+  "repository_visibility": "public",
+  "anonymous_access": "not independently tested",
+  "tagged_release": "not created"
+}
