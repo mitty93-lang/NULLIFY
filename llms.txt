@@ -74,3 +74,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **Media Sanitization Record Check (CY-11-15) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/main/releases/CY-11-15/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/main/releases/CY-11-15/NULLIFY-CY-11-15-v0.1.0.zip) · 8/8 tests passed; offline sanitization record checks.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.18.json)
+
+- **Recovery Plan Dependency Review (CY-15-09) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/main/releases/CY-15-09/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/main/releases/CY-15-09/NULLIFY-CY-15-09-v0.1.0.zip) · 11/11 tests passed; offline recovery dependencies and RTO checks.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.19.json)

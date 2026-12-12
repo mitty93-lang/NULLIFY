@@ -1,0 +1,7 @@
+{
+  "services": [
+    {"id":"identity","depends_on":[],"duration_min":25,"rto_min":60,"planned_start_min":0},
+    {"id":"database","depends_on":["identity"],"duration_min":40,"rto_min":90,"planned_start_min":25},
+    {"id":"portal","depends_on":["identity","database"],"duration_min":20,"rto_min":120,"planned_start_min":50}
+  ]
+}

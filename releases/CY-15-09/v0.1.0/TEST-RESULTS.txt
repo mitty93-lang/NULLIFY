@@ -1,0 +1,16 @@
+test_bad_inputs (test_recovery_review.ReviewTests.test_bad_inputs) ... ok
+test_cli_findings (test_recovery_review.ReviewTests.test_cli_findings) ... ok
+test_cli_rejects_duplicate_json_and_oversize (test_recovery_review.ReviewTests.test_cli_rejects_duplicate_json_and_oversize) ... ok
+test_cli_valid (test_recovery_review.ReviewTests.test_cli_valid) ... ok
+test_cycle_and_dependents (test_recovery_review.ReviewTests.test_cycle_and_dependents) ... ok
+test_impossible_rto (test_recovery_review.ReviewTests.test_impossible_rto) ... ok
+test_long_chain (test_recovery_review.ReviewTests.test_long_chain) ... ok
+test_missing_dependency_propagates (test_recovery_review.ReviewTests.test_missing_dependency_propagates) ... ok
+test_parallel_prerequisites (test_recovery_review.ReviewTests.test_parallel_prerequisites) ... ok
+test_planned_delay_propagates (test_recovery_review.ReviewTests.test_planned_delay_propagates) ... ok
+test_self_cycle (test_recovery_review.ReviewTests.test_self_cycle) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.209s
+
+OK
