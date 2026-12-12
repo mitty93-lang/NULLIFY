@@ -1,0 +1,24 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "NULLIFY Secure Boot State Check",
+  "version": "0.1.0",
+  "datePublished": "2026-12-12",
+  "description": "partial secure boot state evidence; no measured boot or attestation",
+  "codeRepository": "https://github.com/mitty93-lang/NULLIFY/tree/main/releases/CY-01-02/v0.1.0",
+  "license": "https://opensource.org/license/mit",
+  "programmingLanguage": "Python",
+  "keywords": "UEFI Secure Boot, SetupMode, efivarfs, firmware evidence, platform trust, defensive cybersecurity",
+  "creator": {
+    "@type": "Organization",
+    "name": "Synthicsoft Labs LLC",
+    "founder": {
+      "@type": "Person",
+      "name": "Adam Joseph Rivers"
+    }
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Synthicsoft Labs LLC"
+  }
+}
