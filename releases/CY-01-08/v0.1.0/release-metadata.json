@@ -1,0 +1,35 @@
+{
+  "id": "CY-01-08",
+  "name": "NULLIFY Hardware Supplier Evidence Review",
+  "version": "0.1.0",
+  "date": "2026-12-12",
+  "creator": {
+    "name": "Adam Joseph Rivers",
+    "jobTitle": "CEO & Founder",
+    "organization": "Synthicsoft Labs LLC"
+  },
+  "publisher": "Synthicsoft Labs LLC",
+  "development_assistance": "ChatGPT",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "repository": "https://github.com/mitty93-lang/NULLIFY",
+  "runtime": "Python 3.10+ standard library",
+  "keywords": [
+    "hardware supply chain",
+    "supplier evidence",
+    "component traceability",
+    "HBOM",
+    "provenance",
+    "SHA-256"
+  ],
+  "scope": "Checks declared component identity, duplicate records, presence of origin/receipt evidence and matching actual evidence hashes. The selected evidence kinds are project-defined, not a NIST certification. Does not authenticate supplier claims, certify hardware, detect counterfeit components, validate document contents or resist concurrent filesystem changes. Run against a trusted, quiescent evidence directory.",
+  "references": [
+    "https://csrc.nist.gov/pubs/sp/800/161/r1/upd1/final",
+    "https://csrc.nist.gov/pubs/sp/1326/final"
+  ],
+  "methodology": [
+    "RIVERS",
+    "KAIROS",
+    "ATHOS",
+    "ALETHEIA"
+  ]
+}

@@ -1,0 +1,20 @@
+Command: python -m unittest -v test_tool
+test_bad_digest (test_tool.T.test_bad_digest) ... ok
+test_changed (test_tool.T.test_changed) ... ok
+test_cli_error (test_tool.T.test_cli_error) ... ok
+test_cli_match (test_tool.T.test_cli_match) ... ok
+test_cli_review (test_tool.T.test_cli_review) ... ok
+test_duplicate_id (test_tool.T.test_duplicate_id) ... ok
+test_duplicate_json (test_tool.T.test_duplicate_json) ... ok
+test_duplicate_serial (test_tool.T.test_duplicate_serial) ... ok
+test_empty_evidence (test_tool.T.test_empty_evidence) ... ok
+test_match (test_tool.T.test_match) ... ok
+test_missing (test_tool.T.test_missing) ... ok
+test_missing_field (test_tool.T.test_missing_field) ... ok
+test_path_escape (test_tool.T.test_path_escape) ... ok
+test_symlink (test_tool.T.test_symlink) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 2.780s
+
+OK
