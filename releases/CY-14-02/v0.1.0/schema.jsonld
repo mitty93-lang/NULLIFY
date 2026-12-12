@@ -1,0 +1,12 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "NULLIFY Indicator Feed Reconciler",
+  "version": "0.1.0",
+  "description": "Merge normalized local indicator feeds with source provenance and expiry.",
+  "codeRepository": "https://github.com/mitty93-lang/NULLIFY",
+  "author": {
+    "@type": "Person",
+    "name": "Adam Joseph Rivers"
+  }
+}

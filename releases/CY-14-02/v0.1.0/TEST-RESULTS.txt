@@ -1,0 +1,11 @@
+NULLIFY Indicator Feed Reconciler v0.1.0 — CY-14-02
+2026-12-12 UTC
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC
+
+10 tests passed. Qualification used reserved DNS names and documentation
+addresses. It checked canonicalization, duplicate evidence, ordering,
+expiry and future boundaries, source isolation, invalid input, duplicate
+JSON fields, and the actual CLI. The packaged test verifies the sample's
+four records as three distinct indicators, two active at the cutoff.
+The same suite runs from the released archive, with member SHA-256 checks
+and two byte-identical builds. No lookups or other endpoint contact occurred.
