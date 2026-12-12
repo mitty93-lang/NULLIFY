@@ -1,0 +1,19 @@
+{
+  "id": "CY-02-11",
+  "commit": "30778312156cc58279586a84fad2016e5d982582",
+  "status": "partial_pilot_tested",
+  "publication": "public_pilot_source",
+  "artifact": "pkgreview.py; README.md",
+  "version": "0.1.0",
+  "public_url": "https://github.com/mitty93-lang/NULLIFY/tree/30778312156cc58279586a84fad2016e5d982582/releases/CY-02-11/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/30778312156cc58279586a84fad2016e5d982582/releases/CY-02-11/NULLIFY-CY-02-11-v0.1.0.zip",
+  "package_sha256": "092c8b1d6f3b31f9b537f027ff58642a0e386cc7e132515000deaf7ce3bce483",
+  "tests": "9 executed tests passed, including actual dpkg inventory",
+  "coverage": "Offline exact installed package baseline comparison, not patch eligibility or vulnerability classification",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "package_integrity": "14/14 source and ZIP blobs matched; deterministic repeated build",
+  "indexing_status": "not submitted",
+  "repository_visibility": "public",
+  "anonymous_access": "not independently tested",
+  "tagged_release": "not created"
+}
