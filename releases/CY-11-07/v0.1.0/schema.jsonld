@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "NULLIFY Certificate Expiry Review",
+  "version": "0.1.0",
+  "datePublished": "2026-12-12",
+  "codeRepository": "https://github.com/mitty93-lang/NULLIFY",
+  "license": "https://github.com/mitty93-lang/NULLIFY/blob/main/LICENSE-NULLIFY-ATTRIBUTION",
+  "author": {
+    "@type": "Person",
+    "name": "Adam Joseph Rivers",
+    "jobTitle": "CEO & Founder",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Synthicsoft Labs LLC"
+    }
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Synthicsoft Labs LLC"
+  },
+  "keywords": "PKI, X.509, certificate expiration, TLS lifecycle, renewal inventory",
+  "programmingLanguage": "Python",
+  "description": "Read-only inventory of certificate fingerprints and validity windows. Does not verify trust chain, identity, revocation, private key possession or deployed TLS security. No network access. Tested with Python and OpenSSL 3.5.5."
+}

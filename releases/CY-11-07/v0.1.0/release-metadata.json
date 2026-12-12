@@ -1,0 +1,34 @@
+{
+  "id": "CY-11-07",
+  "name": "NULLIFY Certificate Expiry Review",
+  "version": "0.1.0",
+  "date": "2026-12-12",
+  "creator": {
+    "name": "Adam Joseph Rivers",
+    "jobTitle": "CEO & Founder",
+    "organization": "Synthicsoft Labs LLC"
+  },
+  "publisher": "Synthicsoft Labs LLC",
+  "development_assistance": "ChatGPT",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "repository": "https://github.com/mitty93-lang/NULLIFY",
+  "runtime": "Python 3.10+ standard library and system OpenSSL CLI (3.5.5 tested)",
+  "keywords": [
+    "PKI",
+    "X.509",
+    "certificate expiration",
+    "TLS lifecycle",
+    "renewal inventory"
+  ],
+  "scope": "Read-only inventory of certificate fingerprints and validity windows. Does not verify trust chain, identity, revocation, private key possession or deployed TLS security. No network access. Tested with Python and OpenSSL 3.5.5.",
+  "references": [
+    "https://csrc.nist.gov/pubs/sp/1800/16/final",
+    "https://www.nccoe.nist.gov/publication/1800-16/VolB/index.html"
+  ],
+  "methodology": [
+    "RIVERS",
+    "KAIROS",
+    "ATHOS",
+    "ALETHEIA"
+  ]
+}

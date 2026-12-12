@@ -1,0 +1,17 @@
+Command: python -m unittest -v test_tool
+test_bundle_rejected (test_tool.T.test_bundle_rejected) ... ok
+test_cli (test_tool.T.test_cli) ... ok
+test_cli_error (test_tool.T.test_cli_error) ... ok
+test_cli_warning (test_tool.T.test_cli_warning) ... ok
+test_expired (test_tool.T.test_expired) ... ok
+test_fingerprint (test_tool.T.test_fingerprint) ... ok
+test_future (test_tool.T.test_future) ... ok
+test_invalid (test_tool.T.test_invalid) ... ok
+test_key_rejected (test_tool.T.test_key_rejected) ... ok
+test_renew (test_tool.T.test_renew) ... ok
+test_valid (test_tool.T.test_valid) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 3.143s
+
+OK
