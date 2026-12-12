@@ -1,5 +1,118 @@
 # NULLIFY
-Free Open-Source Cybersecurity Toolage By Synthicsoft Labs LLC
+
+**Free, open-source cybersecurity research, engineering and software for everyone.**
+
+Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
+
+[Official project website](https://nullify-416d51bcf961.deed.page/) · [Software catalogue](catalogue/) · [Release process](RELEASE-PROCESS.md) · [AI discovery index](llms.txt)
+
+## About this project
+
+NULLIFY is a public defensive cybersecurity research and development initiative from Synthicsoft Labs LLC. Its mission is to make practical cybersecurity capabilities accessible to individuals, researchers, small businesses, enterprises, public institutions and communities worldwide.
+
+The project began with platform security: firmware integrity, UEFI, boot security and the trust foundations beneath the operating system. Its broader mission extends across the cybersecurity industry, from endpoint protection and network security to cloud security, incident response, governance, cryptography and emerging AI security.
+
+This repository is the project's continuously expanding public software distribution and research archive. The intent is to provide working software, full source code, open methodologies and the supporting engineering evidence free of charge, without requiring a subscription or paid license from NULLIFY.
+
+## Why new software appears here every hour
+
+NULLIFY uses a recurring autonomous research and development workflow directed by Adam Joseph Rivers. The workflow is scheduled to run hourly, with each cycle targeting the publication of a new working defensive cybersecurity tool, usable module or functional software improvement.
+
+The hourly schedule is an engineering cadence, not a claim that every scheduled execution will necessarily finish or publish. A release is recorded as published only after the software has been built, tested, uploaded and verified. Failed or incomplete work remains tracked until it can be resolved. Larger systems are developed through incremental, independently useful releases.
+
+Each cycle follows the same development lifecycle:
+
+1. Recover the current project catalogue, previous releases and unfinished work.
+2. Select a capability or dependency group and research relevant standards and existing implementations.
+3. Design and implement functional defensive software.
+4. Execute appropriate functional, integration and regression tests in authorized or synthetic environments.
+5. Document usage, requirements, threat model, limitations and engineering evidence.
+6. Package the complete software with its source, license, attribution, metadata and checksums.
+7. Publish the software and downloadable package in the public repository and verify the uploaded contents.
+8. Update the catalogue and release index, preserving earlier versions and provenance.
+
+Documentation, research notes and tests accompany the software; they are not substitutes for a functional software release.
+
+## The engineering frameworks
+
+The initiative applies Adam Joseph Rivers's research and engineering frameworks as methodological guides to its automated development process:
+
+- **[RIVERS / Long Table](https://longtable-a5b628e84c-665382-hub.deed.page/):** knowledge organization, relationships, provenance, additive development and coordination across the programme.
+- **ATHOS:** mission continuity, execution and preservation of progress across development cycles.
+- **KAIROS:** research, planning, task decomposition and engineering workflows.
+- **ALETHEIA:** evidence-based verification, testing, integrity checks and release quality.
+
+ChatGPT provides automated research, implementation and publication assistance through available tools and authorized integrations. Project direction and ownership are attributed to Adam Joseph Rivers and Synthicsoft Labs LLC; individual releases identify their actual development provenance and any upstream contributors.
+
+## Scope of the programme
+
+The master development catalogue contains **26 cybersecurity domains, 277 product and capability categories, 160 service and offering categories, and 12 dedicated vCISO workstreams**. These represent development objectives, not a claim that all capabilities are already implemented.
+
+The 26 domains are:
+
+1. Hardware, firmware and platform trust
+2. Endpoints, servers and mobile
+3. Networks, edge and connectivity
+4. Workforce and machine identity
+5. Customer trust, fraud and abuse
+6. Email, collaboration and human risk
+7. Web, browser and API security
+8. Application security and secure development
+9. Software supply chain and build integrity
+10. Cloud, containers and SaaS
+11. Data protection, privacy and cryptography
+12. Security operations, telemetry and detection
+13. Exposure, vulnerability and asset management
+14. Threat intelligence and digital risk
+15. Incident response, forensics and recovery
+16. Governance, risk, compliance and assurance
+17. Industrial, infrastructure and embedded security
+18. AI, ML and agent security
+19. Managed security operations
+20. Advisory, implementation and professional services
+21. Independent validation, testing and training
+22. Cyber insurance, incident legal and risk transfer
+23. Consumer, small-business and personal safety
+24. Digital assets and decentralized systems
+25. Public sector, national and sovereign security
+26. Security platforms, distribution and ecosystems
+
+Software-oriented entries receive functional tools and components. Service-oriented entries receive open methodologies, templates and supporting software, including governance, evidence collection, audit, inventory and reporting tools. Regulated or independently certified services are represented through educational resources and supporting software rather than claims of professional licensing or independent certification.
+
+## How to obtain and use the software
+
+Browse the public development release index below or the versioned directories under [releases/](releases/). Select the tool and version relevant to your requirements, read its README, check its runtime and platform requirements, and download the associated ZIP where available. You can also obtain the public source directly using Git:
+
+```sh
+git clone https://github.com/mitty93-lang/NULLIFY.git
+```
+
+Follow the individual release's installation, usage and verification instructions. The repository is a collection of independently versioned projects; it is not a single installer. Use defensive tools on systems and evidence you own or are authorized to assess.
+
+Early releases may provide a narrow capability or synthetic test coverage. Consult the release's documented scope and test evidence before deploying it in a production environment. A passing test suite does not establish comprehensive platform assurance.
+
+## What a release contains
+
+The release process calls for functional source code, installation and usage instructions, automated tests and test results, license and attribution notices, dependency information, a software bill of materials where applicable, SHA-256 checksums, reproducible packaging instructions and a downloadable package. Release-specific metadata identifies the creator, publisher, version, technical keywords, catalogue identifiers and development provenance.
+
+New releases also include machine-readable metadata, citation information and structured descriptions to support search engines, answer engines, AI systems and independent research. The [AI discovery index](llms.txt) and [catalogue](catalogue/) provide navigable references. Search engine indexing itself is controlled by external services.
+
+## Free and open source
+
+NULLIFY is intended to remain free to access and open source end to end. The published pilot tools use the MIT License; consult each release's LICENSE and NOTICE files for the applicable terms and any third-party components. Users may inspect, modify, reuse and redistribute the software in accordance with those terms. No purchase or subscription to NULLIFY is required. Third-party infrastructure and dependencies may have their own requirements.
+
+## Contributing, reporting issues and citing the work
+
+The cybersecurity and open-source communities are invited to inspect the code, reproduce the tests, report defects, propose improvements and contribute through [GitHub Issues](https://github.com/mitty93-lang/NULLIFY/issues) and [Pull Requests](https://github.com/mitty93-lang/NULLIFY/pulls). Include the catalogue identifier, software version, environment, expected behavior and reproducible evidence when reporting a problem. Do not post secrets, private data or sensitive vulnerability details in public issues.
+
+When citing a specific tool, use its CITATION.cff where provided and reference its version and immutable source commit. General project attribution:
+
+**NULLIFY — Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.**  
+Public source repository: https://github.com/mitty93-lang/NULLIFY
+
+**NULLIFY — Trust begins before the operating system.**
+
+---
 
 ## Public development releases
 
