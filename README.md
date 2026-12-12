@@ -132,6 +132,15 @@ Public source repository: https://github.com/mitty93-lang/NULLIFY
 
 Project creator: Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. Automated development assistance: ChatGPT with RIVERS/ATHOS/KAIROS/ALETHEIA methodology.
 
-[Current catalogue](catalogue/manifest-v0.1.3.json)
+[Current catalogue](catalogue/manifest-v0.1.4.json)
 
 [Download CY-01-02 v0.1.0 ZIP](https://github.com/mitty93-lang/NULLIFY/blob/476f71aae5e1058a26f3278e9609d462381fb1e5/releases/CY-01-02/NULLIFY-CY-01-02-v0.1.0.zip) · SHA-256 `e9c047f722564df291635a7d7d6023cdae81dca2ae6c974bfab00b237528c2b4`.
+
+## Current attribution-required releases — v0.1.1
+
+Both current software tools use the signature-free NULLIFY Attribution License 1.0. Each displays Adam Joseph Rivers / Synthicsoft Labs LLC attribution at launch. Earlier MIT versions remain archived under their original terms.
+
+- **Firmware Evidence Check** (CY-01-01) — [source](https://github.com/mitty93-lang/NULLIFY/tree/19ccb024fd96f5d430fbcb47636393e67b7eb30d/releases/CY-01-01/v0.1.1) · [complete ZIP](https://github.com/mitty93-lang/NULLIFY/blob/19ccb024fd96f5d430fbcb47636393e67b7eb30d/releases/CY-01-01/NULLIFY-CY-01-01-v0.1.1.zip) · 14 tests passed.
+- **Secure Boot State Check** (CY-01-02) — [source](https://github.com/mitty93-lang/NULLIFY/tree/19ccb024fd96f5d430fbcb47636393e67b7eb30d/releases/CY-01-02/v0.1.1) · [complete ZIP](https://github.com/mitty93-lang/NULLIFY/blob/19ccb024fd96f5d430fbcb47636393e67b7eb30d/releases/CY-01-02/NULLIFY-CY-01-02-v0.1.1.zip) · 14 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.4.json)
