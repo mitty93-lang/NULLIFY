@@ -1,0 +1,8 @@
+{
+  "schema": "nullify.consent-requests.v1",
+  "requests": [
+    {"subject":"sub-01","purpose":"newsletter"},
+    {"subject":"sub-02","purpose":"reminders"},
+    {"subject":"sub-02","purpose":"newsletter"}
+  ]
+}

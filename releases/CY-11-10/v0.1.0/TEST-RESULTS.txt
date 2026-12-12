@@ -1,0 +1,5 @@
+NULLIFY Consent Ledger Replay v0.1.0 (CY-11-10).
+12 tests passed from source and a fresh ZIP extraction. Tests exercise UTC cutoffs, later re-grants, the three distinct states, unsorted and repeated events, conflicting identifiers and tied timestamps, missing history, invalid dates, malformed records, repeated requests, and CLI attribution and input hashes.
+Sample: four source events and three requested pairs at 2026-12-12T00:00:00Z returned one active, one withdrawn, and one no-record receipt. The later re-grant did not change the historical result.
+Run python package.py from source to rebuild the byte-identical archive.
+Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC.

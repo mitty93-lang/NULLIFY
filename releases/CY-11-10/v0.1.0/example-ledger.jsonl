@@ -1,0 +1,4 @@
+{"id":"evt-3","subject":"sub-02","purpose":"reminders","at":"2026-12-08T12:00:00Z","action":"grant"}
+{"id":"evt-2","subject":"sub-01","purpose":"newsletter","at":"2026-12-10T12:00:00Z","action":"withdraw"}
+{"id":"evt-1","subject":"sub-01","purpose":"newsletter","at":"2026-12-03T12:00:00Z","action":"grant"}
+{"id":"evt-4","subject":"sub-01","purpose":"newsletter","at":"2026-12-13T12:00:00Z","action":"grant"}
