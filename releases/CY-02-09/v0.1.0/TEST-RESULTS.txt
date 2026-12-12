@@ -1,0 +1,11 @@
+NULLIFY Device Health Gate v0.1.0, CY-02-09
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC
+2026-12-12 UTC
+
+10 tests passed from source. Tests cover evidence age boundaries, stale and
+future timestamps, missing timestamps and control values, wrong types,
+duplicate IDs and JSON keys, invalid policy, and the public CLI. The mixed
+fixture produced one compliant, one noncompliant and one needs-evidence record.
+The build qualification repeats the tests from an extracted ZIP, checks its
+member hashes and compares two independently produced archive byte streams.
+All fixtures are synthetic. No device or remote service was contacted.

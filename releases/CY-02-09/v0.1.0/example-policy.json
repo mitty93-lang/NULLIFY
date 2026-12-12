@@ -1,0 +1,4 @@
+{
+  "required_true": ["disk_encrypted", "endpoint_protection", "firewall_enabled"],
+  "max_age_hours": 24
+}

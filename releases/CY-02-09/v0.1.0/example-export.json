@@ -1,0 +1,17 @@
+[
+  {
+    "id": "test-laptop-01",
+    "observed_at": "2026-12-12T08:00:00Z",
+    "controls": {"disk_encrypted": true, "endpoint_protection": true, "firewall_enabled": true}
+  },
+  {
+    "id": "test-laptop-02",
+    "observed_at": "2026-12-12T11:00:00Z",
+    "controls": {"disk_encrypted": false, "firewall_enabled": true}
+  },
+  {
+    "id": "test-laptop-03",
+    "observed_at": "2026-12-11T06:00:00Z",
+    "controls": {"disk_encrypted": true, "endpoint_protection": true, "firewall_enabled": true}
+  }
+]
