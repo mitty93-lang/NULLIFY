@@ -1,0 +1,17 @@
+test_attributes (test_bootcheck.BootTests.test_attributes) ... ok
+test_cli (test_bootcheck.BootTests.test_cli) ... ok
+test_disabled (test_bootcheck.BootTests.test_disabled) ... ok
+test_expected (test_bootcheck.BootTests.test_expected) ... ok
+test_extra_bytes (test_bootcheck.BootTests.test_extra_bytes) ... ok
+test_inconsistent (test_bootcheck.BootTests.test_inconsistent) ... ok
+test_invalid_flag (test_bootcheck.BootTests.test_invalid_flag) ... ok
+test_missing (test_bootcheck.BootTests.test_missing) ... ok
+test_no_write (test_bootcheck.BootTests.test_no_write) ... ok
+test_partial (test_bootcheck.BootTests.test_partial) ... ok
+test_setup (test_bootcheck.BootTests.test_setup) ... ok
+test_truncated (test_bootcheck.BootTests.test_truncated) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 2.532s
+
+OK
