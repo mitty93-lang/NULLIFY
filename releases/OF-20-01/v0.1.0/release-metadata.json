@@ -1,0 +1,19 @@
+{
+  "name": "NULLIFY vCISO Risk Register Review",
+  "version": "0.1.0",
+  "catalogue_id": "OF-20-01",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "creator": "Adam Joseph Rivers",
+  "publisher": "Synthicsoft Labs LLC",
+  "assistance": "Clueweld (ChatGPT)",
+  "repository": "https://github.com/mitty93-lang/NULLIFY",
+  "runtime": "Python 3.10+",
+  "test_count": 11,
+  "keywords": [
+    "vCISO",
+    "risk register",
+    "governance",
+    "offline CSV",
+    "board reporting"
+  ]
+}

@@ -1,0 +1,4 @@
+risk_id,owner,likelihood,impact,status,due_date
+R-101,Example security operations,4,5,open,2026-12-10
+R-102,,2,3,in_progress,
+R-103,Example infrastructure,3,5,accepted,2026-12-11

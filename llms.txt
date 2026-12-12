@@ -62,3 +62,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **Asset Inventory Reconciliation (CY-13-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/9c1808a785daf795754b57a19efc53067bb3465e/releases/CY-13-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/9c1808a785daf795754b57a19efc53067bb3465e/releases/CY-13-01/NULLIFY-CY-13-01-v0.1.0.zip) · 10/10 tests passed; local inventory reconciliation.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.15.json)
+
+- **vCISO Risk Register Review (OF-20-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/main/releases/OF-20-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/main/releases/OF-20-01/NULLIFY-OF-20-01-v0.1.0.zip) · 11/11 tests passed; offline risk prioritization and action flags.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.16.json)
