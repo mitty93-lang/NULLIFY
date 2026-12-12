@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-03-05",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-12T15:15:58.618Z",
+  "build_tests": {
+    "passed": 10,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "f6dbdba1801f3cc054bf21f08989a0dcd4580d4873bcf3eb93f72354f283bbbe",
+  "archive_git_blob": "6ef35eb147e5c57b5ab93492d4021cb65cc4fe44",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/23241f9a86e5cab0b6ab8cbda83698df04ee1a48/releases/CY-03-05/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/23241f9a86e5cab0b6ab8cbda83698df04ee1a48/releases/CY-03-05/NULLIFY-CY-03-05-v0.1.0.zip",
+  "artifact_commit": "23241f9a86e5cab0b6ab8cbda83698df04ee1a48",
+  "catalogue": "catalogue/manifest-v0.1.32.json",
+  "expected_base_commit": "22ec5dc597dc2cd91c5ca909b7650cc11ff82f4d",
+  "category": "Network microsegmentation",
+  "purpose": "Compare approved and exported effective zone-to-zone TCP and UDP permission ranges offline; report unexpected and missing permissions without contacting devices."
+}

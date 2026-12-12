@@ -126,3 +126,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **Device Health Gate (CY-02-09) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/44073a55ac78650a179db994d5018c55da3a3d52/releases/CY-02-09/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/44073a55ac78650a179db994d5018c55da3a3d52/releases/CY-02-09/NULLIFY-CY-02-09-v0.1.0.zip) · 10/10 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.31.json)
+
+- **Segmentation Policy Comparator (CY-03-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/23241f9a86e5cab0b6ab8cbda83698df04ee1a48/releases/CY-03-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/23241f9a86e5cab0b6ab8cbda83698df04ee1a48/releases/CY-03-05/NULLIFY-CY-03-05-v0.1.0.zip) · 10/10 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.32.json)
