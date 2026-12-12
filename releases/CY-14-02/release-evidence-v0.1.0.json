@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-14-02",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-12T15:47:36.497Z",
+  "build_tests": {
+    "passed": 10,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "a62532682ae117c36641a68b3f1dcde6a44df705045fb1c4290e3b0d4f679325",
+  "archive_git_blob": "8b1817f3f51ea716e3654fc661c437446f680e0f",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/a3ed24fba6122a80c04283062dd3a8bbcd07fdef/releases/CY-14-02/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/a3ed24fba6122a80c04283062dd3a8bbcd07fdef/releases/CY-14-02/NULLIFY-CY-14-02-v0.1.0.zip",
+  "artifact_commit": "a3ed24fba6122a80c04283062dd3a8bbcd07fdef",
+  "catalogue": "catalogue/manifest-v0.1.33.json",
+  "expected_base_commit": "100fef053972736f52355dcd37798106bd55f743",
+  "category": "Indicator and intelligence feeds",
+  "purpose": "Merge local domain, IP, and SHA-256 records by canonical value, retaining source provenance and independent validity windows; perform no lookups."
+}

@@ -260,3 +260,7 @@ Read the [incident report index](docs/automation-incident-register.md) for dated
 - **Segmentation Policy Comparator (CY-03-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/23241f9a86e5cab0b6ab8cbda83698df04ee1a48/releases/CY-03-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/23241f9a86e5cab0b6ab8cbda83698df04ee1a48/releases/CY-03-05/NULLIFY-CY-03-05-v0.1.0.zip) · 10/10 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.32.json)
+
+- **Indicator Feed Reconciler (CY-14-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/a3ed24fba6122a80c04283062dd3a8bbcd07fdef/releases/CY-14-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/a3ed24fba6122a80c04283062dd3a8bbcd07fdef/releases/CY-14-02/NULLIFY-CY-14-02-v0.1.0.zip) · 10/10 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.33.json)
