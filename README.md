@@ -288,3 +288,7 @@ Read the [incident report index](docs/automation-incident-register.md) for dated
 - **Evidence Transfer Bundle (CY-15-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/e81d0eb5c396d74024b25ed5103b5446f9e73ffa/releases/CY-15-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/e81d0eb5c396d74024b25ed5103b5446f9e73ffa/releases/CY-15-02/NULLIFY-CY-15-02-v0.1.0.zip) · 12/12 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.39.json)
+
+- **Event Window Alert Runner (CY-12-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/a615fcb8c54d44ad29be2f7c5a34230b535ff5fa/releases/CY-12-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/a615fcb8c54d44ad29be2f7c5a34230b535ff5fa/releases/CY-12-06/NULLIFY-CY-12-06-v0.1.0.zip) · 12/12 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.40.json)

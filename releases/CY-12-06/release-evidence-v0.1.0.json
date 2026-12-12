@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-12-06",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-12T19:16:09.548Z",
+  "build_tests": {
+    "passed": 12,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "55f664ee3a1ed09a0e0b011a675a6f63b020764f5b6608bbed153acb743886b5",
+  "archive_git_blob": "8bc6b4ef55ac641f1b2d8e9e416ab22ee1044351",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/a615fcb8c54d44ad29be2f7c5a34230b535ff5fa/releases/CY-12-06/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/a615fcb8c54d44ad29be2f7c5a34230b535ff5fa/releases/CY-12-06/NULLIFY-CY-12-06-v0.1.0.zip",
+  "artifact_commit": "a615fcb8c54d44ad29be2f7c5a34230b535ff5fa",
+  "catalogue": "catalogue/manifest-v0.1.40.json",
+  "expected_base_commit": "40d2737c3142a70365f6251cec9ead779fc9e8f7",
+  "category": "Detection engineering and detection-as-code",
+  "purpose": "Emits per-group defensive alerts with triggering event references from a normalized exported event stream and user-defined bounded time windows."
+}
