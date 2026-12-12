@@ -1,0 +1,18 @@
+Command: python -m unittest -v test_tool
+test_bad (test_tool.T.test_bad) ... ok
+test_cli (test_tool.T.test_cli) ... ok
+test_cli_incomplete (test_tool.T.test_cli_incomplete) ... ok
+test_cli_malformed (test_tool.T.test_cli_malformed) ... ok
+test_cli_review (test_tool.T.test_cli_review) ... ok
+test_home_modes (test_tool.T.test_home_modes) ... ok
+test_match (test_tool.T.test_match) ... ok
+test_no_privileges (test_tool.T.test_no_privileges) ... ok
+test_parse (test_tool.T.test_parse) ... ok
+test_system (test_tool.T.test_system) ... ok
+test_tmp_modes (test_tool.T.test_tmp_modes) ... ok
+test_unknown (test_tool.T.test_unknown) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 3.294s
+
+OK

@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "NULLIFY Systemd Service Hardening Review",
+  "version": "0.1.0",
+  "datePublished": "2026-12-12",
+  "codeRepository": "https://github.com/mitty93-lang/NULLIFY",
+  "license": "https://github.com/mitty93-lang/NULLIFY/blob/main/LICENSE-NULLIFY-ATTRIBUTION",
+  "author": {
+    "@type": "Person",
+    "name": "Adam Joseph Rivers",
+    "jobTitle": "CEO & Founder",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Synthicsoft Labs LLC"
+    }
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Synthicsoft Labs LLC"
+  },
+  "keywords": "systemd, Linux hardening, service sandbox, NoNewPrivileges, ProtectSystem, configuration review",
+  "programmingLanguage": "Python",
+  "description": "Evaluates actual exported systemd service properties against an explicit conservative hardening baseline. Some services legitimately need less restrictive settings; findings are review items, not confirmed vulnerabilities. No runtime isolation checks, changes, service restarts or privilege elevation."
+}

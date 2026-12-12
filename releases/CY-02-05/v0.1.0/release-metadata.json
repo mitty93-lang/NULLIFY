@@ -1,0 +1,35 @@
+{
+  "id": "CY-02-05",
+  "name": "NULLIFY Systemd Service Hardening Review",
+  "version": "0.1.0",
+  "date": "2026-12-12",
+  "creator": {
+    "name": "Adam Joseph Rivers",
+    "jobTitle": "CEO & Founder",
+    "organization": "Synthicsoft Labs LLC"
+  },
+  "publisher": "Synthicsoft Labs LLC",
+  "development_assistance": "ChatGPT",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "repository": "https://github.com/mitty93-lang/NULLIFY",
+  "runtime": "Python 3.10+ standard library",
+  "keywords": [
+    "systemd",
+    "Linux hardening",
+    "service sandbox",
+    "NoNewPrivileges",
+    "ProtectSystem",
+    "configuration review"
+  ],
+  "scope": "Evaluates actual exported systemd service properties against an explicit conservative hardening baseline. Some services legitimately need less restrictive settings; findings are review items, not confirmed vulnerabilities. No runtime isolation checks, changes, service restarts or privilege elevation.",
+  "references": [
+    "https://www.freedesktop.org/software/systemd/man/latest/systemd.exec.html",
+    "https://longtable-a5b628e84c-665382-hub.deed.page/"
+  ],
+  "methodology": [
+    "RIVERS",
+    "KAIROS",
+    "ATHOS",
+    "ALETHEIA"
+  ]
+}
