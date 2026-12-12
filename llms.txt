@@ -58,3 +58,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **Hardware Supplier Evidence Review (CY-01-08) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/2b8a22d880227ae00959a7f6656ba41965fee2a8/releases/CY-01-08/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/2b8a22d880227ae00959a7f6656ba41965fee2a8/releases/CY-01-08/NULLIFY-CY-01-08-v0.1.0.zip) · 14/14 tests passed; component traceability evidence review.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.14.json)
+
+- **Asset Inventory Reconciliation (CY-13-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/9c1808a785daf795754b57a19efc53067bb3465e/releases/CY-13-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/9c1808a785daf795754b57a19efc53067bb3465e/releases/CY-13-01/NULLIFY-CY-13-01-v0.1.0.zip) · 10/10 tests passed; local inventory reconciliation.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.15.json)
