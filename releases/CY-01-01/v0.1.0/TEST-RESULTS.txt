@@ -1,0 +1,22 @@
+test_bad_identifier (test_fwcheck.Tests.test_bad_identifier) ... ok
+test_bad_json (test_fwcheck.Tests.test_bad_json) ... ok
+test_bad_schema (test_fwcheck.Tests.test_bad_schema) ... ok
+test_duplicate (test_fwcheck.Tests.test_duplicate) ... ok
+test_empty_images (test_fwcheck.Tests.test_empty_images) ... ok
+test_invalid_hash (test_fwcheck.Tests.test_invalid_hash) ... ok
+test_match (test_fwcheck.Tests.test_match) ... ok
+test_missing_image (test_fwcheck.Tests.test_missing_image) ... ok
+test_missing_manifest (test_fwcheck.Tests.test_missing_manifest) ... ok
+test_modified (test_fwcheck.Tests.test_modified) ... ok
+test_no_write (test_fwcheck.Tests.test_no_write) ... ok
+test_unknown (test_fwcheck.Tests.test_unknown) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.013s
+
+OK
+
+Python 3.13.5
+CLI subprocess exit 0: PASS
+CLI subprocess exit 1: PASS
+CLI subprocess exit 2: PASS
