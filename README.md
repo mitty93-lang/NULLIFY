@@ -144,3 +144,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **Secure Boot State Check** (CY-01-02) — [source](https://github.com/mitty93-lang/NULLIFY/tree/19ccb024fd96f5d430fbcb47636393e67b7eb30d/releases/CY-01-02/v0.1.1) · [complete ZIP](https://github.com/mitty93-lang/NULLIFY/blob/19ccb024fd96f5d430fbcb47636393e67b7eb30d/releases/CY-01-02/NULLIFY-CY-01-02-v0.1.1.zip) · 14 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.4.json)
+
+- **Firmware Inventory Drift Check (CY-01-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/e5f16613115f0b164c6cb2237dde7a976ef8e2ff/releases/CY-01-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/e5f16613115f0b164c6cb2237dde7a976ef8e2ff/releases/CY-01-06/NULLIFY-CY-01-06-v0.1.0.zip) · 11/11 tests passed; offline fwupd inventory comparison.
+
+[Current catalogue](catalogue/manifest-v0.1.5.json)
