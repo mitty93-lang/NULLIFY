@@ -1,0 +1,10 @@
+{
+  "roles": {
+    "billing-reader": [["billing/invoices", "read"], ["billing/reports", "read"]],
+    "report-reviewer": [["billing/reports", "read"], ["billing/reports", "approve"]]
+  },
+  "principals": {
+    "analyst-001": ["billing-reader", "report-reviewer"],
+    "account-retired": []
+  }
+}

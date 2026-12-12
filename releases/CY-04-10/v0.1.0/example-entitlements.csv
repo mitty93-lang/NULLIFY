@@ -1,0 +1,6 @@
+principal,resource,permission
+analyst-001,billing/invoices,read
+analyst-001,billing/reports,approve
+analyst-001,billing/reports,export
+account-retired,billing/reports,read
+unmapped-002,billing/reports,read

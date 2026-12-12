@@ -1,0 +1,7 @@
+NULLIFY CY-04-10 v0.1.0
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC
+
+12 tests passed in source and from a clean extraction. Coverage includes overlapping roles,
+missing and unexpected grants, retired and unmapped principals, duplicate observed grants,
+stable output, unchanged baselines, unknown roles, unsafe spreadsheet prefixes, CSV shape,
+bounded expansion and launch attribution. Two ZIP builds matched byte for byte.
