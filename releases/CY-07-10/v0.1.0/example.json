@@ -1,0 +1,1 @@
+{"schema":"nullify.http-header-policy.v1","referrer":"same-origin","frame":"DENY","deny_device_features":true,"hsts":{"max_age":86400,"include_subdomains":false}}

@@ -1,0 +1,16 @@
+test_cli_check (test_header_tool.Tests.test_cli_check) ... ok
+test_cli_generate (test_header_tool.Tests.test_cli_generate) ... ok
+test_cli_hsts_requires_context (test_header_tool.Tests.test_cli_hsts_requires_context) ... ok
+test_defaults (test_header_tool.Tests.test_defaults) ... ok
+test_duplicates (test_header_tool.Tests.test_duplicates) ... ok
+test_fixture_matches (test_header_tool.Tests.test_fixture_matches) ... ok
+test_http_hsts_detection (test_header_tool.Tests.test_http_hsts_detection) ... ok
+test_input_rejects_unapproved_settings (test_header_tool.Tests.test_input_rejects_unapproved_settings) ... ok
+test_missing_and_other_value (test_header_tool.Tests.test_missing_and_other_value) ... ok
+test_nginx_uses_always (test_header_tool.Tests.test_nginx_uses_always) ... ok
+test_static_csp_matches_frame_policy (test_header_tool.Tests.test_static_csp_matches_frame_policy) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.111s
+
+OK

@@ -1,0 +1,1 @@
+{"responses":[{"id":"https-home","scheme":"https","headers":[["x-content-type-options","nosniff"],["Referrer-Policy","same-origin"],["X-Frame-Options","DENY"],["Permissions-Policy","camera=(), microphone=(), geolocation=()"],["Strict-Transport-Security","max-age=86400"]]}]}

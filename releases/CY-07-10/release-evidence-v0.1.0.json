@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-07-10",
+  "version": "0.1.0",
+  "build_tests": {
+    "passed": 11,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "6c40295f58396826c1615d2f81f2b0392b5bbf8de104e44f7fecd4289653dfc3",
+  "archive_git_blob": "376d783726518c5193fcee849945aeaa550944e0",
+  "source_and_package_paths": {
+    "source": "releases/CY-07-10/v0.1.0",
+    "zip": "releases/CY-07-10/NULLIFY-CY-07-10-v0.1.0.zip"
+  },
+  "catalogue": "catalogue/manifest-v0.1.25.json",
+  "expected_base_commit": "ccdce13264a356c937d3bb1f58804db21970ecf7",
+  "category": "HTTP security policy and monitoring",
+  "purpose": "Generate NGINX security headers and check captured responses"
+}

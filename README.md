@@ -228,3 +228,7 @@ Read the [incident report index](docs/automation-incident-register.md) for dated
 - **Kubernetes Deployment Policy Gate (CY-10-10) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/main/releases/CY-10-10/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/main/releases/CY-10-10/NULLIFY-CY-10-10-v0.1.0.zip) · 11/11 tests passed; enforce selected Linux pod security controls from CI.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.24.json)
+
+- **HTTP Header Policy Toolkit (CY-07-10) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/main/releases/CY-07-10/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/main/releases/CY-07-10/NULLIFY-CY-07-10-v0.1.0.zip) · 11/11 tests passed; generate NGINX directives and validate captured responses.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.25.json)
