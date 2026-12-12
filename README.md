@@ -11,6 +11,6 @@ Free Open-Source Cybersecurity Toolage By Synthicsoft Labs LLC
 
 Project creator: Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. Automated development assistance: ChatGPT with RIVERS/ATHOS/KAIROS/ALETHEIA methodology.
 
-[Current catalogue](catalogue/manifest-v0.1.2.json)
+[Current catalogue](catalogue/manifest-v0.1.3.json)
 
 [Download CY-01-02 v0.1.0 ZIP](https://github.com/mitty93-lang/NULLIFY/blob/476f71aae5e1058a26f3278e9609d462381fb1e5/releases/CY-01-02/NULLIFY-CY-01-02-v0.1.0.zip) · SHA-256 `e9c047f722564df291635a7d7d6023cdae81dca2ae6c974bfab00b237528c2b4`.
