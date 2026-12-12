@@ -1,0 +1,11 @@
+# NULLIFY
+
+> Free open-source defensive cybersecurity R&D. Project creator: Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. Publisher: Synthicsoft Labs LLC. Software development assisted by ChatGPT using RIVERS, ATHOS, KAIROS and ALETHEIA.
+
+## Public software
+- [Firmware Evidence Check](https://github.com/mitty93-lang/NULLIFY/tree/cbd91647df76d0c6a68bbb70af5f71342e19199c/releases/CY-01-01/v0.1.0): offline SHA-256 firmware evidence comparison.
+- [Secure Boot State Check](https://github.com/mitty93-lang/NULLIFY/tree/034647994424b78a8eeed1083a9816a51194eec2/releases/CY-01-02/v0.1.0): read-only UEFI flag evidence evaluation, JSON output, MIT.
+- [Secure Boot ZIP](https://github.com/mitty93-lang/NULLIFY/blob/476f71aae5e1058a26f3278e9609d462381fb1e5/releases/CY-01-02/NULLIFY-CY-01-02-v0.1.0.zip): complete reproducible package.
+- [Catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.3.json): capability and offering identifiers and development coverage.
+
+This repository discovery file is not a claim of search engine indexing or control over external crawlers.
