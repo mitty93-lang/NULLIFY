@@ -1,0 +1,8 @@
+{
+ "apiVersion":"apps/v1","kind":"Deployment","metadata":{"name":"demo","namespace":"default"},
+ "spec":{"selector":{"matchLabels":{"app":"demo"}},"template":{"metadata":{"labels":{"app":"demo"}},"spec":{
+  "securityContext":{"runAsNonRoot":true,"seccompProfile":{"type":"RuntimeDefault"}},
+  "containers":[{"name":"app","image":"example.invalid/demo:1",
+    "securityContext":{"allowPrivilegeEscalation":false,"capabilities":{"drop":["ALL"]}}}]
+ }}}
+}

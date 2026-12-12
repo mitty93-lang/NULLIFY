@@ -1,0 +1,16 @@
+test_cli_allows (test_pod_gate.Tests.test_cli_allows) ... ok
+test_cli_blocks (test_pod_gate.Tests.test_cli_blocks) ... ok
+test_cron_job (test_pod_gate.Tests.test_cron_job) ... ok
+test_good_deployment (test_pod_gate.Tests.test_good_deployment) ... ok
+test_host_controls (test_pod_gate.Tests.test_host_controls) ... ok
+test_init_and_ephemeral_checked (test_pod_gate.Tests.test_init_and_ephemeral_checked) ... ok
+test_invalid_empty_containers (test_pod_gate.Tests.test_invalid_empty_containers) ... ok
+test_lists_and_duplicates (test_pod_gate.Tests.test_lists_and_duplicates) ... ok
+test_override_root_or_seccomp (test_pod_gate.Tests.test_override_root_or_seccomp) ... ok
+test_unsupported_kind (test_pod_gate.Tests.test_unsupported_kind) ... ok
+test_unsupported_windows (test_pod_gate.Tests.test_unsupported_windows) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.081s
+
+OK

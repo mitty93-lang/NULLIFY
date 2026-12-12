@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-10-10",
+  "version": "0.1.0",
+  "build_tests": {
+    "passed": 11,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "7a0e325626b7acdfa6fbeef3064212b66cf7b5f14d9bec793fbb8469a81b8cfc",
+  "archive_git_blob": "821d44d6b4e57e9b4018d90e446edd9bfe3e9dde",
+  "source_and_package_paths": {
+    "source": "releases/CY-10-10/v0.1.0",
+    "zip": "releases/CY-10-10/NULLIFY-CY-10-10-v0.1.0.zip"
+  },
+  "catalogue": "catalogue/manifest-v0.1.24.json",
+  "expected_base_commit": "cf6f24ccb1d235af952cf568c569b5e1e4e420cd",
+  "category": "Infrastructure policy as code",
+  "purpose": "CI gate for Kubernetes workload exports"
+}
