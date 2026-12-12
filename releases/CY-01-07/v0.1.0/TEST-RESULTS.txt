@@ -1,0 +1,19 @@
+Command: python -m unittest -v test_tool
+test_cli (test_tool.T.test_cli) ... ok
+test_cli_incomplete (test_tool.T.test_cli_incomplete) ... ok
+test_cli_review (test_tool.T.test_cli_review) ... ok
+test_duplicate (test_tool.T.test_duplicate) ... ok
+test_good (test_tool.T.test_good) ... ok
+test_http (test_tool.T.test_http) ... ok
+test_https (test_tool.T.test_https) ... ok
+test_ipmi (test_tool.T.test_ipmi) ... ok
+test_missing (test_tool.T.test_missing) ... ok
+test_null (test_tool.T.test_null) ... ok
+test_object (test_tool.T.test_object) ... ok
+test_resource (test_tool.T.test_resource) ... ok
+test_type (test_tool.T.test_type) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 3.788s
+
+OK
