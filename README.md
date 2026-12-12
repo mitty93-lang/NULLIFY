@@ -284,3 +284,7 @@ Read the [incident report index](docs/automation-incident-register.md) for dated
 - **Asset Dependency Graph Exporter (CY-13-09) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/9ce0b4e465501a12bad5a1086b3e3275325f06f5/releases/CY-13-09/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/9ce0b4e465501a12bad5a1086b3e3275325f06f5/releases/CY-13-09/NULLIFY-CY-13-09-v0.1.0.zip) · 12/12 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.38.json)
+
+- **Evidence Transfer Bundle (CY-15-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/e81d0eb5c396d74024b25ed5103b5446f9e73ffa/releases/CY-15-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/e81d0eb5c396d74024b25ed5103b5446f9e73ffa/releases/CY-15-02/NULLIFY-CY-15-02-v0.1.0.zip) · 12/12 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.39.json)

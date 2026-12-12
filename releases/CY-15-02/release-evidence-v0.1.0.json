@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-15-02",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-12T18:47:09.815Z",
+  "build_tests": {
+    "passed": 12,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "ed569482956962360200ae0e1dafcb7657ef14c45c63754eab2cfc06a6c79f04",
+  "archive_git_blob": "7b7c46a8acc09c7aeb60d32776b7d67c3b7b3845",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/e81d0eb5c396d74024b25ed5103b5446f9e73ffa/releases/CY-15-02/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/e81d0eb5c396d74024b25ed5103b5446f9e73ffa/releases/CY-15-02/NULLIFY-CY-15-02-v0.1.0.zip",
+  "artifact_commit": "e81d0eb5c396d74024b25ed5103b5446f9e73ffa",
+  "catalogue": "catalogue/manifest-v0.1.39.json",
+  "expected_base_commit": "127fd6ca2072402621feba4aa2dd077cefa0401b",
+  "category": "Digital evidence collection and preservation",
+  "purpose": "Packages explicitly selected local files under opaque evidence IDs with receipt metadata and verifies archive and content digests without extraction."
+}
