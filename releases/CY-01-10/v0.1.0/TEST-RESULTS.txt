@@ -1,0 +1,19 @@
+Command: python -m unittest -v test_tool
+test_bad_xml (test_tool.T.test_bad_xml) ... ok
+test_bridge (test_tool.T.test_bridge) ... ok
+test_cli (test_tool.T.test_cli) ... ok
+test_device (test_tool.T.test_device) ... ok
+test_dtd (test_tool.T.test_dtd) ... ok
+test_label (test_tool.T.test_label) ... ok
+test_local (test_tool.T.test_local) ... ok
+test_missing (test_tool.T.test_missing) ... ok
+test_readonly (test_tool.T.test_readonly) ... ok
+test_remote (test_tool.T.test_remote) ... ok
+test_share (test_tool.T.test_share) ... ok
+test_socket (test_tool.T.test_socket) ... ok
+test_unknown (test_tool.T.test_unknown) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 1.196s
+
+OK

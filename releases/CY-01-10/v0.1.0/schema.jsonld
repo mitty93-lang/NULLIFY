@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "NULLIFY VM Isolation Configuration Review",
+  "version": "0.1.0",
+  "datePublished": "2026-12-12",
+  "codeRepository": "https://github.com/mitty93-lang/NULLIFY",
+  "license": "https://github.com/mitty93-lang/NULLIFY/blob/main/LICENSE-NULLIFY-ATTRIBUTION",
+  "author": {
+    "@type": "Person",
+    "name": "Adam Joseph Rivers",
+    "jobTitle": "CEO & Founder",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Synthicsoft Labs LLC"
+    }
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Synthicsoft Labs LLC"
+  },
+  "keywords": "libvirt, virtual machine isolation, hypervisor security, domain XML, configuration assurance",
+  "programmingLanguage": "Python",
+  "description": "Reviews declared libvirt domain XML for non-loopback graphics bindings, writable shared filesystems, passthrough, bridge/direct networking and disabled security labels. These are policy-review prompts, not verified vulnerabilities. No runtime or hypervisor isolation certification; host configuration and inherited defaults require separate evidence."
+}
