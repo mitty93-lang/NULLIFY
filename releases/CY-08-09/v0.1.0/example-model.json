@@ -1,0 +1,25 @@
+{
+  "zones": ["client", "application", "data"],
+  "classes": ["restricted", "public"],
+  "nodes": [
+    {"id": "browser", "zone": "client"},
+    {"id": "api", "zone": "application"},
+    {"id": "worker", "zone": "application"},
+    {"id": "records", "zone": "data"}
+  ],
+  "flows": [
+    {"id": "f-login", "from": "browser", "to": "api", "class": "restricted"},
+    {"id": "f-query", "from": "api", "to": "records", "class": "restricted"},
+    {"id": "f-result", "from": "records", "to": "api", "class": "restricted"},
+    {"id": "f-render", "from": "api", "to": "worker", "class": "public"}
+  ],
+  "policies": [
+    {"from_zone": "client", "to_zone": "application", "class": "restricted", "controls": ["authn", "transport"]},
+    {"from_zone": "application", "to_zone": "data", "class": "restricted", "controls": ["service-identity", "transport"]}
+  ],
+  "evidence": [
+    {"flow": "f-login", "control": "authn", "owner": "application-team", "reference": "review-21"},
+    {"flow": "f-login", "control": "transport", "owner": "platform-team", "reference": "review-22"},
+    {"flow": "f-query", "control": "transport", "owner": "platform-team", "reference": "review-23"}
+  ]
+}

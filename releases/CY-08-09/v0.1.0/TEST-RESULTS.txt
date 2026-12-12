@@ -1,0 +1,4 @@
+NULLIFY CY-08-09 v0.1.0
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC
+
+12 tests pass from source and the clean extracted ZIP. The suite covers control gaps, reverse and class-specific policies, same-zone filtering, input-order determinism, unknown nodes, orphan evidence, duplicate rules and keys, report expansion limits, and CLI exit statuses with launch attribution. Two independently generated archive copies match.
