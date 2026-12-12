@@ -1,0 +1,8 @@
+NULLIFY CY-16-11 v0.1.0
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC
+
+python -m unittest -v: 12 passed.
+Tests cover approval expiry, overdue remediation, inclusive dates and warning thresholds,
+late and unverified closure, separation of duties, pending approvals, future completions,
+duplicate keys, inverted date windows, and the CLI exit and attribution contract.
+The test suite was repeated from a clean extraction. Two ZIP builds had identical bytes.

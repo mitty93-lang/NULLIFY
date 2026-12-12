@@ -1,0 +1,10 @@
+[
+  {"id":"EX-001","owner":"Platform Operations","state":"open",
+   "approval":{"approver":"Risk Committee","approved_on":"2026-11-24","expires_on":"2026-12-15","evidence":"GRC-approval-001"},
+   "remediation":{"due_on":"2026-12-12"}},
+  {"id":"EX-002","owner":"Identity Operations","state":"open",
+   "approval":{"approver":"Risk Committee","approved_on":"2026-10-01","expires_on":"2026-12-01","evidence":"GRC-approval-002"},
+   "remediation":{"due_on":"2026-12-05"}},
+  {"id":"EX-003","owner":"IT Operations","state":"closed",
+   "remediation":{"due_on":"2026-12-04","completed_on":"2026-12-05","evidence":"CHANGE-663","verified_by":"Security Assurance"}}
+]
