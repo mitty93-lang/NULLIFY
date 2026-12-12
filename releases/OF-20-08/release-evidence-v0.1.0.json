@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "OF-20-08",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-12T14:17:42.248Z",
+  "build_tests": {
+    "passed": 8,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "763145fae45888f174f5c8a8b9de8da3f9280cf2c34907db043c7e81e1fef29a",
+  "archive_git_blob": "7cb1fe9bac908320c6ccea5e1ae0922483efeaa7",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/78a05381bdc9a294b8ae0cc3d201ea625ea2982b/releases/OF-20-08/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/78a05381bdc9a294b8ae0cc3d201ea625ea2982b/releases/OF-20-08/NULLIFY-OF-20-08-v0.1.0.zip",
+  "artifact_commit": "78a05381bdc9a294b8ae0cc3d201ea625ea2982b",
+  "catalogue": "catalogue/manifest-v0.1.30.json",
+  "expected_base_commit": "01e3632898326e0dead4b98ec452150f3b7ba654",
+  "category": "Fractional privacy or compliance leadership | Retained specialists and leadership | Buyer: Legal and executive sponsor | Deliverable: Compliance calendar, privacy program reporting and escalations",
+  "purpose": "Generate an offline obligations status report, escalation queue and all-day iCalendar export from operator-supplied deadlines."
+}

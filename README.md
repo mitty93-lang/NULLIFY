@@ -248,3 +248,7 @@ Read the [incident report index](docs/automation-incident-register.md) for dated
 - **Backup Restore Evidence Verifier (CY-15-07) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/c2a8b3b1c777abb8fd085de5e3d6d129f9e9357e/releases/CY-15-07/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/c2a8b3b1c777abb8fd085de5e3d6d129f9e9357e/releases/CY-15-07/NULLIFY-CY-15-07-v0.1.0.zip) · 9/9 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.29.json)
+
+- **Privacy and Compliance Calendar (OF-20-08) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/78a05381bdc9a294b8ae0cc3d201ea625ea2982b/releases/OF-20-08/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/78a05381bdc9a294b8ae0cc3d201ea625ea2982b/releases/OF-20-08/NULLIFY-OF-20-08-v0.1.0.zip) · 8/8 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.30.json)
