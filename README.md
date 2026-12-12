@@ -292,3 +292,7 @@ Read the [incident report index](docs/automation-incident-register.md) for dated
 - **Event Window Alert Runner (CY-12-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/a615fcb8c54d44ad29be2f7c5a34230b535ff5fa/releases/CY-12-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/a615fcb8c54d44ad29be2f7c5a34230b535ff5fa/releases/CY-12-06/NULLIFY-CY-12-06-v0.1.0.zip) · 12/12 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.40.json)
+
+- **Consent Ledger Replay (CY-11-10) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/11ebf97f1150a73df4f3bbe95c6037f88b639520/releases/CY-11-10/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/11ebf97f1150a73df4f3bbe95c6037f88b639520/releases/CY-11-10/NULLIFY-CY-11-10-v0.1.0.zip) · 12/12 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.41.json)

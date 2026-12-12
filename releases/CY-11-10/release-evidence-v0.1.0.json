@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-11-10",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-12T19:47:29.965Z",
+  "build_tests": {
+    "passed": 12,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "e66a7a902cede8804a0fef443aa10f2ab5be245065d4a5ee42e966b5042a8cd6",
+  "archive_git_blob": "b5d46da3faf8bb7340d0d384bce190cd1ac9166f",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/11ebf97f1150a73df4f3bbe95c6037f88b639520/releases/CY-11-10/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/11ebf97f1150a73df4f3bbe95c6037f88b639520/releases/CY-11-10/NULLIFY-CY-11-10-v0.1.0.zip",
+  "artifact_commit": "11ebf97f1150a73df4f3bbe95c6037f88b639520",
+  "catalogue": "catalogue/manifest-v0.1.41.json",
+  "expected_base_commit": "93841d4bbc064608119fb5a3a7f3017c059aef5b",
+  "category": "Privacy engineering and consent operations",
+  "purpose": "Reconstructs per-purpose consent records at a selected UTC cutoff from a declared event export, including active, withdrawn and no-record receipts with input hashes and supporting event IDs."
+}
