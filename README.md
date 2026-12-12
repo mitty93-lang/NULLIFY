@@ -268,3 +268,7 @@ Read the [incident report index](docs/automation-incident-register.md) for dated
 - **Fleet Certificate Inventory Gate (CY-17-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/1fa0dd432b90e4c628d7ceae3bb1d3b540229bf1/releases/CY-17-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/1fa0dd432b90e4c628d7ceae3bb1d3b540229bf1/releases/CY-17-06/NULLIFY-CY-17-06-v0.1.0.zip) · 10/10 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.34.json)
+
+- **Exception and Remediation Gate (CY-16-11) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/7d88c4872ae3f13d68356628e4a342509b522219/releases/CY-16-11/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/7d88c4872ae3f13d68356628e4a342509b522219/releases/CY-16-11/NULLIFY-CY-16-11-v0.1.0.zip) · 12/12 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.35.json)

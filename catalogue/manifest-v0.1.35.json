@@ -1,0 +1,3458 @@
+{
+  "catalogue_sha256": "ca8a3ba38d66a8f2079bc405b7d344d0459ab9b9258a92c404d5f956ab443c6c",
+  "scope": "pilot ledger; prior project completion not reconciled",
+  "entries": [
+    {
+      "id": "CY-01-01",
+      "description": "Firmware integrity and UEFI security",
+      "status": "partial_pilot_tested",
+      "publication": "public_pilot_source",
+      "artifact": "fwcheck.py; README.md",
+      "public_url": "https://github.com/mitty93-lang/NULLIFY/tree/19ccb024fd96f5d430fbcb47636393e67b7eb30d/releases/CY-01-01/v0.1.1",
+      "version": "0.1.1",
+      "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/19ccb024fd96f5d430fbcb47636393e67b7eb30d/releases/CY-01-01/NULLIFY-CY-01-01-v0.1.1.zip",
+      "package_sha256": "b0f1d33257645cafda7a28a93db10022ffe0c8b4025b20df16b80a3e41e45154",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "tests": "14 synthetic regression and attribution tests passed",
+      "package_integrity": "16/16 source and ZIP blobs verified; deterministic repeated packaging",
+      "functional_change": "Mandatory launch-time attribution on stderr, retaining JSON stdout",
+      "historical_version": "0.1.0 MIT; original terms and artifacts preserved",
+      "indexing_status": "not submitted"
+    },
+    {
+      "id": "CY-01-02",
+      "description": "Secure and measured boot",
+      "status": "partial_pilot_tested",
+      "publication": "public_pilot_source",
+      "artifact": "bootcheck.py; package.py; README.md",
+      "public_url": "https://github.com/mitty93-lang/NULLIFY/tree/19ccb024fd96f5d430fbcb47636393e67b7eb30d/releases/CY-01-02/v0.1.1",
+      "version": "0.1.1",
+      "coverage": "reported Secure Boot and SetupMode flags only; no measured boot or attestation",
+      "tests": "14 synthetic regression and attribution tests passed",
+      "metadata": "AUTHORS, NOTICE, CITATION.cff, release-metadata.json, schema.jsonld, SBOM; 13/13 blob hashes matched",
+      "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/19ccb024fd96f5d430fbcb47636393e67b7eb30d/releases/CY-01-02/NULLIFY-CY-01-02-v0.1.1.zip",
+      "package_sha256": "a134bbacb26dd7795781a95279f3d65d4fb03ecaa92bc61fe99384cef424fa44",
+      "package_integrity": "16/16 source and ZIP blobs verified; deterministic repeated packaging",
+      "indexing_status": "not submitted",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "functional_change": "Mandatory launch-time attribution on stderr, retaining JSON stdout",
+      "historical_version": "0.1.0 MIT; original terms and artifacts preserved"
+    },
+    {
+      "id": "CY-01-03",
+      "description": "Device and remote attestation",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-01-04",
+      "description": "Hardware roots of trust and TPM tooling",
+      "status": "partial_pilot_tested",
+      "publication": "public_pilot_source",
+      "artifact": "pcrbaseline.py; README.md",
+      "version": "0.1.0",
+      "public_url": "https://github.com/mitty93-lang/NULLIFY/tree/beccd08b1af63300d37c23f92407f48faa1c2951/releases/CY-01-04/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/beccd08b1af63300d37c23f92407f48faa1c2951/releases/CY-01-04/NULLIFY-CY-01-04-v0.1.0.zip",
+      "package_sha256": "bb77a9b9abb3489679b2e627e2ad5a5ebf620ab0a113334fcad069891334811f",
+      "tests": "12 executed unit/CLI tests passed; synthetic fixtures",
+      "coverage": "Offline TPM PCR baseline comparison; no remote attestation, nonce or quote verification",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "package_integrity": "16/16 source and ZIP blobs matched; deterministic repeat build",
+      "indexing_status": "not submitted"
+    },
+    {
+      "id": "CY-01-05",
+      "description": "Physical tamper detection",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-01-06",
+      "description": "Firmware inventory and update assurance",
+      "status": "partial_pilot_tested",
+      "publication": "public_pilot_source",
+      "artifact": "fwinventory.py; README.md",
+      "version": "0.1.0",
+      "public_url": "https://github.com/mitty93-lang/NULLIFY/tree/e5f16613115f0b164c6cb2237dde7a976ef8e2ff/releases/CY-01-06/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/e5f16613115f0b164c6cb2237dde7a976ef8e2ff/releases/CY-01-06/NULLIFY-CY-01-06-v0.1.0.zip",
+      "package_sha256": "2949ef294e7cabbcb66ce1c1e32ac2ea08323bdc079adfbdc993b7b3205f8005",
+      "tests": "11 executed unit/CLI tests passed; synthetic fixtures",
+      "coverage": "Offline fwupd inventory comparison; match, changed, missing, added; not full update assurance",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "package_integrity": "16/16 source and ZIP blobs matched; deterministic repeat build",
+      "indexing_status": "not submitted"
+    },
+    {
+      "id": "CY-01-07",
+      "description": "Server BMC and out-of-band management security",
+      "status": "partial_pilot_tested",
+      "publication": "public_pilot_source",
+      "artifact": "bmcprotocol.py; README.md",
+      "version": "0.1.0",
+      "public_url": "https://github.com/mitty93-lang/NULLIFY/tree/f139f43f98b11464a5503f4c78341e3b63399211/releases/CY-01-07/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/f139f43f98b11464a5503f4c78341e3b63399211/releases/CY-01-07/NULLIFY-CY-01-07-v0.1.0.zip",
+      "package_sha256": "2b54e25cfa96ab108c496ba05b7662396a2b7094b56e05f5dc3cbf21c0718fec",
+      "tests": "13 executed unit/CLI tests passed; synthetic Redfish exports",
+      "coverage": "Offline management protocol configuration evidence review; no live BMC validation",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "package_integrity": "14/14 source and ZIP blobs matched; deterministic repeated build",
+      "indexing_status": "not submitted"
+    },
+    {
+      "id": "CY-01-08",
+      "description": "Hardware supply-chain assurance",
+      "status": "partial_pilot_tested",
+      "publication": "public_pilot_source",
+      "artifact": "suppliercheck.py; README.md",
+      "version": "0.1.0",
+      "public_url": "https://github.com/mitty93-lang/NULLIFY/tree/2b8a22d880227ae00959a7f6656ba41965fee2a8/releases/CY-01-08/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/2b8a22d880227ae00959a7f6656ba41965fee2a8/releases/CY-01-08/NULLIFY-CY-01-08-v0.1.0.zip",
+      "package_sha256": "5b87b07bf4d1862286998b594e2e15d5d5e8770f27564a269d7b53c15bec23e7",
+      "tests": "14 executed tests passed using local evidence documents",
+      "coverage": "Component traceability record and evidence digest verification; no counterfeit or supplier authenticity certification",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "package_integrity": "14/14 source and ZIP blobs matched; deterministic repeated build",
+      "indexing_status": "not submitted"
+    },
+    {
+      "id": "CY-01-09",
+      "description": "Semiconductor and silicon assurance",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-01-10",
+      "description": "Hypervisor and VM isolation assurance",
+      "status": "partial_pilot_tested",
+      "publication": "public_pilot_source",
+      "artifact": "vmreview.py; README.md",
+      "version": "0.1.0",
+      "public_url": "https://github.com/mitty93-lang/NULLIFY/tree/e1b3293d8fccc45f0cfea052ce79970a3e50d076/releases/CY-01-10/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/e1b3293d8fccc45f0cfea052ce79970a3e50d076/releases/CY-01-10/NULLIFY-CY-01-10-v0.1.0.zip",
+      "package_sha256": "54f9e08bbe08657077cb27fffd2cec713c59d766b8932efc35448e6106ebbc4f",
+      "tests": "13 executed unit/CLI tests passed",
+      "coverage": "Offline libvirt domain XML configuration review, not live isolation certification",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "package_integrity": "14/14 source and ZIP blobs matched; deterministic repeated build",
+      "indexing_status": "not submitted"
+    },
+    {
+      "id": "CY-01-11",
+      "description": "Peripheral, DMA and device-access control",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-01-01",
+      "description": "Firmware integrity assessment | Assessment and advisory | Buyer: Platform security | Deliverable: Verified inventory, firmware trust exceptions and remediation plan",
+      "status": "supporting_template_tested",
+      "publication": "public_pilot_source",
+      "artifact": "fwcheck.py; README.md",
+      "public_url": "https://github.com/mitty93-lang/NULLIFY/tree/19ccb024fd96f5d430fbcb47636393e67b7eb30d/releases/CY-01-01/v0.1.1",
+      "version": "0.1.1",
+      "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/19ccb024fd96f5d430fbcb47636393e67b7eb30d/releases/CY-01-01/NULLIFY-CY-01-01-v0.1.1.zip",
+      "package_sha256": "b0f1d33257645cafda7a28a93db10022ffe0c8b4025b20df16b80a3e41e45154",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "tests": "14 synthetic regression and attribution tests passed",
+      "package_integrity": "16/16 source and ZIP blobs verified; deterministic repeated packaging",
+      "functional_change": "Mandatory launch-time attribution on stderr, retaining JSON stdout",
+      "historical_version": "0.1.0 MIT; original terms and artifacts preserved",
+      "indexing_status": "not submitted"
+    },
+    {
+      "id": "OF-01-02",
+      "description": "Measured boot and attestation rollout | Implementation and integration | Buyer: Infrastructure engineering | Deliverable: Baseline measurements, enrolled devices and evidence export",
+      "status": "partial_pilot_tested",
+      "publication": "public_pilot_source",
+      "artifact": "bootcheck.py; package.py; README.md",
+      "public_url": "https://github.com/mitty93-lang/NULLIFY/tree/19ccb024fd96f5d430fbcb47636393e67b7eb30d/releases/CY-01-02/v0.1.1",
+      "version": "0.1.1",
+      "coverage": "reported Secure Boot and SetupMode flags only; no measured boot or attestation",
+      "tests": "14 synthetic regression and attribution tests passed",
+      "metadata": "AUTHORS, NOTICE, CITATION.cff, release-metadata.json, schema.jsonld, SBOM; 13/13 blob hashes matched",
+      "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/19ccb024fd96f5d430fbcb47636393e67b7eb30d/releases/CY-01-02/NULLIFY-CY-01-02-v0.1.1.zip",
+      "package_sha256": "a134bbacb26dd7795781a95279f3d65d4fb03ecaa92bc61fe99384cef424fa44",
+      "package_integrity": "16/16 source and ZIP blobs verified; deterministic repeated packaging",
+      "indexing_status": "not submitted",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "functional_change": "Mandatory launch-time attribution on stderr, retaining JSON stdout",
+      "historical_version": "0.1.0 MIT; original terms and artifacts preserved"
+    },
+    {
+      "id": "OF-01-03",
+      "description": "Firmware lifecycle management | Managed operations | Buyer: Fleet operations | Deliverable: Approved firmware baselines, update records and exception queue",
+      "status": "partial_pilot_tested",
+      "publication": "public_pilot_source",
+      "artifact": "fwinventory.py; README.md",
+      "version": "0.1.0",
+      "public_url": "https://github.com/mitty93-lang/NULLIFY/tree/e5f16613115f0b164c6cb2237dde7a976ef8e2ff/releases/CY-01-06/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/e5f16613115f0b164c6cb2237dde7a976ef8e2ff/releases/CY-01-06/NULLIFY-CY-01-06-v0.1.0.zip",
+      "package_sha256": "2949ef294e7cabbcb66ce1c1e32ac2ea08323bdc079adfbdc993b7b3205f8005",
+      "tests": "11 executed unit/CLI tests passed; synthetic fixtures",
+      "coverage": "Supporting firmware inventory and exception evidence; not full lifecycle management",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "package_integrity": "16/16 source and ZIP blobs matched; deterministic repeat build",
+      "indexing_status": "not submitted"
+    },
+    {
+      "id": "OF-01-04",
+      "description": "Hardware supplier assurance | Assessment and advisory | Buyer: Product security and procurement | Deliverable: Supplier evidence review, component traceability gaps and acceptance criteria",
+      "status": "partial_pilot_tested",
+      "publication": "public_pilot_source",
+      "artifact": "suppliercheck.py; README.md",
+      "version": "0.1.0",
+      "public_url": "https://github.com/mitty93-lang/NULLIFY/tree/2b8a22d880227ae00959a7f6656ba41965fee2a8/releases/CY-01-08/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/2b8a22d880227ae00959a7f6656ba41965fee2a8/releases/CY-01-08/NULLIFY-CY-01-08-v0.1.0.zip",
+      "package_sha256": "5b87b07bf4d1862286998b594e2e15d5d5e8770f27564a269d7b53c15bec23e7",
+      "tests": "14 executed tests passed using local evidence documents",
+      "coverage": "Supporting supplier evidence review software; not a completed professional assurance engagement",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "package_integrity": "14/14 source and ZIP blobs matched; deterministic repeated build",
+      "indexing_status": "not submitted"
+    },
+    {
+      "id": "OF-01-05",
+      "description": "BMC and hypervisor security review | Assessment and advisory | Buyer: Data center operations | Deliverable: Management-plane exposure report, isolation findings and fixes",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-02-01",
+      "description": "Antivirus and malware prevention",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-02-02",
+      "description": "Endpoint protection platforms",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-02-03",
+      "description": "Endpoint detection and response (EDR)",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-02-04",
+      "description": "Host intrusion detection and file integrity",
+      "status": "partial_pilot_tested",
+      "publication": "public_pilot_source",
+      "artifact": "integrity.py; README.md",
+      "version": "0.1.0",
+      "public_url": "https://github.com/mitty93-lang/NULLIFY/tree/f242cc58857384774373cedabc4f2aad71f75fc7/releases/CY-02-04/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/f242cc58857384774373cedabc4f2aad71f75fc7/releases/CY-02-04/NULLIFY-CY-02-04-v0.1.0.zip",
+      "package_sha256": "8ffaac852bbabbc96ac2259c0f540998cd25b7bc209ea788719e7adf2d251929",
+      "tests": "11 executed tests passed, including actual temporary local files",
+      "coverage": "Local SHA-256 baseline and drift comparison; symlink exclusions reported; not continuous EDR",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "package_integrity": "14/14 source and ZIP blobs matched; deterministic repeated build",
+      "indexing_status": "not submitted"
+    },
+    {
+      "id": "CY-02-05",
+      "description": "OS and server hardening",
+      "status": "partial_pilot_tested",
+      "publication": "public_pilot_source",
+      "artifact": "servicecheck.py; README.md",
+      "version": "0.1.0",
+      "public_url": "https://github.com/mitty93-lang/NULLIFY/tree/00e4e93a16d0f1b96654527533c608b7c443774b/releases/CY-02-05/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/00e4e93a16d0f1b96654527533c608b7c443774b/releases/CY-02-05/NULLIFY-CY-02-05-v0.1.0.zip",
+      "package_sha256": "cea48162df16881cb80b36663a2d6b2457ceea88e8f3237c148ec6ce1ff5f7f3",
+      "tests": "12 executed unit/CLI tests passed",
+      "coverage": "Offline systemd property review against selected hardening baseline; no live sandbox verification",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "package_integrity": "14/14 source and ZIP blobs matched; deterministic repeated build",
+      "indexing_status": "not submitted"
+    },
+    {
+      "id": "CY-02-06",
+      "description": "Unified endpoint management and mobile device management",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-02-07",
+      "description": "Mobile threat defense",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-02-08",
+      "description": "Application control and allowlisting",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-02-09",
+      "description": "Device health and compliance",
+      "status": "partial_pilot_tested",
+      "publication": "public_pilot_source",
+      "artifact": "Offline managed-device evidence checker; complete ZIP",
+      "version": "0.1.0",
+      "coverage": "Check local device-management exports against operator-declared required controls and evidence age; report violations, missing fields, and stale or future records separately.",
+      "public_url": "https://github.com/mitty93-lang/NULLIFY/tree/44073a55ac78650a179db994d5018c55da3a3d52/releases/CY-02-09/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/44073a55ac78650a179db994d5018c55da3a3d52/releases/CY-02-09/NULLIFY-CY-02-09-v0.1.0.zip",
+      "package_sha256": "de0f58e5028b2fa9f7c78572792784b80f2bd36b9e18b16a85e05ccf0ee1bc83",
+      "artifact_commit": "44073a55ac78650a179db994d5018c55da3a3d52",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "tests": "10/10 source and extracted ZIP tests passed; reproducible ZIP",
+      "indexing_status": "not submitted"
+    },
+    {
+      "id": "CY-02-10",
+      "description": "VDI and thin-client security",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-02-11",
+      "description": "Endpoint patch and configuration management",
+      "status": "partial_pilot_tested",
+      "publication": "public_pilot_source",
+      "artifact": "pkgreview.py; README.md",
+      "version": "0.1.0",
+      "public_url": "https://github.com/mitty93-lang/NULLIFY/tree/30778312156cc58279586a84fad2016e5d982582/releases/CY-02-11/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/30778312156cc58279586a84fad2016e5d982582/releases/CY-02-11/NULLIFY-CY-02-11-v0.1.0.zip",
+      "package_sha256": "092c8b1d6f3b31f9b537f027ff58642a0e386cc7e132515000deaf7ce3bce483",
+      "tests": "9 executed tests passed, including actual dpkg inventory",
+      "coverage": "Offline exact installed package baseline comparison, not patch eligibility or vulnerability classification",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "package_integrity": "14/14 source and ZIP blobs matched; deterministic repeated build",
+      "indexing_status": "not submitted"
+    },
+    {
+      "id": "OF-02-01",
+      "description": "Managed endpoint detection and response | Managed operations | Buyer: Endpoint security | Deliverable: Alert triage, isolation handoffs and incident cases",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-02-02",
+      "description": "Endpoint hardening rollout | Implementation and integration | Buyer: IT operations | Deliverable: Enforced baselines, deployment status and exception records",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-02-03",
+      "description": "Managed patch operations | Managed operations | Buyer: IT operations | Deliverable: Patch schedule, compliance reports and rollback records",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-02-04",
+      "description": "Mobile device and application security enrollment | Implementation and integration | Buyer: Mobility team | Deliverable: Enrollment policy, managed device inventory and noncompliance workflow",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-02-05",
+      "description": "Endpoint control validation | Assessment and advisory | Buyer: Endpoint security | Deliverable: Visibility gaps, policy exceptions and remediation evidence",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-03-01",
+      "description": "Firewall and next-generation firewall",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-03-02",
+      "description": "Network intrusion detection and prevention",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-03-03",
+      "description": "Network detection and response (NDR)",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-03-04",
+      "description": "Network access control (NAC)",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-03-05",
+      "description": "Network microsegmentation",
+      "status": "partial_pilot_tested",
+      "publication": "public_pilot_source",
+      "artifact": "Offline zone permission drift checker; complete ZIP",
+      "version": "0.1.0",
+      "coverage": "Compare approved and exported effective zone-to-zone TCP and UDP permission ranges offline; report unexpected and missing permissions without contacting devices.",
+      "public_url": "https://github.com/mitty93-lang/NULLIFY/tree/23241f9a86e5cab0b6ab8cbda83698df04ee1a48/releases/CY-03-05/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/23241f9a86e5cab0b6ab8cbda83698df04ee1a48/releases/CY-03-05/NULLIFY-CY-03-05-v0.1.0.zip",
+      "package_sha256": "f6dbdba1801f3cc054bf21f08989a0dcd4580d4873bcf3eb93f72354f283bbbe",
+      "artifact_commit": "23241f9a86e5cab0b6ab8cbda83698df04ee1a48",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "tests": "10/10 source and extracted ZIP tests passed; reproducible ZIP",
+      "indexing_status": "not submitted"
+    },
+    {
+      "id": "CY-03-06",
+      "description": "Virtual private networks and encrypted tunnels",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-03-07",
+      "description": "Zero trust network access (ZTNA)",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-03-08",
+      "description": "Secure Access Service Edge and Security Service Edge",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-03-09",
+      "description": "DNS security and protective resolvers",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-03-10",
+      "description": "DDoS mitigation",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-03-11",
+      "description": "Network packet capture and visibility",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-03-12",
+      "description": "Network configuration assurance",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-03-13",
+      "description": "Wireless and private 5G security",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-03-14",
+      "description": "Telecom signaling and carrier network security",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-03-01",
+      "description": "Managed firewall and segmentation | Managed operations | Buyer: Network operations | Deliverable: Rule change records, policy review and availability reporting",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-03-02",
+      "description": "Managed DDoS protection | Managed operations | Buyer: Network operations | Deliverable: Mitigation reports and escalation contacts",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-03-03",
+      "description": "Zero-trust access deployment | Implementation and integration | Buyer: Infrastructure security | Deliverable: Service access policies, connector deployment and legacy access migration",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-03-04",
+      "description": "Network architecture and segmentation assessment | Assessment and advisory | Buyer: Network security | Deliverable: Traffic trust map, control gaps and prioritized design changes",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-03-05",
+      "description": "Managed DNS filtering | Managed operations | Buyer: Network operations | Deliverable: DNS policy enforcement, blocked traffic trends and exceptions",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-03-06",
+      "description": "Network access control rollout | Implementation and integration | Buyer: Network operations | Deliverable: Device classification, access policy and quarantine process",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-04-01",
+      "description": "Workforce identity and single sign-on",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-04-02",
+      "description": "Multifactor authentication and passkeys",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-04-03",
+      "description": "Identity governance and administration",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-04-04",
+      "description": "Privileged access management",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-04-05",
+      "description": "Enterprise password management",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-04-06",
+      "description": "Identity threat detection and response",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-04-07",
+      "description": "Directory and identity-provider security",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-04-08",
+      "description": "Machine and workload identities",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-04-09",
+      "description": "Non-human identity inventory and governance",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-04-10",
+      "description": "Authorization and entitlement management",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-04-11",
+      "description": "Identity verification and credential issuance",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-04-01",
+      "description": "Workforce identity and MFA rollout | Implementation and integration | Buyer: Identity team | Deliverable: Federated applications, enrollment evidence and recovery procedures",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-04-02",
+      "description": "Privileged access onboarding | Implementation and integration | Buyer: Identity team | Deliverable: Privileged account inventory, vaulted accounts and session policies",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-04-03",
+      "description": "Managed identity lifecycle | Managed operations | Buyer: Identity operations | Deliverable: Joiner, mover and leaver records and access exceptions",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-04-04",
+      "description": "Entitlement and identity exposure review | Assessment and advisory | Buyer: Identity and audit | Deliverable: Excess permissions, stale accounts and remediation list",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-04-05",
+      "description": "Workload identity modernization | Implementation and integration | Buyer: Platform engineering | Deliverable: Workload identities, short-lived credentials and rotation procedures",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-04-06",
+      "description": "Managed access reviews | Managed operations | Buyer: Identity governance | Deliverable: Certification campaigns, reviewer decisions and audit evidence",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-05-01",
+      "description": "Customer identity and access management",
+      "status": "partial_pilot_tested",
+      "publication": "public_pilot_source",
+      "artifact": "realm_gate.py; complete ZIP",
+      "version": "0.1.0",
+      "coverage": "Check declared registration, TLS, email verification and brute-force protection in local exported realms, without exporting realm names or settings.",
+      "public_url": "https://github.com/mitty93-lang/NULLIFY/tree/d772ad293b133f24889e744b66c53841cc4022e8/releases/CY-05-01/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/d772ad293b133f24889e744b66c53841cc4022e8/releases/CY-05-01/NULLIFY-CY-05-01-v0.1.0.zip",
+      "package_sha256": "a7176527c51fb3ce635d8554b0b46acf6dcf6ccd333bf43895e2b5234d57ab91",
+      "artifact_commit": "d772ad293b133f24889e744b66c53841cc4022e8",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "tests": "8/8 source and extracted ZIP tests passed; reproducible ZIP",
+      "indexing_status": "not submitted"
+    },
+    {
+      "id": "CY-05-02",
+      "description": "Customer identity proofing and KYC",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-05-03",
+      "description": "Account takeover prevention",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-05-04",
+      "description": "Payment and transaction fraud detection",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-05-05",
+      "description": "Bot and automated abuse management",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-05-06",
+      "description": "Device and behavioral risk signals",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-05-07",
+      "description": "Synthetic identity and impersonation detection",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-05-08",
+      "description": "Deepfake and liveness detection",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-05-09",
+      "description": "Abuse reporting and trust-and-safety operations",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-05-01",
+      "description": "Customer identity integration | Implementation and integration | Buyer: Product and fraud | Deliverable: Enrollment, authentication and recovery workflows",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-05-02",
+      "description": "Managed fraud monitoring | Managed operations | Buyer: Fraud operations | Deliverable: Alert queue, case outcomes and detection performance",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-05-03",
+      "description": "Identity proofing and verification | Data, verification and membership | Buyer: Risk and onboarding | Deliverable: Verification outcome and evidence record per applicant",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-05-04",
+      "description": "Account abuse response | Managed operations | Buyer: Trust and safety | Deliverable: Case decisions, escalations and appeal records",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-05-05",
+      "description": "Fraud controls assessment | Assessment and advisory | Buyer: Fraud operations | Deliverable: Abuse scenarios, control findings and measurement plan",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-06-01",
+      "description": "Secure email gateways",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-06-02",
+      "description": "Cloud mailbox security and phishing defense",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-06-03",
+      "description": "Domain and sender authentication (SPF, DKIM, DMARC)",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-06-04",
+      "description": "Business email compromise and impersonation protection",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-06-05",
+      "description": "Collaboration and messaging security",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-06-06",
+      "description": "Phishing reporting, triage and mailbox cleanup",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-06-07",
+      "description": "Security awareness and human risk management",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-06-08",
+      "description": "Executive and high-risk user protection",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-06-01",
+      "description": "Email authentication deployment | Implementation and integration | Buyer: Messaging operations | Deliverable: Published domain policies, authorized sender inventory and validation",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-06-02",
+      "description": "Managed email security | Managed operations | Buyer: Messaging operations | Deliverable: Filtering operations, phishing triage and mailbox cleanup records",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-06-03",
+      "description": "Security awareness program delivery | Training and exercises | Buyer: Security awareness and HR | Deliverable: Training materials, completion reports and coaching records",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-06-04",
+      "description": "Executive digital protection | Managed operations | Buyer: Executive security | Deliverable: Impersonation monitoring, abuse cases and recovery coordination",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-06-05",
+      "description": "Email and collaboration security review | Assessment and advisory | Buyer: Messaging security | Deliverable: Tenant configuration findings and remediation plan",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-07-01",
+      "description": "Web application firewall (WAF)",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-07-02",
+      "description": "Web application and API protection (WAAP)",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-07-03",
+      "description": "API discovery and posture",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-07-04",
+      "description": "API runtime protection",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-07-05",
+      "description": "Secure web gateway and content filtering",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-07-06",
+      "description": "Enterprise browser and browser security",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-07-07",
+      "description": "Remote browser isolation",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-07-08",
+      "description": "CDN and edge security",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-07-09",
+      "description": "Client-side web and payment-page integrity",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-07-10",
+      "description": "HTTP security policy and monitoring",
+      "status": "partial_pilot_tested",
+      "publication": "public_pilot_source",
+      "artifact": "header_tool.py; complete ZIP",
+      "version": "0.1.0",
+      "coverage": "Generate NGINX security-header directives from a local policy and compare recorded HTTP/HTTPS headers against the policy.",
+      "public_url": "https://github.com/mitty93-lang/NULLIFY/tree/main/releases/CY-07-10/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/main/releases/CY-07-10/NULLIFY-CY-07-10-v0.1.0.zip",
+      "package_sha256": "6c40295f58396826c1615d2f81f2b0392b5bbf8de104e44f7fecd4289653dfc3",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "tests": "11/11 source and extracted ZIP tests passed; reproducible ZIP",
+      "indexing_status": "not submitted"
+    },
+    {
+      "id": "OF-07-01",
+      "description": "Managed web application firewall | Managed operations | Buyer: Web operations | Deliverable: Policy updates, exception review and blocked traffic reporting",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-07-02",
+      "description": "API security assessment | Assessment and advisory | Buyer: Application security | Deliverable: API inventory, authorization findings and remediation backlog",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-07-03",
+      "description": "Enterprise browser rollout | Implementation and integration | Buyer: End-user computing | Deliverable: Browser policies, installed footprint and exception process",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-07-04",
+      "description": "Managed web filtering and isolation | Managed operations | Buyer: IT operations | Deliverable: Enforced browsing policy, investigation logs and user support",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-07-05",
+      "description": "Payment-page integrity review | Assessment and advisory | Buyer: Commerce security | Deliverable: Script inventory, change detection evidence and corrections",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-08-01",
+      "description": "Static application security testing (SAST)",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-08-02",
+      "description": "Dynamic application security testing (DAST)",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-08-03",
+      "description": "Interactive application security testing (IAST)",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-08-04",
+      "description": "Runtime application self-protection (RASP)",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-08-05",
+      "description": "Software composition analysis (SCA)",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-08-06",
+      "description": "Secrets detection and code hygiene",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-08-07",
+      "description": "Secure code review tooling",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-08-08",
+      "description": "Mobile application security verification",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-08-09",
+      "description": "Threat modeling and secure design",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-08-10",
+      "description": "Application security posture management (ASPM)",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-08-11",
+      "description": "Defect triage and remediation workflows",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-08-12",
+      "description": "Protocol and application robustness testing",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-08-01",
+      "description": "Secure application design review | Assessment and advisory | Buyer: Product and engineering | Deliverable: Threat model, architectural findings and security acceptance criteria",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-08-02",
+      "description": "Application security testing operations | Managed operations | Buyer: AppSec | Deliverable: Recurring scans, verified defect queue and remediation follow-up",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-08-03",
+      "description": "Source code security review | Assessment and advisory | Buyer: AppSec | Deliverable: Prioritized findings and code-level remediation guidance",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-08-04",
+      "description": "DevSecOps integration | Implementation and integration | Buyer: Engineering enablement | Deliverable: Pipeline checks, exception workflow and release sign-off rules",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-08-05",
+      "description": "Mobile application security assessment | Assessment and advisory | Buyer: Mobile product security | Deliverable: Control findings, affected versions and retest report",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-08-06",
+      "description": "Managed product vulnerability triage | Managed operations | Buyer: Product security | Deliverable: Validated defects, fix ownership and closure evidence",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-09-01",
+      "description": "Software bills of materials (SBOM)",
+      "status": "partial_pilot_tested",
+      "publication": "public_pilot_source",
+      "artifact": "lock_sbom.py; complete ZIP",
+      "version": "0.1.0",
+      "coverage": "Export a CycloneDX 1.5 inventory of concrete npm lockfile v2/v3 package slots without network access or package execution.",
+      "public_url": "https://github.com/mitty93-lang/NULLIFY/tree/290fd29c027ff8fec1b6dc061fbfe05cafd3c82d/releases/CY-09-01/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/290fd29c027ff8fec1b6dc061fbfe05cafd3c82d/releases/CY-09-01/NULLIFY-CY-09-01-v0.1.0.zip",
+      "package_sha256": "35a58e41a71bdbcd8f990c2b6bb9cf8a9e915aa4e6c427aca6da160911241836",
+      "artifact_commit": "290fd29c027ff8fec1b6dc061fbfe05cafd3c82d",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "tests": "9/9 source and extracted ZIP tests passed; official CycloneDX 1.5 schema checked; reproducible ZIP",
+      "indexing_status": "not submitted"
+    },
+    {
+      "id": "CY-09-02",
+      "description": "Build provenance and attestations",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-09-03",
+      "description": "Artifact signing and verification",
+      "status": "partial_pilot_tested",
+      "publication": "public_pilot_source",
+      "artifact": "receipt_verify.py; complete ZIP",
+      "version": "0.1.0",
+      "coverage": "Verifies detached receipt with a caller-trusted key and checks a local artifact's name, size and digest; no production signing.",
+      "public_url": "https://github.com/mitty93-lang/NULLIFY/tree/main/releases/CY-09-03/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/main/releases/CY-09-03/NULLIFY-CY-09-03-v0.1.0.zip",
+      "package_sha256": "2736b1ef8292569cb3d4844f4477994f1c0b12d6db471f435989fd5cb54c6cce",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "tests": "10/10 unit and CLI tests passed both in source and extracted ZIP; identical repeated build.",
+      "indexing_status": "not submitted"
+    },
+    {
+      "id": "CY-09-04",
+      "description": "Dependency and package registry security",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-09-05",
+      "description": "CI/CD and runner hardening",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-09-06",
+      "description": "Reproducible builds and binary provenance",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-09-07",
+      "description": "Open-source project health and dependency risk",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-09-08",
+      "description": "Release policy and admission gates",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-09-09",
+      "description": "Vulnerability disclosure and product security response",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-09-10",
+      "description": "Secure artifact and package distribution",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-09-01",
+      "description": "SBOM program implementation | Implementation and integration | Buyer: Software supply chain | Deliverable: Exportable inventories, release links and ownership rules",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-09-02",
+      "description": "Build provenance and signing rollout | Implementation and integration | Buyer: Release engineering | Deliverable: Signed artifacts, attestations and verification policy",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-09-03",
+      "description": "Third-party dependency assurance | Assessment and advisory | Buyer: Product security | Deliverable: Dependency risk inventory and replacement or mitigation decisions",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-09-04",
+      "description": "Dependency monitoring and maintenance | Managed operations | Buyer: Engineering operations | Deliverable: Advisories, upgrade queue and exception tracking",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-09-05",
+      "description": "CI runner and registry hardening | Implementation and integration | Buyer: Platform engineering | Deliverable: Build environment baseline, permissions and integrity checks",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-09-06",
+      "description": "Secure release process assessment | Assessment and advisory | Buyer: Product security | Deliverable: Build and release control findings and remediation priorities",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-10-01",
+      "description": "Cloud security posture management (CSPM)",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-10-02",
+      "description": "Cloud workload protection (CWPP)",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-10-03",
+      "description": "Cloud-native application protection platforms (CNAPP)",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-10-04",
+      "description": "Cloud infrastructure entitlement management (CIEM)",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-10-05",
+      "description": "Kubernetes and container security",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-10-06",
+      "description": "Infrastructure-as-code and cloud config assurance",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-10-07",
+      "description": "SaaS security posture management",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-10-08",
+      "description": "Cloud access security broker (CASB)",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-10-09",
+      "description": "Cloud audit and workload telemetry",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-10-10",
+      "description": "Infrastructure policy as code",
+      "status": "partial_pilot_tested",
+      "publication": "public_pilot_source",
+      "artifact": "pod_gate.py; complete ZIP",
+      "version": "0.1.0",
+      "coverage": "Enforcement gate for selected Linux pod security controls on supported Kubernetes workload exports; exits nonzero on denial or invalid input.",
+      "public_url": "https://github.com/mitty93-lang/NULLIFY/tree/main/releases/CY-10-10/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/main/releases/CY-10-10/NULLIFY-CY-10-10-v0.1.0.zip",
+      "package_sha256": "7a0e325626b7acdfa6fbeef3064212b66cf7b5f14d9bec793fbb8469a81b8cfc",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "tests": "11/11 source and extracted ZIP tests passed; reproducible ZIP",
+      "indexing_status": "not submitted"
+    },
+    {
+      "id": "CY-10-11",
+      "description": "Cloud detection and response",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-10-12",
+      "description": "Serverless security",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-10-13",
+      "description": "Service mesh and east-west workload security",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-10-14",
+      "description": "Multicloud governance and guardrails",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-10-01",
+      "description": "Cloud posture assessment | Assessment and advisory | Buyer: Cloud security | Deliverable: Misconfiguration evidence and prioritized remediation",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-10-02",
+      "description": "Managed cloud detection and response | Managed operations | Buyer: Cloud operations | Deliverable: Cloud incident triage, escalations and response reporting",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-10-03",
+      "description": "Cloud landing-zone security setup | Implementation and integration | Buyer: Cloud platform | Deliverable: Security policies, logging configuration and approved guardrails",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-10-04",
+      "description": "Kubernetes security review | Assessment and advisory | Buyer: Platform security | Deliverable: Cluster control findings, workload exceptions and fixes",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-10-05",
+      "description": "Managed SaaS security posture | Managed operations | Buyer: SaaS security | Deliverable: SaaS configuration drift findings and remediation queue",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-10-06",
+      "description": "Cloud identity and access remediation | Implementation and integration | Buyer: Cloud IAM | Deliverable: Entitlement cleanup, access policies and validation records",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-11-01",
+      "description": "Sensitive-data discovery and classification",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-11-02",
+      "description": "Data security posture management (DSPM)",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-11-03",
+      "description": "Data loss prevention (DLP)",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-11-04",
+      "description": "Database activity monitoring and access control",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-11-05",
+      "description": "Encryption at rest, in transit and in use",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-11-06",
+      "description": "Key management, vaults and hardware security modules",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-11-07",
+      "description": "Public key infrastructure and certificate lifecycle",
+      "status": "partial_pilot_tested",
+      "publication": "public_pilot_source",
+      "artifact": "certreview.py; README.md",
+      "version": "0.1.0",
+      "public_url": "https://github.com/mitty93-lang/NULLIFY/tree/5dc0603eebbec7ad970a2da40734a506cabd5467/releases/CY-11-07/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/5dc0603eebbec7ad970a2da40734a506cabd5467/releases/CY-11-07/NULLIFY-CY-11-07-v0.1.0.zip",
+      "package_sha256": "34bca3ba70efee69a6e334432f7a4c2c8945968021368b9911d36c7477da35b8",
+      "tests": "11 executed tests passed using generated real X.509 certificate",
+      "coverage": "Local public PEM validity and expiry inventory, no chain, identity or revocation verification",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "package_integrity": "14/14 source and ZIP blobs matched; deterministic repeated build",
+      "indexing_status": "not submitted"
+    },
+    {
+      "id": "CY-11-08",
+      "description": "Tokenization and masking",
+      "status": "partial_pilot_tested",
+      "publication": "public_pilot_source",
+      "artifact": "csv_mask.py; complete ZIP",
+      "version": "0.1.0",
+      "coverage": "Mask selected CSV columns or create scoped HMAC pseudonyms in a new file.",
+      "public_url": "https://github.com/mitty93-lang/NULLIFY/tree/main/releases/CY-11-08/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/main/releases/CY-11-08/NULLIFY-CY-11-08-v0.1.0.zip",
+      "package_sha256": "b4f323e4330cc02b48c5a2fac43da5928c68b6a6bb43789534c2f1bb8e175096",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "tests": "11/11 source and extracted ZIP tests passed; reproducible ZIP",
+      "indexing_status": "not submitted"
+    },
+    {
+      "id": "CY-11-09",
+      "description": "Rights management and secure file sharing",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-11-10",
+      "description": "Privacy engineering and consent operations",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-11-11",
+      "description": "Privacy-enhancing computation",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-11-12",
+      "description": "Data sovereignty and residency controls",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-11-13",
+      "description": "Post-quantum migration and crypto agility",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-11-14",
+      "description": "Confidential computing",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-11-15",
+      "description": "Secure deletion and media sanitization",
+      "status": "partial_pilot_tested",
+      "publication": "public_pilot_source",
+      "artifact": "media_review.py; complete ZIP",
+      "version": "0.1.0",
+      "coverage": "Offline inventory reconciliation and sanitization record completeness checks; no device access or wiping.",
+      "public_url": "https://github.com/mitty93-lang/NULLIFY/tree/main/releases/CY-11-15/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/main/releases/CY-11-15/NULLIFY-CY-11-15-v0.1.0.zip",
+      "package_sha256": "bc36601d60a90a48ece1618346faf3039f0efda73fe455ddb1d7014d822ff2f7",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "tests": "8/8 unit and CLI tests passed; identical ZIP across two builds",
+      "indexing_status": "not submitted"
+    },
+    {
+      "id": "CY-11-16",
+      "description": "Data access governance and audit",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-11-01",
+      "description": "Data discovery and classification assessment | Assessment and advisory | Buyer: Data governance | Deliverable: Sensitive data inventory, ownership and classification gaps",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-11-02",
+      "description": "Data loss prevention rollout | Implementation and integration | Buyer: Data security | Deliverable: Protection policies, enforcement tests and override controls",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-11-03",
+      "description": "Managed key and certificate lifecycle | Managed operations | Buyer: PKI and infrastructure | Deliverable: Renewal records, rotation reports and certificate inventory",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-11-04",
+      "description": "Post-quantum readiness assessment | Assessment and advisory | Buyer: Cryptography and architecture | Deliverable: Crypto inventory, affected systems and migration sequencing",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-11-05",
+      "description": "Database activity monitoring deployment | Implementation and integration | Buyer: Data platform | Deliverable: Configured audit policies, event feeds and triage workflow",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-11-06",
+      "description": "Media sanitization and destruction | Physical lifecycle services | Buyer: IT asset disposal | Deliverable: Chain-of-custody record and destruction or sanitization certificate",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-11-07",
+      "description": "Privacy engineering assessment | Assessment and advisory | Buyer: Privacy office | Deliverable: Data flows, retention findings and control recommendations",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-12-01",
+      "description": "Security information and event management (SIEM)",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-12-02",
+      "description": "Extended detection and response (XDR)",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-12-03",
+      "description": "Log collection, routing and normalization",
+      "status": "partial_pilot_tested",
+      "publication": "public_pilot_source",
+      "artifact": "event_xml_jsonl.py; complete ZIP",
+      "version": "0.1.0",
+      "coverage": "Operational offline streaming normalization of Windows Event XML exports to JSONL; no live log collection or routing.",
+      "public_url": "https://github.com/mitty93-lang/NULLIFY/tree/main/releases/CY-12-03/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/main/releases/CY-12-03/NULLIFY-CY-12-03-v0.1.0.zip",
+      "package_sha256": "64ede4e048ae0bf63d15344be496a12769cea9e2dd0b200217ddc7833fd5da18",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "tests": "11/11 unit and CLI tests passed both in source and extracted ZIP; identical repeated build.",
+      "indexing_status": "not submitted"
+    },
+    {
+      "id": "CY-12-04",
+      "description": "Security data lakes and analytics",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-12-05",
+      "description": "Security orchestration and incident workflows (SOAR)",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-12-06",
+      "description": "Detection engineering and detection-as-code",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-12-07",
+      "description": "User and entity behavior analytics (UEBA)",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-12-08",
+      "description": "Alert triage and SOC case management",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-12-09",
+      "description": "Deception for defender telemetry",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-12-10",
+      "description": "Security observability and control health",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-12-11",
+      "description": "Threat hunting workbenches",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-12-12",
+      "description": "Cross-tool schema and interoperability",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-12-01",
+      "description": "Managed SIEM operations | Managed operations | Buyer: SOC | Deliverable: Log coverage, parser maintenance and detection service reports",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-12-02",
+      "description": "Security telemetry onboarding | Implementation and integration | Buyer: Security engineering | Deliverable: Normalized data feeds, retention settings and coverage checks",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-12-03",
+      "description": "Detection engineering service | Managed operations | Buyer: SOC | Deliverable: Versioned rules, tuning outcomes and validation results",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-12-04",
+      "description": "SOC automation and case integration | Implementation and integration | Buyer: Security engineering | Deliverable: Approved workflows, escalation paths and change history",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-12-05",
+      "description": "Managed alert triage and hunting | Managed operations | Buyer: SOC | Deliverable: Investigation records, case handoff and recurring hunt findings",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-12-06",
+      "description": "SOC maturity and coverage assessment | Assessment and advisory | Buyer: Security leadership | Deliverable: Control coverage map, staffing gaps and operating plan",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-13-01",
+      "description": "Cyber asset inventory and CAASM",
+      "status": "partial_pilot_tested",
+      "publication": "public_pilot_source",
+      "artifact": "assetreview.py; README.md",
+      "version": "0.1.0",
+      "public_url": "https://github.com/mitty93-lang/NULLIFY/tree/9c1808a785daf795754b57a19efc53067bb3465e/releases/CY-13-01/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/9c1808a785daf795754b57a19efc53067bb3465e/releases/CY-13-01/NULLIFY-CY-13-01-v0.1.0.zip",
+      "package_sha256": "5fddde6dd43c37e068fc543a49d41b88c07bd1ec95f748b6cf4870fd7c32fb64",
+      "tests": "10 executed unit/CLI tests passed",
+      "coverage": "Offline reconciliation of authorized local CSV inventory exports; not active asset discovery",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "package_integrity": "14/14 source and ZIP blobs matched; deterministic repeated build",
+      "indexing_status": "not submitted"
+    },
+    {
+      "id": "CY-13-02",
+      "description": "External attack surface inventory (EASM)",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-13-03",
+      "description": "Vulnerability assessment and inventory",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-13-04",
+      "description": "Patch prioritization and remediation tracking",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-13-05",
+      "description": "Continuous exposure management (CTEM)",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-13-06",
+      "description": "Configuration and security baseline assessment",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-13-07",
+      "description": "Exploit intelligence for remediation prioritization",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-13-08",
+      "description": "Security control coverage and validation",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-13-09",
+      "description": "Dependency and exposure graphing",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-13-10",
+      "description": "Credential and secret exposure monitoring",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-13-01",
+      "description": "Managed vulnerability management | Managed operations | Buyer: Exposure management | Deliverable: Recurring asset and vulnerability reports, ownership and fix tracking",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-13-02",
+      "description": "External exposure monitoring | Managed operations | Buyer: CISO and exposure team | Deliverable: Validated internet-facing inventory and issue notifications",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-13-03",
+      "description": "Asset inventory and ownership reconciliation | Assessment and advisory | Buyer: IT and asset management | Deliverable: Reconciled asset list, duplicates and ownership gaps",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-13-04",
+      "description": "Credential exposure notification | Managed operations | Buyer: Identity security | Deliverable: Exposure notices, remediation coordination and closure log",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-13-05",
+      "description": "Configuration compliance assessment | Assessment and advisory | Buyer: Security assurance | Deliverable: Baseline deviations, exceptions and remediation priorities",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-13-06",
+      "description": "Remediation workflow integration | Implementation and integration | Buyer: IT and vulnerability management | Deliverable: Work queues, ownership rules and closure evidence",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-14-01",
+      "description": "Threat intelligence platforms",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-14-02",
+      "description": "Indicator and intelligence feeds",
+      "status": "partial_pilot_tested",
+      "publication": "public_pilot_source",
+      "artifact": "Offline defensive indicator feed reconciler; complete ZIP",
+      "version": "0.1.0",
+      "coverage": "Merge local domain, IP, and SHA-256 records by canonical value, retaining source provenance and independent validity windows; perform no lookups.",
+      "public_url": "https://github.com/mitty93-lang/NULLIFY/tree/a3ed24fba6122a80c04283062dd3a8bbcd07fdef/releases/CY-14-02/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/a3ed24fba6122a80c04283062dd3a8bbcd07fdef/releases/CY-14-02/NULLIFY-CY-14-02-v0.1.0.zip",
+      "package_sha256": "a62532682ae117c36641a68b3f1dcde6a44df705045fb1c4290e3b0d4f679325",
+      "artifact_commit": "a3ed24fba6122a80c04283062dd3a8bbcd07fdef",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "tests": "10/10 source and extracted ZIP tests passed; reproducible ZIP",
+      "indexing_status": "not submitted"
+    },
+    {
+      "id": "CY-14-03",
+      "description": "Information-sharing and sector exchanges",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-14-04",
+      "description": "Malware analysis for defense",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-14-05",
+      "description": "Brand impersonation and domain abuse monitoring",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-14-06",
+      "description": "Digital risk protection",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-14-07",
+      "description": "Threat research and enrichment",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-14-08",
+      "description": "Supply-chain threat intelligence",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-14-09",
+      "description": "Takedown and abuse coordination services",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-14-10",
+      "description": "Geopolitical and sector threat intelligence",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-14-01",
+      "description": "Curated threat intelligence feed | Data, verification and membership | Buyer: Threat intelligence team | Deliverable: Indicators, source metadata and confidence fields",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-14-02",
+      "description": "Managed threat intelligence analysis | Managed operations | Buyer: Threat intelligence team | Deliverable: Relevant briefs, monitored topics and analyst escalations",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-14-03",
+      "description": "Brand abuse monitoring and takedown | Managed operations | Buyer: Brand protection and legal | Deliverable: Impersonation cases, takedown requests and resolution status",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-14-04",
+      "description": "Defensive malware analysis service | Assessment and advisory | Buyer: Incident response | Deliverable: Behavior summary, indicators and defensive guidance",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-14-05",
+      "description": "Sector intelligence exchange membership | Data, verification and membership | Buyer: Sector security teams | Deliverable: Verified information sharing, member briefings and coordination channels",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-14-06",
+      "description": "Supplier threat intelligence subscription | Data, verification and membership | Buyer: Third-party risk | Deliverable: Supplier exposure alerts and incident summaries",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-15-01",
+      "description": "Incident management and response coordination",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-15-02",
+      "description": "Digital evidence collection and preservation",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-15-03",
+      "description": "Endpoint, memory and disk forensics",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-15-04",
+      "description": "Cloud, SaaS and identity forensics",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-15-05",
+      "description": "Network and email forensics",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-15-06",
+      "description": "Ransomware response and recovery services",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-15-07",
+      "description": "Immutable, isolated and tested backups",
+      "status": "partial_pilot_tested",
+      "publication": "public_pilot_source",
+      "artifact": "restore_verify.py; complete ZIP",
+      "version": "0.1.0",
+      "coverage": "Verify bytes of a local restored file and check declared retention, recorded isolation and restore-test recency.",
+      "public_url": "https://github.com/mitty93-lang/NULLIFY/tree/c2a8b3b1c777abb8fd085de5e3d6d129f9e9357e/releases/CY-15-07/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/c2a8b3b1c777abb8fd085de5e3d6d129f9e9357e/releases/CY-15-07/NULLIFY-CY-15-07-v0.1.0.zip",
+      "package_sha256": "78c00f24a41642548425f677c6f5ca4981bad4be163723ee995c9f69c6e790a1",
+      "artifact_commit": "c2a8b3b1c777abb8fd085de5e3d6d129f9e9357e",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "tests": "9/9 source and extracted ZIP tests passed; reproducible ZIP",
+      "indexing_status": "not submitted"
+    },
+    {
+      "id": "CY-15-08",
+      "description": "Cyber recovery vaults and clean-room recovery",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-15-09",
+      "description": "Disaster recovery and continuity",
+      "status": "partial_pilot_tested",
+      "publication": "public_pilot_source",
+      "artifact": "recovery_review.py; complete ZIP",
+      "version": "0.1.0",
+      "coverage": "Offline dependency and recovery deadline analysis: missing prerequisites, cycles, invalid start order and RTO gaps.",
+      "public_url": "https://github.com/mitty93-lang/NULLIFY/tree/main/releases/CY-15-09/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/main/releases/CY-15-09/NULLIFY-CY-15-09-v0.1.0.zip",
+      "package_sha256": "a81bb17345d2715e156ff7ba014fdeb95c0def6f416190f17d840874283e288a",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "tests": "11/11 unit and CLI tests passed both in source and extracted ZIP; identical repeated build.",
+      "indexing_status": "not submitted"
+    },
+    {
+      "id": "CY-15-10",
+      "description": "Recovery assurance and restore testing",
+      "status": "partial_pilot_tested",
+      "publication": "public_pilot_source",
+      "artifact": "restorecheck.py; README.md",
+      "version": "0.1.0",
+      "public_url": "https://github.com/mitty93-lang/NULLIFY/tree/2873f308eb73651bde24e1adc13ae0199d4e4038/releases/CY-15-10/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/2873f308eb73651bde24e1adc13ae0199d4e4038/releases/CY-15-10/NULLIFY-CY-15-10-v0.1.0.zip",
+      "package_sha256": "86b3402391e5e00f351e221d10b125a0767a19e57eaa63e289dfc382854b70cc",
+      "tests": "14 executed tests passed using actual temporary ZIP archives and restored files",
+      "coverage": "Read-only ZIP member and restored-file comparison; no restoration execution or authenticity certification",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "package_integrity": "14/14 source and ZIP blobs matched; deterministic repeated build",
+      "indexing_status": "not submitted"
+    },
+    {
+      "id": "CY-15-11",
+      "description": "Breach notification and response support",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-15-01",
+      "description": "Incident response retainer | Retained specialists and leadership | Buyer: CISO and legal | Deliverable: Activation terms, response coverage and readiness review",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-15-02",
+      "description": "Digital forensics and evidence preservation | Professional or incident services | Buyer: Incident response and legal | Deliverable: Collected evidence, chain of custody and findings report",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-15-03",
+      "description": "Business email compromise response | Professional or incident services | Buyer: Incident response and finance | Deliverable: Incident timeline, affected accounts and recovery actions",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-15-04",
+      "description": "Ransomware incident recovery | Professional or incident services | Buyer: IT recovery and CISO | Deliverable: Recovery sequencing, restore validation and handover report",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-15-05",
+      "description": "Backup and clean-room recovery validation | Assessment and advisory | Buyer: Business continuity | Deliverable: Tested restore evidence, recovery timings and unresolved gaps",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-15-06",
+      "description": "Managed backup and disaster recovery | Managed operations | Buyer: IT operations | Deliverable: Backup reports, recovery drills and escalation commitments",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-15-07",
+      "description": "Incident readiness assessment | Assessment and advisory | Buyer: Incident response | Deliverable: Response role map, escalation gaps and revised playbook",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-15-08",
+      "description": "Cloud incident investigation | Professional or incident services | Buyer: Cloud security | Deliverable: Affected resources, event chronology and remediation record",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-16-01",
+      "description": "Integrated risk management and GRC",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-16-02",
+      "description": "Security policy and control management",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-16-03",
+      "description": "Compliance automation and evidence collection",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-16-04",
+      "description": "Third-party and supply-chain risk",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-16-05",
+      "description": "Vendor security ratings",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-16-06",
+      "description": "Cyber risk quantification",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-16-07",
+      "description": "Audit management and continuous controls monitoring",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-16-08",
+      "description": "Certification and independent conformity assessment",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-16-09",
+      "description": "Executive and board cyber reporting",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-16-10",
+      "description": "Control mapping and regulatory intelligence",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-16-11",
+      "description": "Security exceptions and remediation oversight",
+      "status": "partial_pilot_tested",
+      "publication": "public_pilot_source",
+      "artifact": "Offline exception register CLI; complete ZIP",
+      "version": "0.1.0",
+      "coverage": "Checks ownership, approval evidence, expiry, remediation due dates, and independently verified closure in an exported register.",
+      "public_url": "https://github.com/mitty93-lang/NULLIFY/tree/7d88c4872ae3f13d68356628e4a342509b522219/releases/CY-16-11/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/7d88c4872ae3f13d68356628e4a342509b522219/releases/CY-16-11/NULLIFY-CY-16-11-v0.1.0.zip",
+      "package_sha256": "a4c38a11d3e6bfed09759ef51a266c89af9f53985c43df5ae69fe1ef53aae81d",
+      "artifact_commit": "7d88c4872ae3f13d68356628e4a342509b522219",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "tests": "12/12 source and extracted ZIP tests passed; reproducible ZIP",
+      "indexing_status": "not submitted"
+    },
+    {
+      "id": "OF-16-01",
+      "description": "Outsourced GRC program management | Retained specialists and leadership | Buyer: Risk and compliance | Deliverable: Control register, evidence calendar and risk reviews",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-16-02",
+      "description": "SOC 2 readiness assessment | Assessment and advisory | Buyer: Compliance and customer trust | Deliverable: Control gap report, evidence plan and remediation ownership",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-16-03",
+      "description": "Independent SOC 2 examination | Independent assurance | Buyer: Compliance and customer trust | Deliverable: Independent practitioner report and reported exceptions",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-16-04",
+      "description": "PCI DSS qualified security assessment | Independent assurance | Buyer: Payments compliance | Deliverable: Assessment evidence and applicable compliance reporting",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-16-05",
+      "description": "ISO 27001 certification audit | Independent assurance | Buyer: Compliance | Deliverable: Audit findings and certification decision through the certification body",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-16-06",
+      "description": "Third-party cyber due diligence | Assessment and advisory | Buyer: Procurement and risk | Deliverable: Vendor assessment, material exposures and contract control recommendations",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-16-07",
+      "description": "Cyber risk quantification engagement | Assessment and advisory | Buyer: Enterprise risk | Deliverable: Scenario estimates, documented assumptions and financial risk report",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-16-08",
+      "description": "Compliance evidence operations | Managed operations | Buyer: Compliance operations | Deliverable: Evidence collection, test records and renewal calendar",
+      "status": "partial_pilot_tested",
+      "publication": "public_pilot_source",
+      "artifact": "evidence_review.py; complete ZIP",
+      "version": "0.1.0",
+      "coverage": "Offline checks for missing, stale and soon-due evidence records; not an audit or verification of evidence contents.",
+      "public_url": "https://github.com/mitty93-lang/NULLIFY/tree/main/releases/OF-16-08/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/main/releases/OF-16-08/NULLIFY-OF-16-08-v0.1.0.zip",
+      "package_sha256": "7cf7f247f1f69f5e9584d2261e24dac8986255df226e0e19517ae54481ea6a94",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "tests": "10/10 unit and CLI tests passed; identical ZIP across two builds",
+      "indexing_status": "not submitted"
+    },
+    {
+      "id": "CY-17-01",
+      "description": "OT/ICS and IoT asset discovery",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-17-02",
+      "description": "Industrial network monitoring",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-17-03",
+      "description": "OT remote access and segmentation",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-17-04",
+      "description": "Industrial protocol visibility",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-17-05",
+      "description": "Embedded device hardening",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-17-06",
+      "description": "IoT fleet identity and secure provisioning",
+      "status": "partial_pilot_tested",
+      "publication": "public_pilot_source",
+      "artifact": "Offline IoT fleet certificate metadata gate; complete ZIP",
+      "version": "0.1.0",
+      "coverage": "Reconcile a device roster with public certificate and SPKI fingerprints; flag missing and expiring identities and cross-device sharing without touching private keys or contacting devices.",
+      "public_url": "https://github.com/mitty93-lang/NULLIFY/tree/1fa0dd432b90e4c628d7ceae3bb1d3b540229bf1/releases/CY-17-06/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/1fa0dd432b90e4c628d7ceae3bb1d3b540229bf1/releases/CY-17-06/NULLIFY-CY-17-06-v0.1.0.zip",
+      "package_sha256": "979434f380c54b2c9272f369d07dacda87542c51fc4d92b27f959106e0f490eb",
+      "artifact_commit": "1fa0dd432b90e4c628d7ceae3bb1d3b540229bf1",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "tests": "10/10 source and extracted ZIP tests passed; reproducible ZIP",
+      "indexing_status": "not submitted"
+    },
+    {
+      "id": "CY-17-07",
+      "description": "Medical device cybersecurity",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-17-08",
+      "description": "Automotive and connected vehicle cybersecurity",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-17-09",
+      "description": "Smart grid, energy and utility security",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-17-10",
+      "description": "Building controls and physical access system cybersecurity",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-17-11",
+      "description": "Robotics and autonomous systems cybersecurity",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-17-12",
+      "description": "Maritime, aviation and space system cybersecurity",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-17-13",
+      "description": "Critical infrastructure incident readiness and recovery",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-17-01",
+      "description": "OT asset discovery and network review | Assessment and advisory | Buyer: Plant engineering | Deliverable: Asset inventory, network zones and operational constraints",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-17-02",
+      "description": "OT secure remote access deployment | Implementation and integration | Buyer: OT and infrastructure | Deliverable: Access controls, approved workflows and operator handover",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-17-03",
+      "description": "Managed industrial threat monitoring | Managed operations | Buyer: OT security | Deliverable: Industrial telemetry monitoring, triage and plant escalation",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-17-04",
+      "description": "Medical device security lifecycle review | Assessment and advisory | Buyer: Clinical and product security | Deliverable: Device risk findings, update responsibilities and remediation plan",
+      "status": "partial_pilot_tested",
+      "publication": "public_pilot_source",
+      "artifact": "lifecycle_review.py; complete ZIP",
+      "version": "0.1.0",
+      "coverage": "Offline register checks for support dates, update ownership, and missing or overdue corrective actions. No device connection.",
+      "public_url": "https://github.com/mitty93-lang/NULLIFY/tree/main/releases/OF-17-04/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/main/releases/OF-17-04/NULLIFY-OF-17-04-v0.1.0.zip",
+      "package_sha256": "46ff153a09710db4e3b72505cb2d3b45314fba4fdf629864d1cb4d960da9ec22",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "tests": "9/9 unit and CLI tests passed both in source and extracted ZIP; identical repeated build.",
+      "indexing_status": "not submitted"
+    },
+    {
+      "id": "OF-17-05",
+      "description": "Connected vehicle cyber assurance | Assessment and advisory | Buyer: Automotive product security | Deliverable: System assurance findings, corrective actions and test evidence",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-17-06",
+      "description": "Secure embedded fleet onboarding | Implementation and integration | Buyer: IoT engineering | Deliverable: Device identity enrollment, update controls and provisioning records",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-17-07",
+      "description": "Industrial incident response exercise | Training and exercises | Buyer: Plant operations | Deliverable: Exercise report, role handoffs and follow-up plan",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-18-01",
+      "description": "AI asset and model inventory",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-18-02",
+      "description": "Model and AI supply-chain integrity",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-18-03",
+      "description": "AI application gateways and input/output safeguards",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-18-04",
+      "description": "AI data leakage prevention",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-18-05",
+      "description": "Agent identity, permissions and tool governance",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-18-06",
+      "description": "AI security evaluations and defensive assurance",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-18-07",
+      "description": "Model runtime monitoring and incident response",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-18-08",
+      "description": "AI security posture and shadow AI discovery",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-18-09",
+      "description": "Training data integrity and privacy",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-18-10",
+      "description": "AI trust, risk and governance tooling",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-18-11",
+      "description": "AI endpoint and inference infrastructure protection",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-18-01",
+      "description": "AI and agent security review | Assessment and advisory | Buyer: AI platform and security | Deliverable: Asset inventory, permission gaps and control findings",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-18-02",
+      "description": "AI gateway and policy deployment | Implementation and integration | Buyer: AI platform | Deliverable: Approved model access, data policies and event logging",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-18-03",
+      "description": "Defensive AI evaluation service | Assessment and advisory | Buyer: AI product assurance | Deliverable: Control evaluation results, known failure modes and remediation queue",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-18-04",
+      "description": "AI runtime monitoring | Managed operations | Buyer: AI operations | Deliverable: Policy event triage, exception trends and incident handoff",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-18-05",
+      "description": "AI governance and third-party model review | Assessment and advisory | Buyer: Risk and AI governance | Deliverable: Risk register, review evidence and model approval criteria",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-18-06",
+      "description": "AI agent identity and permission setup | Implementation and integration | Buyer: AI engineering | Deliverable: Scoped service identities, approval rules and access review workflow",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-19-01",
+      "description": "Managed security service providers (MSSP)",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-19-02",
+      "description": "Managed detection and response (MDR)",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-19-03",
+      "description": "Co-managed SOC and SOC-as-a-service",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-19-04",
+      "description": "Managed SIEM and telemetry operations",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-19-05",
+      "description": "Managed network, edge and email security",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-19-06",
+      "description": "Managed vulnerability and exposure management",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-19-07",
+      "description": "Managed identity and access services",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-19-08",
+      "description": "Managed cloud and application security",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-19-09",
+      "description": "Managed OT cybersecurity",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-19-10",
+      "description": "Managed threat intelligence",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-19-01",
+      "description": "Managed detection and response | Managed operations | Buyer: Security leadership | Deliverable: Monitoring and investigation, response responsibilities and service reports",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-19-02",
+      "description": "Co-managed security operations center | Managed operations | Buyer: SOC leadership | Deliverable: Shared shift coverage, ticket ownership and escalation paths",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-19-03",
+      "description": "Full-service managed security provider | Managed operations | Buyer: CISO and IT | Deliverable: Contracted controls operation, service metrics and exception reporting",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-19-04",
+      "description": "Managed security operations for small business | Managed operations | Buyer: SMB IT owner | Deliverable: Bundled controls, support channels and incident escalation",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-19-05",
+      "description": "Managed multi-tenant security operations | Managed operations | Buyer: MSP or channel partner | Deliverable: Tenant separation, consolidated reporting and escalation model",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-19-06",
+      "description": "Security operations surge support | Retained specialists and leadership | Buyer: SOC leadership | Deliverable: Staffing availability, activation terms and handoff documentation",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-20-01",
+      "description": "Cyber strategy and vCISO",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-20-02",
+      "description": "Security architecture and engineering",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-20-03",
+      "description": "Security stack implementation and integration",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-20-04",
+      "description": "Cloud and zero-trust transformation",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-20-05",
+      "description": "Risk and compliance advisory",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-20-06",
+      "description": "Authorized security assessments",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-20-07",
+      "description": "Incident response retainers",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-20-08",
+      "description": "Due diligence and merger integration",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-20-09",
+      "description": "Cyber program measurement and maturity assessment",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-20-10",
+      "description": "Specialist OT and product security advisory",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-20-11",
+      "description": "Training program design and exercises",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-20-01",
+      "description": "Fractional CISO / vCISO retainer | Retained specialists and leadership | Buyer: CEO and board | Deliverable: Security roadmap, risk register, budget priorities and scheduled board reporting",
+      "status": "partial_pilot_tested",
+      "publication": "public_pilot_source",
+      "artifact": "risk_review.py; complete ZIP",
+      "version": "0.1.0",
+      "coverage": "Offline CSV risk scoring, ownership and overdue review; partial vCISO workflow coverage.",
+      "public_url": "https://github.com/mitty93-lang/NULLIFY/tree/main/releases/OF-20-01/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/main/releases/OF-20-01/NULLIFY-OF-20-01-v0.1.0.zip",
+      "package_sha256": "f34875021f3804c857a1c8c7bc94d118b52fbc859f659b5e345ab4a1310bda28",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "tests": "11/11 local unit and CLI tests passed; identical ZIP across two builds",
+      "indexing_status": "not submitted"
+    },
+    {
+      "id": "OF-20-02",
+      "description": "Interim CISO placement | Professional or incident services | Buyer: CEO and board | Deliverable: Program continuity, active decision log and successor handover",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-20-03",
+      "description": "Cybersecurity maturity assessment and roadmap | Assessment and advisory | Buyer: CISO and CIO | Deliverable: Current-state findings, target outcomes and sequenced investment plan",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-20-04",
+      "description": "Security program buildout | Professional or incident services | Buyer: Executive sponsor | Deliverable: Policies, governance cadence, operating model and owner assignments",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-20-05",
+      "description": "Security vendor selection and procurement advisory | Professional or incident services | Buyer: Procurement and CISO | Deliverable: Requirements, evaluation criteria and supplier decision record",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-20-06",
+      "description": "M&A cyber due diligence | Assessment and advisory | Buyer: Deal team and legal | Deliverable: Material security risks, deal considerations and integration priorities",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-20-07",
+      "description": "Post-merger security integration | Professional or incident services | Buyer: CISO and integration office | Deliverable: Unified security roadmap, ownership and migration milestones",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-20-08",
+      "description": "Fractional privacy or compliance leadership | Retained specialists and leadership | Buyer: Legal and executive sponsor | Deliverable: Compliance calendar, privacy program reporting and escalations",
+      "status": "partial_pilot_tested",
+      "publication": "public_pilot_source",
+      "artifact": "obligations.py; complete ZIP",
+      "version": "0.1.0",
+      "coverage": "Generate an offline obligations status report, escalation queue and all-day iCalendar export from operator-supplied deadlines.",
+      "public_url": "https://github.com/mitty93-lang/NULLIFY/tree/78a05381bdc9a294b8ae0cc3d201ea625ea2982b/releases/OF-20-08/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/78a05381bdc9a294b8ae0cc3d201ea625ea2982b/releases/OF-20-08/NULLIFY-OF-20-08-v0.1.0.zip",
+      "package_sha256": "763145fae45888f174f5c8a8b9de8da3f9280cf2c34907db043c7e81e1fef29a",
+      "artifact_commit": "78a05381bdc9a294b8ae0cc3d201ea625ea2982b",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "tests": "8/8 source and extracted ZIP tests passed; reproducible ZIP",
+      "indexing_status": "not submitted"
+    },
+    {
+      "id": "OF-20-09",
+      "description": "Independent board cyber advisory | Assessment and advisory | Buyer: Board and audit committee | Deliverable: Board briefings, risk questions and oversight recommendations",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-20-10",
+      "description": "Security architecture and engineering advisory | Professional or incident services | Buyer: CTO and architecture | Deliverable: Reference architecture, design decisions and implementation requirements",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-21-01",
+      "description": "Independent product testing and evaluation",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-21-02",
+      "description": "Authorized penetration testing and adversarial assessment services",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-21-03",
+      "description": "Continuous control assurance",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-21-04",
+      "description": "Defensive breach and attack simulation assessment",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-21-05",
+      "description": "Cyber ranges and workforce labs",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-21-06",
+      "description": "Incident response tabletop exercises",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-21-07",
+      "description": "Bug bounty and coordinated vulnerability disclosure services",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-21-08",
+      "description": "Security certifications and professional training",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-21-09",
+      "description": "Conformance and interoperability testing",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-21-01",
+      "description": "Independent security product evaluation | Independent assurance | Buyer: Product assurance and buyers | Deliverable: Test methodology, control results and published or private findings",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-21-02",
+      "description": "Authorized security assessment | Assessment and advisory | Buyer: Security assurance | Deliverable: Scope agreement, documented findings and remediation retest",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-21-03",
+      "description": "Incident response tabletop facilitation | Training and exercises | Buyer: Executives and responders | Deliverable: Exercise report, decision gaps and improvement plan",
+      "status": "partial_pilot_tested",
+      "publication": "public_pilot_source",
+      "artifact": "tabletop_review.py; complete ZIP",
+      "version": "0.1.0",
+      "coverage": "Offline reconciliation of planned and recorded tabletop decisions, evidence references, and deferred follow-up actions.",
+      "public_url": "https://github.com/mitty93-lang/NULLIFY/tree/main/releases/OF-21-03/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/main/releases/OF-21-03/NULLIFY-OF-21-03-v0.1.0.zip",
+      "package_sha256": "3a759bd9595a1cb0cb0a86be2a14073a5317fad508b731d19089516be9ed1333",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "tests": "8/8 unit and CLI tests passed both in source and extracted ZIP; identical repeated build.",
+      "indexing_status": "not submitted"
+    },
+    {
+      "id": "OF-21-04",
+      "description": "Cyber range and workforce training | Training and exercises | Buyer: Security training | Deliverable: Role-based practice, participant feedback and training records",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-21-05",
+      "description": "Managed vulnerability disclosure program | Managed operations | Buyer: Product security | Deliverable: Reporting channel, triage and disclosure coordination",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-21-06",
+      "description": "Role-based professional training | Training and exercises | Buyer: Workforce development | Deliverable: Curriculum, attendance and skills assessment",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-21-07",
+      "description": "Conformance and interoperability testing | Independent assurance | Buyer: Product and procurement | Deliverable: Test records and conformance findings",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-22-01",
+      "description": "Standalone cyber insurance",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-22-02",
+      "description": "Embedded cyber insurance coverage",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-22-03",
+      "description": "Underwriting telemetry and controls verification",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-22-04",
+      "description": "Cyber claims management and loss adjustment",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-22-05",
+      "description": "Breach counsel and regulatory notice support",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-22-06",
+      "description": "Incident communications and reputation response",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-22-07",
+      "description": "Insurer-coordinated response and recovery",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-22-08",
+      "description": "Cyber reinsurance and risk modeling",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-22-01",
+      "description": "Standalone cyber insurance | Insurance, risk transfer and distribution | Buyer: Risk and finance | Deliverable: Insurance policy, insured events, exclusions and limits",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-22-02",
+      "description": "Cyber reinsurance | Insurance, risk transfer and distribution | Buyer: Insurance carrier | Deliverable: Risk-transfer contract and modeled portfolio exposure",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-22-03",
+      "description": "Cyber insurance brokerage and placement | Insurance, risk transfer and distribution | Buyer: Risk and finance | Deliverable: Carrier comparison, placement documentation and renewal timeline",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-22-04",
+      "description": "Breach counsel and notification support | Professional or incident services | Buyer: Legal | Deliverable: Legal review, notification decisions and approved notices",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-22-05",
+      "description": "Cyber claims adjustment | Professional or incident services | Buyer: Claims and finance | Deliverable: Loss documentation, coverage analysis and claim determination",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-22-06",
+      "description": "Incident communications support | Professional or incident services | Buyer: Communications and legal | Deliverable: Stakeholder messaging plan, drafts and update cadence",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-23-01",
+      "description": "Consumer device protection",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-23-02",
+      "description": "Personal privacy and identity monitoring",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-23-03",
+      "description": "Consumer password and passkey management",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-23-04",
+      "description": "Family safety and parental controls",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-23-05",
+      "description": "Scam and malicious message protection",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-23-06",
+      "description": "Consumer VPN and private browsing",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-23-07",
+      "description": "Private backup and personal recovery",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-23-08",
+      "description": "Small-business security bundles",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-23-09",
+      "description": "Account compromise support and identity restoration",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-23-01",
+      "description": "Consumer identity and account recovery support | Managed operations | Buyer: Households | Deliverable: Case support, recovery handoffs and account restoration steps",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-23-02",
+      "description": "Small-business security bundle | Managed operations | Buyer: Small-business owner | Deliverable: Managed endpoint, email and recovery controls with a support contact",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-23-03",
+      "description": "Consumer identity monitoring subscription | Data, verification and membership | Buyer: Individuals | Deliverable: Identity exposure notices and restoration support terms",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-23-04",
+      "description": "Home and small-office security setup | Implementation and integration | Buyer: Households and SMB | Deliverable: Configured backups, account security and device inventory",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-23-05",
+      "description": "Small-business security training | Training and exercises | Buyer: Owner and staff | Deliverable: Staff sessions, role-specific guidance and completion tracking",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-24-01",
+      "description": "Smart contract security review and assurance",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-24-02",
+      "description": "Digital wallet security",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-24-03",
+      "description": "Custody controls and distributed key management",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-24-04",
+      "description": "Blockchain transaction monitoring",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-24-05",
+      "description": "Protocol and bridge security monitoring",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-24-06",
+      "description": "On-chain fraud and sanctions risk analytics",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-24-07",
+      "description": "Decentralized identity and verifiable credentials",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-24-08",
+      "description": "Digital asset incident response and recovery support",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-24-01",
+      "description": "Smart contract security assurance | Assessment and advisory | Buyer: Protocol engineering | Deliverable: Review findings, affected components and remediation verification",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-24-02",
+      "description": "Digital asset monitoring | Managed operations | Buyer: Custody and compliance | Deliverable: Transaction alerts, case triage and audit records",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-24-03",
+      "description": "Custody key governance and access setup | Implementation and integration | Buyer: Custody operations | Deliverable: Key-control policies, approval roles and recovery procedures",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-24-04",
+      "description": "Digital asset incident response | Professional or incident services | Buyer: Custody and legal | Deliverable: Incident chronology, evidence handoff and recovery coordination",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-24-05",
+      "description": "On-chain risk intelligence | Data, verification and membership | Buyer: Fraud and compliance | Deliverable: Address risk signals and case enrichment records",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-25-01",
+      "description": "Government cloud security and assurance",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-25-02",
+      "description": "Secure cross-domain information exchange",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-25-03",
+      "description": "Classified endpoint, network and identity assurance",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-25-04",
+      "description": "National and sector cyber coordination platforms",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-25-05",
+      "description": "Election infrastructure security",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-25-06",
+      "description": "Sovereign cryptography and key custody",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-25-07",
+      "description": "Public-sector supply-chain assurance",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-25-08",
+      "description": "Public safety and emergency communications security",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-25-09",
+      "description": "Government procurement assurance",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-25-01",
+      "description": "Government cloud security assessment | Independent assurance | Buyer: Public sector procurement | Deliverable: Control evidence, findings and authorization artifacts",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-25-02",
+      "description": "Public sector supply-chain cyber review | Assessment and advisory | Buyer: Government acquisition | Deliverable: Supplier control findings and acceptance recommendations",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-25-03",
+      "description": "Public cyber hygiene scanning | Public and ecosystem services | Buyer: Eligible public and infrastructure entities | Deliverable: Exposure notifications and remediation reporting",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-25-04",
+      "description": "National or sector incident coordination | Public and ecosystem services | Buyer: Public sector and infrastructure | Deliverable: Reporting channel, coordinated advisories and response liaison",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-25-05",
+      "description": "Election infrastructure security exercise | Training and exercises | Buyer: Election operations | Deliverable: Readiness findings and corrective action ownership",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-25-06",
+      "description": "Sovereign security deployment | Implementation and integration | Buyer: Public sector IT | Deliverable: Local key custody, deployment controls and operational handover",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-26-01",
+      "description": "Unified cybersecurity platforms and suites",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-26-02",
+      "description": "Security APIs, integrations and connectors",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-26-03",
+      "description": "OEM and embedded security licensing",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-26-04",
+      "description": "Security marketplaces and distribution",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-26-05",
+      "description": "Open security schemas and interoperability components",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-26-06",
+      "description": "Commercial support for open-source security tools",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-26-07",
+      "description": "Security testing datasets and benchmarks",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-26-08",
+      "description": "Security data exchanges and industry consortia",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "CY-26-09",
+      "description": "Security architecture reference and control libraries",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-26-01",
+      "description": "Cross-vendor security integration | Implementation and integration | Buyer: Security architecture | Deliverable: Connected data sources, schema mapping and ownership",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-26-02",
+      "description": "Supported open-source operations | Managed operations | Buyer: Platform and SOC | Deliverable: Support commitments, upgrade tracking and issue escalation",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-26-03",
+      "description": "Defensive benchmark or assurance data subscription | Data, verification and membership | Buyer: Security assurance | Deliverable: Versioned benchmark evidence and reference datasets",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-26-04",
+      "description": "OEM security integration and maintenance | Professional or incident services | Buyer: Product engineering | Deliverable: Embedded control integration, lifecycle plan and support handoff",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-26-05",
+      "description": "Open standards and interoperability program | Public and ecosystem services | Buyer: Vendors and buyers | Deliverable: Published specifications, schemas and participation channels",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    },
+    {
+      "id": "OF-26-06",
+      "description": "Security marketplace and procurement channel | Insurance, risk transfer and distribution | Buyer: Procurement and channel partners | Deliverable: Listing, procurement and billing mechanism",
+      "status": "not_assessed_in_this_run",
+      "publication": "not_published",
+      "artifact": null
+    }
+  ],
+  "vciso_workstreams": [
+    {
+      "id": "VCISO-01",
+      "description": "Baseline assessment: current-state brief, risk register and initial priorities.",
+      "status": "not_assessed_in_this_run"
+    },
+    {
+      "id": "VCISO-02",
+      "description": "Program roadmap: approved roadmap, milestone owners and dependencies.",
+      "status": "not_assessed_in_this_run"
+    },
+    {
+      "id": "VCISO-03",
+      "description": "Security governance: governance calendar, policy register and exception workflow.",
+      "status": "not_assessed_in_this_run"
+    },
+    {
+      "id": "VCISO-04",
+      "description": "Board and executive reporting: board memo or deck, decisions and actions.",
+      "status": "not_assessed_in_this_run"
+    },
+    {
+      "id": "VCISO-05",
+      "description": "Budget and procurement: budget scenarios, capability requirements and evaluation criteria.",
+      "status": "not_assessed_in_this_run"
+    },
+    {
+      "id": "VCISO-06",
+      "description": "Risk acceptance: decision brief and signed approval record; accountable executive approves.",
+      "status": "not_assessed_in_this_run"
+    },
+    {
+      "id": "VCISO-07",
+      "description": "Third-party oversight: vendor review schedule and action register.",
+      "status": "not_assessed_in_this_run"
+    },
+    {
+      "id": "VCISO-08",
+      "description": "Compliance oversight: control register, audit-readiness plan and exceptions log; independent examiner issues formal reports.",
+      "status": "not_assessed_in_this_run"
+    },
+    {
+      "id": "VCISO-09",
+      "description": "Incident governance: incident role map, escalation checklist and after-action decisions; forensic work has separate scope.",
+      "status": "not_assessed_in_this_run"
+    },
+    {
+      "id": "VCISO-10",
+      "description": "Resilience and continuity: recovery objectives, exercise actions and corrective work.",
+      "status": "not_assessed_in_this_run"
+    },
+    {
+      "id": "VCISO-11",
+      "description": "Staffing and service oversight: responsibility matrix, staffing plan and operational metrics.",
+      "status": "not_assessed_in_this_run"
+    },
+    {
+      "id": "VCISO-12",
+      "description": "Engagement exit: handover package, open risks and next scheduled actions.",
+      "status": "not_assessed_in_this_run"
+    }
+  ],
+  "next": "CY-01-01 expand acquisition and independent baseline assurance; OF-01-01 full assessment workflow"
+}

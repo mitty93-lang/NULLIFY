@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-16-11",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-12T16:48:02.646Z",
+  "build_tests": {
+    "passed": 12,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "a4c38a11d3e6bfed09759ef51a266c89af9f53985c43df5ae69fe1ef53aae81d",
+  "archive_git_blob": "54359afef0fad13aa5ce24a42618c982bd28dc65",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/7d88c4872ae3f13d68356628e4a342509b522219/releases/CY-16-11/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/7d88c4872ae3f13d68356628e4a342509b522219/releases/CY-16-11/NULLIFY-CY-16-11-v0.1.0.zip",
+  "artifact_commit": "7d88c4872ae3f13d68356628e4a342509b522219",
+  "catalogue": "catalogue/manifest-v0.1.35.json",
+  "expected_base_commit": "b6f2da7605df5708785a0432434aad81a74ef37e",
+  "category": "Security exceptions and remediation oversight",
+  "purpose": "Checks ownership, approval evidence, expiry, remediation due dates, and independently verified closure in an exported register."
+}
