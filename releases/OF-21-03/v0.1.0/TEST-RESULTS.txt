@@ -1,0 +1,13 @@
+test_clean (test_tabletop_review.ReviewTests.test_clean) ... ok
+test_cli_attribution_and_findings (test_tabletop_review.ReviewTests.test_cli_attribution_and_findings) ... ok
+test_deferred_requires_follow_up (test_tabletop_review.ReviewTests.test_deferred_requires_follow_up) ... ok
+test_due_today_or_closed (test_tabletop_review.ReviewTests.test_due_today_or_closed) ... ok
+test_invalid_cli_date (test_tabletop_review.ReviewTests.test_invalid_cli_date) ... ok
+test_missing_and_unplanned_decisions (test_tabletop_review.ReviewTests.test_missing_and_unplanned_decisions) ... ok
+test_overdue_and_missing_owner (test_tabletop_review.ReviewTests.test_overdue_and_missing_owner) ... ok
+test_rejects_invalid_or_duplicate (test_tabletop_review.ReviewTests.test_rejects_invalid_or_duplicate) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.067s
+
+OK

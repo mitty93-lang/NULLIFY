@@ -1,0 +1,8 @@
+{
+  "required_decisions": [{"id":"recovery-owner"},{"id":"exercise-closeout"}],
+  "recorded_decisions": [
+    {"id":"recovery-owner","outcome":"made","owner":"Exercise lead","evidence_ref":"simulated-notes-01"},
+    {"id":"exercise-closeout","outcome":"deferred","owner":"Exercise lead","evidence_ref":"simulated-notes-02",
+     "follow_up":{"status":"open","owner":"Continuity lead","due_on":"2026-12-11"}}
+  ]
+}

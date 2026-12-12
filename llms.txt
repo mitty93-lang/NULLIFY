@@ -86,3 +86,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **Signed Artifact Receipt Verify (CY-09-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/main/releases/CY-09-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/main/releases/CY-09-03/NULLIFY-CY-09-03-v0.1.0.zip) · 10/10 tests passed; offline detached receipt and artifact verification.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.21.json)
+
+- **Tabletop Decision Ledger Review (OF-21-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/main/releases/OF-21-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/main/releases/OF-21-03/NULLIFY-OF-21-03-v0.1.0.zip) · 8/8 tests passed; offline decision coverage and follow-up review.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.22.json)
