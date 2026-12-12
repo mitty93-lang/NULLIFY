@@ -26,3 +26,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **TPM PCR Baseline Check (CY-01-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/beccd08b1af63300d37c23f92407f48faa1c2951/releases/CY-01-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/beccd08b1af63300d37c23f92407f48faa1c2951/releases/CY-01-04/NULLIFY-CY-01-04-v0.1.0.zip) · 12/12 tests passed; offline TPM measurement baseline comparison.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.6.json)
+
+- **File Integrity Monitor (CY-02-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/f242cc58857384774373cedabc4f2aad71f75fc7/releases/CY-02-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/f242cc58857384774373cedabc4f2aad71f75fc7/releases/CY-02-04/NULLIFY-CY-02-04-v0.1.0.zip) · 11/11 tests passed; local SHA-256 drift assessment.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.7.json)
