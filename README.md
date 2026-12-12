@@ -272,3 +272,7 @@ Read the [incident report index](docs/automation-incident-register.md) for dated
 - **Exception and Remediation Gate (CY-16-11) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/7d88c4872ae3f13d68356628e4a342509b522219/releases/CY-16-11/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/7d88c4872ae3f13d68356628e4a342509b522219/releases/CY-16-11/NULLIFY-CY-16-11-v0.1.0.zip) · 12/12 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.35.json)
+
+- **Trust Boundary Control Audit (CY-08-09) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/43a9ac166f72b448d7b05cba003a66d399b0c358/releases/CY-08-09/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/43a9ac166f72b448d7b05cba003a66d399b0c358/releases/CY-08-09/NULLIFY-CY-08-09-v0.1.0.zip) · 12/12 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.36.json)

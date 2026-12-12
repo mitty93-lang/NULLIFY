@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-08-09",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-12T17:17:12.557Z",
+  "build_tests": {
+    "passed": 12,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "f1b792534d11515e64a5785a8a2af0abaca2b6bc10039657222fb56e5b27e5b8",
+  "archive_git_blob": "5b5755fd93e0894def848643333173be0c8d55b6",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/43a9ac166f72b448d7b05cba003a66d399b0c358/releases/CY-08-09/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/43a9ac166f72b448d7b05cba003a66d399b0c358/releases/CY-08-09/NULLIFY-CY-08-09-v0.1.0.zip",
+  "artifact_commit": "43a9ac166f72b448d7b05cba003a66d399b0c358",
+  "catalogue": "catalogue/manifest-v0.1.36.json",
+  "expected_base_commit": "575fff886aea0a7b64e6f0dbe6dfe8caf20ea469",
+  "category": "Threat modeling and secure design",
+  "purpose": "Checks declared trust-boundary data flows for missing directed policy or missing control evidence."
+}
