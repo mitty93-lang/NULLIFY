@@ -50,3 +50,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **Certificate Expiry Review (CY-11-07) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/5dc0603eebbec7ad970a2da40734a506cabd5467/releases/CY-11-07/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/5dc0603eebbec7ad970a2da40734a506cabd5467/releases/CY-11-07/NULLIFY-CY-11-07-v0.1.0.zip) · 11/11 tests passed; offline X.509 renewal review.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.12.json)
+
+- **ZIP Restore Verification (CY-15-10) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/2873f308eb73651bde24e1adc13ae0199d4e4038/releases/CY-15-10/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/2873f308eb73651bde24e1adc13ae0199d4e4038/releases/CY-15-10/NULLIFY-CY-15-10-v0.1.0.zip) · 14/14 tests passed; restored data integrity comparison.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.13.json)
