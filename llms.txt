@@ -66,3 +66,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **vCISO Risk Register Review (OF-20-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/main/releases/OF-20-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/main/releases/OF-20-01/NULLIFY-OF-20-01-v0.1.0.zip) · 11/11 tests passed; offline risk prioritization and action flags.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.16.json)
+
+- **Compliance Evidence Freshness Review (OF-16-08) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/main/releases/OF-16-08/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/main/releases/OF-16-08/NULLIFY-OF-16-08-v0.1.0.zip) · 10/10 tests passed; offline control evidence renewal checks.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.17.json)

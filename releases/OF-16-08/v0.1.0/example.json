@@ -1,0 +1,14 @@
+{
+  "controls": [
+    {"id":"AC-01","max_age_days":30},
+    {"id":"AC-02","max_age_days":10},
+    {"id":"AC-03","max_age_days":10},
+    {"id":"AC-04","max_age_days":30}
+  ],
+  "evidence": [
+    {"id":"E-01A","control_id":"AC-01","observed_on":"2026-10-01"},
+    {"id":"E-01B","control_id":"AC-01","observed_on":"2026-12-10"},
+    {"id":"E-02","control_id":"AC-02","observed_on":"2026-12-06"},
+    {"id":"E-03","control_id":"AC-03","observed_on":"2026-11-01"}
+  ]
+}

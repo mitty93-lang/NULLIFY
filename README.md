@@ -196,3 +196,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 ## Release continuity incident reports
 
 Read the [incident report index](docs/automation-incident-register.md) for dated records of runs that ended without delivering a new release. Each entry links to the [public register](https://automation-incident-register.trustworthyhydrangea3.chatgpt.site/).
+
+- **Compliance Evidence Freshness Review (OF-16-08) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/main/releases/OF-16-08/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/main/releases/OF-16-08/NULLIFY-OF-16-08-v0.1.0.zip) · 10/10 tests passed; offline control evidence renewal checks.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.17.json)

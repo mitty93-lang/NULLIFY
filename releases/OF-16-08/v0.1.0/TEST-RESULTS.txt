@@ -1,0 +1,15 @@
+test_cli_credits_and_emits_json (test_evidence_review.TestEvidence.test_cli_credits_and_emits_json) ... ok
+test_cli_invalid_input_nonzero (test_evidence_review.TestEvidence.test_cli_invalid_input_nonzero) ... ok
+test_duplicate_evidence_or_control (test_evidence_review.TestEvidence.test_duplicate_evidence_or_control) ... ok
+test_fixture_hits_all_four_states (test_evidence_review.TestEvidence.test_fixture_hits_all_four_states) ... ok
+test_future_observations (test_evidence_review.TestEvidence.test_future_observations) ... ok
+test_input_date_and_duplicate_json_keys (test_evidence_review.TestEvidence.test_input_date_and_duplicate_json_keys) ... ok
+test_latest_evidence_and_stable_order (test_evidence_review.TestEvidence.test_latest_evidence_and_stable_order) ... ok
+test_reject_boolean_age_and_bad_window (test_evidence_review.TestEvidence.test_reject_boolean_age_and_bad_window) ... ok
+test_threshold_is_inclusive (test_evidence_review.TestEvidence.test_threshold_is_inclusive) ... ok
+test_unmapped_evidence (test_evidence_review.TestEvidence.test_unmapped_evidence) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.071s
+
+OK

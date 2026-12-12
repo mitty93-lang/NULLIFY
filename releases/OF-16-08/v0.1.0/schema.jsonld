@@ -1,0 +1,12 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "NULLIFY Compliance Evidence Freshness Review",
+  "version": "0.1.0",
+  "codeRepository": "https://github.com/mitty93-lang/NULLIFY",
+  "programmingLanguage": "Python",
+  "author": {
+    "@type": "Person",
+    "name": "Adam Joseph Rivers"
+  }
+}

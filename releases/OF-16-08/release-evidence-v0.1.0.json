@@ -1,0 +1,16 @@
+{
+  "catalogue_id": "OF-16-08",
+  "version": "0.1.0",
+  "build_tests": {
+    "passed": 10,
+    "failed": 0
+  },
+  "archive_sha256": "7cf7f247f1f69f5e9584d2261e24dac8986255df226e0e19517ae54481ea6a94",
+  "archive_git_blob": "e32e0d512924a23c696c1646a1b0033935d9871f",
+  "source_and_package_paths": {
+    "source": "releases/OF-16-08/v0.1.0",
+    "zip": "releases/OF-16-08/NULLIFY-OF-16-08-v0.1.0.zip"
+  },
+  "catalogue": "catalogue/manifest-v0.1.17.json",
+  "expected_base_commit": "8ffe73e1d29d047a1bc1144c4200f80dc3963a59"
+}
