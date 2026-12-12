@@ -54,3 +54,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **ZIP Restore Verification (CY-15-10) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/2873f308eb73651bde24e1adc13ae0199d4e4038/releases/CY-15-10/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/2873f308eb73651bde24e1adc13ae0199d4e4038/releases/CY-15-10/NULLIFY-CY-15-10-v0.1.0.zip) · 14/14 tests passed; restored data integrity comparison.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.13.json)
+
+- **Hardware Supplier Evidence Review (CY-01-08) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/2b8a22d880227ae00959a7f6656ba41965fee2a8/releases/CY-01-08/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/2b8a22d880227ae00959a7f6656ba41965fee2a8/releases/CY-01-08/NULLIFY-CY-01-08-v0.1.0.zip) · 14/14 tests passed; component traceability evidence review.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.14.json)
