@@ -1,0 +1,19 @@
+{
+  "id": "CY-15-10",
+  "commit": "2873f308eb73651bde24e1adc13ae0199d4e4038",
+  "status": "partial_pilot_tested",
+  "publication": "public_pilot_source",
+  "artifact": "restorecheck.py; README.md",
+  "version": "0.1.0",
+  "public_url": "https://github.com/mitty93-lang/NULLIFY/tree/2873f308eb73651bde24e1adc13ae0199d4e4038/releases/CY-15-10/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/2873f308eb73651bde24e1adc13ae0199d4e4038/releases/CY-15-10/NULLIFY-CY-15-10-v0.1.0.zip",
+  "package_sha256": "86b3402391e5e00f351e221d10b125a0767a19e57eaa63e289dfc382854b70cc",
+  "tests": "14 executed tests passed using actual temporary ZIP archives and restored files",
+  "coverage": "Read-only ZIP member and restored-file comparison; no restoration execution or authenticity certification",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "package_integrity": "14/14 source and ZIP blobs matched; deterministic repeated build",
+  "indexing_status": "not submitted",
+  "repository_visibility": "public",
+  "anonymous_access": "not independently tested",
+  "tagged_release": "not created"
+}
