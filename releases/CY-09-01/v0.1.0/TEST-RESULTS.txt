@@ -1,0 +1,16 @@
+test_cli_deterministic_and_credit (test_lock_sbom.Tests.test_cli_deterministic_and_credit) ... ok
+test_cli_invalid_input (test_lock_sbom.Tests.test_cli_invalid_input) ... ok
+test_duplicate_json (test_lock_sbom.Tests.test_duplicate_json) ... ok
+test_integrity_reject_and_decode (test_lock_sbom.Tests.test_integrity_reject_and_decode) ... ok
+test_lockfile_2 (test_lock_sbom.Tests.test_lockfile_2) ... ok
+test_no_resolved_urls (test_lock_sbom.Tests.test_no_resolved_urls) ... ok
+test_reject_bad_version (test_lock_sbom.Tests.test_reject_bad_version) ... ok
+test_scoped_purl (test_lock_sbom.Tests.test_scoped_purl) ... ok
+test_unique_slots (test_lock_sbom.Tests.test_unique_slots) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.137s
+
+OK
+
+Independent format verification: both example-sbom.json and sbom.cdx.json passed the official CycloneDX 1.5 JSON schema.

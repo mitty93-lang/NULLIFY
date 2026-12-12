@@ -1,0 +1,63 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "bom-ref": "urn:nullify:npm-slot:ffc6b50d32bce9d9902162781927540661c6329a3ae02c94f40b268b8894109c",
+      "group": "@sample",
+      "name": "result",
+      "properties": [
+        {
+          "name": "nullify:npm:install-path-sha256",
+          "value": "ffc6b50d32bce9d9902162781927540661c6329a3ae02c94f40b268b8894109c"
+        }
+      ],
+      "purl": "pkg:npm/%40sample/result@0.4.0-alpha.1",
+      "type": "library",
+      "version": "0.4.0-alpha.1"
+    },
+    {
+      "bom-ref": "urn:nullify:npm-slot:9dfce07ce3743c1c1f7f42c823163c01cdf2d4b93bfb901bcf89fd3b25694c97",
+      "name": "example-lib",
+      "properties": [
+        {
+          "name": "nullify:npm:install-path-sha256",
+          "value": "9dfce07ce3743c1c1f7f42c823163c01cdf2d4b93bfb901bcf89fd3b25694c97"
+        }
+      ],
+      "purl": "pkg:npm/example-lib@1.2.0",
+      "type": "library",
+      "version": "1.2.0"
+    },
+    {
+      "bom-ref": "urn:nullify:npm-slot:d2d7473f16b352f7f543ddd6ae68b0c0eb8d116a78f8cd9f4aa9f989a535ff10",
+      "name": "example-lib",
+      "properties": [
+        {
+          "name": "nullify:npm:install-path-sha256",
+          "value": "d2d7473f16b352f7f543ddd6ae68b0c0eb8d116a78f8cd9f4aa9f989a535ff10"
+        },
+        {
+          "name": "nullify:npm:dev",
+          "value": "true"
+        }
+      ],
+      "purl": "pkg:npm/example-lib@1.2.0",
+      "type": "library",
+      "version": "1.2.0"
+    }
+  ],
+  "metadata": {
+    "properties": [
+      {
+        "name": "nullify:npm:lockfile-version",
+        "value": "3"
+      },
+      {
+        "name": "nullify:npm:skipped-entries",
+        "value": "2"
+      }
+    ]
+  },
+  "specVersion": "1.5",
+  "version": 1
+}

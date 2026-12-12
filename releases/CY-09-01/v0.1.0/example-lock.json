@@ -1,0 +1,13 @@
+{
+  "name": "inventory-demo",
+  "version": "1.0.0",
+  "lockfileVersion": 3,
+  "packages": {
+    "": {"name":"inventory-demo","version":"1.0.0"},
+    "node_modules/example-lib": {"version":"1.2.0","resolved":"https://example.invalid/pkg"},
+    "node_modules/example-lib/node_modules/example-lib": {"version":"1.2.0","dev":true},
+    "node_modules/@sample/result": {"version":"0.4.0-alpha.1"},
+    "node_modules/demo-workspace": {"link":true,"resolved":"packages/demo-workspace"},
+    "packages/demo-workspace": {"version":"0.1.0"}
+  }
+}
