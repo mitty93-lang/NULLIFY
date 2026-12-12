@@ -1,0 +1,1 @@
+{"assets":["MEDIA-01","MEDIA-02"],"records":[{"asset_id":"MEDIA-01","method":"purge","performed_on":"2026-12-10","operator":"Example operator","verifier":"Example verifier","verification_reference":"EVID-001","verification_result":"pass","disposition":"retired"}]}

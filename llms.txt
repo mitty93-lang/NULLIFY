@@ -70,3 +70,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **Compliance Evidence Freshness Review (OF-16-08) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/main/releases/OF-16-08/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/main/releases/OF-16-08/NULLIFY-OF-16-08-v0.1.0.zip) · 10/10 tests passed; offline control evidence renewal checks.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.17.json)
+
+- **Media Sanitization Record Check (CY-11-15) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/main/releases/CY-11-15/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/main/releases/CY-11-15/NULLIFY-CY-11-15-v0.1.0.zip) · 8/8 tests passed; offline sanitization record checks.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.18.json)

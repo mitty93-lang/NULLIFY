@@ -1,0 +1,13 @@
+test_cli (test_media_review.Checks.test_cli) ... ok
+test_complete (test_media_review.Checks.test_complete) ... ok
+test_duplicate_asset (test_media_review.Checks.test_duplicate_asset) ... ok
+test_duplicate_record (test_media_review.Checks.test_duplicate_record) ... ok
+test_missing_record (test_media_review.Checks.test_missing_record) ... ok
+test_unexpected (test_media_review.Checks.test_unexpected) ... ok
+test_validation (test_media_review.Checks.test_validation) ... ok
+test_verification_fail (test_media_review.Checks.test_verification_fail) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.029s
+
+OK
