@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Events>
+ <Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+  <System>
+   <Provider Name="Demo-Backup"/>
+   <EventID>100</EventID>
+   <Level>4</Level>
+   <TimeCreated SystemTime="2026-12-12T10:00:00.1234567Z"/>
+   <EventRecordID>701</EventRecordID>
+   <Channel>Application</Channel>
+   <Computer>demo.invalid</Computer>
+  </System>
+  <EventData><Data Name="Result">Completed</Data><Data Name="Item">Alpha</Data><Data Name="Item">Beta</Data></EventData>
+ </Event>
+ <Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+  <System><Provider Name="Demo-Backup"/><EventID>101</EventID><EventRecordID>702</EventRecordID></System>
+  <UserData><Finished xmlns="urn:demo"><Count>2</Count></Finished></UserData>
+ </Event>
+</Events>

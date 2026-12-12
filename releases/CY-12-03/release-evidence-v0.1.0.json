@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-12-03",
+  "version": "0.1.0",
+  "build_tests": {
+    "passed": 11,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "64ede4e048ae0bf63d15344be496a12769cea9e2dd0b200217ddc7833fd5da18",
+  "archive_git_blob": "1a023af46db832e381c7f24cea062d541f30a201",
+  "source_and_package_paths": {
+    "source": "releases/CY-12-03/v0.1.0",
+    "zip": "releases/CY-12-03/NULLIFY-CY-12-03-v0.1.0.zip"
+  },
+  "catalogue": "catalogue/manifest-v0.1.23.json",
+  "expected_base_commit": "746dbc781ecf005b8f9f2b5169237ea2cb7c1c0b",
+  "category": "Log collection, routing and normalization",
+  "purpose": "Operational Windows event export conversion"
+}

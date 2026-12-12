@@ -220,3 +220,7 @@ Read the [incident report index](docs/automation-incident-register.md) for dated
 - **Tabletop Decision Ledger Review (OF-21-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/main/releases/OF-21-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/main/releases/OF-21-03/NULLIFY-OF-21-03-v0.1.0.zip) · 8/8 tests passed; offline decision coverage and follow-up review.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.22.json)
+
+- **Windows Event XML to JSONL (CY-12-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/main/releases/CY-12-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/main/releases/CY-12-03/NULLIFY-CY-12-03-v0.1.0.zip) · 11/11 tests passed; streaming offline Windows event export normalization.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.23.json)
