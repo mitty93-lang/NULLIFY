@@ -46,3 +46,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **Systemd Service Hardening Review (CY-02-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/00e4e93a16d0f1b96654527533c608b7c443774b/releases/CY-02-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/00e4e93a16d0f1b96654527533c608b7c443774b/releases/CY-02-05/NULLIFY-CY-02-05-v0.1.0.zip) · 12/12 tests passed; offline service hardening review.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.11.json)
+
+- **Certificate Expiry Review (CY-11-07) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/5dc0603eebbec7ad970a2da40734a506cabd5467/releases/CY-11-07/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/5dc0603eebbec7ad970a2da40734a506cabd5467/releases/CY-11-07/NULLIFY-CY-11-07-v0.1.0.zip) · 11/11 tests passed; offline X.509 renewal review.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.12.json)
