@@ -1,0 +1,19 @@
+{
+  "id": "CY-11-07",
+  "commit": "5dc0603eebbec7ad970a2da40734a506cabd5467",
+  "status": "partial_pilot_tested",
+  "publication": "public_pilot_source",
+  "artifact": "certreview.py; README.md",
+  "version": "0.1.0",
+  "public_url": "https://github.com/mitty93-lang/NULLIFY/tree/5dc0603eebbec7ad970a2da40734a506cabd5467/releases/CY-11-07/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/5dc0603eebbec7ad970a2da40734a506cabd5467/releases/CY-11-07/NULLIFY-CY-11-07-v0.1.0.zip",
+  "package_sha256": "34bca3ba70efee69a6e334432f7a4c2c8945968021368b9911d36c7477da35b8",
+  "tests": "11 executed tests passed using generated real X.509 certificate",
+  "coverage": "Local public PEM validity and expiry inventory, no chain, identity or revocation verification",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "package_integrity": "14/14 source and ZIP blobs matched; deterministic repeated build",
+  "indexing_status": "not submitted",
+  "repository_visibility": "public",
+  "anonymous_access": "not independently tested",
+  "tagged_release": "not created"
+}
