@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-05-01",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-12T13:15:42.465Z",
+  "build_tests": {
+    "passed": 8,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "a7176527c51fb3ce635d8554b0b46acf6dcf6ccd333bf43895e2b5234d57ab91",
+  "archive_git_blob": "fd9973c5418f83671e49db87b69df26c5419aa2b",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/d772ad293b133f24889e744b66c53841cc4022e8/releases/CY-05-01/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/d772ad293b133f24889e744b66c53841cc4022e8/releases/CY-05-01/NULLIFY-CY-05-01-v0.1.0.zip",
+  "artifact_commit": "d772ad293b133f24889e744b66c53841cc4022e8",
+  "catalogue": "catalogue/manifest-v0.1.28.json",
+  "expected_base_commit": "bd6faf4c5353e45ba076d9275be2bd8b94464584",
+  "category": "Customer identity and access management",
+  "purpose": "Check declared registration, TLS, email verification and brute-force protection in local exported realms, without exporting realm names or settings."
+}

@@ -240,3 +240,7 @@ Read the [incident report index](docs/automation-incident-register.md) for dated
 - **npm Lockfile SBOM Exporter (CY-09-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/290fd29c027ff8fec1b6dc061fbfe05cafd3c82d/releases/CY-09-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/290fd29c027ff8fec1b6dc061fbfe05cafd3c82d/releases/CY-09-01/NULLIFY-CY-09-01-v0.1.0.zip) · 9/9 tests passed; offline CycloneDX component inventory.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.27.json)
+
+- **Keycloak Realm Policy Gate (CY-05-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/d772ad293b133f24889e744b66c53841cc4022e8/releases/CY-05-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/d772ad293b133f24889e744b66c53841cc4022e8/releases/CY-05-01/NULLIFY-CY-05-01-v0.1.0.zip) · 8/8 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.28.json)
