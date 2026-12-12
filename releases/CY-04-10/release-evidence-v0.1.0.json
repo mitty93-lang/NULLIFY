@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-04-10",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-12T17:46:14.011Z",
+  "build_tests": {
+    "passed": 12,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "7c8d81413e98f2217e7702af2495b1bf12ea23b72c11b75c0d24f465d5121187",
+  "archive_git_blob": "6f0f8615f431729646cf734137e02d8b55784f6f",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/d8a9f3ec85037c44b3c68674816adddf82c7c755/releases/CY-04-10/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/d8a9f3ec85037c44b3c68674816adddf82c7c755/releases/CY-04-10/NULLIFY-CY-04-10-v0.1.0.zip",
+  "artifact_commit": "d8a9f3ec85037c44b3c68674816adddf82c7c755",
+  "catalogue": "catalogue/manifest-v0.1.37.json",
+  "expected_base_commit": "dbd20ad5d4dc5c89dbb3d59beb1517d2e6e1e50c",
+  "category": "Authorization and entitlement management",
+  "purpose": "Reconciles effective entitlement exports with approved roles and emits a CSV work queue for missing grants, unexpected grants and unmapped principals."
+}

@@ -276,3 +276,7 @@ Read the [incident report index](docs/automation-incident-register.md) for dated
 - **Trust Boundary Control Audit (CY-08-09) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/43a9ac166f72b448d7b05cba003a66d399b0c358/releases/CY-08-09/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/43a9ac166f72b448d7b05cba003a66d399b0c358/releases/CY-08-09/NULLIFY-CY-08-09-v0.1.0.zip) · 12/12 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.36.json)
+
+- **Entitlement Review Queue (CY-04-10) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/d8a9f3ec85037c44b3c68674816adddf82c7c755/releases/CY-04-10/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/d8a9f3ec85037c44b3c68674816adddf82c7c755/releases/CY-04-10/NULLIFY-CY-04-10-v0.1.0.zip) · 12/12 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.37.json)
