@@ -212,3 +212,7 @@ Read the [incident report index](docs/automation-incident-register.md) for dated
 - **Medical Device Lifecycle Register Review (OF-17-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/main/releases/OF-17-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/main/releases/OF-17-04/NULLIFY-OF-17-04-v0.1.0.zip) · 9/9 tests passed; offline support and corrective action tracking.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.20.json)
+
+- **Signed Artifact Receipt Verify (CY-09-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/main/releases/CY-09-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/main/releases/CY-09-03/NULLIFY-CY-09-03-v0.1.0.zip) · 10/10 tests passed; offline detached receipt and artifact verification.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.21.json)

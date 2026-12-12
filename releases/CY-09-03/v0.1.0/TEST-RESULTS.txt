@@ -1,0 +1,15 @@
+test_altered_receipt (test_receipt_verify.ReceiptTests.test_altered_receipt) ... ok
+test_altered_signature (test_receipt_verify.ReceiptTests.test_altered_signature) ... ok
+test_different_key (test_receipt_verify.ReceiptTests.test_different_key) ... ok
+test_invalid_key_format (test_receipt_verify.ReceiptTests.test_invalid_key_format) ... ok
+test_missing_artifact (test_receipt_verify.ReceiptTests.test_missing_artifact) ... ok
+test_receipt_validation (test_receipt_verify.ReceiptTests.test_receipt_validation) ... ok
+test_same_size_tamper (test_receipt_verify.ReceiptTests.test_same_size_tamper) ... ok
+test_valid_sample (test_receipt_verify.ReceiptTests.test_valid_sample) ... ok
+test_wrong_name (test_receipt_verify.ReceiptTests.test_wrong_name) ... ok
+test_wrong_size (test_receipt_verify.ReceiptTests.test_wrong_size) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.448s
+
+OK

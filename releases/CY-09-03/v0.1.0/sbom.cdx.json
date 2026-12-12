@@ -1,0 +1,27 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "application",
+      "name": "NULLIFY Signed Artifact Receipt Verify",
+      "version": "0.1.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "LicenseRef-NULLIFY-Attribution-1.0"
+          }
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "application",
+      "name": "OpenSSL",
+      "description": "External runtime dependency: OpenSSL 3.x, not distributed in this package.",
+      "scope": "required"
+    }
+  ]
+}

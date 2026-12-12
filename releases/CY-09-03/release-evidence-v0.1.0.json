@@ -1,0 +1,17 @@
+{
+  "catalogue_id": "CY-09-03",
+  "version": "0.1.0",
+  "build_tests": {
+    "passed": 10,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "2736b1ef8292569cb3d4844f4477994f1c0b12d6db471f435989fd5cb54c6cce",
+  "archive_git_blob": "685c1aa219e4642124b8091e44ede36ee5d764d5",
+  "source_and_package_paths": {
+    "source": "releases/CY-09-03/v0.1.0",
+    "zip": "releases/CY-09-03/NULLIFY-CY-09-03-v0.1.0.zip"
+  },
+  "catalogue": "catalogue/manifest-v0.1.21.json",
+  "expected_base_commit": "55e80b25990c9c6d5c9fdea1d082f0c57e815c24"
+}

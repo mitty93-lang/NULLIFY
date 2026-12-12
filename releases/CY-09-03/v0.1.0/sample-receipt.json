@@ -1,0 +1,6 @@
+{
+  "schema": "nullify.artifact-receipt.v1",
+  "name": "sample.txt",
+  "size": 43,
+  "sha256": "49487588b446a257da3b41d928337b5d21e0cb065c5db7d68cf69432a8a7c6a7"
+}

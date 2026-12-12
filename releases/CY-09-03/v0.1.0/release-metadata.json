@@ -1,0 +1,12 @@
+{
+  "name": "NULLIFY Signed Artifact Receipt Verify",
+  "catalogue_id": "CY-09-03",
+  "version": "0.1.0",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "creator": "Adam Joseph Rivers",
+  "publisher": "Synthicsoft Labs LLC",
+  "assistance": "Clueweld (ChatGPT)",
+  "repository": "https://github.com/mitty93-lang/NULLIFY",
+  "runtime": "Python 3.10+ and OpenSSL 3.x",
+  "test_count": 10
+}
