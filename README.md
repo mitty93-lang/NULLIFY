@@ -97,13 +97,17 @@ The release process calls for functional source code, installation and usage ins
 
 New releases also include machine-readable metadata, citation information and structured descriptions to support search engines, answer engines, AI systems and independent research. The [AI discovery index](llms.txt) and [catalogue](catalogue/) provide navigable references. Search engine indexing itself is controlled by external services.
 
-## Free and open source — attribution required
+## Free and source-available — attribution required
 
-NULLIFY's release policy requires the [Attribution Assurance License (AAL)](LICENSE-AAL), SPDX identifier `AAL`, for every new release of original NULLIFY software and for newly issued versions of existing tools. Access remains free of charge. Attribution to Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC, is mandatory under AAL's terms.
+All new original NULLIFY software releases and newly issued versions of existing tools use the [NULLIFY Attribution License 1.0](LICENSE-NULLIFY-ATTRIBUTION), identifier `LicenseRef-NULLIFY-Attribution-1.0`. The license permits use, modification and redistribution with required attribution. Software is available free of charge.
 
-The required attribution includes the author's name, professional identification and canonical project URL: https://github.com/mitty93-lang/NULLIFY. AAL requires verifiable GPG-signed license text and prominent launch-time attribution for covered executable distributions. See [NOTICE](NOTICE) and [the release process](RELEASE-PROCESS.md).
+Redistributions must preserve the license and prominently credit Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC, with the canonical project URL https://github.com/mitty93-lang/NULLIFY. Covered executable distributions must display the attribution at launch. No GPG signature, signing key, account, external signing service or manual signing step is required.
 
-**Transition status:** the populated AAL template is awaiting an authorized signature. Until the signature is supplied and verified, new software is developed and tested but held as release candidates rather than published under an unsigned AAL or a fallback license. Existing MIT-licensed pilot versions remain historical releases under their original terms. They are scheduled for new, AAL-compliant versions; previously granted permissions are not revoked. The root [Apache-2.0 license](LICENSE) and [MIT template](LICENSE-MIT) are retained for historical applicability, not as alternative licenses for new original software releases. Third-party components retain their own applicable licenses and notices.
+This is a custom adaptation of the public-domain [Attribution Assurance License template](https://opensource.org/license/aal) with the signature requirements removed, not the unmodified OSI-approved AAL. The custom license has not been separately OSI approved.
+
+Historical releases retain the terms under which they were published. The root [Apache-2.0 license](LICENSE), [MIT license template](LICENSE-MIT) and [original AAL template](LICENSE-AAL) remain available for historical and reference purposes. New release-specific licenses take precedence for the respective original components; upstream components retain their applicable terms. Previously granted permissions are not revoked.
+
+See [NOTICE](NOTICE) and [the release process](RELEASE-PROCESS.md) for attribution and publication requirements.
 
 ## Contributing, reporting issues and citing the work
 
