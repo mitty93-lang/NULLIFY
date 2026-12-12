@@ -192,3 +192,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **vCISO Risk Register Review (OF-20-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/main/releases/OF-20-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/main/releases/OF-20-01/NULLIFY-OF-20-01-v0.1.0.zip) · 11/11 tests passed; offline risk prioritization and action flags.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.16.json)
+
+## Release continuity incident reports
+
+Read the [incident report index](docs/automation-incident-register.md) for dated records of runs that ended without delivering a new release. Each entry links to the [public register](https://automation-incident-register.trustworthyhydrangea3.chatgpt.site/).
