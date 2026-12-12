@@ -1,0 +1,14 @@
+test_byte_cap (test_restore_verify.Tests.test_byte_cap) ... ok
+test_changed_artifact (test_restore_verify.Tests.test_changed_artifact) ... ok
+test_cli (test_restore_verify.Tests.test_cli) ... ok
+test_duplicate_field_refused (test_restore_verify.Tests.test_duplicate_field_refused) ... ok
+test_future_or_reversed_dates (test_restore_verify.Tests.test_future_or_reversed_dates) ... ok
+test_inclusive_drill_and_retention (test_restore_verify.Tests.test_inclusive_drill_and_retention) ... ok
+test_isolation_is_independent (test_restore_verify.Tests.test_isolation_is_independent) ... ok
+test_symlink_refused (test_restore_verify.Tests.test_symlink_refused) ... ok
+test_valid_proof_file (test_restore_verify.Tests.test_valid_proof_file) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.115s
+
+OK
