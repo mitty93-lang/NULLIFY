@@ -1,0 +1,19 @@
+{
+  "id": "CY-01-07",
+  "commit": "f139f43f98b11464a5503f4c78341e3b63399211",
+  "status": "partial_pilot_tested",
+  "publication": "public_pilot_source",
+  "artifact": "bmcprotocol.py; README.md",
+  "version": "0.1.0",
+  "public_url": "https://github.com/mitty93-lang/NULLIFY/tree/f139f43f98b11464a5503f4c78341e3b63399211/releases/CY-01-07/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/f139f43f98b11464a5503f4c78341e3b63399211/releases/CY-01-07/NULLIFY-CY-01-07-v0.1.0.zip",
+  "package_sha256": "2b54e25cfa96ab108c496ba05b7662396a2b7094b56e05f5dc3cbf21c0718fec",
+  "tests": "13 executed unit/CLI tests passed; synthetic Redfish exports",
+  "coverage": "Offline management protocol configuration evidence review; no live BMC validation",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "package_integrity": "14/14 source and ZIP blobs matched; deterministic repeated build",
+  "indexing_status": "not submitted",
+  "repository_visibility": "public",
+  "anonymous_access": "not independently tested",
+  "tagged_release": "not created"
+}
