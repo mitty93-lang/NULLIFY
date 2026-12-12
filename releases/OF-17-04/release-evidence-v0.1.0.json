@@ -1,0 +1,17 @@
+{
+  "catalogue_id": "OF-17-04",
+  "version": "0.1.0",
+  "build_tests": {
+    "passed": 9,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "46ff153a09710db4e3b72505cb2d3b45314fba4fdf629864d1cb4d960da9ec22",
+  "archive_git_blob": "39e8041b126681772e95d0ad0b8520dd2526ffb8",
+  "source_and_package_paths": {
+    "source": "releases/OF-17-04/v0.1.0",
+    "zip": "releases/OF-17-04/NULLIFY-OF-17-04-v0.1.0.zip"
+  },
+  "catalogue": "catalogue/manifest-v0.1.20.json",
+  "expected_base_commit": "49867e9283c3992ac5b7bb0c9905e1c50f4ba9ba"
+}

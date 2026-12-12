@@ -1,0 +1,14 @@
+test_clean (test_lifecycle_review.LifecycleTests.test_clean) ... ok
+test_cli_rejects_duplicate_json_keys (test_lifecycle_review.LifecycleTests.test_cli_rejects_duplicate_json_keys) ... ok
+test_cli_report_and_attribution (test_lifecycle_review.LifecycleTests.test_cli_report_and_attribution) ... ok
+test_missing_ownership_and_date (test_lifecycle_review.LifecycleTests.test_missing_ownership_and_date) ... ok
+test_open_actions (test_lifecycle_review.LifecycleTests.test_open_actions) ... ok
+test_rejects_duplicates (test_lifecycle_review.LifecycleTests.test_rejects_duplicates) ... ok
+test_rejects_malformed_fields (test_lifecycle_review.LifecycleTests.test_rejects_malformed_fields) ... ok
+test_support_boundaries (test_lifecycle_review.LifecycleTests.test_support_boundaries) ... ok
+test_window_limits_and_sorting (test_lifecycle_review.LifecycleTests.test_window_limits_and_sorting) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.084s
+
+OK

@@ -208,3 +208,7 @@ Read the [incident report index](docs/automation-incident-register.md) for dated
 - **Recovery Plan Dependency Review (CY-15-09) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/main/releases/CY-15-09/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/main/releases/CY-15-09/NULLIFY-CY-15-09-v0.1.0.zip) · 11/11 tests passed; offline recovery dependencies and RTO checks.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.19.json)
+
+- **Medical Device Lifecycle Register Review (OF-17-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/main/releases/OF-17-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/main/releases/OF-17-04/NULLIFY-OF-17-04-v0.1.0.zip) · 9/9 tests passed; offline support and corrective action tracking.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.20.json)

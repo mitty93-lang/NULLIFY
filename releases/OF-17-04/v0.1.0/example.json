@@ -1,0 +1,7 @@
+{
+  "devices": [
+    {"id":"demo-device-01","update_owner":"Clinical Engineering","support_through":"2026-12-31",
+     "actions":[{"id":"review-vendor-notice","status":"open","owner":"Clinical Engineering","due_on":"2026-12-10"}]},
+    {"id":"demo-device-02","update_owner":"Clinical Engineering","support_through":"2028-01-01","actions":[]}
+  ]
+}
