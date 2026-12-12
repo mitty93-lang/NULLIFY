@@ -1,0 +1,34 @@
+{
+  "id": "CY-02-04",
+  "name": "NULLIFY File Integrity Monitor",
+  "version": "0.1.0",
+  "date": "2026-12-12",
+  "creator": {
+    "name": "Adam Joseph Rivers",
+    "jobTitle": "CEO & Founder",
+    "organization": "Synthicsoft Labs LLC"
+  },
+  "publisher": "Synthicsoft Labs LLC",
+  "development_assistance": "ChatGPT",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "repository": "https://github.com/mitty93-lang/NULLIFY",
+  "runtime": "Python 3.10+ standard library",
+  "keywords": [
+    "file integrity monitoring",
+    "SHA-256",
+    "host intrusion detection",
+    "baseline drift",
+    "SI-7"
+  ],
+  "scope": "Read-only local SHA-256 monitoring of regular files, with symlink/special-file exclusions reported. Use a stable, trusted filesystem snapshot and protect the baseline externally; concurrent malicious filesystem changes and compromised OS are outside scope. Not an EDR or live monitor.",
+  "references": [
+    "https://www.fedramp.gov/2026/reference/rev5-control-guidance/",
+    "https://longtable-a5b628e84c-665382-hub.deed.page/"
+  ],
+  "methodology": [
+    "RIVERS",
+    "KAIROS",
+    "ATHOS",
+    "ALETHEIA"
+  ]
+}

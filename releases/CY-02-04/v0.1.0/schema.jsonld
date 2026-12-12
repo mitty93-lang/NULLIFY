@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "NULLIFY File Integrity Monitor",
+  "version": "0.1.0",
+  "datePublished": "2026-12-12",
+  "codeRepository": "https://github.com/mitty93-lang/NULLIFY",
+  "license": "https://github.com/mitty93-lang/NULLIFY/blob/main/LICENSE-NULLIFY-ATTRIBUTION",
+  "author": {
+    "@type": "Person",
+    "name": "Adam Joseph Rivers",
+    "jobTitle": "CEO & Founder",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Synthicsoft Labs LLC"
+    }
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Synthicsoft Labs LLC"
+  },
+  "keywords": "file integrity monitoring, SHA-256, host intrusion detection, baseline drift, SI-7",
+  "programmingLanguage": "Python",
+  "description": "Read-only local SHA-256 monitoring of regular files, with symlink/special-file exclusions reported. Use a stable, trusted filesystem snapshot and protect the baseline externally; concurrent malicious filesystem changes and compromised OS are outside scope. Not an EDR or live monitor."
+}

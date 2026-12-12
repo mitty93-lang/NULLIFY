@@ -1,0 +1,17 @@
+Command: python -m unittest -v test_tool
+test_added (test_tool.T.test_added) ... ok
+test_bad_baseline (test_tool.T.test_bad_baseline) ... ok
+test_changed (test_tool.T.test_changed) ... ok
+test_cli_drift (test_tool.T.test_cli_drift) ... ok
+test_cli_error (test_tool.T.test_cli_error) ... ok
+test_cli_success (test_tool.T.test_cli_success) ... ok
+test_inside_root (test_tool.T.test_inside_root) ... ok
+test_match (test_tool.T.test_match) ... ok
+test_missing (test_tool.T.test_missing) ... ok
+test_no_overwrite (test_tool.T.test_no_overwrite) ... ok
+test_symlink (test_tool.T.test_symlink) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 7.319s
+
+OK
