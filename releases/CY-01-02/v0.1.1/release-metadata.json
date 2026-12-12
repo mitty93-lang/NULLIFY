@@ -1,0 +1,35 @@
+{
+  "name": "NULLIFY Secure Boot State Check",
+  "version": "0.1.1",
+  "dateReleased": "2026-12-12",
+  "creator": {
+    "name": "Adam Joseph Rivers",
+    "role": "CEO & Founder; project creator"
+  },
+  "publisher": "Synthicsoft Labs LLC",
+  "development_assistance": "ChatGPT",
+  "methodology": [
+    "RIVERS Long Table",
+    "ATHOS",
+    "KAIROS",
+    "ALETHEIA"
+  ],
+  "catalogue_ids": [
+    "CY-01-02",
+    "OF-01-02"
+  ],
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "legacy_license": "MIT for previously published portions; original notice retained",
+  "runtime": "Python 3.9+",
+  "repository": "https://github.com/mitty93-lang/NULLIFY",
+  "source": "https://github.com/mitty93-lang/NULLIFY/tree/main/releases/CY-01-02/v0.1.1",
+  "keywords": [
+    "UEFI",
+    "firmware security",
+    "platform trust",
+    "defensive cybersecurity",
+    "Secure Boot State Check"
+  ],
+  "functional_change": "Mandatory launch-time attribution on stderr, without modifying machine-readable stdout",
+  "coverage": "same partial evidence scope as v0.1.0; synthetic fixtures only"
+}

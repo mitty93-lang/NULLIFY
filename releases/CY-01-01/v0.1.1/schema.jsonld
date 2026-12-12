@@ -1,0 +1,21 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "NULLIFY Firmware Evidence Check",
+  "version": "0.1.1",
+  "datePublished": "2026-12-12",
+  "description": "same partial evidence scope as v0.1.0; synthetic fixtures only",
+  "codeRepository": "https://github.com/mitty93-lang/NULLIFY/tree/main/releases/CY-01-01/v0.1.1",
+  "license": "https://github.com/mitty93-lang/NULLIFY/blob/main/LICENSE-NULLIFY-ATTRIBUTION",
+  "programmingLanguage": "Python",
+  "keywords": "UEFI, firmware security, platform trust, defensive cybersecurity, Firmware Evidence Check",
+  "creator": {
+    "@type": "Person",
+    "name": "Adam Joseph Rivers",
+    "jobTitle": "CEO & Founder, Synthicsoft Labs LLC"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Synthicsoft Labs LLC"
+  }
+}

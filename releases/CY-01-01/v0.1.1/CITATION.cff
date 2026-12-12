@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this release and credit the NULLIFY creator."
+title: "NULLIFY Firmware Evidence Check"
+authors:
+  - name: Synthicsoft Labs LLC
+version: 0.1.1
+date-released: 2026-12-12
+license-url: "https://github.com/mitty93-lang/NULLIFY/blob/main/LICENSE-NULLIFY-ATTRIBUTION"
+repository-code: "https://github.com/mitty93-lang/NULLIFY"

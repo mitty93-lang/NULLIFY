@@ -1,0 +1,31 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "application",
+      "name": "NULLIFY Firmware Evidence Check",
+      "version": "0.1.1",
+      "supplier": {
+        "name": "Synthicsoft Labs LLC"
+      },
+      "licenses": [
+        {
+          "license": {
+            "name": "LicenseRef-NULLIFY-Attribution-1.0",
+            "url": "https://github.com/mitty93-lang/NULLIFY/blob/main/LICENSE-NULLIFY-ATTRIBUTION"
+          }
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "platform",
+      "name": "Python runtime",
+      "version": "3.11+",
+      "description": "Standard library only; runtime requirement"
+    }
+  ]
+}
