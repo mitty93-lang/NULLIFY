@@ -99,7 +99,7 @@ New releases also include machine-readable metadata, citation information and st
 
 ## Free and open source
 
-NULLIFY is intended to remain free to access and open source end to end. The published pilot tools use the MIT License; consult each release's LICENSE and NOTICE files for the applicable terms and any third-party components. Users may inspect, modify, reuse and redistribute the software in accordance with those terms. No purchase or subscription to NULLIFY is required. Third-party infrastructure and dependencies may have their own requirements.
+NULLIFY is intended to remain free to access and open source end to end. The repository's primary license is [Apache License 2.0](LICENSE). A secondary [MIT license template](LICENSE-MIT) is provided for explicitly MIT-licensed software releases, with copyright attribution to Synthicsoft Labs LLC. The secondary template does not replace the primary repository license or automatically relicense third-party material. The published pilot tools use the MIT License; consult each release's LICENSE and NOTICE files for the applicable terms and any third-party components. Users may inspect, modify, reuse and redistribute the software in accordance with those terms. No purchase or subscription to NULLIFY is required. Third-party infrastructure and dependencies may have their own requirements.
 
 ## Contributing, reporting issues and citing the work
 
