@@ -1,0 +1,4 @@
+NULLIFY Recovery Run Sheet v0.1.0 / OF-15-04
+Eleven tests passed from source and fresh ZIP extraction. The sample scheduled four tasks with a 65-minute dependency horizon and kept two tasks blocked by an approval hold. Changing that hold to ready scheduled all six tasks with an 80-minute horizon. Tests also cover dependency timing, exact blocked links, cycle rejection, unknown and self prerequisites, order independence, empty ready sets, typed durations, and CLI output and attribution.
+The CLI example is python recovery_sheet.py example-recovery.json. Run python package.py to rebuild the package and check SHA256SUMS after extraction.
+Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC.

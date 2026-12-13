@@ -1,0 +1,11 @@
+{
+  "schema":"nullify.recovery-tasks.v1",
+  "tasks":[
+    {"id":"app-smoke","owner":"app-team","minutes":15,"gate":"ready","depends_on":["restore-data","verify-isolation"]},
+    {"id":"release-service","owner":"incident-lead","minutes":10,"gate":"hold","depends_on":["app-smoke"]},
+    {"id":"restore-data","owner":"data-team","minutes":40,"gate":"ready","depends_on":["verify-backup"]},
+    {"id":"verify-isolation","owner":"platform-team","minutes":25,"gate":"ready","depends_on":[]},
+    {"id":"verify-backup","owner":"data-team","minutes":10,"gate":"ready","depends_on":[]},
+    {"id":"reopen-queue","owner":"service-team","minutes":5,"gate":"ready","depends_on":["release-service"]}
+  ]
+}
