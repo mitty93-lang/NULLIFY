@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-10-12",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T06:47:57.204Z",
+  "build_tests": {
+    "passed": 13,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "700b418eb81c9f23ad2685f4f0bf0f52ed27b69259ffc3e3cd3b34353b2f5c36",
+  "archive_git_blob": "d94de72fdea882587371e75b7c58a6b3da9feca4",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/e7d437fe1fbd3f1c0a2809a640307799db28d9ae/releases/CY-10-12/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/e7d437fe1fbd3f1c0a2809a640307799db28d9ae/releases/CY-10-12/NULLIFY-CY-10-12-v0.1.0.zip",
+  "artifact_commit": "e7d437fe1fbd3f1c0a2809a640307799db28d9ae",
+  "catalogue": "catalogue/manifest-v0.1.56.json",
+  "expected_base_commit": "8ca6cac13083f7d6a4f66579476bb70fef58afeb",
+  "category": "Serverless security",
+  "purpose": "Local runtime and configuration policy check for exported Lambda functions. Distinguishes missing evidence and incomplete pagination; emits scoped JSON/CSV results without cloud contact."
+}

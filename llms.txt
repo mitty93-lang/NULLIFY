@@ -222,3 +222,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **StixBridge Indicator Review Export (CY-26-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/58c886b338e6eb622fab9c5175c0a37edc53b8c9/releases/CY-26-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/58c886b338e6eb622fab9c5175c0a37edc53b8c9/releases/CY-26-05/NULLIFY-CY-26-05-v0.1.0.zip) · 12/12 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.55.json)
+
+- **FunctionSentry Runtime Policy Check (CY-10-12) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/e7d437fe1fbd3f1c0a2809a640307799db28d9ae/releases/CY-10-12/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/e7d437fe1fbd3f1c0a2809a640307799db28d9ae/releases/CY-10-12/NULLIFY-CY-10-12-v0.1.0.zip) · 13/13 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.56.json)
