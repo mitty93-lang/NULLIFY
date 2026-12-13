@@ -1,0 +1,36 @@
+{
+  "incident": "INC-42",
+  "tasks": [
+    {
+      "completed": "2026-12-13T11:00:00Z",
+      "depends_on": [],
+      "due": "2026-12-13T12:00:00Z",
+      "id": "verify",
+      "owner": "ops",
+      "priority": 2,
+      "title": "Restore reporting"
+    },
+    {
+      "completed": null,
+      "depends_on": [
+        "verify"
+      ],
+      "due": "2026-12-13T11:00:00Z",
+      "id": "restore",
+      "owner": "ops",
+      "priority": 2,
+      "title": "Restore reporting"
+    },
+    {
+      "completed": null,
+      "depends_on": [
+        "restore"
+      ],
+      "due": "2026-12-13T12:00:00Z",
+      "id": "handoff",
+      "owner": "lead",
+      "priority": 2,
+      "title": "Restore reporting"
+    }
+  ]
+}
