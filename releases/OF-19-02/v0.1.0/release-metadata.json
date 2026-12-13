@@ -1,0 +1,13 @@
+{
+  "name": "NULLIFY ShiftLedger SOC Handoff Review",
+  "catalogue_id": "OF-19-02",
+  "version": "0.1.0",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "creator": "Adam Joseph Rivers",
+  "publisher": "Synthicsoft Labs LLC",
+  "assistance": "Clue (ChatGPT)",
+  "repository": "https://github.com/mitty93-lang/NULLIFY",
+  "runtime": "Python 3.10+",
+  "test_count": 13,
+  "entrypoint": "python shiftledger.py"
+}

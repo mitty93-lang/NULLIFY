@@ -1,0 +1,12 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "NULLIFY ShiftLedger SOC Handoff Review",
+  "version": "0.1.0",
+  "description": "Audit scheduled shared SOC handoff coverage and escalation from a local shift plan.",
+  "codeRepository": "https://github.com/mitty93-lang/NULLIFY",
+  "author": {
+    "@type": "Person",
+    "name": "Adam Joseph Rivers"
+  }
+}
