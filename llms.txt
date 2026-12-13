@@ -369,4 +369,8 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 
 - **BoardPulse (CY-16-09) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/873f3c3fa2c22f592a0c69e9ac89656d85cee15c/releases/CY-16-09/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/873f3c3fa2c22f592a0c69e9ac89656d85cee15c/releases/CY-16-09/NULLIFY-CY-16-09-v0.1.0.zip) · 17/17 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.92.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.92.json)
+
+- **ExtensionFence (CY-07-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/85e93e8299a08aba683d8d6daa947c9ec1b66b84/releases/CY-07-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/85e93e8299a08aba683d8d6daa947c9ec1b66b84/releases/CY-07-06/NULLIFY-CY-07-06-v0.1.0.zip) · 17/17 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.93.json)

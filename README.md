@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-13 17:58 UTC): BoardPulse (CY-16-09) v0.1.0.** See what improved, missed target or was not measured in a two-period security scorecard. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/873f3c3fa2c22f592a0c69e9ac89656d85cee15c/releases/CY-16-09/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/873f3c3fa2c22f592a0c69e9ac89656d85cee15c/releases/CY-16-09/NULLIFY-CY-16-09-v0.1.0.zip) · 17/17 tests passed.
+**Latest verified release at this README update (2026-12-13 18:16 UTC): ExtensionFence (CY-07-06) v0.1.0.** Find installed browser extensions with unapproved versions or permissions. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/85e93e8299a08aba683d8d6daa947c9ec1b66b84/releases/CY-07-06/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/85e93e8299a08aba683d8d6daa947c9ec1b66b84/releases/CY-07-06/NULLIFY-CY-07-06-v0.1.0.zip) · 17/17 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -590,6 +590,13 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **BoardPulse (CY-16-09) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/873f3c3fa2c22f592a0c69e9ac89656d85cee15c/releases/CY-16-09/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/873f3c3fa2c22f592a0c69e9ac89656d85cee15c/releases/CY-16-09/NULLIFY-CY-16-09-v0.1.0.zip) · 17/17 tests passed.
 
+
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.92.json)
+
+Previous featured release: [source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/873f3c3fa2c22f592a0c69e9ac89656d85cee15c/releases/CY-16-09/v0.1.0) · [direct ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/873f3c3fa2c22f592a0c69e9ac89656d85cee15c/releases/CY-16-09/NULLIFY-CY-16-09-v0.1.0.zip).
+
+- **ExtensionFence (CY-07-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/85e93e8299a08aba683d8d6daa947c9ec1b66b84/releases/CY-07-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/85e93e8299a08aba683d8d6daa947c9ec1b66b84/releases/CY-07-06/NULLIFY-CY-07-06-v0.1.0.zip) · 17/17 tests passed.
+
 <a name="catalogue-current-pointer"></a>
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.92.json)
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.93.json)

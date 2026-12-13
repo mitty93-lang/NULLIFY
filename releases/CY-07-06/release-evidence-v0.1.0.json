@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-07-06",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T18:16:51.104Z",
+  "build_tests": {
+    "passed": 17,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "8d629a34bf84c86aed7413bec78a14b07cd9048c76aacb6f88b0a05748ee848e",
+  "archive_git_blob": "3d0e9b22cdfafcd4e390d0696ce1731da213dc28",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/85e93e8299a08aba683d8d6daa947c9ec1b66b84/releases/CY-07-06/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/85e93e8299a08aba683d8d6daa947c9ec1b66b84/releases/CY-07-06/NULLIFY-CY-07-06-v0.1.0.zip",
+  "artifact_commit": "85e93e8299a08aba683d8d6daa947c9ec1b66b84",
+  "catalogue": "catalogue/manifest-v0.1.93.json",
+  "expected_base_commit": "4e0fa2a150f18b815025a0512419d781c9467594",
+  "category": "Enterprise browser and browser security",
+  "purpose": "Offline review of installed browser extension versions and permission budgets from normalized inventory."
+}
