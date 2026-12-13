@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-11-05",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T19:46:46.799Z",
+  "build_tests": {
+    "passed": 21,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "b2fbf69e89e5224474eef2310eb46933bfe84aa3630a7df1c3fea2bc46857ef3",
+  "archive_git_blob": "cc8ac0164847e108cf724e305825f79c5a7e424c",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/b825b71daa3e7fe02805220724943fea8211aa6a/releases/CY-11-05/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/b825b71daa3e7fe02805220724943fea8211aa6a/releases/CY-11-05/NULLIFY-CY-11-05-v0.1.0.zip",
+  "artifact_commit": "b825b71daa3e7fe02805220724943fea8211aa6a",
+  "catalogue": "catalogue/manifest-v0.1.99.json",
+  "expected_base_commit": "663e82a765791293b5f67bdffeee46198d1bda57",
+  "category": "Encryption at rest, in transit and in use",
+  "purpose": "Explicit single-file local authenticated encryption and recovery using Fernet with fresh non-overwriting output; no transport or in-use encryption."
+}

@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-13 19:26 UTC): PcapReceipt (CY-03-11) v0.1.0.** Summarize an existing packet capture without reporting addresses or payloads. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/be5ea7424914d1f7c78dee7af3de0dcf2525d1c0/releases/CY-03-11/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/be5ea7424914d1f7c78dee7af3de0dcf2525d1c0/releases/CY-03-11/NULLIFY-CY-03-11-v0.1.0.zip) · 17/17 tests passed.
+**Latest verified release at this README update (2026-12-13 19:46 UTC): FileSeal (CY-11-05) v0.1.0.** Protect one local file with authenticated encryption without overwriting the original. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/b825b71daa3e7fe02805220724943fea8211aa6a/releases/CY-11-05/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/b825b71daa3e7fe02805220724943fea8211aa6a/releases/CY-11-05/NULLIFY-CY-11-05-v0.1.0.zip) · 21/21 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -632,6 +632,13 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **PcapReceipt (CY-03-11) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/be5ea7424914d1f7c78dee7af3de0dcf2525d1c0/releases/CY-03-11/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/be5ea7424914d1f7c78dee7af3de0dcf2525d1c0/releases/CY-03-11/NULLIFY-CY-03-11-v0.1.0.zip) · 17/17 tests passed.
 
+
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.98.json)
+
+Previous featured release: [source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/be5ea7424914d1f7c78dee7af3de0dcf2525d1c0/releases/CY-03-11/v0.1.0) · [direct ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/be5ea7424914d1f7c78dee7af3de0dcf2525d1c0/releases/CY-03-11/NULLIFY-CY-03-11-v0.1.0.zip).
+
+- **FileSeal (CY-11-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/b825b71daa3e7fe02805220724943fea8211aa6a/releases/CY-11-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/b825b71daa3e7fe02805220724943fea8211aa6a/releases/CY-11-05/NULLIFY-CY-11-05-v0.1.0.zip) · 21/21 tests passed.
+
 <a name="catalogue-current-pointer"></a>
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.98.json)
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.99.json)
