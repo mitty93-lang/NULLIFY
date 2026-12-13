@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-13 15:58 UTC): PolicyLine (CY-16-02) v0.1.0.** Find overdue security policies and broken control links. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/9be8992849242fc9035b414012ba7646bd3cccb9/releases/CY-16-02/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/9be8992849242fc9035b414012ba7646bd3cccb9/releases/CY-16-02/NULLIFY-CY-16-02-v0.1.0.zip) · 17/17 tests passed.
+**Latest verified release at this README update (2026-12-13 15:58 UTC): SaaSCensus (CY-10-07) v0.1.0.** See which SaaS workspaces need a settings review or a fresh export. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/373280bbce798dc74c4cc492b0b29573db712b6c/releases/CY-10-07/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/373280bbce798dc74c4cc492b0b29573db712b6c/releases/CY-10-07/NULLIFY-CY-10-07-v0.1.0.zip) · 17/17 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -527,6 +527,13 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **PolicyLine (CY-16-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/9be8992849242fc9035b414012ba7646bd3cccb9/releases/CY-16-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/9be8992849242fc9035b414012ba7646bd3cccb9/releases/CY-16-02/NULLIFY-CY-16-02-v0.1.0.zip) · 17/17 tests passed.
 
+
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.83.json)
+
+Previous featured release: [source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/9be8992849242fc9035b414012ba7646bd3cccb9/releases/CY-16-02/v0.1.0) · [direct ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/9be8992849242fc9035b414012ba7646bd3cccb9/releases/CY-16-02/NULLIFY-CY-16-02-v0.1.0.zip).
+
+- **SaaSCensus (CY-10-07) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/373280bbce798dc74c4cc492b0b29573db712b6c/releases/CY-10-07/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/373280bbce798dc74c4cc492b0b29573db712b6c/releases/CY-10-07/NULLIFY-CY-10-07-v0.1.0.zip) · 17/17 tests passed.
+
 <a name="catalogue-current-pointer"></a>
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.83.json)
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.84.json)

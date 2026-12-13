@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-10-07",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T15:58:55.061Z",
+  "build_tests": {
+    "passed": 17,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "6c9ff073860d36214deeede780e0aed8f8ba45187ff328ec0fecf6ba6c310b49",
+  "archive_git_blob": "a1c5249c9043a77332abeacbf6b29d70f4a39ec4",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/373280bbce798dc74c4cc492b0b29573db712b6c/releases/CY-10-07/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/373280bbce798dc74c4cc492b0b29573db712b6c/releases/CY-10-07/NULLIFY-CY-10-07-v0.1.0.zip",
+  "artifact_commit": "373280bbce798dc74c4cc492b0b29573db712b6c",
+  "catalogue": "catalogue/manifest-v0.1.84.json",
+  "expected_base_commit": "a3d2db7ad6a3cf7c3ebd476bc94118cd5d4fe7c5",
+  "category": "SaaS security posture management",
+  "purpose": "Offline SaaS posture check for admin MFA, guest sharing and audit exports, with evidence freshness and unknowns."
+}

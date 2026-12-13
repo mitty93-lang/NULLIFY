@@ -333,4 +333,8 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 
 - **PolicyLine (CY-16-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/9be8992849242fc9035b414012ba7646bd3cccb9/releases/CY-16-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/9be8992849242fc9035b414012ba7646bd3cccb9/releases/CY-16-02/NULLIFY-CY-16-02-v0.1.0.zip) · 17/17 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.83.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.83.json)
+
+- **SaaSCensus (CY-10-07) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/373280bbce798dc74c4cc492b0b29573db712b6c/releases/CY-10-07/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/373280bbce798dc74c4cc492b0b29573db712b6c/releases/CY-10-07/NULLIFY-CY-10-07-v0.1.0.zip) · 17/17 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.84.json)
