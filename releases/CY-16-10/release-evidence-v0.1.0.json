@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-16-10",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T09:38:21.764Z",
+  "build_tests": {
+    "passed": 12,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "97d49ad8873a83b0651c092e059f73868d191135555707c98477d0cf6e249420",
+  "archive_git_blob": "5891b96f6e0f59b84ec09d86abb0a05ca7b8a852",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/0b4a130547c5041424f3635fa60db7e690e328a2/releases/CY-16-10/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/0b4a130547c5041424f3635fa60db7e690e328a2/releases/CY-16-10/NULLIFY-CY-16-10-v0.1.0.zip",
+  "artifact_commit": "0b4a130547c5041424f3635fa60db7e690e328a2",
+  "catalogue": "catalogue/manifest-v0.1.61.json",
+  "expected_base_commit": "459e26f1a27005ce08b339f60c9ec7eb7a06ebca",
+  "category": "Control mapping and regulatory intelligence",
+  "purpose": "Compares versioned declared requirements, controls, evidence references and mapping strength; outputs revisions, affected requirements and new review items in JSON or CSV without interpreting law or asserting compliance."
+}

@@ -372,3 +372,7 @@ Read the [incident report index](docs/automation-incident-register.md) for dated
 - **ChainHarbor Backup Recovery Planner (OF-15-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/65d0207434b5dd3477dbbc576c761ebb8d126e1f/releases/OF-15-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/65d0207434b5dd3477dbbc576c761ebb8d126e1f/releases/OF-15-06/NULLIFY-OF-15-06-v0.1.0.zip) · 11/11 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.60.json)
+
+- **Crosswalk Delta (CY-16-10) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/0b4a130547c5041424f3635fa60db7e690e328a2/releases/CY-16-10/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/0b4a130547c5041424f3635fa60db7e690e328a2/releases/CY-16-10/NULLIFY-CY-16-10-v0.1.0.zip) · 12/12 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.61.json)
