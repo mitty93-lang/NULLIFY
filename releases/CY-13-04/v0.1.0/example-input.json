@@ -1,0 +1,67 @@
+{
+  "kev": {
+    "catalogVersion": "2026.12.01",
+    "dateReleased": "2026-12-01T12:00:00.000Z",
+    "count": 2,
+    "vulnerabilities": [
+      {
+        "cveID": "CVE-2021-44228",
+        "dateAdded": "2021-12-10",
+        "dueDate": "2021-12-24"
+      },
+      {
+        "cveID": "CVE-2014-0160",
+        "dateAdded": "2022-02-10",
+        "dueDate": "2022-08-10"
+      }
+    ]
+  },
+  "inventory": {
+    "findings": [
+      {
+        "id": "F-1",
+        "asset": "sample-app",
+        "cve": "CVE-2021-44228",
+        "owner": "platform",
+        "criticality": "critical",
+        "exposure": "internet",
+        "state": "open",
+        "local_target": "2026-12-12",
+        "evidence_ref": null
+      },
+      {
+        "id": "F-2",
+        "asset": "sample-internal",
+        "cve": "CVE-2014-0160",
+        "owner": "network",
+        "criticality": "high",
+        "exposure": "internal",
+        "state": "open",
+        "local_target": "2026-12-15",
+        "evidence_ref": null
+      },
+      {
+        "id": "F-3",
+        "asset": "sample-other",
+        "cve": "CVE-2020-0000",
+        "owner": null,
+        "criticality": "normal",
+        "exposure": "unknown",
+        "state": "open",
+        "local_target": null,
+        "evidence_ref": null
+      },
+      {
+        "id": "F-4",
+        "asset": "sample-completed",
+        "cve": "CVE-2014-0160",
+        "owner": "network",
+        "criticality": "normal",
+        "exposure": "internal",
+        "state": "remediated",
+        "local_target": "2026-12-01",
+        "evidence_ref": "CHANGE-314"
+      }
+    ]
+  }
+}

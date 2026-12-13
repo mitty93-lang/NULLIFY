@@ -1,0 +1,18 @@
+test_actual_cli_csv (test_patchqueue.PatchTests.test_actual_cli_csv) ... ok
+test_actual_cli_json_owner_gate (test_patchqueue.PatchTests.test_actual_cli_json_owner_gate) ... ok
+test_actual_cli_rejects_invalid (test_patchqueue.PatchTests.test_actual_cli_rejects_invalid) ... ok
+test_cisa_due_separate (test_patchqueue.PatchTests.test_cisa_due_separate) ... ok
+test_due_on_cutoff_not_overdue (test_patchqueue.PatchTests.test_due_on_cutoff_not_overdue) ... ok
+test_duplicate_asset_cve (test_patchqueue.PatchTests.test_duplicate_asset_cve) ... ok
+test_kev_count_validation (test_patchqueue.PatchTests.test_kev_count_validation) ... ok
+test_no_cisa_description_leak (test_patchqueue.PatchTests.test_no_cisa_description_leak) ... ok
+test_permutation_stable (test_patchqueue.PatchTests.test_permutation_stable) ... ok
+test_remediated_filtered (test_patchqueue.PatchTests.test_remediated_filtered) ... ok
+test_sample_order (test_patchqueue.PatchTests.test_sample_order) ... ok
+test_scale_10000_assets (test_patchqueue.PatchTests.test_scale_10000_assets) ... ok
+test_snapshot_postdates_cutoff (test_patchqueue.PatchTests.test_snapshot_postdates_cutoff) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.292s
+
+OK

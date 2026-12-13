@@ -1,0 +1,7 @@
+{
+  "catalog_version": "2026.12.11",
+  "row_count": 1826,
+  "sha256": "efe803f6ad8c0da7e5989c87c658b3ebc656f59d9b9bbc47e84506ddfc232c22",
+  "source": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json",
+  "status": "parsed without targeting any assets"
+}

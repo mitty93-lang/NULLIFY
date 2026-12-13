@@ -1,0 +1,55 @@
+{
+  "as_of": "2026-12-13",
+  "input_sha256": {
+    "stdin": "1ee49434c2d9a93286c67e4429dffb1f85c86e6404069b791453aa93801acbcf"
+  },
+  "kev_released_on": "2026-12-01",
+  "kev_snapshot_age_days": 12,
+  "queue": [
+    {
+      "asset": "sample-app",
+      "criticality": "critical",
+      "cve": "CVE-2021-44228",
+      "exposure": "internet",
+      "id": "F-1",
+      "kev_display_due": "2021-12-24",
+      "kev_listed": true,
+      "local_overdue": true,
+      "local_target": "2026-12-12",
+      "owner": "platform"
+    },
+    {
+      "asset": "sample-internal",
+      "criticality": "high",
+      "cve": "CVE-2014-0160",
+      "exposure": "internal",
+      "id": "F-2",
+      "kev_display_due": "2022-08-10",
+      "kev_listed": true,
+      "local_overdue": false,
+      "local_target": "2026-12-15",
+      "owner": "network"
+    },
+    {
+      "asset": "sample-other",
+      "criticality": "normal",
+      "cve": "CVE-2020-0000",
+      "exposure": "unknown",
+      "id": "F-3",
+      "kev_display_due": null,
+      "kev_listed": false,
+      "local_overdue": false,
+      "local_target": null,
+      "owner": null
+    }
+  ],
+  "schema": "nullify.patchqueue.v1",
+  "summary": {
+    "local_overdue": 1,
+    "missing_local_target": 1,
+    "missing_owner": 1,
+    "open": 3,
+    "open_kev": 2,
+    "remediated": 1
+  }
+}
