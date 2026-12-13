@@ -337,4 +337,8 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 
 - **SaaSCensus (CY-10-07) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/373280bbce798dc74c4cc492b0b29573db712b6c/releases/CY-10-07/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/373280bbce798dc74c4cc492b0b29573db712b6c/releases/CY-10-07/NULLIFY-CY-10-07-v0.1.0.zip) · 17/17 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.84.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.84.json)
+
+- **FirmwareLedger (CY-17-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/66d458cc204970e04239bd723b810901a654b237/releases/CY-17-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/66d458cc204970e04239bd723b810901a654b237/releases/CY-17-05/NULLIFY-CY-17-05-v0.1.0.zip) · 17/17 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.85.json)
