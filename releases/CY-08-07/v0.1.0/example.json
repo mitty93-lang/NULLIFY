@@ -1,0 +1,32 @@
+{
+  "approvals": [
+    {
+      "reviewer": "dev-b",
+      "revision": "rev1",
+      "team": "code-review"
+    },
+    {
+      "reviewer": "dev-c",
+      "revision": "rev1",
+      "team": "security"
+    }
+  ],
+  "author": "dev-a",
+  "changes": [
+    "src/auth/main.py",
+    "src/app.py"
+  ],
+  "revision": "rev1",
+  "rules": [
+    {
+      "approvals": 1,
+      "prefix": "src",
+      "team": "code-review"
+    },
+    {
+      "approvals": 2,
+      "prefix": "src/auth",
+      "team": "security"
+    }
+  ]
+}
