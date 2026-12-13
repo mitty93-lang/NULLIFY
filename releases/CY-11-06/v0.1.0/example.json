@@ -1,0 +1,19 @@
+{
+  "inventory": [
+    {
+      "key": "application-key",
+      "owner": "platform",
+      "policy": "signing",
+      "rotated": "2026-11-10",
+      "state": "active",
+      "vault": "managed-vault"
+    }
+  ],
+  "policies": [
+    {
+      "id": "signing",
+      "max_days": 30,
+      "warning_days": 7
+    }
+  ]
+}
