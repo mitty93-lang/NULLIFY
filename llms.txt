@@ -301,4 +301,8 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 
 - **VaultLift (CY-15-08) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/8f962beaed020a86b0816d92b617439d6c14eb10/releases/CY-15-08/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/8f962beaed020a86b0816d92b617439d6c14eb10/releases/CY-15-08/NULLIFY-CY-15-08-v0.1.0.zip) · 17/17 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.75.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.75.json)
+
+- **FactorBridge (CY-04-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/11f052bb0a98100cde0b5882c47a5a0d78094d48/releases/CY-04-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/11f052bb0a98100cde0b5882c47a5a0d78094d48/releases/CY-04-02/NULLIFY-CY-04-02-v0.1.0.zip) · 17/17 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.76.json)

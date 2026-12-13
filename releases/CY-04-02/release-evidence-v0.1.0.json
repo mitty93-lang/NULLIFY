@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-04-02",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T13:56:17.669Z",
+  "build_tests": {
+    "passed": 17,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "69e52c9a3bb217a5d0c562efc35affa3c44bc0ae6337649a0f81afdfab87eee4",
+  "archive_git_blob": "9b098bf345631f18b578fc38ac17295385356426",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/11f052bb0a98100cde0b5882c47a5a0d78094d48/releases/CY-04-02/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/11f052bb0a98100cde0b5882c47a5a0d78094d48/releases/CY-04-02/NULLIFY-CY-04-02-v0.1.0.zip",
+  "artifact_commit": "11f052bb0a98100cde0b5882c47a5a0d78094d48",
+  "catalogue": "catalogue/manifest-v0.1.76.json",
+  "expected_base_commit": "57af5877948aec266415e1cb83dbbd31ee8469c1",
+  "category": "Multifactor authentication and passkeys",
+  "purpose": "Offline reconciliation of factor enrollment, cohort policy and expiring exceptions before MFA and passkey rollouts."
+}

@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-13 13:47 UTC): VaultLift (CY-15-08) v0.1.0.** See which restores can leave a recovery clean room and which must stay on hold. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/8f962beaed020a86b0816d92b617439d6c14eb10/releases/CY-15-08/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/8f962beaed020a86b0816d92b617439d6c14eb10/releases/CY-15-08/NULLIFY-CY-15-08-v0.1.0.zip) · 17/17 tests passed.
+**Latest verified release at this README update (2026-12-13 13:56 UTC): FactorBridge (CY-04-02) v0.1.0.** See who needs to enroll an approved sign-in method before an MFA rollout. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/11f052bb0a98100cde0b5882c47a5a0d78094d48/releases/CY-04-02/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/11f052bb0a98100cde0b5882c47a5a0d78094d48/releases/CY-04-02/NULLIFY-CY-04-02-v0.1.0.zip) · 17/17 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -471,6 +471,13 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **VaultLift (CY-15-08) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/8f962beaed020a86b0816d92b617439d6c14eb10/releases/CY-15-08/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/8f962beaed020a86b0816d92b617439d6c14eb10/releases/CY-15-08/NULLIFY-CY-15-08-v0.1.0.zip) · 17/17 tests passed.
 
+
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.75.json)
+
+Previous featured release: [source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/8f962beaed020a86b0816d92b617439d6c14eb10/releases/CY-15-08/v0.1.0) · [direct ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/8f962beaed020a86b0816d92b617439d6c14eb10/releases/CY-15-08/NULLIFY-CY-15-08-v0.1.0.zip).
+
+- **FactorBridge (CY-04-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/11f052bb0a98100cde0b5882c47a5a0d78094d48/releases/CY-04-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/11f052bb0a98100cde0b5882c47a5a0d78094d48/releases/CY-04-02/NULLIFY-CY-04-02-v0.1.0.zip) · 17/17 tests passed.
+
 <a name="catalogue-current-pointer"></a>
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.75.json)
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.76.json)
