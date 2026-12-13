@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-10-09",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T01:45:29.040Z",
+  "build_tests": {
+    "passed": 12,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "4001b6ef59c7e210e8edac92c59b495798e949377b70103721b4c3d3bc5478f0",
+  "archive_git_blob": "f1a3410cf6764fb8a767e89e567a46125993b400",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/d71e5648a8288e69187a3ff3a54d4e9ddad1d5b6/releases/CY-10-09/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/d71e5648a8288e69187a3ff3a54d4e9ddad1d5b6/releases/CY-10-09/NULLIFY-CY-10-09-v0.1.0.zip",
+  "artifact_commit": "d71e5648a8288e69187a3ff3a54d4e9ddad1d5b6",
+  "catalogue": "catalogue/manifest-v0.1.44.json",
+  "expected_base_commit": "bfa1a2962f3f538372dadb29c4f0069f6b534bd8",
+  "category": "Cloud audit and workload telemetry",
+  "purpose": "Normalizes authorized local structured CloudEvents exports into a UTC timeline with source-record hashes, separating untimed events and withholding payloads."
+}

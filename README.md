@@ -304,3 +304,7 @@ Read the [incident report index](docs/automation-incident-register.md) for dated
 - **Allowlist Rule Compiler (CY-02-08) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/9586aa8413440721b548cc0bfc00648002ad8151/releases/CY-02-08/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/9586aa8413440721b548cc0bfc00648002ad8151/releases/CY-02-08/NULLIFY-CY-02-08-v0.1.0.zip) · 11/11 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.43.json)
+
+- **Cloud Event Timeline (CY-10-09) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/d71e5648a8288e69187a3ff3a54d4e9ddad1d5b6/releases/CY-10-09/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/d71e5648a8288e69187a3ff3a54d4e9ddad1d5b6/releases/CY-10-09/NULLIFY-CY-10-09-v0.1.0.zip) · 12/12 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.44.json)
