@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-13 13:28 UTC): ReportCluster (CY-06-06) v0.1.0.** Group repeat phishing reports and identify recipients who still need mailbox review. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/9552eb4b0198c3d37ad159a0e1e2071d4ebcaaf0/releases/CY-06-06/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/9552eb4b0198c3d37ad159a0e1e2071d4ebcaaf0/releases/CY-06-06/NULLIFY-CY-06-06-v0.1.0.zip) · 17/17 tests passed.
+**Latest verified release at this README update (2026-12-13 13:47 UTC): VaultLift (CY-15-08) v0.1.0.** See which restores can leave a recovery clean room and which must stay on hold. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/8f962beaed020a86b0816d92b617439d6c14eb10/releases/CY-15-08/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/8f962beaed020a86b0816d92b617439d6c14eb10/releases/CY-15-08/NULLIFY-CY-15-08-v0.1.0.zip) · 17/17 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -464,6 +464,13 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **ReportCluster (CY-06-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/9552eb4b0198c3d37ad159a0e1e2071d4ebcaaf0/releases/CY-06-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/9552eb4b0198c3d37ad159a0e1e2071d4ebcaaf0/releases/CY-06-06/NULLIFY-CY-06-06-v0.1.0.zip) · 17/17 tests passed.
 
+
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.74.json)
+
+Previous featured release: [source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/9552eb4b0198c3d37ad159a0e1e2071d4ebcaaf0/releases/CY-06-06/v0.1.0) · [direct ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/9552eb4b0198c3d37ad159a0e1e2071d4ebcaaf0/releases/CY-06-06/NULLIFY-CY-06-06-v0.1.0.zip).
+
+- **VaultLift (CY-15-08) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/8f962beaed020a86b0816d92b617439d6c14eb10/releases/CY-15-08/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/8f962beaed020a86b0816d92b617439d6c14eb10/releases/CY-15-08/NULLIFY-CY-15-08-v0.1.0.zip) · 17/17 tests passed.
+
 <a name="catalogue-current-pointer"></a>
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.74.json)
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.75.json)

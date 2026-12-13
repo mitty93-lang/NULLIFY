@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-15-08",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T13:47:09.914Z",
+  "build_tests": {
+    "passed": 17,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "03fc9ddaa945c19a606be705d3d54102f0d9b85e0f7ba8b4274acfa30eda7afa",
+  "archive_git_blob": "f4bf14eb2ad36c8e5c643d6e2b393f6bc22654de",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/8f962beaed020a86b0816d92b617439d6c14eb10/releases/CY-15-08/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/8f962beaed020a86b0816d92b617439d6c14eb10/releases/CY-15-08/NULLIFY-CY-15-08-v0.1.0.zip",
+  "artifact_commit": "8f962beaed020a86b0816d92b617439d6c14eb10",
+  "catalogue": "catalogue/manifest-v0.1.75.json",
+  "expected_base_commit": "ee4eedd0fc383b3e471a15269b59ee3dd4111d27",
+  "category": "Cyber recovery vaults and clean-room recovery",
+  "purpose": "Offline recovery promotion gate that reconciles restore inventory, supplied digests and validation with approved dependency order."
+}

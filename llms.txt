@@ -297,4 +297,8 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 
 - **ReportCluster (CY-06-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/9552eb4b0198c3d37ad159a0e1e2071d4ebcaaf0/releases/CY-06-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/9552eb4b0198c3d37ad159a0e1e2071d4ebcaaf0/releases/CY-06-06/NULLIFY-CY-06-06-v0.1.0.zip) · 17/17 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.74.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.74.json)
+
+- **VaultLift (CY-15-08) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/8f962beaed020a86b0816d92b617439d6c14eb10/releases/CY-15-08/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/8f962beaed020a86b0816d92b617439d6c14eb10/releases/CY-15-08/NULLIFY-CY-15-08-v0.1.0.zip) · 17/17 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.75.json)
