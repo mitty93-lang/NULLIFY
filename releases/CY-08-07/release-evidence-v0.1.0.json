@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-08-07",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T18:44:50.888Z",
+  "build_tests": {
+    "passed": 17,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "3cba1bff5c6e70ceff695b149c1046e0e44c46503c73cfcfb5f2d447f617c7ac",
+  "archive_git_blob": "1102060fa518d5c52ea7a37a8ae44ecefc3a0156",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/e13aef0cfd1e5d328a5d0b65440364409a99c9fa/releases/CY-08-07/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/e13aef0cfd1e5d328a5d0b65440364409a99c9fa/releases/CY-08-07/NULLIFY-CY-08-07-v0.1.0.zip",
+  "artifact_commit": "e13aef0cfd1e5d328a5d0b65440364409a99c9fa",
+  "catalogue": "catalogue/manifest-v0.1.95.json",
+  "expected_base_commit": "05aea0b22c49234b5f09ab081dd3a1ce06ac7338",
+  "category": "Secure code review tooling",
+  "purpose": "Offline security review routing and approval gate using normalized path prefixes, revision-bound approvals and independent reviewers."
+}
