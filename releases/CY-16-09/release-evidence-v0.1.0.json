@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-16-09",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T17:58:38.830Z",
+  "build_tests": {
+    "passed": 17,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "db6848fa34f564e0d2c2b0228c7972c1a7ff03b7ea6d81f407c591d7e3f25d6e",
+  "archive_git_blob": "d3ba48370753a05618962e1727a63568bc5a13ad",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/873f3c3fa2c22f592a0c69e9ac89656d85cee15c/releases/CY-16-09/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/873f3c3fa2c22f592a0c69e9ac89656d85cee15c/releases/CY-16-09/NULLIFY-CY-16-09-v0.1.0.zip",
+  "artifact_commit": "873f3c3fa2c22f592a0c69e9ac89656d85cee15c",
+  "catalogue": "catalogue/manifest-v0.1.92.json",
+  "expected_base_commit": "c6a91ced62f8645d51395e7008f310d429fe3c24",
+  "category": "Executive and board cyber reporting",
+  "purpose": "Offline two-period cybersecurity scorecard with exact ratio comparison, target direction and missing data accounting."
+}
