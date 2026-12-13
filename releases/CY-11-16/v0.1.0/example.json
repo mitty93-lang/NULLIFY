@@ -1,0 +1,26 @@
+{
+  "grants": [
+    {
+      "id": "g",
+      "subject": "svc-etl",
+      "resource": "db/reporting",
+      "role": "read"
+    },
+    {
+      "id": "unapproved",
+      "subject": "svc-etl",
+      "resource": "db/reporting",
+      "role": "write"
+    }
+  ],
+  "approvals": [
+    {
+      "id": "a",
+      "subject": "svc-etl",
+      "resource": "db/reporting",
+      "role": "read",
+      "from": "2026-12-12T00:00:00Z",
+      "until": "2026-12-14T00:00:00Z"
+    }
+  ]
+}

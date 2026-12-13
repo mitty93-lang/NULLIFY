@@ -1,0 +1,11 @@
+{
+  "id": "CY-11-16",
+  "name": "GrantBoundary",
+  "version": "0.1.0",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "publisher": "Synthicsoft Labs LLC",
+  "entrypoint": "grant_boundary.py",
+  "python": ">=3.11",
+  "dependencies": [],
+  "tests": 16
+}
