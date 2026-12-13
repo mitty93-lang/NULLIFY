@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-14-03",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T17:26:07.603Z",
+  "build_tests": {
+    "passed": 17,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "9a3cc8fc0f8531c4e82de986cdc8c16ed227ce0742284d474c047dfd5ec22a01",
+  "archive_git_blob": "bdfc9083fc97060b3e5e629e7c3b744ce06317d1",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/d760aeaadb5d523d32276b42c73812056124a865/releases/CY-14-03/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/d760aeaadb5d523d32276b42c73812056124a865/releases/CY-14-03/NULLIFY-CY-14-03-v0.1.0.zip",
+  "artifact_commit": "d760aeaadb5d523d32276b42c73812056124a865",
+  "catalogue": "catalogue/manifest-v0.1.90.json",
+  "expected_base_commit": "abb8502dd3bc5de827797487d196fdb5e29097b4",
+  "category": "Information-sharing and sector exchanges",
+  "purpose": "Offline sector advisory export that enforces declared audience/field approval and expiration without sending messages."
+}
