@@ -254,3 +254,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **AttestPrep Evidence Register (OF-16-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/4dde0ba45d50b628bd4d963201072939b4cdbea9/releases/OF-16-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/4dde0ba45d50b628bd4d963201072939b4cdbea9/releases/OF-16-02/NULLIFY-OF-16-02-v0.1.0.zip) · 13/13 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.63.json)
+
+- **PatchQueue (CY-13-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/526bf69be5b243b9b3a66bd0027aa02c30cc4e7d/releases/CY-13-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/526bf69be5b243b9b3a66bd0027aa02c30cc4e7d/releases/CY-13-04/NULLIFY-CY-13-04-v0.1.0.zip) · 13/13 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.64.json)

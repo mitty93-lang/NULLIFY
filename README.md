@@ -6,6 +6,12 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 [Official project website](https://nullify-416d51bcf961.deed.page/) · [Software catalogue](catalogue/) · [Release process](RELEASE-PROCESS.md) · [AI discovery index](llms.txt) · [Failure ledger](FAILURE-LEDGER.md)
 
+## Start here
+
+**Latest verified release at this README update (2026-12-13 10:47 UTC): PatchQueue (CY-13-04) v0.1.0.** [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/526bf69be5b243b9b3a66bd0027aa02c30cc4e7d/releases/CY-13-04/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/526bf69be5b243b9b3a66bd0027aa02c30cc4e7d/releases/CY-13-04/NULLIFY-CY-13-04-v0.1.0.zip) · 13/13 tests passed.
+
+[Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
+
 ## About this project
 
 NULLIFY is a public defensive cybersecurity research and development initiative from Synthicsoft Labs LLC. Its mission is to make practical cybersecurity capabilities accessible to individuals, researchers, small businesses, enterprises, public institutions and communities worldwide.
@@ -383,4 +389,10 @@ Read the [incident report index](docs/automation-incident-register.md) for dated
 
 - **AttestPrep Evidence Register (OF-16-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/4dde0ba45d50b628bd4d963201072939b4cdbea9/releases/OF-16-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/4dde0ba45d50b628bd4d963201072939b4cdbea9/releases/OF-16-02/NULLIFY-OF-16-02-v0.1.0.zip) · 13/13 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.63.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.63.json)
+
+- **PatchQueue (CY-13-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/526bf69be5b243b9b3a66bd0027aa02c30cc4e7d/releases/CY-13-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/526bf69be5b243b9b3a66bd0027aa02c30cc4e7d/releases/CY-13-04/NULLIFY-CY-13-04-v0.1.0.zip) · 13/13 tests passed.
+
+<a name="catalogue-current-pointer"></a>
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.64.json)

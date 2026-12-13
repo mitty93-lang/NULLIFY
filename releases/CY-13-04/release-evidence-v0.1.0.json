@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-13-04",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T10:47:53.703Z",
+  "build_tests": {
+    "passed": 13,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "7c5ffd25b2b429e61af3a2afd3d3ea3a23b2dd4e10329956a1174355ce232599",
+  "archive_git_blob": "cd6085a115f0ab3f3e6dc5f01e65d9e55c174064",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/526bf69be5b243b9b3a66bd0027aa02c30cc4e7d/releases/CY-13-04/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/526bf69be5b243b9b3a66bd0027aa02c30cc4e7d/releases/CY-13-04/NULLIFY-CY-13-04-v0.1.0.zip",
+  "artifact_commit": "526bf69be5b243b9b3a66bd0027aa02c30cc4e7d",
+  "catalogue": "catalogue/manifest-v0.1.64.json",
+  "expected_base_commit": "7a055c25bbf3cb4815aad6c8bdc5a561813e8184",
+  "category": "Patch prioritization and remediation tracking",
+  "purpose": "Combines caller-supplied affected assets with an offline CISA KEV export, separates local deadlines from CISA dates, and emits a deterministic traceable remediation queue without scanning assets or reproducing vulnerabilities."
+}
