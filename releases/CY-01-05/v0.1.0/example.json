@@ -1,0 +1,19 @@
+{
+  "assets": [
+    {
+      "asset": "cabinet-a",
+      "max_age_hours": 4,
+      "owner": "control-room",
+      "seal": "registered-seal"
+    }
+  ],
+  "observations": [
+    {
+      "asset": "cabinet-a",
+      "condition": "broken",
+      "id": "event-a",
+      "seal": "registered-seal",
+      "when": "2026-12-13T23:15:00Z"
+    }
+  ]
+}
