@@ -1,0 +1,31 @@
+{
+  "policy": {
+    "allow_extra_materials": false,
+    "builder": "official-build",
+    "materials": [
+      {
+        "id": "source-lock",
+        "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      }
+    ],
+    "revision": "commit-a",
+    "source": "repository",
+    "subjects": [
+      {
+        "id": "release.zip",
+        "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+      }
+    ]
+  },
+  "records": [
+    {
+      "builder": "official-build",
+      "id": "run-1",
+      "materials": [],
+      "revision": "commit-a",
+      "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "source": "repository",
+      "subject": "release.zip"
+    }
+  ]
+}

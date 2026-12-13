@@ -1,0 +1,10 @@
+{
+  "dependencies": [],
+  "id": "CY-09-02",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "name": "BuilderWitness",
+  "publisher": "Synthicsoft Labs LLC",
+  "requires_python": ">=3.11",
+  "tests": 17,
+  "version": "0.1.0"
+}
