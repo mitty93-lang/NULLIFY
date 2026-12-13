@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-13 23:49 UTC): GuestExpiry (CY-06-05) v0.1.0.** Find expired guest access, unattended invitations and missing sponsors. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/c1c831692fc5688a151ba75833212b3f1e42f4b1/releases/CY-06-05/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/c1c831692fc5688a151ba75833212b3f1e42f4b1/releases/CY-06-05/NULLIFY-CY-06-05-v0.1.0.zip) · 17/17 tests passed.
+**Latest verified release at this README update (2026-12-13 23:58 UTC): SettlementWatch (CY-05-04) v0.1.0.** Find payment records that deserve a closer review. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/d84257209e12f13847ba03b25e2e6572dabdf477/releases/CY-05-04/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/d84257209e12f13847ba03b25e2e6572dabdf477/releases/CY-05-04/NULLIFY-CY-05-04-v0.1.0.zip) · 17/17 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -751,6 +751,13 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **GuestExpiry (CY-06-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/c1c831692fc5688a151ba75833212b3f1e42f4b1/releases/CY-06-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/c1c831692fc5688a151ba75833212b3f1e42f4b1/releases/CY-06-05/NULLIFY-CY-06-05-v0.1.0.zip) · 17/17 tests passed.
 
+
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.115.json)
+
+Previous featured release: [source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/c1c831692fc5688a151ba75833212b3f1e42f4b1/releases/CY-06-05/v0.1.0) · [direct ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/c1c831692fc5688a151ba75833212b3f1e42f4b1/releases/CY-06-05/NULLIFY-CY-06-05-v0.1.0.zip).
+
+- **SettlementWatch (CY-05-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/d84257209e12f13847ba03b25e2e6572dabdf477/releases/CY-05-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/d84257209e12f13847ba03b25e2e6572dabdf477/releases/CY-05-04/NULLIFY-CY-05-04-v0.1.0.zip) · 17/17 tests passed.
+
 <a name="catalogue-current-pointer"></a>
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.115.json)
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.116.json)

@@ -1,0 +1,21 @@
+{
+  "catalogue_id": "CY-05-04",
+  "scheduled_slot": "2026-12-13T23:56:39Z",
+  "publication_mode": "scheduled_fresh",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T23:58:27.446Z",
+  "build_tests": {
+    "passed": 17,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "8b9baa0df470df1428febc65425ec1dd50076abc63fde6d9ea2025c725d24113",
+  "archive_git_blob": "2d0a8e36223a9c5a2bdcbca517704f4d1b79e6f8",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/d84257209e12f13847ba03b25e2e6572dabdf477/releases/CY-05-04/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/d84257209e12f13847ba03b25e2e6572dabdf477/releases/CY-05-04/NULLIFY-CY-05-04-v0.1.0.zip",
+  "artifact_commit": "d84257209e12f13847ba03b25e2e6572dabdf477",
+  "catalogue": "catalogue/manifest-v0.1.116.json",
+  "expected_base_commit": "ef2d7d56a2b48df4d12de0b035e23f5bce514bdb",
+  "category": "Payment and transaction fraud detection",
+  "purpose": "Offline payment integrity review for repeated operation references, inconsistent totals and conflicting redacted event evidence."
+}
