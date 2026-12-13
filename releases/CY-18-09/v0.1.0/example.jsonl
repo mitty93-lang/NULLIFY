@@ -1,0 +1,2 @@
+{"id": "row-1", "source": "curator", "split": "train", "group": "study-a", "content_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "approved": true}
+{"id": "row-2", "source": "curator", "split": "test", "group": "study-a", "content_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "approved": true}
