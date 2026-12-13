@@ -261,4 +261,8 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 
 - **GrantBoundary (CY-11-16) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/10aae09ecc09a2a9da46c211653cab81d2ce7223/releases/CY-11-16/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/10aae09ecc09a2a9da46c211653cab81d2ce7223/releases/CY-11-16/NULLIFY-CY-11-16-v0.1.0.zip) · 16/16 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.65.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.65.json)
+
+- **PlanAnchor (CY-10-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/19e2bc49b80e128bf97d3cf6a194ad5a284b2a56/releases/CY-10-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/19e2bc49b80e128bf97d3cf6a194ad5a284b2a56/releases/CY-10-06/NULLIFY-CY-10-06-v0.1.0.zip) · 19/19 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.66.json)

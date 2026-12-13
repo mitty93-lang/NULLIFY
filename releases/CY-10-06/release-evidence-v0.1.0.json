@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-10-06",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T11:29:14.460Z",
+  "build_tests": {
+    "passed": 19,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "7836e46f055072c6671d089d3b5f612a242dc4314c38ce88d71bff040985b8ee",
+  "archive_git_blob": "b73688c464293ad8645a21937f63563b47d24bbf",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/19e2bc49b80e128bf97d3cf6a194ad5a284b2a56/releases/CY-10-06/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/19e2bc49b80e128bf97d3cf6a194ad5a284b2a56/releases/CY-10-06/NULLIFY-CY-10-06-v0.1.0.zip",
+  "artifact_commit": "19e2bc49b80e128bf97d3cf6a194ad5a284b2a56",
+  "catalogue": "catalogue/manifest-v0.1.66.json",
+  "expected_base_commit": "fea4b58455f20990f2c1520775f07e116c6fb963",
+  "category": "Infrastructure-as-code and cloud config assurance",
+  "purpose": "Offline Terraform JSON plan guardrails for configuration expectations, unresolved values, and planned deletions or replacements."
+}
