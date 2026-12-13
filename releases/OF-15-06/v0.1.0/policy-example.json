@@ -1,0 +1,1 @@
+{"workloads":[{"workload":"orders","max_age_seconds":3600},{"workload":"billing","max_age_seconds":7200},{"workload":"warehouse","max_age_seconds":3600}]}

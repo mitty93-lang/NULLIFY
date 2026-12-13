@@ -1,0 +1,9 @@
+{"backups":[
+ {"id":"orders-full","workload":"orders","kind":"full","parent":null,"recovery_point":"2026-12-12T00:00:00Z","status":"available"},
+ {"id":"orders-diff","workload":"orders","kind":"differential","parent":"orders-full","recovery_point":"2026-12-12T04:00:00Z","status":"available"},
+ {"id":"orders-inc","workload":"orders","kind":"incremental","parent":"orders-diff","recovery_point":"2026-12-12T05:00:00Z","status":"available"},
+ {"id":"orders-last","workload":"orders","kind":"incremental","parent":"orders-04-missing","recovery_point":"2026-12-12T05:30:00Z","status":"available"},
+ {"id":"billing-full","workload":"billing","kind":"full","parent":null,"recovery_point":"2026-12-12T01:00:00Z","status":"available"},
+ {"id":"warehouse-full","workload":"warehouse","kind":"full","parent":null,"recovery_point":"2026-12-12T04:00:00Z","status":"quarantined"},
+ {"id":"warehouse-inc","workload":"warehouse","kind":"incremental","parent":"warehouse-full","recovery_point":"2026-12-12T05:30:00Z","status":"available"}
+]}

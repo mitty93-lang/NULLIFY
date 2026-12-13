@@ -1,0 +1,16 @@
+test_boolean_policy_rejected (test_chainharbor.PlanTests.test_boolean_policy_rejected) ... ok
+test_cross_workload_parent (test_chainharbor.PlanTests.test_cross_workload_parent) ... ok
+test_cutoff_excludes_future (test_chainharbor.PlanTests.test_cutoff_excludes_future) ... ok
+test_demo_chain (test_chainharbor.PlanTests.test_demo_chain) ... ok
+test_duplicate_id (test_chainharbor.PlanTests.test_duplicate_id) ... ok
+test_invalid_differential_parent (test_chainharbor.PlanTests.test_invalid_differential_parent) ... ok
+test_missed_age_and_quarantine (test_chainharbor.PlanTests.test_missed_age_and_quarantine) ... ok
+test_packaged_cli_and_digest (test_chainharbor.PlanTests.test_packaged_cli_and_digest) ... ok
+test_shortest_then_lexical (test_chainharbor.PlanTests.test_shortest_then_lexical) ... ok
+test_temporal_dependency (test_chainharbor.PlanTests.test_temporal_dependency) ... ok
+test_ten_thousand_step_iterative (test_chainharbor.PlanTests.test_ten_thousand_step_iterative) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.181s
+
+OK

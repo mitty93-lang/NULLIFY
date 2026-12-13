@@ -1,0 +1,87 @@
+{
+  "as_of": "2026-12-12T06:00:00Z",
+  "counts": {
+    "older_than_goal": 1,
+    "unrecoverable": 1,
+    "within_goal": 1,
+    "workloads": 3
+  },
+  "ignored_nonpolicy_rows": 0,
+  "input_sha256": {
+    "catalogue": "d600f10befac1fe416e17f29a65d7f9ad5429ae52ac4f785c8dd96c743072e7e",
+    "policy": "1ddc04357939740386c0f8f5da0b793f8d949235f4f738ef7242f246863f16ba"
+  },
+  "schema_version": 1,
+  "workloads": [
+    {
+      "age_seconds": 18000,
+      "blocked_candidates": [],
+      "eligible_catalogue_rows": 1,
+      "max_age_seconds": 7200,
+      "recovery_point": "2026-12-12T01:00:00Z",
+      "restore_steps": [
+        {
+          "backup": "billing-full",
+          "kind": "full",
+          "recovery_point": "2026-12-12T01:00:00Z"
+        }
+      ],
+      "selected": "billing-full",
+      "status": "older_than_goal",
+      "workload": "billing"
+    },
+    {
+      "age_seconds": 3600,
+      "blocked_candidates": [
+        {
+          "backup": "orders-last",
+          "first_failed_dependency": "orders-04-missing",
+          "reason": "parent_not_in_export"
+        }
+      ],
+      "eligible_catalogue_rows": 4,
+      "max_age_seconds": 3600,
+      "recovery_point": "2026-12-12T05:00:00Z",
+      "restore_steps": [
+        {
+          "backup": "orders-full",
+          "kind": "full",
+          "recovery_point": "2026-12-12T00:00:00Z"
+        },
+        {
+          "backup": "orders-diff",
+          "kind": "differential",
+          "recovery_point": "2026-12-12T04:00:00Z"
+        },
+        {
+          "backup": "orders-inc",
+          "kind": "incremental",
+          "recovery_point": "2026-12-12T05:00:00Z"
+        }
+      ],
+      "selected": "orders-inc",
+      "status": "within_goal",
+      "workload": "orders"
+    },
+    {
+      "blocked_candidates": [
+        {
+          "backup": "warehouse-inc",
+          "first_failed_dependency": "warehouse-full",
+          "reason": "backup_quarantined"
+        },
+        {
+          "backup": "warehouse-full",
+          "first_failed_dependency": "warehouse-full",
+          "reason": "backup_quarantined"
+        }
+      ],
+      "eligible_catalogue_rows": 2,
+      "max_age_seconds": 3600,
+      "restore_steps": [],
+      "selected": null,
+      "status": "unrecoverable",
+      "workload": "warehouse"
+    }
+  ]
+}
