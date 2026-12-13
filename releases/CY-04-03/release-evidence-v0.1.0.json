@@ -1,0 +1,21 @@
+{
+  "catalogue_id": "CY-04-03",
+  "scheduled_slot": "2026-12-13T22:15:00Z",
+  "publication_mode": "scheduled_fresh",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T22:19:45.818Z",
+  "build_tests": {
+    "passed": 17,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "39dbcba6bae39ceadedce3b1d779f538f03b6ef4fa041d9c31876d4a46505704",
+  "archive_git_blob": "2994be7c22e5b1fec54f5ab7b698a28d3c5602d3",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/7cdc77b52a77b230004aa887c57f9a725e191b62/releases/CY-04-03/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/7cdc77b52a77b230004aa887c57f9a725e191b62/releases/CY-04-03/NULLIFY-CY-04-03-v0.1.0.zip",
+  "artifact_commit": "7cdc77b52a77b230004aa887c57f9a725e191b62",
+  "catalogue": "catalogue/manifest-v0.1.109.json",
+  "expected_base_commit": "990547ffd2a9320c7213d025ca3c3f0f595c0098",
+  "category": "Identity governance and administration",
+  "purpose": "Offline scoped separation-of-duties conflict prevention for declared role assignments and expiring exceptions."
+}

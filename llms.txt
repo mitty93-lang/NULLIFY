@@ -433,4 +433,8 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 
 - **EvidenceBinder (CY-16-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/448d218275beef6e09ee8ea4d4b57dd9755830f3/releases/CY-16-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/448d218275beef6e09ee8ea4d4b57dd9755830f3/releases/CY-16-03/NULLIFY-CY-16-03-v0.1.0.zip) · 14/14 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.108.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.108.json)
+
+- **RoleSeparation (CY-04-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/7cdc77b52a77b230004aa887c57f9a725e191b62/releases/CY-04-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/7cdc77b52a77b230004aa887c57f9a725e191b62/releases/CY-04-03/NULLIFY-CY-04-03-v0.1.0.zip) · 17/17 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.109.json)

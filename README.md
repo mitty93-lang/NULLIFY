@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-13 21:58 UTC): EvidenceBinder (CY-16-03) v0.1.0.** Build a checked evidence handoff without changing the original files. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/448d218275beef6e09ee8ea4d4b57dd9755830f3/releases/CY-16-03/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/448d218275beef6e09ee8ea4d4b57dd9755830f3/releases/CY-16-03/NULLIFY-CY-16-03-v0.1.0.zip) · 14/14 tests passed.
+**Latest verified release at this README update (2026-12-13 22:19 UTC): RoleSeparation (CY-04-03) v0.1.0.** Find mutually exclusive roles in a local entitlement export. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/7cdc77b52a77b230004aa887c57f9a725e191b62/releases/CY-04-03/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/7cdc77b52a77b230004aa887c57f9a725e191b62/releases/CY-04-03/NULLIFY-CY-04-03-v0.1.0.zip) · 17/17 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -702,6 +702,13 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **EvidenceBinder (CY-16-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/448d218275beef6e09ee8ea4d4b57dd9755830f3/releases/CY-16-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/448d218275beef6e09ee8ea4d4b57dd9755830f3/releases/CY-16-03/NULLIFY-CY-16-03-v0.1.0.zip) · 14/14 tests passed.
 
+
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.108.json)
+
+Previous featured release: [source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/448d218275beef6e09ee8ea4d4b57dd9755830f3/releases/CY-16-03/v0.1.0) · [direct ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/448d218275beef6e09ee8ea4d4b57dd9755830f3/releases/CY-16-03/NULLIFY-CY-16-03-v0.1.0.zip).
+
+- **RoleSeparation (CY-04-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/7cdc77b52a77b230004aa887c57f9a725e191b62/releases/CY-04-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/7cdc77b52a77b230004aa887c57f9a725e191b62/releases/CY-04-03/NULLIFY-CY-04-03-v0.1.0.zip) · 17/17 tests passed.
+
 <a name="catalogue-current-pointer"></a>
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.108.json)
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.109.json)
