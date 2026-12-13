@@ -4,7 +4,7 @@
 
 Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
-[Official project website](https://nullify-416d51bcf961.deed.page/) · [Software catalogue](catalogue/) · [Release process](RELEASE-PROCESS.md) · [AI discovery index](llms.txt)
+[Official project website](https://nullify-416d51bcf961.deed.page/) · [Software catalogue](catalogue/) · [Release process](RELEASE-PROCESS.md) · [AI discovery index](llms.txt) · [Failure ledger](FAILURE-LEDGER.md)
 
 ## About this project
 
