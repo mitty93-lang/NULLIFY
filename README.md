@@ -132,7 +132,7 @@ Public source repository: https://github.com/mitty93-lang/NULLIFY
 
 Project creator: Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. Automated development assistance: ChatGPT with RIVERS/ATHOS/KAIROS/ALETHEIA methodology.
 
-[Current catalogue](catalogue/manifest-v0.1.4.json)
+[Historical catalogue](catalogue/manifest-v0.1.4.json)
 
 [Download CY-01-02 v0.1.0 ZIP](https://github.com/mitty93-lang/NULLIFY/blob/476f71aae5e1058a26f3278e9609d462381fb1e5/releases/CY-01-02/NULLIFY-CY-01-02-v0.1.0.zip) · SHA-256 `e9c047f722564df291635a7d7d6023cdae81dca2ae6c974bfab00b237528c2b4`.
 
@@ -143,55 +143,55 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **Firmware Evidence Check** (CY-01-01) — [source](https://github.com/mitty93-lang/NULLIFY/tree/19ccb024fd96f5d430fbcb47636393e67b7eb30d/releases/CY-01-01/v0.1.1) · [complete ZIP](https://github.com/mitty93-lang/NULLIFY/blob/19ccb024fd96f5d430fbcb47636393e67b7eb30d/releases/CY-01-01/NULLIFY-CY-01-01-v0.1.1.zip) · 14 tests passed.
 - **Secure Boot State Check** (CY-01-02) — [source](https://github.com/mitty93-lang/NULLIFY/tree/19ccb024fd96f5d430fbcb47636393e67b7eb30d/releases/CY-01-02/v0.1.1) · [complete ZIP](https://github.com/mitty93-lang/NULLIFY/blob/19ccb024fd96f5d430fbcb47636393e67b7eb30d/releases/CY-01-02/NULLIFY-CY-01-02-v0.1.1.zip) · 14 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.4.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.4.json)
 
 - **Firmware Inventory Drift Check (CY-01-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/e5f16613115f0b164c6cb2237dde7a976ef8e2ff/releases/CY-01-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/e5f16613115f0b164c6cb2237dde7a976ef8e2ff/releases/CY-01-06/NULLIFY-CY-01-06-v0.1.0.zip) · 11/11 tests passed; offline fwupd inventory comparison.
 
-[Current catalogue](catalogue/manifest-v0.1.5.json)
+[Historical catalogue](catalogue/manifest-v0.1.5.json)
 
 - **TPM PCR Baseline Check (CY-01-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/beccd08b1af63300d37c23f92407f48faa1c2951/releases/CY-01-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/beccd08b1af63300d37c23f92407f48faa1c2951/releases/CY-01-04/NULLIFY-CY-01-04-v0.1.0.zip) · 12/12 tests passed; offline TPM measurement baseline comparison.
 
-[Current catalogue](catalogue/manifest-v0.1.6.json)
+[Historical catalogue](catalogue/manifest-v0.1.6.json)
 
 - **File Integrity Monitor (CY-02-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/f242cc58857384774373cedabc4f2aad71f75fc7/releases/CY-02-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/f242cc58857384774373cedabc4f2aad71f75fc7/releases/CY-02-04/NULLIFY-CY-02-04-v0.1.0.zip) · 11/11 tests passed; local SHA-256 drift assessment.
 
-[Current catalogue](catalogue/manifest-v0.1.7.json)
+[Historical catalogue](catalogue/manifest-v0.1.7.json)
 
 - **BMC Management Protocol Review (CY-01-07) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/f139f43f98b11464a5503f4c78341e3b63399211/releases/CY-01-07/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/f139f43f98b11464a5503f4c78341e3b63399211/releases/CY-01-07/NULLIFY-CY-01-07-v0.1.0.zip) · 13/13 tests passed; offline Redfish configuration review.
 
-[Current catalogue](catalogue/manifest-v0.1.8.json)
+[Historical catalogue](catalogue/manifest-v0.1.8.json)
 
 - **VM Isolation Configuration Review (CY-01-10) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/e1b3293d8fccc45f0cfea052ce79970a3e50d076/releases/CY-01-10/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/e1b3293d8fccc45f0cfea052ce79970a3e50d076/releases/CY-01-10/NULLIFY-CY-01-10-v0.1.0.zip) · 13/13 tests passed; libvirt XML policy review.
 
-[Current catalogue](catalogue/manifest-v0.1.9.json)
+[Historical catalogue](catalogue/manifest-v0.1.9.json)
 
 - **Debian Package Baseline Review (CY-02-11) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/30778312156cc58279586a84fad2016e5d982582/releases/CY-02-11/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/30778312156cc58279586a84fad2016e5d982582/releases/CY-02-11/NULLIFY-CY-02-11-v0.1.0.zip) · 9/9 tests passed; Debian inventory baseline comparison.
 
-[Current catalogue](catalogue/manifest-v0.1.10.json)
+[Historical catalogue](catalogue/manifest-v0.1.10.json)
 
 - **Systemd Service Hardening Review (CY-02-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/00e4e93a16d0f1b96654527533c608b7c443774b/releases/CY-02-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/00e4e93a16d0f1b96654527533c608b7c443774b/releases/CY-02-05/NULLIFY-CY-02-05-v0.1.0.zip) · 12/12 tests passed; offline service hardening review.
 
-[Current catalogue](catalogue/manifest-v0.1.11.json)
+[Historical catalogue](catalogue/manifest-v0.1.11.json)
 
 - **Certificate Expiry Review (CY-11-07) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/5dc0603eebbec7ad970a2da40734a506cabd5467/releases/CY-11-07/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/5dc0603eebbec7ad970a2da40734a506cabd5467/releases/CY-11-07/NULLIFY-CY-11-07-v0.1.0.zip) · 11/11 tests passed; offline X.509 renewal review.
 
-[Current catalogue](catalogue/manifest-v0.1.12.json)
+[Historical catalogue](catalogue/manifest-v0.1.12.json)
 
 - **ZIP Restore Verification (CY-15-10) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/2873f308eb73651bde24e1adc13ae0199d4e4038/releases/CY-15-10/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/2873f308eb73651bde24e1adc13ae0199d4e4038/releases/CY-15-10/NULLIFY-CY-15-10-v0.1.0.zip) · 14/14 tests passed; restored data integrity comparison.
 
-[Current catalogue](catalogue/manifest-v0.1.13.json)
+[Historical catalogue](catalogue/manifest-v0.1.13.json)
 
 - **Hardware Supplier Evidence Review (CY-01-08) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/2b8a22d880227ae00959a7f6656ba41965fee2a8/releases/CY-01-08/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/2b8a22d880227ae00959a7f6656ba41965fee2a8/releases/CY-01-08/NULLIFY-CY-01-08-v0.1.0.zip) · 14/14 tests passed; component traceability evidence review.
 
-[Current catalogue](catalogue/manifest-v0.1.14.json)
+[Historical catalogue](catalogue/manifest-v0.1.14.json)
 
 - **Asset Inventory Reconciliation (CY-13-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/9c1808a785daf795754b57a19efc53067bb3465e/releases/CY-13-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/9c1808a785daf795754b57a19efc53067bb3465e/releases/CY-13-01/NULLIFY-CY-13-01-v0.1.0.zip) · 10/10 tests passed; local inventory reconciliation.
 
-[Current catalogue](catalogue/manifest-v0.1.15.json)
+[Historical catalogue](catalogue/manifest-v0.1.15.json)
 
 - **vCISO Risk Register Review (OF-20-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/main/releases/OF-20-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/main/releases/OF-20-01/NULLIFY-OF-20-01-v0.1.0.zip) · 11/11 tests passed; offline risk prioritization and action flags.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.16.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.16.json)
 
 ## Release continuity incident reports
 
@@ -199,167 +199,167 @@ Read the [incident report index](docs/automation-incident-register.md) for dated
 
 - **Compliance Evidence Freshness Review (OF-16-08) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/main/releases/OF-16-08/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/main/releases/OF-16-08/NULLIFY-OF-16-08-v0.1.0.zip) · 10/10 tests passed; offline control evidence renewal checks.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.17.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.17.json)
 
 - **Media Sanitization Record Check (CY-11-15) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/main/releases/CY-11-15/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/main/releases/CY-11-15/NULLIFY-CY-11-15-v0.1.0.zip) · 8/8 tests passed; offline sanitization record checks.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.18.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.18.json)
 
 - **Recovery Plan Dependency Review (CY-15-09) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/main/releases/CY-15-09/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/main/releases/CY-15-09/NULLIFY-CY-15-09-v0.1.0.zip) · 11/11 tests passed; offline recovery dependencies and RTO checks.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.19.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.19.json)
 
 - **Medical Device Lifecycle Register Review (OF-17-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/main/releases/OF-17-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/main/releases/OF-17-04/NULLIFY-OF-17-04-v0.1.0.zip) · 9/9 tests passed; offline support and corrective action tracking.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.20.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.20.json)
 
 - **Signed Artifact Receipt Verify (CY-09-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/main/releases/CY-09-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/main/releases/CY-09-03/NULLIFY-CY-09-03-v0.1.0.zip) · 10/10 tests passed; offline detached receipt and artifact verification.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.21.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.21.json)
 
 - **Tabletop Decision Ledger Review (OF-21-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/main/releases/OF-21-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/main/releases/OF-21-03/NULLIFY-OF-21-03-v0.1.0.zip) · 8/8 tests passed; offline decision coverage and follow-up review.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.22.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.22.json)
 
 - **Windows Event XML to JSONL (CY-12-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/main/releases/CY-12-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/main/releases/CY-12-03/NULLIFY-CY-12-03-v0.1.0.zip) · 11/11 tests passed; streaming offline Windows event export normalization.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.23.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.23.json)
 
 - **Kubernetes Deployment Policy Gate (CY-10-10) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/main/releases/CY-10-10/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/main/releases/CY-10-10/NULLIFY-CY-10-10-v0.1.0.zip) · 11/11 tests passed; enforce selected Linux pod security controls from CI.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.24.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.24.json)
 
 - **HTTP Header Policy Toolkit (CY-07-10) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/main/releases/CY-07-10/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/main/releases/CY-07-10/NULLIFY-CY-07-10-v0.1.0.zip) · 11/11 tests passed; generate NGINX directives and validate captured responses.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.25.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.25.json)
 
 - **CSV Column Mask and Tokenize (CY-11-08) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/main/releases/CY-11-08/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/main/releases/CY-11-08/NULLIFY-CY-11-08-v0.1.0.zip) · 11/11 tests passed; mask or tokenize selected CSV columns.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.26.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.26.json)
 
 - **npm Lockfile SBOM Exporter (CY-09-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/290fd29c027ff8fec1b6dc061fbfe05cafd3c82d/releases/CY-09-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/290fd29c027ff8fec1b6dc061fbfe05cafd3c82d/releases/CY-09-01/NULLIFY-CY-09-01-v0.1.0.zip) · 9/9 tests passed; offline CycloneDX component inventory.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.27.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.27.json)
 
 - **Keycloak Realm Policy Gate (CY-05-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/d772ad293b133f24889e744b66c53841cc4022e8/releases/CY-05-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/d772ad293b133f24889e744b66c53841cc4022e8/releases/CY-05-01/NULLIFY-CY-05-01-v0.1.0.zip) · 8/8 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.28.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.28.json)
 
 - **Backup Restore Evidence Verifier (CY-15-07) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/c2a8b3b1c777abb8fd085de5e3d6d129f9e9357e/releases/CY-15-07/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/c2a8b3b1c777abb8fd085de5e3d6d129f9e9357e/releases/CY-15-07/NULLIFY-CY-15-07-v0.1.0.zip) · 9/9 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.29.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.29.json)
 
 - **Privacy and Compliance Calendar (OF-20-08) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/78a05381bdc9a294b8ae0cc3d201ea625ea2982b/releases/OF-20-08/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/78a05381bdc9a294b8ae0cc3d201ea625ea2982b/releases/OF-20-08/NULLIFY-OF-20-08-v0.1.0.zip) · 8/8 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.30.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.30.json)
 
 - **Device Health Gate (CY-02-09) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/44073a55ac78650a179db994d5018c55da3a3d52/releases/CY-02-09/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/44073a55ac78650a179db994d5018c55da3a3d52/releases/CY-02-09/NULLIFY-CY-02-09-v0.1.0.zip) · 10/10 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.31.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.31.json)
 
 - **Segmentation Policy Comparator (CY-03-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/23241f9a86e5cab0b6ab8cbda83698df04ee1a48/releases/CY-03-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/23241f9a86e5cab0b6ab8cbda83698df04ee1a48/releases/CY-03-05/NULLIFY-CY-03-05-v0.1.0.zip) · 10/10 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.32.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.32.json)
 
 - **Indicator Feed Reconciler (CY-14-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/a3ed24fba6122a80c04283062dd3a8bbcd07fdef/releases/CY-14-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/a3ed24fba6122a80c04283062dd3a8bbcd07fdef/releases/CY-14-02/NULLIFY-CY-14-02-v0.1.0.zip) · 10/10 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.33.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.33.json)
 
 - **Fleet Certificate Inventory Gate (CY-17-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/1fa0dd432b90e4c628d7ceae3bb1d3b540229bf1/releases/CY-17-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/1fa0dd432b90e4c628d7ceae3bb1d3b540229bf1/releases/CY-17-06/NULLIFY-CY-17-06-v0.1.0.zip) · 10/10 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.34.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.34.json)
 
 - **Exception and Remediation Gate (CY-16-11) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/7d88c4872ae3f13d68356628e4a342509b522219/releases/CY-16-11/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/7d88c4872ae3f13d68356628e4a342509b522219/releases/CY-16-11/NULLIFY-CY-16-11-v0.1.0.zip) · 12/12 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.35.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.35.json)
 
 - **Trust Boundary Control Audit (CY-08-09) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/43a9ac166f72b448d7b05cba003a66d399b0c358/releases/CY-08-09/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/43a9ac166f72b448d7b05cba003a66d399b0c358/releases/CY-08-09/NULLIFY-CY-08-09-v0.1.0.zip) · 12/12 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.36.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.36.json)
 
 - **Entitlement Review Queue (CY-04-10) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/d8a9f3ec85037c44b3c68674816adddf82c7c755/releases/CY-04-10/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/d8a9f3ec85037c44b3c68674816adddf82c7c755/releases/CY-04-10/NULLIFY-CY-04-10-v0.1.0.zip) · 12/12 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.37.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.37.json)
 
 - **Asset Dependency Graph Exporter (CY-13-09) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/9ce0b4e465501a12bad5a1086b3e3275325f06f5/releases/CY-13-09/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/9ce0b4e465501a12bad5a1086b3e3275325f06f5/releases/CY-13-09/NULLIFY-CY-13-09-v0.1.0.zip) · 12/12 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.38.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.38.json)
 
 - **Evidence Transfer Bundle (CY-15-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/e81d0eb5c396d74024b25ed5103b5446f9e73ffa/releases/CY-15-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/e81d0eb5c396d74024b25ed5103b5446f9e73ffa/releases/CY-15-02/NULLIFY-CY-15-02-v0.1.0.zip) · 12/12 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.39.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.39.json)
 
 - **Event Window Alert Runner (CY-12-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/a615fcb8c54d44ad29be2f7c5a34230b535ff5fa/releases/CY-12-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/a615fcb8c54d44ad29be2f7c5a34230b535ff5fa/releases/CY-12-06/NULLIFY-CY-12-06-v0.1.0.zip) · 12/12 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.40.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.40.json)
 
 - **Consent Ledger Replay (CY-11-10) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/11ebf97f1150a73df4f3bbe95c6037f88b639520/releases/CY-11-10/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/11ebf97f1150a73df4f3bbe95c6037f88b639520/releases/CY-11-10/NULLIFY-CY-11-10-v0.1.0.zip) · 12/12 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.41.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.41.json)
 
 - **Recovery Run Sheet (OF-15-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/931f0d69a0e4ed213ff7661d3b758518a8042b0b/releases/OF-15-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/931f0d69a0e4ed213ff7661d3b758518a8042b0b/releases/OF-15-04/NULLIFY-OF-15-04-v0.1.0.zip) · 11/11 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.42.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.42.json)
 
 - **Allowlist Rule Compiler (CY-02-08) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/9586aa8413440721b548cc0bfc00648002ad8151/releases/CY-02-08/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/9586aa8413440721b548cc0bfc00648002ad8151/releases/CY-02-08/NULLIFY-CY-02-08-v0.1.0.zip) · 11/11 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.43.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.43.json)
 
 - **Cloud Event Timeline (CY-10-09) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/d71e5648a8288e69187a3ff3a54d4e9ddad1d5b6/releases/CY-10-09/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/d71e5648a8288e69187a3ff3a54d4e9ddad1d5b6/releases/CY-10-09/NULLIFY-CY-10-09-v0.1.0.zip) · 12/12 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.44.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.44.json)
 
 - **Control Maturity Progression (CY-20-09) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/0694814a591662a654798c48dfa2212a65033402/releases/CY-20-09/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/0694814a591662a654798c48dfa2212a65033402/releases/CY-20-09/NULLIFY-CY-20-09-v0.1.0.zip) · 11/11 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.45.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.45.json)
 
 - **Scam Report Receipt (CY-23-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/4960dde2822ebc640003f3524414e713c2173dd0/releases/CY-23-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/4960dde2822ebc640003f3524414e713c2173dd0/releases/CY-23-05/NULLIFY-CY-23-05-v0.1.0.zip) · 11/11 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.46.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.46.json)
 
 - **SafeTensors Header Inventory (CY-18-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/79ec70a619ebf09fa39b4054075b1943263d2511/releases/CY-18-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/79ec70a619ebf09fa39b4054075b1943263d2511/releases/CY-18-02/NULLIFY-CY-18-02-v0.1.0.zip) · 13/13 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.47.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.47.json)
 
 - **OT Restore Rehearsal Gate (CY-17-13) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/bab1d2b170c4b0fa15eb64ebc15d265e6b67f04b/releases/CY-17-13/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/bab1d2b170c4b0fa15eb64ebc15d265e6b67f04b/releases/CY-17-13/NULLIFY-CY-17-13-v0.1.0.zip) · 11/11 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.48.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.48.json)
 
 - **Data Residency Route Mapper (CY-11-12) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/2a4e9455b90a72675b425cf4489df2e22f824a71/releases/CY-11-12/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/2a4e9455b90a72675b425cf4489df2e22f824a71/releases/CY-11-12/NULLIFY-CY-11-12-v0.1.0.zip) · 11/11 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.49.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.49.json)
 
 - **Web Asset Integrity Lock (CY-07-09) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/7201f0a5efd57280fa33da2168afc5026ccfbe9f/releases/CY-07-09/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/7201f0a5efd57280fa33da2168afc5026ccfbe9f/releases/CY-07-09/NULLIFY-CY-07-09-v0.1.0.zip) · 12/12 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.50.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.50.json)
 
 - **WheelWeave Inspector (CY-08-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/5dceba319e24c3b067256264ba1f1a92964eda8f/releases/CY-08-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/5dceba319e24c3b067256264ba1f1a92964eda8f/releases/CY-08-05/NULLIFY-CY-08-05-v0.1.0.zip) · 12/12 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.51.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.51.json)
 
 - **ShiftLedger SOC Handoff Review (OF-19-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/4894a45180418404b224a0f28b89c50f436277c7/releases/OF-19-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/4894a45180418404b224a0f28b89c50f436277c7/releases/OF-19-02/NULLIFY-OF-19-02-v0.1.0.zip) · 13/13 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.52.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.52.json)
 
 - **Workload Identity Inventory (CY-04-08) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/1ddbc56c3b994585f7569e0e102f73e1b15e23b2/releases/CY-04-08/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/1ddbc56c3b994585f7569e0e102f73e1b15e23b2/releases/CY-04-08/NULLIFY-CY-04-08-v0.1.0.zip) · 11/11 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.53.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.53.json)
 
 - **QuietVault Private Folder Backup (CY-23-07) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/0a816a93d9e0bb858092dc4ddb313012358ae4a7/releases/CY-23-07/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/0a816a93d9e0bb858092dc4ddb313012358ae4a7/releases/CY-23-07/NULLIFY-CY-23-07-v0.1.0.zip) · 11/11 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.54.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.54.json)
 
 - **StixBridge Indicator Review Export (CY-26-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/58c886b338e6eb622fab9c5175c0a37edc53b8c9/releases/CY-26-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/58c886b338e6eb622fab9c5175c0a37edc53b8c9/releases/CY-26-05/NULLIFY-CY-26-05-v0.1.0.zip) · 12/12 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.55.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.55.json)
 
 - **FunctionSentry Runtime Policy Check (CY-10-12) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/e7d437fe1fbd3f1c0a2809a640307799db28d9ae/releases/CY-10-12/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/e7d437fe1fbd3f1c0a2809a640307799db28d9ae/releases/CY-10-12/NULLIFY-CY-10-12-v0.1.0.zip) · 13/13 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.56.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.56.json)
 
 - **DeskLatch (CY-02-10) v0.1.0**: create a separate restricted Remote Desktop profile. [Source](https://github.com/mitty93-lang/NULLIFY/tree/b99bfad21b4b797a161715d75bac0e8c1fb7d36f/releases/CY-02-10/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/b99bfad21b4b797a161715d75bac0e8c1fb7d36f/releases/CY-02-10/NULLIFY-CY-02-10-v0.1.0.zip) · [Receipt](releases/CY-02-10/release-evidence-v0.1.0.json); 14/14 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.57.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.57.json)
 
 - **CourseWeave (OF-21-06) v0.1.0**: role-specific training plans from LMS exports. [Source](https://github.com/mitty93-lang/NULLIFY/tree/d67f98a7d1f98f75256249f850ea0fa03701f413/releases/OF-21-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/d67f98a7d1f98f75256249f850ea0fa03701f413/releases/OF-21-06/NULLIFY-OF-21-06-v0.1.0.zip) · 13 tests passed.
 
@@ -367,11 +367,11 @@ Read the [incident report index](docs/automation-incident-register.md) for dated
 
 - **MailPolicy Lens (CY-06-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/a4b32b87e02b417120759e2f5c724e96760caf9d/releases/CY-06-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/a4b32b87e02b417120759e2f5c724e96760caf9d/releases/CY-06-03/NULLIFY-CY-06-03-v0.1.0.zip) · 13/13 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.59.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.59.json)
 
 - **ChainHarbor Backup Recovery Planner (OF-15-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/65d0207434b5dd3477dbbc576c761ebb8d126e1f/releases/OF-15-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/65d0207434b5dd3477dbbc576c761ebb8d126e1f/releases/OF-15-06/NULLIFY-OF-15-06-v0.1.0.zip) · 11/11 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.60.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.60.json)
 
 - **Crosswalk Delta (CY-16-10) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/0b4a130547c5041424f3635fa60db7e690e328a2/releases/CY-16-10/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/0b4a130547c5041424f3635fa60db7e690e328a2/releases/CY-16-10/NULLIFY-CY-16-10-v0.1.0.zip) · 12/12 tests passed.
 
