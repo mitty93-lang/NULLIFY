@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-18-07",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T20:28:29.965Z",
+  "build_tests": {
+    "passed": 17,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "d638b9b4a22847426f1a0089cec2bee0c8a222b00b303dbe6138ce1b601bcd81",
+  "archive_git_blob": "09efde071efe9442d8bda788a0e0469f78202de3",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/a4b70fb87edc85a42556db2a27cc34a1543648e0/releases/CY-18-07/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/a4b70fb87edc85a42556db2a27cc34a1543648e0/releases/CY-18-07/NULLIFY-CY-18-07-v0.1.0.zip",
+  "artifact_commit": "a4b70fb87edc85a42556db2a27cc34a1543648e0",
+  "catalogue": "catalogue/manifest-v0.1.102.json",
+  "expected_base_commit": "fc53d74be35bccd958c93a0dd4617953a5b37c85",
+  "category": "Model runtime monitoring and incident response",
+  "purpose": "Offline inference reliability windows from metadata only; exact budget checks for error rate and p95 latency."
+}

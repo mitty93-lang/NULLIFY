@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-13 20:15 UTC): QueryBudget (CY-11-04) v0.1.0.** See which database accounts exceeded their activity budgets. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/7c81eb0ff6ca2f04d97a60b1febd744387a2c365/releases/CY-11-04/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/7c81eb0ff6ca2f04d97a60b1febd744387a2c365/releases/CY-11-04/NULLIFY-CY-11-04-v0.1.0.zip) · 17/17 tests passed.
+**Latest verified release at this README update (2026-12-13 20:28 UTC): InferenceWindow (CY-18-07) v0.1.0.** Find which model versions missed their latency or error targets. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/a4b70fb87edc85a42556db2a27cc34a1543648e0/releases/CY-18-07/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/a4b70fb87edc85a42556db2a27cc34a1543648e0/releases/CY-18-07/NULLIFY-CY-18-07-v0.1.0.zip) · 17/17 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -653,6 +653,13 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **QueryBudget (CY-11-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/7c81eb0ff6ca2f04d97a60b1febd744387a2c365/releases/CY-11-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/7c81eb0ff6ca2f04d97a60b1febd744387a2c365/releases/CY-11-04/NULLIFY-CY-11-04-v0.1.0.zip) · 17/17 tests passed.
 
+
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.101.json)
+
+Previous featured release: [source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/7c81eb0ff6ca2f04d97a60b1febd744387a2c365/releases/CY-11-04/v0.1.0) · [direct ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/7c81eb0ff6ca2f04d97a60b1febd744387a2c365/releases/CY-11-04/NULLIFY-CY-11-04-v0.1.0.zip).
+
+- **InferenceWindow (CY-18-07) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/a4b70fb87edc85a42556db2a27cc34a1543648e0/releases/CY-18-07/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/a4b70fb87edc85a42556db2a27cc34a1543648e0/releases/CY-18-07/NULLIFY-CY-18-07-v0.1.0.zip) · 17/17 tests passed.
+
 <a name="catalogue-current-pointer"></a>
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.101.json)
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.102.json)
