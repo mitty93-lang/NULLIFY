@@ -1,0 +1,25 @@
+{
+  "control_frequency": [
+    0.3,
+    0.5,
+    0.7
+  ],
+  "control_impact": [
+    0.6,
+    0.8,
+    1
+  ],
+  "currency": "USD",
+  "frequency": [
+    1,
+    2,
+    4
+  ],
+  "impact": [
+    5000,
+    20000,
+    75000
+  ],
+  "threshold": 50000,
+  "title": "Illustrative supplier outage"
+}
