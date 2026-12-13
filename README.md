@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-13 19:46 UTC): FileSeal (CY-11-05) v0.1.0.** Protect one local file with authenticated encryption without overwriting the original. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/b825b71daa3e7fe02805220724943fea8211aa6a/releases/CY-11-05/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/b825b71daa3e7fe02805220724943fea8211aa6a/releases/CY-11-05/NULLIFY-CY-11-05-v0.1.0.zip) · 21/21 tests passed.
+**Latest verified release at this README update (2026-12-13 19:56 UTC): DependencyWatch (CY-09-07) v0.1.0.** Find application dependencies with maintenance or support concerns. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/d3e21845244c7ad4da29d8cb5f41fef955957535/releases/CY-09-07/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/d3e21845244c7ad4da29d8cb5f41fef955957535/releases/CY-09-07/NULLIFY-CY-09-07-v0.1.0.zip) · 17/17 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -639,6 +639,13 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **FileSeal (CY-11-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/b825b71daa3e7fe02805220724943fea8211aa6a/releases/CY-11-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/b825b71daa3e7fe02805220724943fea8211aa6a/releases/CY-11-05/NULLIFY-CY-11-05-v0.1.0.zip) · 21/21 tests passed.
 
+
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.99.json)
+
+Previous featured release: [source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/b825b71daa3e7fe02805220724943fea8211aa6a/releases/CY-11-05/v0.1.0) · [direct ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/b825b71daa3e7fe02805220724943fea8211aa6a/releases/CY-11-05/NULLIFY-CY-11-05-v0.1.0.zip).
+
+- **DependencyWatch (CY-09-07) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/d3e21845244c7ad4da29d8cb5f41fef955957535/releases/CY-09-07/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/d3e21845244c7ad4da29d8cb5f41fef955957535/releases/CY-09-07/NULLIFY-CY-09-07-v0.1.0.zip) · 17/17 tests passed.
+
 <a name="catalogue-current-pointer"></a>
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.99.json)
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.100.json)

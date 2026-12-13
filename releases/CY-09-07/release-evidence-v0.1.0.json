@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-09-07",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T19:56:18.209Z",
+  "build_tests": {
+    "passed": 17,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "8c9b6e9a0e93f4e41dcef7eb3aee1757cb308c8ccba526309683095c3a1d16d1",
+  "archive_git_blob": "10aefdabcc9a0c9a5d85c24d0003b07ec61e5ea7",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/d3e21845244c7ad4da29d8cb5f41fef955957535/releases/CY-09-07/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/d3e21845244c7ad4da29d8cb5f41fef955957535/releases/CY-09-07/NULLIFY-CY-09-07-v0.1.0.zip",
+  "artifact_commit": "d3e21845244c7ad4da29d8cb5f41fef955957535",
+  "catalogue": "catalogue/manifest-v0.1.100.json",
+  "expected_base_commit": "bc07f602dc07c275db85cef82bc10c2050ed1769",
+  "category": "Open-source project health and dependency risk",
+  "purpose": "Offline open-source maintenance and support review with direct and transitive dependency paths."
+}
