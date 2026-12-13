@@ -368,3 +368,7 @@ Read the [incident report index](docs/automation-incident-register.md) for dated
 - **MailPolicy Lens (CY-06-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/a4b32b87e02b417120759e2f5c724e96760caf9d/releases/CY-06-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/a4b32b87e02b417120759e2f5c724e96760caf9d/releases/CY-06-03/NULLIFY-CY-06-03-v0.1.0.zip) · 13/13 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.59.json)
+
+- **ChainHarbor Backup Recovery Planner (OF-15-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/65d0207434b5dd3477dbbc576c761ebb8d126e1f/releases/OF-15-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/65d0207434b5dd3477dbbc576c761ebb8d126e1f/releases/OF-15-06/NULLIFY-OF-15-06-v0.1.0.zip) · 11/11 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.60.json)

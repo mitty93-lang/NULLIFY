@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "OF-15-06",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T09:30:24.837Z",
+  "build_tests": {
+    "passed": 11,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "77ee4b5b29dda7f5f361dda675462abe6f7c46c32456cf2e6caa446328f25395",
+  "archive_git_blob": "95d5f83ae4f49a1a673323c7ee04d13f10325fc4",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/65d0207434b5dd3477dbbc576c761ebb8d126e1f/releases/OF-15-06/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/65d0207434b5dd3477dbbc576c761ebb8d126e1f/releases/OF-15-06/NULLIFY-OF-15-06-v0.1.0.zip",
+  "artifact_commit": "65d0207434b5dd3477dbbc576c761ebb8d126e1f",
+  "catalogue": "catalogue/manifest-v0.1.60.json",
+  "expected_base_commit": "39d0b9806721211f110c128f8514620f78629b6d",
+  "category": "Managed backup and disaster recovery | Managed operations | Buyer: IT operations | Deliverable: Backup reports, recovery drills and escalation commitments",
+  "purpose": "Selects the newest complete recovery point at a requested cutoff, orders full/differential/incremental restore steps, and reports missing or unavailable ancestry and recovery-point age misses. No media access or restore operations."
+}
