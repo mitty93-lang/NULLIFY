@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-13 11:46 UTC): ResponseQueue (CY-15-01) v0.1.0.** See who goes next during an incident and what is holding them up. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/4e492ca27f2d3f26d797b3c72715ff6fadce7fcc/releases/CY-15-01/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/4e492ca27f2d3f26d797b3c72715ff6fadce7fcc/releases/CY-15-01/NULLIFY-CY-15-01-v0.1.0.zip) · 19/19 tests passed.
+**Latest verified release at this README update (2026-12-13 12:21 UTC): BuildDiff (CY-09-06) v0.1.0.** See why two builds produced different ZIP files. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/a45433ab7b3addf9327662f0ee8c95291686bbd4/releases/CY-09-06/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/a45433ab7b3addf9327662f0ee8c95291686bbd4/releases/CY-09-06/NULLIFY-CY-09-06-v0.1.0.zip) · 14/14 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -415,6 +415,13 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 - **ResponseQueue (CY-15-01) v0.1.0** — See who goes next during an incident and what is holding them up.
   [source](https://github.com/mitty93-lang/NULLIFY/tree/4e492ca27f2d3f26d797b3c72715ff6fadce7fcc/releases/CY-15-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/4e492ca27f2d3f26d797b3c72715ff6fadce7fcc/releases/CY-15-01/NULLIFY-CY-15-01-v0.1.0.zip) · 19/19 tests passed.
 
+
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.67.json)
+
+Previous featured release: [source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/4e492ca27f2d3f26d797b3c72715ff6fadce7fcc/releases/CY-15-01/v0.1.0) · [direct ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/4e492ca27f2d3f26d797b3c72715ff6fadce7fcc/releases/CY-15-01/NULLIFY-CY-15-01-v0.1.0.zip).
+
+- **BuildDiff (CY-09-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/a45433ab7b3addf9327662f0ee8c95291686bbd4/releases/CY-09-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/a45433ab7b3addf9327662f0ee8c95291686bbd4/releases/CY-09-06/NULLIFY-CY-09-06-v0.1.0.zip) · 14/14 tests passed.
+
 <a name="catalogue-current-pointer"></a>
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.67.json)
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.68.json)

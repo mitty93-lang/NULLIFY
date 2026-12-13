@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-09-06",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T12:21:20.654Z",
+  "build_tests": {
+    "passed": 14,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "a9817626962cdbf70e4c01daf15c0033a907c13dcd6aa3f9e9cf7b92dbb9f29b",
+  "archive_git_blob": "3b2ca13077f039ce1d9ba2ea41c565b9f57e7bec",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/a45433ab7b3addf9327662f0ee8c95291686bbd4/releases/CY-09-06/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/a45433ab7b3addf9327662f0ee8c95291686bbd4/releases/CY-09-06/NULLIFY-CY-09-06-v0.1.0.zip",
+  "artifact_commit": "a45433ab7b3addf9327662f0ee8c95291686bbd4",
+  "catalogue": "catalogue/manifest-v0.1.68.json",
+  "expected_base_commit": "1980fdb961511a3dbdec193e1f515aae5208be8a",
+  "category": "Reproducible builds and binary provenance",
+  "purpose": "Offline reproducible-build diagnosis comparing archive bytes, member hashes, per-member metadata and ordering."
+}

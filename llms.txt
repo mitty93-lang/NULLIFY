@@ -269,4 +269,8 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 
 - **ResponseQueue (CY-15-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/4e492ca27f2d3f26d797b3c72715ff6fadce7fcc/releases/CY-15-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/4e492ca27f2d3f26d797b3c72715ff6fadce7fcc/releases/CY-15-01/NULLIFY-CY-15-01-v0.1.0.zip) · 19/19 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.67.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.67.json)
+
+- **BuildDiff (CY-09-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/a45433ab7b3addf9327662f0ee8c95291686bbd4/releases/CY-09-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/a45433ab7b3addf9327662f0ee8c95291686bbd4/releases/CY-09-06/NULLIFY-CY-09-06-v0.1.0.zip) · 14/14 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.68.json)
