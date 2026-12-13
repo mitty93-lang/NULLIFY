@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-13 12:57 UTC): CryptoHandoff (CY-11-13) v0.1.0.** See which applications are ready to switch cryptography and which need an upgrade. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/13446d04048af37590ae3667d4f3b26b1084a505/releases/CY-11-13/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/13446d04048af37590ae3667d4f3b26b1084a505/releases/CY-11-13/NULLIFY-CY-11-13-v0.1.0.zip) · 17/17 tests passed.
+**Latest verified release at this README update (2026-12-13 13:24 UTC): ModelRoster (CY-18-01) v0.1.0.** Find AI model deployments that do not match the approved version. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/7dfd47c4a0d5a560acd5ea500aa758641a74159a/releases/CY-18-01/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/7dfd47c4a0d5a560acd5ea500aa758641a74159a/releases/CY-18-01/NULLIFY-CY-18-01-v0.1.0.zip) · 17/17 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -450,6 +450,13 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **CryptoHandoff (CY-11-13) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/13446d04048af37590ae3667d4f3b26b1084a505/releases/CY-11-13/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/13446d04048af37590ae3667d4f3b26b1084a505/releases/CY-11-13/NULLIFY-CY-11-13-v0.1.0.zip) · 17/17 tests passed.
 
+
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.72.json)
+
+Previous featured release: [source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/13446d04048af37590ae3667d4f3b26b1084a505/releases/CY-11-13/v0.1.0) · [direct ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/13446d04048af37590ae3667d4f3b26b1084a505/releases/CY-11-13/NULLIFY-CY-11-13-v0.1.0.zip).
+
+- **ModelRoster (CY-18-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/7dfd47c4a0d5a560acd5ea500aa758641a74159a/releases/CY-18-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/7dfd47c4a0d5a560acd5ea500aa758641a74159a/releases/CY-18-01/NULLIFY-CY-18-01-v0.1.0.zip) · 17/17 tests passed.
+
 <a name="catalogue-current-pointer"></a>
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.72.json)
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.73.json)

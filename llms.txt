@@ -289,4 +289,8 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 
 - **CryptoHandoff (CY-11-13) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/13446d04048af37590ae3667d4f3b26b1084a505/releases/CY-11-13/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/13446d04048af37590ae3667d4f3b26b1084a505/releases/CY-11-13/NULLIFY-CY-11-13-v0.1.0.zip) · 17/17 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.72.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.72.json)
+
+- **ModelRoster (CY-18-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/7dfd47c4a0d5a560acd5ea500aa758641a74159a/releases/CY-18-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/7dfd47c4a0d5a560acd5ea500aa758641a74159a/releases/CY-18-01/NULLIFY-CY-18-01-v0.1.0.zip) · 17/17 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.73.json)
