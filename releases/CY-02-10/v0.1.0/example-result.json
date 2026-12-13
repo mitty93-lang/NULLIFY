@@ -1,0 +1,21 @@
+{
+  "controls": {
+    "audiocapturemode": "add",
+    "audiomode": "replace",
+    "camerastoredirect": "add",
+    "devicestoredirect": "add",
+    "drivestoredirect": "replace",
+    "redirectclipboard": "replace",
+    "redirectcomports": "add",
+    "redirectdrives": "add",
+    "redirectlocation": "add",
+    "redirectprinters": "add",
+    "redirectsmartcards": "add",
+    "redirectwebauthn": "add",
+    "usbdevicestoredirect": "add"
+  },
+  "input_explicitly_restricted": false,
+  "input_sha256": "087ee685d128ab83deeced6575bd889a692767c4d2cb7a1b013a6e4122adeab3",
+  "output_sha256": "5827a6e279cfb297c4358a8168f6a38e822a07805e2f708cd6340c97d3102d4a",
+  "output_written": true
+}

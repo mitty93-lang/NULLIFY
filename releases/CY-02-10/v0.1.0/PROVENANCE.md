@@ -1,0 +1,3 @@
+# DeskLatch provenance
+
+Original implementation for NULLIFY CY-02-10, VDI and thin-client security, by Synthicsoft Labs LLC. The command uses Microsoft's public [Windows RDP file property reference](https://learn.microsoft.com/en-us/windows-server/remote/remote-desktop-services/clients/rdp-files) and [device redirection guidance](https://learn.microsoft.com/en-us/azure/virtual-desktop/configure-device-redirections) as the format and behavior references. No third-party source or live connection profiles are bundled. The included Windows-format profile is a benign fixture using a reserved nonresolving domain.

@@ -1,0 +1,14 @@
+{
+  "name": "NULLIFY DeskLatch",
+  "catalogue_id": "CY-02-10",
+  "version": "0.1.0",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "creator": "Adam Joseph Rivers",
+  "publisher": "Synthicsoft Labs LLC",
+  "repository": "https://github.com/mitty93-lang/NULLIFY",
+  "assistance": "Clue (ChatGPT)",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "runtime": "Python 3.10+ standard library",
+  "test_count": 14,
+  "entrypoint": "python desk_latch.py"
+}
