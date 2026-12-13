@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-11-12",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T04:02:06.707Z",
+  "build_tests": {
+    "passed": 11,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "cf7476b7f69f169580d901fd5d4cab6445b2bb1c6c6cd1b0ae3d404b5118b88a",
+  "archive_git_blob": "e447532de2a3c89a07e4a900e7d294bf5fe27bf6",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/2a4e9455b90a72675b425cf4489df2e22f824a71/releases/CY-11-12/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/2a4e9455b90a72675b425cf4489df2e22f824a71/releases/CY-11-12/NULLIFY-CY-11-12-v0.1.0.zip",
+  "artifact_commit": "2a4e9455b90a72675b425cf4489df2e22f824a71",
+  "catalogue": "catalogue/manifest-v0.1.49.json",
+  "expected_base_commit": "a204031fbac4e3db91db11ad54ce62fd82fb4c97",
+  "category": "Data sovereignty and residency controls",
+  "purpose": "Computes deterministic shortest documented paths from declared dataset origins to unknown or disallowed destinations and exports a review queue in JSON or CSV. Validates declarations, reports disconnected route sources, and handles replicated and cyclic routes without external access."
+}

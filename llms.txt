@@ -194,3 +194,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **OT Restore Rehearsal Gate (CY-17-13) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/bab1d2b170c4b0fa15eb64ebc15d265e6b67f04b/releases/CY-17-13/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/bab1d2b170c4b0fa15eb64ebc15d265e6b67f04b/releases/CY-17-13/NULLIFY-CY-17-13-v0.1.0.zip) · 11/11 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.48.json)
+
+- **Data Residency Route Mapper (CY-11-12) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/2a4e9455b90a72675b425cf4489df2e22f824a71/releases/CY-11-12/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/2a4e9455b90a72675b425cf4489df2e22f824a71/releases/CY-11-12/NULLIFY-CY-11-12-v0.1.0.zip) · 11/11 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.49.json)
