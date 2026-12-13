@@ -1,0 +1,20 @@
+{
+  "memberships": [
+    {
+      "activated": "2026-11-12",
+      "expires": "2026-12-12",
+      "guest": "external-x",
+      "invited": "2026-11-11",
+      "sponsor": "team-ops",
+      "state": "active",
+      "workspace": "collab-a"
+    }
+  ],
+  "workspaces": [
+    {
+      "id": "collab-a",
+      "max_guest_days": 30,
+      "pending_days": 7
+    }
+  ]
+}

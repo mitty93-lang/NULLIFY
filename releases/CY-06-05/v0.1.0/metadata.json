@@ -1,0 +1,8 @@
+{
+  "dependencies": [],
+  "id": "CY-06-05",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "name": "GuestExpiry",
+  "tests": 17,
+  "version": "0.1.0"
+}
