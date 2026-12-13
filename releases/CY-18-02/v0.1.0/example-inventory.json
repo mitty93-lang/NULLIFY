@@ -1,0 +1,35 @@
+{
+  "files": [
+    {
+      "declared_payload_bytes": 5,
+      "file": "demo.safetensors",
+      "header_bytes": 158,
+      "header_sha256": "a469e89aa7f8836357824ccaf8240ee77114421296a946fe084b64536e1fa760",
+      "metadata_field_count": 1,
+      "tensor_count": 2,
+      "tensors": [
+        {
+          "dtype": "I16",
+          "name": "scalar",
+          "offsets": [
+            3,
+            5
+          ],
+          "shape": []
+        },
+        {
+          "dtype": "U8",
+          "name": "vector",
+          "offsets": [
+            0,
+            3
+          ],
+          "shape": [
+            3
+          ]
+        }
+      ]
+    }
+  ],
+  "schema_version": 1
+}

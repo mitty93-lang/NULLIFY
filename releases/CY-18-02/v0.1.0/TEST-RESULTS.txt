@@ -1,0 +1,20 @@
+test_cli_end_to_end (test_tensor_inventory.HeaderTests.test_cli_end_to_end) ... ok
+test_directory_rejected (test_tensor_inventory.HeaderTests.test_directory_rejected) ... ok
+test_duplicate_key (test_tensor_inventory.HeaderTests.test_duplicate_key) ... ok
+test_escaped_invalid_unicode (test_tensor_inventory.HeaderTests.test_escaped_invalid_unicode) ... ok
+test_header_bounds_and_prefix (test_tensor_inventory.HeaderTests.test_header_bounds_and_prefix) ... ok
+test_nonstring_metadata (test_tensor_inventory.HeaderTests.test_nonstring_metadata) ... ok
+test_offsets (test_tensor_inventory.HeaderTests.test_offsets) ... ok
+test_overlap_gap_and_trailing (test_tensor_inventory.HeaderTests.test_overlap_gap_and_trailing) ... ok
+test_payload_is_never_read (test_tensor_inventory.HeaderTests.test_payload_is_never_read) ... ok
+test_private_metadata_not_in_report (test_tensor_inventory.HeaderTests.test_private_metadata_not_in_report) ... ok
+test_scalar_empty_and_padding (test_tensor_inventory.HeaderTests.test_scalar_empty_and_padding) ... ok
+test_shape_bounds (test_tensor_inventory.HeaderTests.test_shape_bounds) ... ok
+test_unsupported_dtype (test_tensor_inventory.HeaderTests.test_unsupported_dtype) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.105s
+
+OK
+
+Demo: 2 tensor declarations spanning 5 bytes; no weight reads.
