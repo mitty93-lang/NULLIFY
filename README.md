@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-13 16:57 UTC): CaseRelay (CY-05-09) v0.1.0.** See which abuse reports still need an owner, acknowledgment or escalation. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/754e289f3826efd077712f2f95a0e3e5d140ea03/releases/CY-05-09/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/754e289f3826efd077712f2f95a0e3e5d140ea03/releases/CY-05-09/NULLIFY-CY-05-09-v0.1.0.zip) · 17/17 tests passed.
+**Latest verified release at this README update (2026-12-13 17:19 UTC): CoverageProof (CY-13-08) v0.1.0.** Find where a required security control lacks a recent passing check. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/92b231340fa7516a03f0ce9afd23daa728fb3629/releases/CY-13-08/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/92b231340fa7516a03f0ce9afd23daa728fb3629/releases/CY-13-08/NULLIFY-CY-13-08-v0.1.0.zip) · 17/17 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -562,6 +562,13 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **CaseRelay (CY-05-09) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/754e289f3826efd077712f2f95a0e3e5d140ea03/releases/CY-05-09/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/754e289f3826efd077712f2f95a0e3e5d140ea03/releases/CY-05-09/NULLIFY-CY-05-09-v0.1.0.zip) · 17/17 tests passed.
 
+
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.88.json)
+
+Previous featured release: [source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/754e289f3826efd077712f2f95a0e3e5d140ea03/releases/CY-05-09/v0.1.0) · [direct ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/754e289f3826efd077712f2f95a0e3e5d140ea03/releases/CY-05-09/NULLIFY-CY-05-09-v0.1.0.zip).
+
+- **CoverageProof (CY-13-08) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/92b231340fa7516a03f0ce9afd23daa728fb3629/releases/CY-13-08/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/92b231340fa7516a03f0ce9afd23daa728fb3629/releases/CY-13-08/NULLIFY-CY-13-08-v0.1.0.zip) · 17/17 tests passed.
+
 <a name="catalogue-current-pointer"></a>
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.88.json)
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.89.json)

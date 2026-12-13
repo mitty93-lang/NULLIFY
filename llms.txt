@@ -353,4 +353,8 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 
 - **CaseRelay (CY-05-09) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/754e289f3826efd077712f2f95a0e3e5d140ea03/releases/CY-05-09/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/754e289f3826efd077712f2f95a0e3e5d140ea03/releases/CY-05-09/NULLIFY-CY-05-09-v0.1.0.zip) · 17/17 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.88.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.88.json)
+
+- **CoverageProof (CY-13-08) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/92b231340fa7516a03f0ce9afd23daa728fb3629/releases/CY-13-08/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/92b231340fa7516a03f0ce9afd23daa728fb3629/releases/CY-13-08/NULLIFY-CY-13-08-v0.1.0.zip) · 17/17 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.89.json)

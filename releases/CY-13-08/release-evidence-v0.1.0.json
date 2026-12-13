@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-13-08",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T17:19:28.618Z",
+  "build_tests": {
+    "passed": 17,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "57dcba363084272747496b5d1a65353bcdbc2d8c02fecafd845224e9cd8bf342",
+  "archive_git_blob": "2669d83a5536a12ef55a1b5f5f1ff3b706ac5a8e",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/92b231340fa7516a03f0ce9afd23daa728fb3629/releases/CY-13-08/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/92b231340fa7516a03f0ce9afd23daa728fb3629/releases/CY-13-08/NULLIFY-CY-13-08-v0.1.0.zip",
+  "artifact_commit": "92b231340fa7516a03f0ce9afd23daa728fb3629",
+  "catalogue": "catalogue/manifest-v0.1.89.json",
+  "expected_base_commit": "b667d0b8914107133bc5aec215489717e6c0ffc2",
+  "category": "Security control coverage and validation",
+  "purpose": "Offline reconciliation of required controls with receipt dates, outcomes, and evidence digests."
+}
