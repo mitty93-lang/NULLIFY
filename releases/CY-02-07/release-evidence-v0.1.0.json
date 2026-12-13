@@ -1,0 +1,21 @@
+{
+  "catalogue_id": "CY-02-07",
+  "scheduled_slot": "2026-12-13T21:15:00Z",
+  "publication_mode": "catch_up_after_scheduler_read_failure",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T21:45:56.835Z",
+  "build_tests": {
+    "passed": 17,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "029ccdb3431da916fcb0a06f4f19af19fcfc87a793e42092df544f53493f4fd1",
+  "archive_git_blob": "ddb6e1eb57f63d4a367756cfc4d9ba07939c9e53",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/5699d42685750a57d65224a8436529086518a390/releases/CY-02-07/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/5699d42685750a57d65224a8436529086518a390/releases/CY-02-07/NULLIFY-CY-02-07-v0.1.0.zip",
+  "artifact_commit": "5699d42685750a57d65224a8436529086518a390",
+  "catalogue": "catalogue/manifest-v0.1.105.json",
+  "expected_base_commit": "2dd42d1ad67dd451a956a81130513ff07c80bc73",
+  "category": "Mobile threat defense",
+  "purpose": "Offline mobile alert triage by device owner, episode, evidence age and latest disposition."
+}
