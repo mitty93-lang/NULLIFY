@@ -1,0 +1,26 @@
+{
+  "reports": [
+    {
+      "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "id": "r1",
+      "recipient": "staff-7",
+      "state": "pending",
+      "when": "2026-12-13T13:26:39Z"
+    },
+    {
+      "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "id": "r2",
+      "recipient": "staff-7",
+      "state": "removed",
+      "when": "2026-12-13T13:27:00Z"
+    },
+    {
+      "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "id": "r3",
+      "recipient": "staff-9",
+      "state": "pending",
+      "when": "2026-12-13T13:26:39Z"
+    }
+  ],
+  "window_minutes": 60
+}
