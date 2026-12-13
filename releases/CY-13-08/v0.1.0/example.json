@@ -1,0 +1,26 @@
+{
+  "receipts": [
+    {
+      "asset": "batch-1",
+      "control": "immutable-retention",
+      "id": "evidence-1",
+      "observed": "2026-12-13",
+      "result": "pass",
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    }
+  ],
+  "requirements": [
+    {
+      "asset": "batch-1",
+      "control": "immutable-retention",
+      "max_age_days": 3,
+      "owner": "backup"
+    },
+    {
+      "asset": "batch-2",
+      "control": "immutable-retention",
+      "max_age_days": 3,
+      "owner": "backup"
+    }
+  ]
+}
