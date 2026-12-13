@@ -1,0 +1,23 @@
+{
+  "archive_bytes": 1152,
+  "archive_files": 4,
+  "archive_sha256": "1bc8deae5d288b02b8cec50c59ac4c6bfb38465268c30f47b531d4b5d5539730",
+  "catalogue_id": "CY-08-05",
+  "differences": [],
+  "legacy_signature_members": [],
+  "package": {
+    "canonical_name": "wheelweave-demo",
+    "name": "wheelweave-demo",
+    "purelib": true,
+    "requires_distribution_names": [
+      "example-dependency"
+    ],
+    "tags": [
+      "py3-none-any"
+    ],
+    "version": "1.0",
+    "wheel_version": "1.0"
+  },
+  "record_status": "matches",
+  "schema_version": 1
+}

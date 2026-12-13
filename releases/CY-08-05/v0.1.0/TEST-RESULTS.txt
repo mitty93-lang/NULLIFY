@@ -1,0 +1,19 @@
+test_cli_code_and_credit (test_wheelweave.WheelTests.test_cli_code_and_credit) ... ok
+test_dependency_inventory (test_wheelweave.WheelTests.test_dependency_inventory) ... ok
+test_duplicate_archive_member (test_wheelweave.WheelTests.test_duplicate_archive_member) ... ok
+test_duplicate_record (test_wheelweave.WheelTests.test_duplicate_record) ... ok
+test_exact_bytes (test_wheelweave.WheelTests.test_exact_bytes) ... ok
+test_legacy_signature_report (test_wheelweave.WheelTests.test_legacy_signature_report) ... ok
+test_metadata_identity_mismatch (test_wheelweave.WheelTests.test_metadata_identity_mismatch) ... ok
+test_missing_and_unlisted (test_wheelweave.WheelTests.test_missing_and_unlisted) ... ok
+test_no_path_traversal (test_wheelweave.WheelTests.test_no_path_traversal) ... ok
+test_same_size_change (test_wheelweave.WheelTests.test_same_size_change) ... ok
+test_size_mismatch (test_wheelweave.WheelTests.test_size_mismatch) ... ok
+test_weak_digest (test_wheelweave.WheelTests.test_weak_digest) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.066s
+
+OK
+
+Independent integration: locally built setuptools wheel read successfully with matching RECORD.
