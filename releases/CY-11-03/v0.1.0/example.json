@@ -1,0 +1,18 @@
+{
+  "exceptions": [],
+  "routes": [
+    {
+      "channel": "share",
+      "destination": "partner-a",
+      "max_classification": "internal"
+    }
+  ],
+  "transfers": [
+    {
+      "channel": "share",
+      "classification": "confidential",
+      "destination": "partner-a",
+      "id": "transfer1"
+    }
+  ]
+}
