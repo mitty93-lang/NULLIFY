@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-12-12",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T10:24:05.424Z",
+  "build_tests": {
+    "passed": 12,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "901fdb24750d743e6bf98289563a99941d2356cc341b827c7297dd3f6a68e293",
+  "archive_git_blob": "67879b76eb136e890616726f9eac2b11956eb949",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/2a5736324d9452ec0e94cda811687b825b50707a/releases/CY-12-12/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/2a5736324d9452ec0e94cda811687b825b50707a/releases/CY-12-12/NULLIFY-CY-12-12-v0.1.0.zip",
+  "artifact_commit": "2a5736324d9452ec0e94cda811687b825b50707a",
+  "catalogue": "catalogue/manifest-v0.1.62.json",
+  "expected_base_commit": "1b2c41b056726e2b7b170c06462b433f07eeab65",
+  "category": "Cross-tool schema and interoperability",
+  "purpose": "Parses local RFC 5424 text, converts structured data, source severity and timestamps to an OTLP log envelope, and groups records by source host without contacting a collector."
+}

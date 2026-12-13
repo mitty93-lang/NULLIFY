@@ -246,3 +246,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **Crosswalk Delta (CY-16-10) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/0b4a130547c5041424f3635fa60db7e690e328a2/releases/CY-16-10/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/0b4a130547c5041424f3635fa60db7e690e328a2/releases/CY-16-10/NULLIFY-CY-16-10-v0.1.0.zip) · 12/12 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.61.json)
+
+- **SignalFerry (CY-12-12) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/2a5736324d9452ec0e94cda811687b825b50707a/releases/CY-12-12/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/2a5736324d9452ec0e94cda811687b825b50707a/releases/CY-12-12/NULLIFY-CY-12-12-v0.1.0.zip) · 12/12 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.62.json)
