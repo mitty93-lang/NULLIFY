@@ -1,0 +1,33 @@
+{
+  "findings": [
+    {
+      "asset": "service-x",
+      "id": "1",
+      "location": "module/a",
+      "observed": "2026-12-10T00:00:00Z",
+      "owner": "team-a",
+      "rule": "policy.example",
+      "severity": "high",
+      "source": "scanner-a",
+      "state": "open"
+    },
+    {
+      "asset": "service-x",
+      "id": "1",
+      "location": "module/a",
+      "observed": "2026-12-13T12:00:00Z",
+      "owner": "team-b",
+      "rule": "policy.example",
+      "severity": "critical",
+      "source": "scanner-b",
+      "state": "open"
+    }
+  ],
+  "sla_days": {
+    "critical": 1,
+    "high": 2,
+    "info": 60,
+    "low": 30,
+    "medium": 7
+  }
+}
