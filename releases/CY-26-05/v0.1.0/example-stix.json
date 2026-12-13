@@ -1,0 +1,29 @@
+{
+  "type": "bundle",
+  "id": "bundle--1ba36832-7850-42a9-8c20-205bc59587a2",
+  "objects": [
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--57d38526-15aa-4e05-b582-e0c2200c00bd",
+      "created": "2026-12-01T00:00:00Z",
+      "modified": "2026-12-01T00:00:00Z",
+      "name": "IANA documentation example",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "pattern": "[ipv4-addr:value = '192.0.2.17']",
+      "valid_from": "2026-12-01T00:00:00Z"
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6c9a00f3-5016-4f35-bcb9-12767f738c0e",
+      "created": "2026-12-01T00:00:00Z",
+      "modified": "2026-12-01T00:00:00Z",
+      "pattern_type": "stix",
+      "pattern": "[domain-name:value = 'retired.example.com']",
+      "valid_from": "2026-12-01T00:00:00Z",
+      "valid_until": "2026-12-02T00:00:00Z"
+    }
+  ]
+}

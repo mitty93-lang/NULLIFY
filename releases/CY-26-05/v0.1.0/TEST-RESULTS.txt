@@ -1,0 +1,7 @@
+StixBridge v0.1.0 source test results
+----------------------------------------------------------------------
+Ran 12 tests in 0.243s
+
+OK
+
+The pinned OASIS Python STIX 3.0.1 implementation independently parsed both example indicators as STIX 2.1.

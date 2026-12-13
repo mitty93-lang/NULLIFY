@@ -1,0 +1,14 @@
+{
+  "name": "NULLIFY StixBridge Indicator Review Export",
+  "catalogue_id": "CY-26-05",
+  "version": "0.1.0",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "creator": "Adam Joseph Rivers",
+  "publisher": "Synthicsoft Labs LLC",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "assistance": "Clue (ChatGPT)",
+  "repository": "https://github.com/mitty93-lang/NULLIFY",
+  "runtime": "Python 3.10+ standard library",
+  "test_count": 12,
+  "entrypoint": "python stixbridge.py"
+}
