@@ -1,0 +1,27 @@
+{
+  "policies": [
+    {
+      "max_error_basis_points": 5000,
+      "max_p95_ms": 100,
+      "min_samples": 2,
+      "model": "model-a"
+    }
+  ],
+  "requests": [
+    {
+      "id": "req-1",
+      "latency_ms": 100,
+      "model": "model-a",
+      "outcome": "ok",
+      "when": "2026-12-13T20:26:39Z"
+    },
+    {
+      "id": "req-2",
+      "latency_ms": 101,
+      "model": "model-a",
+      "outcome": "timeout",
+      "when": "2026-12-13T20:26:39Z"
+    }
+  ],
+  "window_minutes": 30
+}
