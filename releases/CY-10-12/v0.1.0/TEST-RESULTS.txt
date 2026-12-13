@@ -1,0 +1,5 @@
+FunctionSentry v0.1.0: executed local AWS schema review, policy cutoff, skipped pagination, privacy and 10,000-function tests.
+----------------------------------------------------------------------
+Ran 13 tests in 0.197s
+
+OK

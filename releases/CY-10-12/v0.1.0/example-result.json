@@ -1,0 +1,76 @@
+{
+  "as_of": "2026-12-13",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC | https://github.com/mitty93-lang/NULLIFY",
+  "export_has_continuation": false,
+  "functions": 3,
+  "policy_sha256": "3487a0a4543d3850e8ac2c4fadd4e5fb06e518759c6b46cbf18c486834024786",
+  "rows": [
+    {
+      "checks": {
+        "active_tracing": "fail",
+        "approved_runtime": "pass",
+        "maximum_timeout": "fail",
+        "minimum_memory": "pass",
+        "package_type_known": "pass",
+        "runtime_not_past_policy_date": "fail",
+        "successful_update": "pass"
+      },
+      "failed_checks": [
+        "runtime_not_past_policy_date",
+        "maximum_timeout",
+        "active_tracing"
+      ],
+      "function_arn": "arn:aws:lambda:us-east-1:012345678910:function:archive-check",
+      "package_type": "Zip",
+      "runtime": "python3.11",
+      "status": "fail",
+      "unknown_checks": [],
+      "version": "3"
+    },
+    {
+      "checks": {
+        "active_tracing": "pass",
+        "approved_runtime": "pass",
+        "maximum_timeout": "pass",
+        "minimum_memory": "pass",
+        "package_type_known": "pass",
+        "runtime_not_past_policy_date": "pass",
+        "successful_update": "pass"
+      },
+      "failed_checks": [],
+      "function_arn": "arn:aws:lambda:us-east-1:012345678910:function:docs-index",
+      "package_type": "Zip",
+      "runtime": "python3.13",
+      "status": "pass",
+      "unknown_checks": [],
+      "version": "$LATEST"
+    },
+    {
+      "checks": {
+        "active_tracing": "pass",
+        "approved_runtime": "pass",
+        "maximum_timeout": "pass",
+        "minimum_memory": "pass",
+        "package_type_known": "pass",
+        "runtime_not_past_policy_date": "pass",
+        "successful_update": "unknown"
+      },
+      "failed_checks": [],
+      "function_arn": "arn:aws:lambda:us-east-1:012345678910:function:weekly-rollup",
+      "package_type": "Zip",
+      "runtime": "python3.13",
+      "status": "unknown",
+      "unknown_checks": [
+        "successful_update"
+      ],
+      "version": "$LATEST"
+    }
+  ],
+  "schema": "nullify.function-sentry.v1",
+  "source_sha256": "807c0c492b996548615a1b1eb2f16ad63cbb1a15cf8a491946a6768af782bd53",
+  "states": {
+    "fail": 1,
+    "pass": 1,
+    "unknown": 1
+  }
+}

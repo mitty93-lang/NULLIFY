@@ -1,0 +1,21 @@
+{
+  "Functions": [
+    {
+      "FunctionArn": "arn:aws:lambda:us-east-1:012345678910:function:docs-index",
+      "Version": "$LATEST", "PackageType": "Zip", "Runtime": "python3.13",
+      "Timeout": 30, "MemorySize": 512, "TracingConfig": {"Mode":"Active"},
+      "LastUpdateStatus": "Successful"
+    },
+    {
+      "FunctionArn": "arn:aws:lambda:us-east-1:012345678910:function:archive-check",
+      "Version": "3", "PackageType": "Zip", "Runtime": "python3.11",
+      "Timeout": 60, "MemorySize": 256, "TracingConfig": {"Mode":"PassThrough"},
+      "LastUpdateStatus": "Successful"
+    },
+    {
+      "FunctionArn": "arn:aws:lambda:us-east-1:012345678910:function:weekly-rollup",
+      "Version": "$LATEST", "PackageType": "Zip", "Runtime": "python3.13",
+      "Timeout": 30, "MemorySize": 512, "TracingConfig": {"Mode":"Active"}
+    }
+  ]
+}

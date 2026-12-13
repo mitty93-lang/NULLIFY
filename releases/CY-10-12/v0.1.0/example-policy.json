@@ -1,0 +1,9 @@
+{
+  "runtimes": {"python3.13": null, "python3.11": "2026-12-01"},
+  "allow_container_image": false,
+  "max_timeout_seconds": 45,
+  "min_memory_mb": 256,
+  "require_active_tracing": true,
+  "require_customer_kms": false,
+  "require_successful_update": true
+}

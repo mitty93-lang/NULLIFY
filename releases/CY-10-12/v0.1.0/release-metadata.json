@@ -1,0 +1,14 @@
+{
+  "name": "NULLIFY FunctionSentry Runtime Policy Check",
+  "catalogue_id": "CY-10-12",
+  "version": "0.1.0",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "creator": "Adam Joseph Rivers",
+  "publisher": "Synthicsoft Labs LLC",
+  "repository": "https://github.com/mitty93-lang/NULLIFY",
+  "assistance": "Clue (ChatGPT)",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "runtime": "Python 3.10+ standard library",
+  "test_count": 13,
+  "entrypoint": "python function_sentry.py"
+}
