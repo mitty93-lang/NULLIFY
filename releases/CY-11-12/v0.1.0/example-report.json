@@ -1,0 +1,67 @@
+{
+  "datasets": [
+    {
+      "class": "restricted",
+      "dataset": "orders",
+      "declared_routes": 4,
+      "disconnected_routes": 1,
+      "reached_nodes": 4,
+      "review_count": 3
+    },
+    {
+      "class": "internal",
+      "dataset": "reference",
+      "declared_routes": 1,
+      "disconnected_routes": 0,
+      "reached_nodes": 2,
+      "review_count": 0
+    }
+  ],
+  "input_sha256": {
+    "inventory": "891986745960ba4e326ffd9eb534b9f2715ea7c152a277450265cd5432bacc04",
+    "policy": "433a6d95ef77eff42858abb3675888a1c9d0e47ee229a44668d1e2612b283beb"
+  },
+  "review": [
+    {
+      "class": "restricted",
+      "dataset": "orders",
+      "location": "US",
+      "node": "backup",
+      "reason": "outside_allowed_locations",
+      "route_ids": [
+        "r1",
+        "r2"
+      ],
+      "source_origin": "source"
+    },
+    {
+      "class": "restricted",
+      "dataset": "orders",
+      "location": null,
+      "node": "processor",
+      "reason": "location_unknown",
+      "route_ids": [
+        "r1",
+        "r3"
+      ],
+      "source_origin": "source"
+    },
+    {
+      "class": "restricted",
+      "dataset": "orders",
+      "location": null,
+      "node": null,
+      "reason": "unreachable_route_source",
+      "route_ids": [
+        "r4"
+      ],
+      "source_origin": null
+    }
+  ],
+  "schema_version": 1,
+  "summary": {
+    "catalogue_routes": 5,
+    "datasets": 2,
+    "review_rows": 3
+  }
+}

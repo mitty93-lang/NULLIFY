@@ -1,0 +1,11 @@
+{
+  "nodes":[{"id":"source","location":"DE"},{"id":"warehouse","location":"FR"},{"id":"backup","location":"US"},{"id":"processor","location":null},{"id":"orphan","location":"FR"}],
+  "datasets":[{"id":"orders","class":"restricted","origins":["source"]},{"id":"reference","class":"internal","origins":["source"]}],
+  "routes":[
+    {"id":"r1","dataset":"orders","source":"source","destination":"warehouse","operation":"replica"},
+    {"id":"r2","dataset":"orders","source":"warehouse","destination":"backup","operation":"backup"},
+    {"id":"r3","dataset":"orders","source":"warehouse","destination":"processor","operation":"processing"},
+    {"id":"r4","dataset":"orders","source":"orphan","destination":"warehouse","operation":"transfer"},
+    {"id":"r5","dataset":"reference","source":"source","destination":"backup","operation":"storage"}
+  ]
+}

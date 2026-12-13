@@ -1,0 +1,17 @@
+test_cli (test_residency_mapper.RouteTests.test_cli) ... NULLIFY | Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC | https://github.com/mitty93-lang/NULLIFY
+ok
+test_duplicate_json (test_residency_mapper.RouteTests.test_duplicate_json) ... ok
+test_duplicate_lane (test_residency_mapper.RouteTests.test_duplicate_lane) ... ok
+test_invalid_metadata (test_residency_mapper.RouteTests.test_invalid_metadata) ... ok
+test_invalid_source_node (test_residency_mapper.RouteTests.test_invalid_source_node) ... ok
+test_no_rule_fails (test_residency_mapper.RouteTests.test_no_rule_fails) ... ok
+test_permuted_cycle_is_stable (test_residency_mapper.RouteTests.test_permuted_cycle_is_stable) ... ok
+test_reference_workflow (test_residency_mapper.RouteTests.test_reference_workflow) ... ok
+test_shortest_of_two_origins (test_residency_mapper.RouteTests.test_shortest_of_two_origins) ... ok
+test_ten_thousand_routes (test_residency_mapper.RouteTests.test_ten_thousand_routes) ... ok
+test_unknown_origin (test_residency_mapper.RouteTests.test_unknown_origin) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.131s
+
+OK

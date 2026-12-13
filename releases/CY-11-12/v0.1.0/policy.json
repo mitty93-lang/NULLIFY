@@ -1,0 +1,1 @@
+{"location_rules":[{"class":"restricted","allowed_locations":["DE","FR"]},{"class":"internal","allowed_locations":["DE","FR","US"]}]}
