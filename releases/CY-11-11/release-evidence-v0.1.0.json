@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-11-11",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T14:59:13.707Z",
+  "build_tests": {
+    "passed": 17,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "389e0f39be93ab2c5e8c2ae26f3ca0e4f764eac1d95e5dd20b9b0e58647c598a",
+  "archive_git_blob": "1f5ac94ecd59d7ea5364a1f732fcb4499ada676c",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/015f60d0d9ea928f48ab851d7cb4b09b59f71ead/releases/CY-11-11/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/015f60d0d9ea928f48ab851d7cb4b09b59f71ead/releases/CY-11-11/NULLIFY-CY-11-11-v0.1.0.zip",
+  "artifact_commit": "015f60d0d9ea928f48ab851d7cb4b09b59f71ead",
+  "catalogue": "catalogue/manifest-v0.1.80.json",
+  "expected_base_commit": "33a683131743af68650df3d0f7f2f0ea3bca52b6",
+  "category": "Privacy-enhancing computation",
+  "purpose": "Offline local categorical aggregation with distinct-subject counting and small-cell plus complementary suppression."
+}
