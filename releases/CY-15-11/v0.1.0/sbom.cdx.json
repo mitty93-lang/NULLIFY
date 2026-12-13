@@ -1,0 +1,18 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [],
+  "metadata": {
+    "component": {
+      "licenses": [
+        {
+          "expression": "LicenseRef-NULLIFY-Attribution-1.0"
+        }
+      ],
+      "name": "NoticeReady",
+      "type": "application",
+      "version": "0.1.0"
+    }
+  },
+  "specVersion": "1.5",
+  "version": 1
+}

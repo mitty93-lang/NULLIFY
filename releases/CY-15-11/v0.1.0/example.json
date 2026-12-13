@@ -1,0 +1,17 @@
+{
+  "incident": "incident-example",
+  "tasks": [
+    {
+      "approval": null,
+      "audience": "affected-cohort",
+      "deadline": "2026-12-13T22:20:00Z",
+      "delivered_at": null,
+      "evidence": [],
+      "id": "notice-1",
+      "owner": "response",
+      "required_evidence": [
+        "fact-review"
+      ]
+    }
+  ]
+}
