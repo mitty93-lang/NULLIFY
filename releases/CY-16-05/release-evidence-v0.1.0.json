@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-16-05",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T20:46:41.038Z",
+  "build_tests": {
+    "passed": 17,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "18075e09ae9d0805d63e89885c6c2cd3babe6b2e34304382cc1366eff7f4ce69",
+  "archive_git_blob": "f6ba0a846f5a38ae4d9c036aa507c3d88bbacbd3",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/125a21937a05e85cef20f6099ecb47562c3f3f22/releases/CY-16-05/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/125a21937a05e85cef20f6099ecb47562c3f3f22/releases/CY-16-05/NULLIFY-CY-16-05-v0.1.0.zip",
+  "artifact_commit": "125a21937a05e85cef20f6099ecb47562c3f3f22",
+  "catalogue": "catalogue/manifest-v0.1.103.json",
+  "expected_base_commit": "5ef9c5de1f209dfa402ac0618465c5829e65e7f7",
+  "category": "Vendor security ratings",
+  "purpose": "Offline weighted vendor evidence scorecards with freshness, missing-evidence coverage, and required-criterion gates."
+}

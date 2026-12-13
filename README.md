@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-13 20:28 UTC): InferenceWindow (CY-18-07) v0.1.0.** Find which model versions missed their latency or error targets. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/a4b70fb87edc85a42556db2a27cc34a1543648e0/releases/CY-18-07/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/a4b70fb87edc85a42556db2a27cc34a1543648e0/releases/CY-18-07/NULLIFY-CY-18-07-v0.1.0.zip) · 17/17 tests passed.
+**Latest verified release at this README update (2026-12-13 20:46 UTC): VendorGrade (CY-16-05) v0.1.0.** Build an internal vendor scorecard that shows which evidence is still missing. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/125a21937a05e85cef20f6099ecb47562c3f3f22/releases/CY-16-05/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/125a21937a05e85cef20f6099ecb47562c3f3f22/releases/CY-16-05/NULLIFY-CY-16-05-v0.1.0.zip) · 17/17 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -660,6 +660,13 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **InferenceWindow (CY-18-07) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/a4b70fb87edc85a42556db2a27cc34a1543648e0/releases/CY-18-07/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/a4b70fb87edc85a42556db2a27cc34a1543648e0/releases/CY-18-07/NULLIFY-CY-18-07-v0.1.0.zip) · 17/17 tests passed.
 
+
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.102.json)
+
+Previous featured release: [source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/a4b70fb87edc85a42556db2a27cc34a1543648e0/releases/CY-18-07/v0.1.0) · [direct ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/a4b70fb87edc85a42556db2a27cc34a1543648e0/releases/CY-18-07/NULLIFY-CY-18-07-v0.1.0.zip).
+
+- **VendorGrade (CY-16-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/125a21937a05e85cef20f6099ecb47562c3f3f22/releases/CY-16-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/125a21937a05e85cef20f6099ecb47562c3f3f22/releases/CY-16-05/NULLIFY-CY-16-05-v0.1.0.zip) · 17/17 tests passed.
+
 <a name="catalogue-current-pointer"></a>
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.102.json)
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.103.json)

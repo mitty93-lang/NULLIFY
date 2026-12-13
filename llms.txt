@@ -409,4 +409,8 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 
 - **InferenceWindow (CY-18-07) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/a4b70fb87edc85a42556db2a27cc34a1543648e0/releases/CY-18-07/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/a4b70fb87edc85a42556db2a27cc34a1543648e0/releases/CY-18-07/NULLIFY-CY-18-07-v0.1.0.zip) · 17/17 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.102.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.102.json)
+
+- **VendorGrade (CY-16-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/125a21937a05e85cef20f6099ecb47562c3f3f22/releases/CY-16-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/125a21937a05e85cef20f6099ecb47562c3f3f22/releases/CY-16-05/NULLIFY-CY-16-05-v0.1.0.zip) · 17/17 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.103.json)
