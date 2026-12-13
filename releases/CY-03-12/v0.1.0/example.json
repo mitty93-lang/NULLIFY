@@ -1,0 +1,29 @@
+{
+  "baseline": [
+    {
+      "admin_up": true,
+      "device": "switch-01",
+      "mode": "trunk",
+      "mtu": 1500,
+      "port": "port1",
+      "vlans": [
+        "10-12",
+        20
+      ]
+    }
+  ],
+  "observed": [
+    {
+      "admin_up": true,
+      "device": "switch-01",
+      "mode": "trunk",
+      "mtu": 9000,
+      "port": "port1",
+      "vlans": [
+        "10-11",
+        20,
+        21
+      ]
+    }
+  ]
+}
