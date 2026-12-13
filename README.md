@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-13 18:44 UTC): ReviewRoute (CY-08-07) v0.1.0.** See whether a code change has the independent reviews its paths require. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/e13aef0cfd1e5d328a5d0b65440364409a99c9fa/releases/CY-08-07/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/e13aef0cfd1e5d328a5d0b65440364409a99c9fa/releases/CY-08-07/NULLIFY-CY-08-07-v0.1.0.zip) · 17/17 tests passed.
+**Latest verified release at this README update (2026-12-13 18:58 UTC): TraceJoin (CY-15-04) v0.1.0.** Put cloud, SaaS and identity audit exports into chronological evidence timelines. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/3b9fb766a3f2d557903fbd4716350cef9728ffd1/releases/CY-15-04/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/3b9fb766a3f2d557903fbd4716350cef9728ffd1/releases/CY-15-04/NULLIFY-CY-15-04-v0.1.0.zip) · 17/17 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -611,6 +611,13 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **ReviewRoute (CY-08-07) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/e13aef0cfd1e5d328a5d0b65440364409a99c9fa/releases/CY-08-07/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/e13aef0cfd1e5d328a5d0b65440364409a99c9fa/releases/CY-08-07/NULLIFY-CY-08-07-v0.1.0.zip) · 17/17 tests passed.
 
+
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.95.json)
+
+Previous featured release: [source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/e13aef0cfd1e5d328a5d0b65440364409a99c9fa/releases/CY-08-07/v0.1.0) · [direct ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/e13aef0cfd1e5d328a5d0b65440364409a99c9fa/releases/CY-08-07/NULLIFY-CY-08-07-v0.1.0.zip).
+
+- **TraceJoin (CY-15-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/3b9fb766a3f2d557903fbd4716350cef9728ffd1/releases/CY-15-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/3b9fb766a3f2d557903fbd4716350cef9728ffd1/releases/CY-15-04/NULLIFY-CY-15-04-v0.1.0.zip) · 17/17 tests passed.
+
 <a name="catalogue-current-pointer"></a>
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.95.json)
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.96.json)
