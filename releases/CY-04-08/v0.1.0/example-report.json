@@ -1,0 +1,79 @@
+{
+  "counts": {
+    "accounts": 2,
+    "pods": 4,
+    "projected_token_sources": 2,
+    "review": 2
+  },
+  "input_sha256": {
+    "accounts": "699c13d4f17a41dd67845639b673e91a8a828e75f77d06af900fb6ee435e0197",
+    "pods": "aab436fc9a3d8d590909aa3c0dc21c924c00736cbad3ba409b6a5cf2aa7edf10",
+    "policy": "6e55c0d21a1f3f9a6a4153b58a567f378164213950bd5a2b37d4f14b80e578bb"
+  },
+  "pods": [
+    {
+      "automount_configured": null,
+      "automount_source": "account_missing",
+      "issues": [
+        "service_account_not_in_export",
+        "no_owner_binding"
+      ],
+      "namespace": "payments",
+      "owner": null,
+      "pod": "broken",
+      "projections": [],
+      "service_account": "missing"
+    },
+    {
+      "automount_configured": false,
+      "automount_source": "service_account",
+      "issues": [],
+      "namespace": "payments",
+      "owner": "payments",
+      "pod": "cleanup",
+      "projections": [],
+      "service_account": "gateway"
+    },
+    {
+      "automount_configured": false,
+      "automount_source": "pod",
+      "issues": [],
+      "namespace": "payments",
+      "owner": "payments",
+      "pod": "gateway",
+      "projections": [
+        {
+          "audience": "payments-api",
+          "audience_status": "allowed",
+          "declared_expiration_seconds": 3600,
+          "standard_mount_shape": false,
+          "volume": "payment-token"
+        }
+      ],
+      "service_account": "gateway"
+    },
+    {
+      "automount_configured": true,
+      "automount_source": "kubernetes_default",
+      "issues": [
+        "automatic_mount_not_allowed",
+        "default_account_automatic_mount",
+        "projected_audience_not_allowed"
+      ],
+      "namespace": "payments",
+      "owner": "platform",
+      "pod": "report",
+      "projections": [
+        {
+          "audience": "other-api",
+          "audience_status": "outside_allowed_audiences",
+          "declared_expiration_seconds": null,
+          "standard_mount_shape": false,
+          "volume": "custom-token"
+        }
+      ],
+      "service_account": "default"
+    }
+  ],
+  "schema_version": 1
+}

@@ -1,0 +1,4 @@
+{"bindings":[
+ {"namespace":"payments","service_account":"default","owner":"platform","allow_automount":false,"allowed_audiences":[]},
+ {"namespace":"payments","service_account":"gateway","owner":"payments","allow_automount":false,"allowed_audiences":["payments-api"]}
+]}

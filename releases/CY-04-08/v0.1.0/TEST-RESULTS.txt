@@ -1,0 +1,17 @@
+test_bad_boolean (test_inventory.TestInventory.test_bad_boolean) ... ok
+test_cli_format_and_gate (test_inventory.TestInventory.test_cli_format_and_gate) ... NULLIFY | Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC | https://github.com/mitty93-lang/NULLIFY
+ok
+test_duplicate_bindings (test_inventory.TestInventory.test_duplicate_bindings) ... ok
+test_duplicate_json_key (test_inventory.TestInventory.test_duplicate_json_key) ... ok
+test_invalid_pagination (test_inventory.TestInventory.test_invalid_pagination) ... ok
+test_missing_account (test_inventory.TestInventory.test_missing_account) ... ok
+test_override_and_account_default (test_inventory.TestInventory.test_override_and_account_default) ... ok
+test_projection_is_independent (test_inventory.TestInventory.test_projection_is_independent) ... ok
+test_sample (test_inventory.TestInventory.test_sample) ... ok
+test_standard_mount_shape_and_implicit (test_inventory.TestInventory.test_standard_mount_shape_and_implicit) ... ok
+test_ten_thousand_pods (test_inventory.TestInventory.test_ten_thousand_pods) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.143s
+
+OK
