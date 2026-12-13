@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-04-08",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T05:21:28.462Z",
+  "build_tests": {
+    "passed": 11,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "93639db57655a001cc8734f9f23d80f77c4183e43c74b73b4dc4b3c238737cc0",
+  "archive_git_blob": "cad4e3d77c174fba700fa7c090be6c2f594468d0",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/1ddbc56c3b994585f7569e0e102f73e1b15e23b2/releases/CY-04-08/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/1ddbc56c3b994585f7569e0e102f73e1b15e23b2/releases/CY-04-08/NULLIFY-CY-04-08-v0.1.0.zip",
+  "artifact_commit": "1ddbc56c3b994585f7569e0e102f73e1b15e23b2",
+  "catalogue": "catalogue/manifest-v0.1.53.json",
+  "expected_base_commit": "734765793f9db912ca1ae4e69300a97f77dd22cb",
+  "category": "Machine and workload identities",
+  "purpose": "Consumes authorized Kubernetes PodList and ServiceAccountList exports; inventories workload identity settings, pod/service-account precedence and projected token audiences; generates a policy-linked JSON/CSV review queue without accessing a cluster."
+}
