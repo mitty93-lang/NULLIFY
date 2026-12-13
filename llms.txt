@@ -202,3 +202,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **Web Asset Integrity Lock (CY-07-09) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/7201f0a5efd57280fa33da2168afc5026ccfbe9f/releases/CY-07-09/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/7201f0a5efd57280fa33da2168afc5026ccfbe9f/releases/CY-07-09/NULLIFY-CY-07-09-v0.1.0.zip) · 12/12 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.50.json)
+
+- **WheelWeave Inspector (CY-08-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/5dceba319e24c3b067256264ba1f1a92964eda8f/releases/CY-08-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/5dceba319e24c3b067256264ba1f1a92964eda8f/releases/CY-08-05/NULLIFY-CY-08-05-v0.1.0.zip) · 12/12 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.51.json)

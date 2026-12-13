@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-08-05",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T04:46:22.602Z",
+  "build_tests": {
+    "passed": 12,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "f42a41730b4f44697dc65cd0e03907c54064bf0cc80353116f894ccca95991db",
+  "archive_git_blob": "4edefe8282ced52ac82899524dd8e4657bf73604",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/5dceba319e24c3b067256264ba1f1a92964eda8f/releases/CY-08-05/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/5dceba319e24c3b067256264ba1f1a92964eda8f/releases/CY-08-05/NULLIFY-CY-08-05-v0.1.0.zip",
+  "artifact_commit": "5dceba319e24c3b067256264ba1f1a92964eda8f",
+  "catalogue": "catalogue/manifest-v0.1.51.json",
+  "expected_base_commit": "89d988d165e7c9aa7aef0c080dab54e7acb07aba",
+  "category": "Software composition analysis (SCA)",
+  "purpose": "Read locally supplied wheel members, report distribution metadata, dependency names and platform tags, and verify recorded sizes and supported SHA digests without installing or extracting the package."
+}
