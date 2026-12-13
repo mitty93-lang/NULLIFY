@@ -1,0 +1,31 @@
+{
+  "advisories": [
+    {
+      "approved": true,
+      "audiences": [
+        "partner"
+      ],
+      "content": {
+        "summary": "Private summary",
+        "title": "Credential reset notice"
+      },
+      "expires": "2026-12-13",
+      "id": "advisory-1"
+    }
+  ],
+  "audiences": [
+    {
+      "fields": [
+        "title"
+      ],
+      "id": "partner"
+    },
+    {
+      "fields": [
+        "title",
+        "summary"
+      ],
+      "id": "internal"
+    }
+  ]
+}
