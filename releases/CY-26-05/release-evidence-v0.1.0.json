@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-26-05",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T06:15:51.143Z",
+  "build_tests": {
+    "passed": 12,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "a357366cc0da07c1174f5e5173712a585ac5984b9e48390eb56c5f5a05821717",
+  "archive_git_blob": "a84907d0a73badca416b5f1d504d4af6b3158f08",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/58c886b338e6eb622fab9c5175c0a37edc53b8c9/releases/CY-26-05/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/58c886b338e6eb622fab9c5175c0a37edc53b8c9/releases/CY-26-05/NULLIFY-CY-26-05-v0.1.0.zip",
+  "artifact_commit": "58c886b338e6eb622fab9c5175c0a37edc53b8c9",
+  "catalogue": "catalogue/manifest-v0.1.55.json",
+  "expected_base_commit": "b062e19425f77e4e743a36b298843b175cfada62",
+  "category": "Open security schemas and interoperability components",
+  "purpose": "Pinned as-of revision and validity review for unmarked atomic domain, IPv4, IPv6 and SHA-256 indicators, with CSV/JSON output and source-bundle evidence."
+}
