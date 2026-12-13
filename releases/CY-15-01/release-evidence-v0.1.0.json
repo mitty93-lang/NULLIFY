@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-15-01",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T11:46:52.541Z",
+  "build_tests": {
+    "passed": 19,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "251bc31d6edf41161327700877b1d3ec515da888087536e4aa304ba34f05fcae",
+  "archive_git_blob": "f5a2dbe004cd8a3fa98264be7a988103e25345a1",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/4e492ca27f2d3f26d797b3c72715ff6fadce7fcc/releases/CY-15-01/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/4e492ca27f2d3f26d797b3c72715ff6fadce7fcc/releases/CY-15-01/NULLIFY-CY-15-01-v0.1.0.zip",
+  "artifact_commit": "4e492ca27f2d3f26d797b3c72715ff6fadce7fcc",
+  "catalogue": "catalogue/manifest-v0.1.67.json",
+  "expected_base_commit": "9d7fc6f40055a3ba122c0a2de1255c03f67432c3",
+  "category": "Incident management and response coordination",
+  "purpose": "Offline incident coordination through validated dependencies, overdue actions, owner workloads and repeatable handoffs."
+}
