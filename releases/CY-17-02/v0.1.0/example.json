@@ -1,0 +1,26 @@
+{
+  "monitors": [
+    {
+      "id": "sensor-a",
+      "max_drop_basis_points": 100,
+      "max_errors": 1,
+      "max_gap_seconds": 60
+    }
+  ],
+  "samples": [
+    {
+      "dropped": 10,
+      "errors": 0,
+      "monitor_id": "sensor-a",
+      "received": 100,
+      "when": "2026-12-13T23:25:39Z"
+    },
+    {
+      "dropped": 11,
+      "errors": 2,
+      "monitor_id": "sensor-a",
+      "received": 199,
+      "when": "2026-12-13T23:26:39Z"
+    }
+  ]
+}
