@@ -1,0 +1,6 @@
+{
+ "schema":"crosswalk-delta.input.v1","framework":"internal-baseline","revision":"2026-Q4",
+ "requirements":[{"id":"REQ-1","title":"Review restore evidence"},{"id":"REQ-2","title":"Track privileged reviews"},{"id":"REQ-4","title":"Review critical dependency inventories"}],
+ "controls":[{"id":"CTL-1","title":"Restore exercise and handoff"},{"id":"CTL-2","title":"Privilege audit worksheet"},{"id":"CTL-SBOM","title":"Dependency inventory"}],
+ "links":[{"requirement":"REQ-1","control":"CTL-1","relation":"direct","evidence_ref":"MAP-22"},{"requirement":"REQ-2","control":"CTL-2","relation":"supporting","evidence_ref":"MAP-18"},{"requirement":"REQ-4","control":"CTL-SBOM","relation":"supporting","evidence_ref":"MAP-23"}]
+}

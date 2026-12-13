@@ -1,0 +1,138 @@
+{
+  "controls": {
+    "added": [
+      "CTL-SBOM"
+    ],
+    "removed": [
+      "CTL-NEWS"
+    ],
+    "retitled": [
+      "CTL-1"
+    ]
+  },
+  "coverage_changes": [
+    {
+      "after": {
+        "direct": [],
+        "state": "supporting_only",
+        "supporting": [
+          "CTL-2"
+        ]
+      },
+      "before": {
+        "direct": [
+          "CTL-2"
+        ],
+        "state": "direct",
+        "supporting": []
+      },
+      "requirement": "REQ-2",
+      "review": true
+    },
+    {
+      "after": null,
+      "before": {
+        "direct": [],
+        "state": "supporting_only",
+        "supporting": [
+          "CTL-NEWS"
+        ]
+      },
+      "requirement": "REQ-3",
+      "review": false
+    },
+    {
+      "after": {
+        "direct": [],
+        "state": "supporting_only",
+        "supporting": [
+          "CTL-SBOM"
+        ]
+      },
+      "before": null,
+      "requirement": "REQ-4",
+      "review": true
+    }
+  ],
+  "current_coverage": {
+    "direct": 1,
+    "supporting_only": 2,
+    "unmapped": 0
+  },
+  "framework": "internal-baseline",
+  "from_revision": "2026-Q3",
+  "input_sha256": {
+    "after": "0cafffe146ff09ec92106d9d335ddec8d4d6d72605cd983cdb6cd36797f45b15",
+    "before": "0be54750e582560cee2ea19b60a48524e125facd49f1f16a7baea16e3dd4a46f"
+  },
+  "links": [
+    {
+      "after": {
+        "evidence_ref": "MAP-22",
+        "relation": "direct"
+      },
+      "before": {
+        "evidence_ref": "MAP-17",
+        "relation": "direct"
+      },
+      "control": "CTL-1",
+      "requirement": "REQ-1"
+    },
+    {
+      "after": {
+        "evidence_ref": "MAP-18",
+        "relation": "supporting"
+      },
+      "before": {
+        "evidence_ref": "MAP-18",
+        "relation": "direct"
+      },
+      "control": "CTL-2",
+      "requirement": "REQ-2"
+    },
+    {
+      "after": null,
+      "before": {
+        "evidence_ref": "MAP-19",
+        "relation": "supporting"
+      },
+      "control": "CTL-NEWS",
+      "requirement": "REQ-3"
+    },
+    {
+      "after": {
+        "evidence_ref": "MAP-23",
+        "relation": "supporting"
+      },
+      "before": null,
+      "control": "CTL-SBOM",
+      "requirement": "REQ-4"
+    }
+  ],
+  "new_review_items": 2,
+  "requirements": {
+    "added": [
+      "REQ-4"
+    ],
+    "removed": [
+      "REQ-3"
+    ],
+    "retitled": []
+  },
+  "requirements_by_changed_control": {
+    "CTL-1": [
+      "REQ-1"
+    ],
+    "CTL-2": [
+      "REQ-2"
+    ],
+    "CTL-NEWS": [
+      "REQ-3"
+    ],
+    "CTL-SBOM": [
+      "REQ-4"
+    ]
+  },
+  "schema": "crosswalk-delta.report.v1",
+  "to_revision": "2026-Q4"
+}
