@@ -1,0 +1,36 @@
+{
+  "assets": [
+    {
+      "algorithm": "LEGACY-SIGN",
+      "criticality": 1,
+      "id": "app-sign",
+      "owner": "platform",
+      "supported": [
+        "NEW-SIGN"
+      ],
+      "use": "signature"
+    },
+    {
+      "algorithm": "LEGACY-SIGN",
+      "criticality": 1,
+      "id": "unsupported",
+      "owner": "platform",
+      "supported": [],
+      "use": "signature"
+    }
+  ],
+  "rules": [
+    {
+      "algorithm": "LEGACY-SIGN",
+      "deadline": "2027-01-01",
+      "replacement": "NEW-SIGN",
+      "use": "signature"
+    },
+    {
+      "algorithm": "NEW-SIGN",
+      "deadline": null,
+      "replacement": null,
+      "use": "signature"
+    }
+  ]
+}
