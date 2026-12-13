@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-23-05",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T02:46:11.969Z",
+  "build_tests": {
+    "passed": 11,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "f9b011c1cca69f19726bd504dfe7043925f7bf8982c6731d8bed31c27ade6007",
+  "archive_git_blob": "d53d076b497214d6b988d3b019e4119099e325d4",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/4960dde2822ebc640003f3524414e713c2173dd0/releases/CY-23-05/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/4960dde2822ebc640003f3524414e713c2173dd0/releases/CY-23-05/NULLIFY-CY-23-05-v0.1.0.zip",
+  "artifact_commit": "4960dde2822ebc640003f3524414e713c2173dd0",
+  "catalogue": "catalogue/manifest-v0.1.46.json",
+  "expected_base_commit": "f82b4b0ea859f05da27b68fec25049c8d2f87189",
+  "category": "Scam and malicious message protection",
+  "purpose": "Creates a minimized offline consumer scam receipt from declared observations, retains evidence digests, and omits bodies, live URLs and contact details."
+}
