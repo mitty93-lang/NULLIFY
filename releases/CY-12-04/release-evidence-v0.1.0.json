@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-12-04",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T16:27:56.466Z",
+  "build_tests": {
+    "passed": 17,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "0eacc070bc7e007e1d7228e19452352ac338354092600c77607b46935f0663b6",
+  "archive_git_blob": "2bd86924c9fe0be2a21cd696b84e3b563bf8ca4a",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/bad65002c136be913c1ffd20e45103338c075853/releases/CY-12-04/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/bad65002c136be913c1ffd20e45103338c075853/releases/CY-12-04/NULLIFY-CY-12-04-v0.1.0.zip",
+  "artifact_commit": "bad65002c136be913c1ffd20e45103338c075853",
+  "catalogue": "catalogue/manifest-v0.1.86.json",
+  "expected_base_commit": "b53a320a7e7d11a5714573c2766db2ff90bc5654",
+  "category": "Security data lakes and analytics",
+  "purpose": "Offline streaming security event aggregation by UTC interval with duplicate reconciliation."
+}
