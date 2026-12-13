@@ -1,0 +1,2 @@
+{"tenant": "tenant-a", "trace": "trace-a", "source": "identity", "id": "event1", "action": "sign-in", "actor": "user-opaque", "when": "2026-12-13T18:55:00Z", "sequence": 2}
+{"tenant": "tenant-a", "trace": "trace-a", "source": "identity", "id": "event2", "action": "sign-in", "actor": "user-opaque", "when": "2026-12-13T18:56:00Z", "sequence": 1}
