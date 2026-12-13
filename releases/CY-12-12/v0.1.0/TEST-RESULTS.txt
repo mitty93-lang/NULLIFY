@@ -1,0 +1,17 @@
+test_10k_records (test_signalferry.SignalTests.test_10k_records) ... ok
+test_adjacent_elements (test_signalferry.SignalTests.test_adjacent_elements) ... ok
+test_duplicate_element (test_signalferry.SignalTests.test_duplicate_element) ... ok
+test_escaped_structured_data (test_signalferry.SignalTests.test_escaped_structured_data) ... ok
+test_nil_time (test_signalferry.SignalTests.test_nil_time) ... ok
+test_offset_microseconds (test_signalferry.SignalTests.test_offset_microseconds) ... ok
+test_overlong_physical_line (test_signalferry.SignalTests.test_overlong_physical_line) ... ok
+test_rfc3164_rejected (test_signalferry.SignalTests.test_rfc3164_rejected) ... ok
+test_skip_actual_cli (test_signalferry.SignalTests.test_skip_actual_cli) ... ok
+test_strict_actual_cli (test_signalferry.SignalTests.test_strict_actual_cli) ... ok
+test_two_resource_groups (test_signalferry.SignalTests.test_two_resource_groups) ... ok
+test_unsupported_dates (test_signalferry.SignalTests.test_unsupported_dates) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.713s
+
+OK
