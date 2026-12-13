@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-13 12:21 UTC): RiskRange (CY-16-06) v0.1.0.** Compare yearly cyber loss with and without a proposed control. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/2e2db7cfc9a203109975521b4953130809ea0597/releases/CY-16-06/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/2e2db7cfc9a203109975521b4953130809ea0597/releases/CY-16-06/NULLIFY-CY-16-06-v0.1.0.zip) · 17/17 tests passed.
+**Latest verified release at this README update (2026-12-13 12:28 UTC): PulseFence (CY-12-10) v0.1.0.** Find controls that stopped checking in or reported a problem. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/3b655b2814425befef9b76c99dc8f9d6bd522ea6/releases/CY-12-10/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/3b655b2814425befef9b76c99dc8f9d6bd522ea6/releases/CY-12-10/NULLIFY-CY-12-10-v0.1.0.zip) · 17/17 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -429,6 +429,13 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **RiskRange (CY-16-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/2e2db7cfc9a203109975521b4953130809ea0597/releases/CY-16-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/2e2db7cfc9a203109975521b4953130809ea0597/releases/CY-16-06/NULLIFY-CY-16-06-v0.1.0.zip) · 17/17 tests passed.
 
+
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.69.json)
+
+Previous featured release: [source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/2e2db7cfc9a203109975521b4953130809ea0597/releases/CY-16-06/v0.1.0) · [direct ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/2e2db7cfc9a203109975521b4953130809ea0597/releases/CY-16-06/NULLIFY-CY-16-06-v0.1.0.zip).
+
+- **PulseFence (CY-12-10) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/3b655b2814425befef9b76c99dc8f9d6bd522ea6/releases/CY-12-10/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/3b655b2814425befef9b76c99dc8f9d6bd522ea6/releases/CY-12-10/NULLIFY-CY-12-10-v0.1.0.zip) · 17/17 tests passed.
+
 <a name="catalogue-current-pointer"></a>
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.69.json)
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.70.json)

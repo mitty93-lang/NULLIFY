@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-12-10",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T12:28:20.347Z",
+  "build_tests": {
+    "passed": 17,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "4ad7c531614c0da9f64019731262440ffaa6a83d7813b40af16f341624544db4",
+  "archive_git_blob": "2a906e50b3d447f05c29571700c666a5ff18865e",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/3b655b2814425befef9b76c99dc8f9d6bd522ea6/releases/CY-12-10/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/3b655b2814425befef9b76c99dc8f9d6bd522ea6/releases/CY-12-10/NULLIFY-CY-12-10-v0.1.0.zip",
+  "artifact_commit": "3b655b2814425befef9b76c99dc8f9d6bd522ea6",
+  "catalogue": "catalogue/manifest-v0.1.70.json",
+  "expected_base_commit": "9f2c6a8725a8dab128ed97e34f4872a9917c8528",
+  "category": "Security observability and control health",
+  "purpose": "Offline health and coverage audit of declared security controls from exported heartbeat telemetry; checks freshness, reported health and clock drift."
+}
