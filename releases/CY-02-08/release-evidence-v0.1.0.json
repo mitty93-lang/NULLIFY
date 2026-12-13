@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-02-08",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T01:16:10.194Z",
+  "build_tests": {
+    "passed": 11,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "edd1a8ca57a28b660d2dfc541f1b2bb102e2d78fe0d3b6f2b35ebab57ee75895",
+  "archive_git_blob": "324a2be4ad26fe0883c24657faf1e35e1cacb1dc",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/9586aa8413440721b548cc0bfc00648002ad8151/releases/CY-02-08/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/9586aa8413440721b548cc0bfc00648002ad8151/releases/CY-02-08/NULLIFY-CY-02-08-v0.1.0.zip",
+  "artifact_commit": "9586aa8413440721b548cc0bfc00648002ad8151",
+  "catalogue": "catalogue/manifest-v0.1.43.json",
+  "expected_base_commit": "bcc007656482287a905129685b4c19f6d51ee8ea",
+  "category": "Application control and allowlisting",
+  "purpose": "Compiles exact scope, owner, application, version and SHA-256 approval rules from declared local exports; ambiguous, expired and unapproved observations remain in a separate review queue."
+}

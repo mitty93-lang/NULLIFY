@@ -300,3 +300,7 @@ Read the [incident report index](docs/automation-incident-register.md) for dated
 - **Recovery Run Sheet (OF-15-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/931f0d69a0e4ed213ff7661d3b758518a8042b0b/releases/OF-15-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/931f0d69a0e4ed213ff7661d3b758518a8042b0b/releases/OF-15-04/NULLIFY-OF-15-04-v0.1.0.zip) · 11/11 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.42.json)
+
+- **Allowlist Rule Compiler (CY-02-08) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/9586aa8413440721b548cc0bfc00648002ad8151/releases/CY-02-08/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/9586aa8413440721b548cc0bfc00648002ad8151/releases/CY-02-08/NULLIFY-CY-02-08-v0.1.0.zip) · 11/11 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.43.json)
