@@ -296,3 +296,7 @@ Read the [incident report index](docs/automation-incident-register.md) for dated
 - **Consent Ledger Replay (CY-11-10) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/11ebf97f1150a73df4f3bbe95c6037f88b639520/releases/CY-11-10/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/11ebf97f1150a73df4f3bbe95c6037f88b639520/releases/CY-11-10/NULLIFY-CY-11-10-v0.1.0.zip) · 12/12 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.41.json)
+
+- **Recovery Run Sheet (OF-15-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/931f0d69a0e4ed213ff7661d3b758518a8042b0b/releases/OF-15-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/931f0d69a0e4ed213ff7661d3b758518a8042b0b/releases/OF-15-04/NULLIFY-OF-15-04-v0.1.0.zip) · 11/11 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.42.json)
