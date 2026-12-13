@@ -445,4 +445,8 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 
 - **AdmissionStamp (CY-09-08) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/2e82b88844894da5c42b30e773e1a5587139a22e/releases/CY-09-08/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/2e82b88844894da5c42b30e773e1a5587139a22e/releases/CY-09-08/NULLIFY-CY-09-08-v0.1.0.zip) · 17/17 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.111.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.111.json)
+
+- **CacheBoundary (CY-07-08) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/e0ea1883ed696b78a1ef293bfbbab53423fccfcd/releases/CY-07-08/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/e0ea1883ed696b78a1ef293bfbbab53423fccfcd/releases/CY-07-08/NULLIFY-CY-07-08-v0.1.0.zip) · 17/17 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.112.json)

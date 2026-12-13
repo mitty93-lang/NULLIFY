@@ -1,0 +1,21 @@
+{
+  "catalogue_id": "CY-07-08",
+  "scheduled_slot": "2026-12-13T22:56:39Z",
+  "publication_mode": "scheduled_fresh",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T22:56:33.190Z",
+  "build_tests": {
+    "passed": 17,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "4cec83fe857f3adbe7b3ac8ee86dd9025a5c7cf3f2659de767e68333f3aa4f1f",
+  "archive_git_blob": "99c32e61125b8cb2156210c4a122d6c89b8b84b3",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/e0ea1883ed696b78a1ef293bfbbab53423fccfcd/releases/CY-07-08/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/e0ea1883ed696b78a1ef293bfbbab53423fccfcd/releases/CY-07-08/NULLIFY-CY-07-08-v0.1.0.zip",
+  "artifact_commit": "e0ea1883ed696b78a1ef293bfbbab53423fccfcd",
+  "catalogue": "catalogue/manifest-v0.1.112.json",
+  "expected_base_commit": "22a955cfa2be50d40ffd21c24b5c9f7565826419",
+  "category": "CDN and edge security",
+  "purpose": "Offline CDN cache policy export assessment for allowed cache state, TTL and declared authentication/cookie bypass settings."
+}
