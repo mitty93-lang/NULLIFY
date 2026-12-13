@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "OF-19-02",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T05:17:30.072Z",
+  "build_tests": {
+    "passed": 13,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "4eaf0062d37747ff1e568be5b1eae023e42623b5ee0e32953c7751933d4064ef",
+  "archive_git_blob": "7249bd7e82275d30ab8c56d4d6cb48d9586cc314",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/4894a45180418404b224a0f28b89c50f436277c7/releases/OF-19-02/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/4894a45180418404b224a0f28b89c50f436277c7/releases/OF-19-02/NULLIFY-OF-19-02-v0.1.0.zip",
+  "artifact_commit": "4894a45180418404b224a0f28b89c50f436277c7",
+  "catalogue": "catalogue/manifest-v0.1.52.json",
+  "expected_base_commit": "d622e6bb1c60f7467ab3f88e91d2c6db6f99ff75",
+  "category": "Co-managed security operations center | Managed operations | Buyer: SOC leadership | Deliverable: Shared shift coverage, ticket ownership and escalation paths",
+  "purpose": "Reads a local shift plan and ticket snapshot, reports distinct-person coverage gaps, off-duty ownership, due tickets and available escalation contacts, with CSV/JSON and input hashes."
+}

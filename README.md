@@ -336,3 +336,7 @@ Read the [incident report index](docs/automation-incident-register.md) for dated
 - **WheelWeave Inspector (CY-08-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/5dceba319e24c3b067256264ba1f1a92964eda8f/releases/CY-08-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/5dceba319e24c3b067256264ba1f1a92964eda8f/releases/CY-08-05/NULLIFY-CY-08-05-v0.1.0.zip) · 12/12 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.51.json)
+
+- **ShiftLedger SOC Handoff Review (OF-19-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/4894a45180418404b224a0f28b89c50f436277c7/releases/OF-19-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/4894a45180418404b224a0f28b89c50f436277c7/releases/OF-19-02/NULLIFY-OF-19-02-v0.1.0.zip) · 13/13 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.52.json)
