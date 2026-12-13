@@ -1,0 +1,36 @@
+{
+  "components": [
+    {
+      "depends_on": [
+        "mid"
+      ],
+      "id": "app",
+      "observed_release": "2026-12-10",
+      "status": "maintained",
+      "support_through": "2027-12-10"
+    },
+    {
+      "depends_on": [
+        "leaf"
+      ],
+      "id": "mid",
+      "observed_release": "2026-12-10",
+      "status": "maintained",
+      "support_through": "2027-12-10"
+    },
+    {
+      "depends_on": [],
+      "id": "leaf",
+      "observed_release": "2026-12-10",
+      "status": "archived",
+      "support_through": "2027-12-10"
+    }
+  ],
+  "roots": [
+    "app"
+  ],
+  "thresholds": {
+    "release_age_days": 90,
+    "support_warning_days": 30
+  }
+}
