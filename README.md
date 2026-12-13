@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-13 18:58 UTC): TraceJoin (CY-15-04) v0.1.0.** Put cloud, SaaS and identity audit exports into chronological evidence timelines. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/3b9fb766a3f2d557903fbd4716350cef9728ffd1/releases/CY-15-04/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/3b9fb766a3f2d557903fbd4716350cef9728ffd1/releases/CY-15-04/NULLIFY-CY-15-04-v0.1.0.zip) · 17/17 tests passed.
+**Latest verified release at this README update (2026-12-13 19:19 UTC): DatasetGate (CY-18-09) v0.1.0.** Check training data manifests for cross-split overlaps and unapproved sources. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/20d1b67347faba5a1a7f1521c990a1718c21fa79/releases/CY-18-09/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/20d1b67347faba5a1a7f1521c990a1718c21fa79/releases/CY-18-09/NULLIFY-CY-18-09-v0.1.0.zip) · 17/17 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -618,6 +618,13 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **TraceJoin (CY-15-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/3b9fb766a3f2d557903fbd4716350cef9728ffd1/releases/CY-15-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/3b9fb766a3f2d557903fbd4716350cef9728ffd1/releases/CY-15-04/NULLIFY-CY-15-04-v0.1.0.zip) · 17/17 tests passed.
 
+
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.96.json)
+
+Previous featured release: [source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/3b9fb766a3f2d557903fbd4716350cef9728ffd1/releases/CY-15-04/v0.1.0) · [direct ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/3b9fb766a3f2d557903fbd4716350cef9728ffd1/releases/CY-15-04/NULLIFY-CY-15-04-v0.1.0.zip).
+
+- **DatasetGate (CY-18-09) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/20d1b67347faba5a1a7f1521c990a1718c21fa79/releases/CY-18-09/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/20d1b67347faba5a1a7f1521c990a1718c21fa79/releases/CY-18-09/NULLIFY-CY-18-09-v0.1.0.zip) · 17/17 tests passed.
+
 <a name="catalogue-current-pointer"></a>
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.96.json)
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.97.json)

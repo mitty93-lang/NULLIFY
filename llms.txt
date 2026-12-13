@@ -385,4 +385,8 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 
 - **TraceJoin (CY-15-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/3b9fb766a3f2d557903fbd4716350cef9728ffd1/releases/CY-15-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/3b9fb766a3f2d557903fbd4716350cef9728ffd1/releases/CY-15-04/NULLIFY-CY-15-04-v0.1.0.zip) · 17/17 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.96.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.96.json)
+
+- **DatasetGate (CY-18-09) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/20d1b67347faba5a1a7f1521c990a1718c21fa79/releases/CY-18-09/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/20d1b67347faba5a1a7f1521c990a1718c21fa79/releases/CY-18-09/NULLIFY-CY-18-09-v0.1.0.zip) · 17/17 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.97.json)

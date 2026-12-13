@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-18-09",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T19:19:00.947Z",
+  "build_tests": {
+    "passed": 17,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "bfa3248b352ad8056730f2cc78455ca55d1f36ac86a8f2eae5b53879848787df",
+  "archive_git_blob": "128960c0b8538c028fdc0fe5086285656a7cf138",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/20d1b67347faba5a1a7f1521c990a1718c21fa79/releases/CY-18-09/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/20d1b67347faba5a1a7f1521c990a1718c21fa79/releases/CY-18-09/NULLIFY-CY-18-09-v0.1.0.zip",
+  "artifact_commit": "20d1b67347faba5a1a7f1521c990a1718c21fa79",
+  "catalogue": "catalogue/manifest-v0.1.97.json",
+  "expected_base_commit": "f3e6f65f5cc145768af287ac5117f1e5b7b63844",
+  "category": "Training data integrity and privacy",
+  "purpose": "Offline training metadata gate that checks exact content/group split overlaps, duplicate IDs and source approval."
+}
