@@ -1,0 +1,30 @@
+{
+  "deployments": [
+    {
+      "deployment": "site-a",
+      "environment": "prod",
+      "model": "ctrl-sorter",
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "version": "1.0"
+    },
+    {
+      "deployment": "site-b",
+      "environment": "prod",
+      "model": "ctrl-sorter",
+      "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "version": "1.0"
+    }
+  ],
+  "registry": [
+    {
+      "allowed_environments": [
+        "prod"
+      ],
+      "model": "ctrl-sorter",
+      "owner": "platform",
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "state": "approved",
+      "version": "1.0"
+    }
+  ]
+}
