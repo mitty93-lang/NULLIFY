@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-03-11",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T19:26:38.922Z",
+  "build_tests": {
+    "passed": 17,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "8ef735994e3a49560dc165e293c47c9e74f65151b282e68e2e6053d081c0da17",
+  "archive_git_blob": "78cefe142237e3df69d3a3c2812c8cc3b43b1bfd",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/be5ea7424914d1f7c78dee7af3de0dcf2525d1c0/releases/CY-03-11/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/be5ea7424914d1f7c78dee7af3de0dcf2525d1c0/releases/CY-03-11/NULLIFY-CY-03-11-v0.1.0.zip",
+  "artifact_commit": "be5ea7424914d1f7c78dee7af3de0dcf2525d1c0",
+  "catalogue": "catalogue/manifest-v0.1.98.json",
+  "expected_base_commit": "4098230e524bc6ea3bad6c245e9be2ad35bcb05f",
+  "category": "Network packet capture and visibility",
+  "purpose": "Offline classic-PCAP record and time-bucket accounting without live collection or payload decoding."
+}
