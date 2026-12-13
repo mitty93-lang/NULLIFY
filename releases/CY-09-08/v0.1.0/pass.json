@@ -1,0 +1,22 @@
+{
+  "candidate": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "evidence": [
+    {
+      "artifact": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "attestor": "approved-runner",
+      "check": "tests",
+      "id": "r1",
+      "result": "pass",
+      "target": "staging",
+      "when": "2026-12-13T22:45:00Z"
+    }
+  ],
+  "requirements": [
+    {
+      "attestor": "approved-runner",
+      "check": "tests",
+      "max_age_minutes": 60
+    }
+  ],
+  "target": "staging"
+}
