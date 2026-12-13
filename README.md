@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-13 23:27 UTC): CounterWindow (CY-17-02) v0.1.0.** Review exported industrial monitor counters for gaps and budget overages. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/68aeccd41fcc8675f9ad6add2ec91a1bfa0ebe2e/releases/CY-17-02/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/68aeccd41fcc8675f9ad6add2ec91a1bfa0ebe2e/releases/CY-17-02/NULLIFY-CY-17-02-v0.1.0.zip) · 17/17 tests passed.
+**Latest verified release at this README update (2026-12-13 23:49 UTC): GuestExpiry (CY-06-05) v0.1.0.** Find expired guest access, unattended invitations and missing sponsors. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/c1c831692fc5688a151ba75833212b3f1e42f4b1/releases/CY-06-05/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/c1c831692fc5688a151ba75833212b3f1e42f4b1/releases/CY-06-05/NULLIFY-CY-06-05-v0.1.0.zip) · 17/17 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -744,6 +744,13 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **CounterWindow (CY-17-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/68aeccd41fcc8675f9ad6add2ec91a1bfa0ebe2e/releases/CY-17-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/68aeccd41fcc8675f9ad6add2ec91a1bfa0ebe2e/releases/CY-17-02/NULLIFY-CY-17-02-v0.1.0.zip) · 17/17 tests passed.
 
+
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.114.json)
+
+Previous featured release: [source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/68aeccd41fcc8675f9ad6add2ec91a1bfa0ebe2e/releases/CY-17-02/v0.1.0) · [direct ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/68aeccd41fcc8675f9ad6add2ec91a1bfa0ebe2e/releases/CY-17-02/NULLIFY-CY-17-02-v0.1.0.zip).
+
+- **GuestExpiry (CY-06-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/c1c831692fc5688a151ba75833212b3f1e42f4b1/releases/CY-06-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/c1c831692fc5688a151ba75833212b3f1e42f4b1/releases/CY-06-05/NULLIFY-CY-06-05-v0.1.0.zip) · 17/17 tests passed.
+
 <a name="catalogue-current-pointer"></a>
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.114.json)
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.115.json)

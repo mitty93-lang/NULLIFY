@@ -1,0 +1,21 @@
+{
+  "catalogue_id": "CY-06-05",
+  "scheduled_slot": "2026-12-13T23:45:00Z",
+  "publication_mode": "scheduled_fresh",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T23:49:46.709Z",
+  "build_tests": {
+    "passed": 17,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "9c4eb1750a9b2448ba1f675e732f1701601ef991f948e5b8e53bb9128f303cbb",
+  "archive_git_blob": "02587ad2f0828ed1d0b80cdcfa6c9d6f516b3cf5",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/c1c831692fc5688a151ba75833212b3f1e42f4b1/releases/CY-06-05/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/c1c831692fc5688a151ba75833212b3f1e42f4b1/releases/CY-06-05/NULLIFY-CY-06-05-v0.1.0.zip",
+  "artifact_commit": "c1c831692fc5688a151ba75833212b3f1e42f4b1",
+  "catalogue": "catalogue/manifest-v0.1.115.json",
+  "expected_base_commit": "e98c1c7be411d78092793fb4c6ea1a5067cebc50",
+  "category": "Collaboration and messaging security",
+  "purpose": "Offline collaboration guest invitation, sponsor, activation and expiry review."
+}
