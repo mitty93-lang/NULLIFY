@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-06-06",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T13:28:01.878Z",
+  "build_tests": {
+    "passed": 17,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "a10692495760f6936a5c22e82c0ccf125861678bcd2a5f65ea5eaf434556480b",
+  "archive_git_blob": "75fc0e773e439034561d727d454ae5c34c338038",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/9552eb4b0198c3d37ad159a0e1e2071d4ebcaaf0/releases/CY-06-06/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/9552eb4b0198c3d37ad159a0e1e2071d4ebcaaf0/releases/CY-06-06/NULLIFY-CY-06-06-v0.1.0.zip",
+  "artifact_commit": "9552eb4b0198c3d37ad159a0e1e2071d4ebcaaf0",
+  "catalogue": "catalogue/manifest-v0.1.74.json",
+  "expected_base_commit": "a6d4af84566a4e01cf011bda383bb567745d505e",
+  "category": "Phishing reporting, triage and mailbox cleanup",
+  "purpose": "Offline phishing report clustering by declared fingerprints and fixed time windows; tracks latest per-recipient review and cleanup state."
+}

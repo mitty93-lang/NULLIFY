@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-13 13:24 UTC): ModelRoster (CY-18-01) v0.1.0.** Find AI model deployments that do not match the approved version. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/7dfd47c4a0d5a560acd5ea500aa758641a74159a/releases/CY-18-01/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/7dfd47c4a0d5a560acd5ea500aa758641a74159a/releases/CY-18-01/NULLIFY-CY-18-01-v0.1.0.zip) · 17/17 tests passed.
+**Latest verified release at this README update (2026-12-13 13:28 UTC): ReportCluster (CY-06-06) v0.1.0.** Group repeat phishing reports and identify recipients who still need mailbox review. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/9552eb4b0198c3d37ad159a0e1e2071d4ebcaaf0/releases/CY-06-06/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/9552eb4b0198c3d37ad159a0e1e2071d4ebcaaf0/releases/CY-06-06/NULLIFY-CY-06-06-v0.1.0.zip) · 17/17 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -457,6 +457,13 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **ModelRoster (CY-18-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/7dfd47c4a0d5a560acd5ea500aa758641a74159a/releases/CY-18-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/7dfd47c4a0d5a560acd5ea500aa758641a74159a/releases/CY-18-01/NULLIFY-CY-18-01-v0.1.0.zip) · 17/17 tests passed.
 
+
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.73.json)
+
+Previous featured release: [source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/7dfd47c4a0d5a560acd5ea500aa758641a74159a/releases/CY-18-01/v0.1.0) · [direct ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/7dfd47c4a0d5a560acd5ea500aa758641a74159a/releases/CY-18-01/NULLIFY-CY-18-01-v0.1.0.zip).
+
+- **ReportCluster (CY-06-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/9552eb4b0198c3d37ad159a0e1e2071d4ebcaaf0/releases/CY-06-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/9552eb4b0198c3d37ad159a0e1e2071d4ebcaaf0/releases/CY-06-06/NULLIFY-CY-06-06-v0.1.0.zip) · 17/17 tests passed.
+
 <a name="catalogue-current-pointer"></a>
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.73.json)
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.74.json)
