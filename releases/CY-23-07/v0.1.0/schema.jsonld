@@ -1,0 +1,12 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "NULLIFY QuietVault Private Folder Backup",
+  "version": "0.1.0",
+  "description": "Authenticated local encrypted folder backup creation, verification and non-overwriting recovery.",
+  "codeRepository": "https://github.com/mitty93-lang/NULLIFY",
+  "author": {
+    "@type": "Person",
+    "name": "Adam Joseph Rivers"
+  }
+}

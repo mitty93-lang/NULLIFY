@@ -1,0 +1,13 @@
+{
+  "name": "NULLIFY QuietVault Private Folder Backup",
+  "catalogue_id": "CY-23-07",
+  "version": "0.1.0",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "creator": "Adam Joseph Rivers",
+  "publisher": "Synthicsoft Labs LLC",
+  "assistance": "Clue (ChatGPT)",
+  "repository": "https://github.com/mitty93-lang/NULLIFY",
+  "runtime": "Python 3.10+ and pyrage 1.4.0",
+  "test_count": 11,
+  "entrypoint": "python quietvault.py"
+}

@@ -1,0 +1,1 @@
+11 regression and integration tests, Python 3.12 with pyrage 1.4.0. Includes actual encrypted backup, verified recovery with nested Unicode and empty folders, no output on wrong passphrase or tamper, unsafe-path rejection, manifest and archive check, no destination overwrite, safe work-factor range and private passphrase-file enforcement. No files from a user account were used.
