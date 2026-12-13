@@ -1,0 +1,35 @@
+{
+  "schema": "nullify.allowlist-approvals.v1",
+  "records": [
+    {
+      "scope": "desktop-blue",
+      "app": "editor",
+      "version": "1.0",
+      "owner": "workplace",
+      "sha256": "32176e6cdb86857560b88ed2d5030f8d02c85562d6fe2de008e4ef1ef1619ece",
+      "approval_id": "APR-1",
+      "valid_from": "2026-11-01",
+      "valid_through": "2026-12-31"
+    },
+    {
+      "scope": "desktop-green",
+      "app": "viewer",
+      "version": "1.0",
+      "owner": "workplace",
+      "sha256": "40cb48ece4e8f58ea73885fe7c16ca5e3f18457238bf5c78fc5958f744309d96",
+      "approval_id": "APR-2",
+      "valid_from": "2026-11-01",
+      "valid_through": "2026-12-01"
+    },
+    {
+      "scope": "desktop-blue",
+      "app": "utility",
+      "version": "1.0",
+      "owner": "platform",
+      "sha256": "8a83ac80811a521324c94bb9cd7396fec8e68aa106118485c73fd093e825d639",
+      "approval_id": "APR-3",
+      "valid_from": "2026-11-01",
+      "valid_through": "2026-12-31"
+    }
+  ]
+}

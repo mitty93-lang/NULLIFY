@@ -1,0 +1,3 @@
+NULLIFY Allowlist Rule Compiler v0.1.0 / CY-02-08.
+11 tests passed from source and a fresh ZIP. At the declared cutoff the sample produced one exact rule, two review rows, and one unused approval. Tests cover scope and owner isolation, digest conflicts, expiration boundaries, stable order, exact digest input, duplicate approvals and CLI behavior. Run python package.py to rebuild; verify SHA256SUMS and run python -m unittest -q after extraction.
+Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC.

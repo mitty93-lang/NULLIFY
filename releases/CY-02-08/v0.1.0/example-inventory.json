@@ -1,0 +1,29 @@
+{
+  "schema": "nullify.allowlist-inventory.v1",
+  "records": [
+    {
+      "scope": "desktop-blue",
+      "app": "editor",
+      "version": "1.0",
+      "owner": "workplace",
+      "sha256": "32176e6cdb86857560b88ed2d5030f8d02c85562d6fe2de008e4ef1ef1619ece",
+      "observation_id": "OBS-1"
+    },
+    {
+      "scope": "desktop-blue",
+      "app": "editor",
+      "version": "2.0",
+      "owner": "workplace",
+      "sha256": "3c98512128be7913714607df6a5f95a8e7056ce3960c573394bfd0f08de2a0eb",
+      "observation_id": "OBS-2"
+    },
+    {
+      "scope": "desktop-green",
+      "app": "viewer",
+      "version": "1.0",
+      "owner": "workplace",
+      "sha256": "40cb48ece4e8f58ea73885fe7c16ca5e3f18457238bf5c78fc5958f744309d96",
+      "observation_id": "OBS-3"
+    }
+  ]
+}
