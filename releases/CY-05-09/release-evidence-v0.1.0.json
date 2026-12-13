@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-05-09",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T16:57:33.700Z",
+  "build_tests": {
+    "passed": 17,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "c0e85da411f1d179f99b0d755dad52320ed57b5370b723dc0c3ba2c430b0d82a",
+  "archive_git_blob": "282e4cebf5c00c86cdfebe4cdbc6cdbc4761049e",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/754e289f3826efd077712f2f95a0e3e5d140ea03/releases/CY-05-09/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/754e289f3826efd077712f2f95a0e3e5d140ea03/releases/CY-05-09/NULLIFY-CY-05-09-v0.1.0.zip",
+  "artifact_commit": "754e289f3826efd077712f2f95a0e3e5d140ea03",
+  "catalogue": "catalogue/manifest-v0.1.88.json",
+  "expected_base_commit": "c8252e5dc384c1cf036bcea5f15194a9013b31f4",
+  "category": "Abuse reporting and trust-and-safety operations",
+  "purpose": "Offline abuse report assignment, routing and acknowledgment deadline handoff using opaque metadata."
+}

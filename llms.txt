@@ -349,4 +349,8 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 
 - **BuilderWitness (CY-09-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/e14af5c6d31c3fd2cbabb4821508d1ede23c2753/releases/CY-09-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/e14af5c6d31c3fd2cbabb4821508d1ede23c2753/releases/CY-09-02/NULLIFY-CY-09-02-v0.1.0.zip) · 17/17 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.87.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.87.json)
+
+- **CaseRelay (CY-05-09) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/754e289f3826efd077712f2f95a0e3e5d140ea03/releases/CY-05-09/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/754e289f3826efd077712f2f95a0e3e5d140ea03/releases/CY-05-09/NULLIFY-CY-05-09-v0.1.0.zip) · 17/17 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.88.json)
