@@ -413,4 +413,8 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 
 - **VendorGrade (CY-16-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/125a21937a05e85cef20f6099ecb47562c3f3f22/releases/CY-16-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/125a21937a05e85cef20f6099ecb47562c3f3f22/releases/CY-16-05/NULLIFY-CY-16-05-v0.1.0.zip) · 17/17 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.103.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.103.json)
+
+- **SecretHush (CY-08-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/ec516d0f34c1abc3a6bd5097d30fe63d3ba780ab/releases/CY-08-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/ec516d0f34c1abc3a6bd5097d30fe63d3ba780ab/releases/CY-08-06/NULLIFY-CY-08-06-v0.1.0.zip) · 17/17 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.104.json)

@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-13 20:46 UTC): VendorGrade (CY-16-05) v0.1.0.** Build an internal vendor scorecard that shows which evidence is still missing. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/125a21937a05e85cef20f6099ecb47562c3f3f22/releases/CY-16-05/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/125a21937a05e85cef20f6099ecb47562c3f3f22/releases/CY-16-05/NULLIFY-CY-16-05-v0.1.0.zip) · 17/17 tests passed.
+**Latest verified release at this README update (2026-12-13 20:57 UTC): SecretHush (CY-08-06) v0.1.0.** Review text for likely embedded secrets without printing their values. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/ec516d0f34c1abc3a6bd5097d30fe63d3ba780ab/releases/CY-08-06/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/ec516d0f34c1abc3a6bd5097d30fe63d3ba780ab/releases/CY-08-06/NULLIFY-CY-08-06-v0.1.0.zip) · 17/17 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -667,6 +667,13 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **VendorGrade (CY-16-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/125a21937a05e85cef20f6099ecb47562c3f3f22/releases/CY-16-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/125a21937a05e85cef20f6099ecb47562c3f3f22/releases/CY-16-05/NULLIFY-CY-16-05-v0.1.0.zip) · 17/17 tests passed.
 
+
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.103.json)
+
+Previous featured release: [source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/125a21937a05e85cef20f6099ecb47562c3f3f22/releases/CY-16-05/v0.1.0) · [direct ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/125a21937a05e85cef20f6099ecb47562c3f3f22/releases/CY-16-05/NULLIFY-CY-16-05-v0.1.0.zip).
+
+- **SecretHush (CY-08-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/ec516d0f34c1abc3a6bd5097d30fe63d3ba780ab/releases/CY-08-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/ec516d0f34c1abc3a6bd5097d30fe63d3ba780ab/releases/CY-08-06/NULLIFY-CY-08-06-v0.1.0.zip) · 17/17 tests passed.
+
 <a name="catalogue-current-pointer"></a>
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.103.json)
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.104.json)

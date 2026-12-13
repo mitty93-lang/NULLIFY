@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-08-06",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T20:57:18.565Z",
+  "build_tests": {
+    "passed": 17,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "35ac24f6162209a32e8e5feddb9df489c3a224c051fb6a1bd0ed2f5b49c6521c",
+  "archive_git_blob": "d8aeb34a2dd3f7ca18dda60090b0f3f23c014f4b",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/ec516d0f34c1abc3a6bd5097d30fe63d3ba780ab/releases/CY-08-06/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/ec516d0f34c1abc3a6bd5097d30fe63d3ba780ab/releases/CY-08-06/NULLIFY-CY-08-06-v0.1.0.zip",
+  "artifact_commit": "ec516d0f34c1abc3a6bd5097d30fe63d3ba780ab",
+  "catalogue": "catalogue/manifest-v0.1.104.json",
+  "expected_base_commit": "74d66ccefe359d3424fdc9bd621f7c52b91a32c1",
+  "category": "Secrets detection and code hygiene",
+  "purpose": "Offline single-file redacted text hygiene checks for common private-key headers and credential-like assignments."
+}
