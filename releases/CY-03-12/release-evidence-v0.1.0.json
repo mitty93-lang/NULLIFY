@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-03-12",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T15:28:22.010Z",
+  "build_tests": {
+    "passed": 17,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "916eabc79a84978e19d5a72b167e44ba203d806c1f41beef5697e5d4c6e8f35e",
+  "archive_git_blob": "1036e8a2629b20c0795fb4d9ee76e462e3aac0a6",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/610ef1aa8e1759c74121bfb0be15eef3a060e884/releases/CY-03-12/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/610ef1aa8e1759c74121bfb0be15eef3a060e884/releases/CY-03-12/NULLIFY-CY-03-12-v0.1.0.zip",
+  "artifact_commit": "610ef1aa8e1759c74121bfb0be15eef3a060e884",
+  "catalogue": "catalogue/manifest-v0.1.82.json",
+  "expected_base_commit": "3c2d0530956d1a999ecd20729d9374b2c55c5cad",
+  "category": "Network configuration assurance",
+  "purpose": "Offline network configuration assurance comparing normalized switch-port mode, VLAN sets, MTU and admin state."
+}

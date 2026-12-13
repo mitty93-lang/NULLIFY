@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-13 15:14 UTC): ByteReceipt (CY-09-10) v0.1.0.** Check whether mirrored downloads match the publisher’s release files. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/971324e6a989cabd567b12fee1b51504bbfcff13/releases/CY-09-10/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/971324e6a989cabd567b12fee1b51504bbfcff13/releases/CY-09-10/NULLIFY-CY-09-10-v0.1.0.zip) · 18/18 tests passed.
+**Latest verified release at this README update (2026-12-13 15:28 UTC): PortBaseline (CY-03-12) v0.1.0.** Find switch-port configuration drift before a change review. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/610ef1aa8e1759c74121bfb0be15eef3a060e884/releases/CY-03-12/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/610ef1aa8e1759c74121bfb0be15eef3a060e884/releases/CY-03-12/NULLIFY-CY-03-12-v0.1.0.zip) · 17/17 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -513,6 +513,13 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **ByteReceipt (CY-09-10) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/971324e6a989cabd567b12fee1b51504bbfcff13/releases/CY-09-10/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/971324e6a989cabd567b12fee1b51504bbfcff13/releases/CY-09-10/NULLIFY-CY-09-10-v0.1.0.zip) · 18/18 tests passed.
 
+
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.81.json)
+
+Previous featured release: [source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/971324e6a989cabd567b12fee1b51504bbfcff13/releases/CY-09-10/v0.1.0) · [direct ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/971324e6a989cabd567b12fee1b51504bbfcff13/releases/CY-09-10/NULLIFY-CY-09-10-v0.1.0.zip).
+
+- **PortBaseline (CY-03-12) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/610ef1aa8e1759c74121bfb0be15eef3a060e884/releases/CY-03-12/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/610ef1aa8e1759c74121bfb0be15eef3a060e884/releases/CY-03-12/NULLIFY-CY-03-12-v0.1.0.zip) · 17/17 tests passed.
+
 <a name="catalogue-current-pointer"></a>
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.81.json)
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.82.json)
