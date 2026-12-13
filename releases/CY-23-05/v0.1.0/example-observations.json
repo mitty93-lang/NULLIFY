@@ -1,0 +1,31 @@
+{
+  "schema": "nullify.scam-observations.v1",
+  "records": [
+    {
+      "id": "demo-A",
+      "received": "2026-12-12",
+      "channel": "sms",
+      "categories": [
+        "unexpected_link",
+        "payment_request"
+      ],
+      "outcome": "received_only",
+      "links": [
+        "https://Notice.Example/a?sample=DISCARD-ME",
+        "https://notice.example/second#marker"
+      ],
+      "evidence_sha256": "fa1c3370647ab052b5c29f3d4bc6f9d37850c6c0ca3595babe0103c59ad5c4b7"
+    },
+    {
+      "id": "demo-B",
+      "received": "2026-12-13",
+      "channel": "email",
+      "categories": [
+        "impersonation_reported"
+      ],
+      "outcome": "unknown",
+      "links": [],
+      "evidence_sha256": "ac9e45b116d0f55df9a3cba9e6048939f7237f3032bbc6c2a13a7a3a06f41a19"
+    }
+  ]
+}

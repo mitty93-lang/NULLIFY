@@ -1,0 +1,12 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "NULLIFY Scam Report Receipt",
+  "version": "0.1.0",
+  "description": "Create a minimal receipt from structured consumer scam observations without copying live links or message content.",
+  "codeRepository": "https://github.com/mitty93-lang/NULLIFY",
+  "author": {
+    "@type": "Person",
+    "name": "Adam Joseph Rivers"
+  }
+}

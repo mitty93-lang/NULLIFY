@@ -1,0 +1,4 @@
+NULLIFY Scam Report Receipt v0.1.0 / CY-23-05.
+11 tests passed from source and a fresh ZIP. The sample has two observations from two channels. Two URL strings with distinct paths were reduced to one optional defanged hostname; query and fragment text stayed out. Tests cover evidenced JSON output, default omission of hostnames, IDNA host encoding, rejected credentials and literal IP URLs, bad schema or digest, sorting, and no echo on invalid records.
+Build with python package.py, verify SHA256SUMS and run python -m unittest -q from a clean extraction.
+Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC.
