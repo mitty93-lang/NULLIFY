@@ -1,0 +1,31 @@
+{
+  "budgets": [
+    {
+      "actor": "batch",
+      "max_actions": 1,
+      "max_rows": 100,
+      "operation": "read",
+      "resource": "report-table"
+    }
+  ],
+  "events": [
+    {
+      "actor": "batch",
+      "id": "evt1",
+      "operation": "read",
+      "outcome": "allowed",
+      "resource": "report-table",
+      "rows": 100,
+      "when": "2026-12-13T20:15:00Z"
+    },
+    {
+      "actor": "batch",
+      "id": "evt2",
+      "operation": "read",
+      "outcome": "allowed",
+      "resource": "report-table",
+      "rows": 1,
+      "when": "2026-12-13T20:15:00Z"
+    }
+  ]
+}
