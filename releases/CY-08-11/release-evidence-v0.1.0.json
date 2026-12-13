@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-08-11",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T12:47:36.287Z",
+  "build_tests": {
+    "passed": 17,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "df9ff27b235b15329154b154bb0334cdb478e21fd806cab9c6ae2b5a905d7c15",
+  "archive_git_blob": "99cbec5b3454e387814b2f06faa6118ca3ba32bb",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/9fd51677fe1369aa3df5f45f2071af10c1fa4b00/releases/CY-08-11/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/9fd51677fe1369aa3df5f45f2071af10c1fa4b00/releases/CY-08-11/NULLIFY-CY-08-11-v0.1.0.zip",
+  "artifact_commit": "9fd51677fe1369aa3df5f45f2071af10c1fa4b00",
+  "catalogue": "catalogue/manifest-v0.1.71.json",
+  "expected_base_commit": "818a8ae939d35e6a95d904b993337fecada621ec",
+  "category": "Defect triage and remediation workflows",
+  "purpose": "Offline defect triage by stable normalized grouping, source evidence, ownership and severity-based remediation deadlines."
+}

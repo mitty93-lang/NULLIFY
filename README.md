@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-13 12:28 UTC): PulseFence (CY-12-10) v0.1.0.** Find controls that stopped checking in or reported a problem. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/3b655b2814425befef9b76c99dc8f9d6bd522ea6/releases/CY-12-10/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/3b655b2814425befef9b76c99dc8f9d6bd522ea6/releases/CY-12-10/NULLIFY-CY-12-10-v0.1.0.zip) · 17/17 tests passed.
+**Latest verified release at this README update (2026-12-13 12:47 UTC): FixFold (CY-08-11) v0.1.0.** Turn duplicate defect reports into one list of repairs and owners. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/9fd51677fe1369aa3df5f45f2071af10c1fa4b00/releases/CY-08-11/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/9fd51677fe1369aa3df5f45f2071af10c1fa4b00/releases/CY-08-11/NULLIFY-CY-08-11-v0.1.0.zip) · 17/17 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -436,6 +436,13 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **PulseFence (CY-12-10) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/3b655b2814425befef9b76c99dc8f9d6bd522ea6/releases/CY-12-10/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/3b655b2814425befef9b76c99dc8f9d6bd522ea6/releases/CY-12-10/NULLIFY-CY-12-10-v0.1.0.zip) · 17/17 tests passed.
 
+
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.70.json)
+
+Previous featured release: [source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/3b655b2814425befef9b76c99dc8f9d6bd522ea6/releases/CY-12-10/v0.1.0) · [direct ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/3b655b2814425befef9b76c99dc8f9d6bd522ea6/releases/CY-12-10/NULLIFY-CY-12-10-v0.1.0.zip).
+
+- **FixFold (CY-08-11) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/9fd51677fe1369aa3df5f45f2071af10c1fa4b00/releases/CY-08-11/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/9fd51677fe1369aa3df5f45f2071af10c1fa4b00/releases/CY-08-11/NULLIFY-CY-08-11-v0.1.0.zip) · 17/17 tests passed.
+
 <a name="catalogue-current-pointer"></a>
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.70.json)
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.71.json)

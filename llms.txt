@@ -281,4 +281,8 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 
 - **PulseFence (CY-12-10) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/3b655b2814425befef9b76c99dc8f9d6bd522ea6/releases/CY-12-10/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/3b655b2814425befef9b76c99dc8f9d6bd522ea6/releases/CY-12-10/NULLIFY-CY-12-10-v0.1.0.zip) · 17/17 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.70.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.70.json)
+
+- **FixFold (CY-08-11) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/9fd51677fe1369aa3df5f45f2071af10c1fa4b00/releases/CY-08-11/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/9fd51677fe1369aa3df5f45f2071af10c1fa4b00/releases/CY-08-11/NULLIFY-CY-08-11-v0.1.0.zip) · 17/17 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.71.json)
