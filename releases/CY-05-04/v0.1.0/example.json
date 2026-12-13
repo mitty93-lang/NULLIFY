@@ -1,0 +1,20 @@
+{
+  "events": [
+    {
+      "currency": "USD",
+      "event": "event-a",
+      "minor": 100,
+      "operation": "authorize",
+      "payment": "payment-a",
+      "reference": "auth-a"
+    },
+    {
+      "currency": "USD",
+      "event": "event-b",
+      "minor": 101,
+      "operation": "capture",
+      "payment": "payment-a",
+      "reference": "cap-a"
+    }
+  ]
+}
