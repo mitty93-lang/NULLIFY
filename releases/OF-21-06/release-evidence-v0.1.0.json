@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "OF-21-06",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T08:20:13.179392+00:00",
+  "build_tests": {
+    "passed": 13,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "982a3b945e7abd632534ada965c414e1090183bc110d5040803fd7381b36b94f",
+  "archive_git_blob": "486030234bc399162fe1f9b76a8311f9ff30822d",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/d67f98a7d1f98f75256249f850ea0fa03701f413/releases/OF-21-06/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/d67f98a7d1f98f75256249f850ea0fa03701f413/releases/OF-21-06/NULLIFY-OF-21-06-v0.1.0.zip",
+  "artifact_commit": "d67f98a7d1f98f75256249f850ea0fa03701f413",
+  "catalogue": "catalogue/manifest-v0.1.58.json",
+  "expected_base_commit": "f6da89fb5a279e0305be645a96ac45fdb07bd3c4",
+  "category": "Role-based professional training",
+  "purpose": "Convert local LMS completion and assessment exports into role-based curriculum actions, renewal and reassessment queues, and team coverage."
+}

@@ -230,3 +230,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **DeskLatch (CY-02-10) v0.1.0**: create a separate restricted Remote Desktop profile. [Source](https://github.com/mitty93-lang/NULLIFY/tree/b99bfad21b4b797a161715d75bac0e8c1fb7d36f/releases/CY-02-10/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/b99bfad21b4b797a161715d75bac0e8c1fb7d36f/releases/CY-02-10/NULLIFY-CY-02-10-v0.1.0.zip) · [Receipt](releases/CY-02-10/release-evidence-v0.1.0.json); 14/14 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.57.json)
+
+- **CourseWeave (OF-21-06) v0.1.0**: role-specific training plans from LMS exports. [Source](https://github.com/mitty93-lang/NULLIFY/tree/d67f98a7d1f98f75256249f850ea0fa03701f413/releases/OF-21-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/d67f98a7d1f98f75256249f850ea0fa03701f413/releases/OF-21-06/NULLIFY-OF-21-06-v0.1.0.zip) · 13 tests passed.
+
+[Current catalogue v0.1.58](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.58.json)
