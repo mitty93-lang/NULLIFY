@@ -1,0 +1,21 @@
+{
+  "catalogue_id": "CY-09-08",
+  "scheduled_slot": "2026-12-13T22:45:00Z",
+  "publication_mode": "scheduled_fresh",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T22:46:38.535Z",
+  "build_tests": {
+    "passed": 17,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "8e0f36664b750d35964ee86a65bb1dbe69fd64be8e266e3328eb7fa0770d0fa7",
+  "archive_git_blob": "c566cb490aa75e64c4068360c5420980e4cda864",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/2e82b88844894da5c42b30e773e1a5587139a22e/releases/CY-09-08/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/2e82b88844894da5c42b30e773e1a5587139a22e/releases/CY-09-08/NULLIFY-CY-09-08-v0.1.0.zip",
+  "artifact_commit": "2e82b88844894da5c42b30e773e1a5587139a22e",
+  "catalogue": "catalogue/manifest-v0.1.111.json",
+  "expected_base_commit": "8c978c63c2a6e390828b58d7fa16c13fc6b4782d",
+  "category": "Release policy and admission gates",
+  "purpose": "Offline exact-digest and environment-specific release gate for independently authenticated evidence exports."
+}
