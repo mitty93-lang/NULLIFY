@@ -1,0 +1,23 @@
+{
+  "images": [
+    {
+      "debug_enabled": true,
+      "id": "candidate-a",
+      "model": "sensor-a",
+      "rollback_protected": true,
+      "secure_boot": true,
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "version": "2.0"
+    }
+  ],
+  "rules": [
+    {
+      "debug_enabled": false,
+      "model": "sensor-a",
+      "rollback_protected": true,
+      "secure_boot": true,
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "version": "2.0"
+    }
+  ]
+}
