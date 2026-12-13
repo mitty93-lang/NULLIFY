@@ -1,0 +1,21 @@
+{
+  "catalogue_id": "CY-01-05",
+  "scheduled_slot": "2026-12-13T23:15:00Z",
+  "publication_mode": "scheduled_fresh",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T23:14:29.289Z",
+  "build_tests": {
+    "passed": 17,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "aa55b1c8e0d6ad94318d6abd865e4533de94972903a4adfa9e9654ec6047d30d",
+  "archive_git_blob": "1f0571dedc0eddd076aa62316e100f516426cbd3",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/2f41cca555c7d8dba0f00335d479e5d6e89c7342/releases/CY-01-05/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/2f41cca555c7d8dba0f00335d479e5d6e89c7342/releases/CY-01-05/NULLIFY-CY-01-05-v0.1.0.zip",
+  "artifact_commit": "2f41cca555c7d8dba0f00335d479e5d6e89c7342",
+  "catalogue": "catalogue/manifest-v0.1.113.json",
+  "expected_base_commit": "ce79cedb9e2a45d197964f34a9886d930a9069ec",
+  "category": "Physical tamper detection",
+  "purpose": "Offline physical seal inspection reconciliation with stale, missing, conflicting and mismatched telemetry."
+}
