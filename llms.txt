@@ -425,4 +425,8 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 
 - **ReleaseSieve (CY-11-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/a352be2bafed0c2559a1016b1c04f5f719991434/releases/CY-11-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/a352be2bafed0c2559a1016b1c04f5f719991434/releases/CY-11-03/NULLIFY-CY-11-03-v0.1.0.zip) · 17/17 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.106.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.106.json)
+
+- **URLPolicyCheck (CY-07-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/4e32fc60e47d758f6af3cdb73ba504f716cc7481/releases/CY-07-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/4e32fc60e47d758f6af3cdb73ba504f716cc7481/releases/CY-07-05/NULLIFY-CY-07-05-v0.1.0.zip) · 17/17 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.107.json)

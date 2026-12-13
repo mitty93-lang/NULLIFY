@@ -1,0 +1,21 @@
+{
+  "catalogue_id": "CY-07-05",
+  "scheduled_slot": "2026-12-13T21:45:00Z",
+  "publication_mode": "scheduled_fresh",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T21:46:47.774Z",
+  "build_tests": {
+    "passed": 17,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "cec06872fc66f54de795caff0a22ec31f598b800309a6cf5d7e4c710fe396fbb",
+  "archive_git_blob": "781af10d1469efb79620da57f3096fb9928e8b85",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/4e32fc60e47d758f6af3cdb73ba504f716cc7481/releases/CY-07-05/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/4e32fc60e47d758f6af3cdb73ba504f716cc7481/releases/CY-07-05/NULLIFY-CY-07-05-v0.1.0.zip",
+  "artifact_commit": "4e32fc60e47d758f6af3cdb73ba504f716cc7481",
+  "catalogue": "catalogue/manifest-v0.1.107.json",
+  "expected_base_commit": "b7e5fbc0e6d0ab7b79dee25afb00c31834d59a04",
+  "category": "Secure web gateway and content filtering",
+  "purpose": "Offline exact-label filtering preflight for operator-supplied URL records; no target contact."
+}
