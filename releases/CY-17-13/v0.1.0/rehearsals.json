@@ -1,0 +1,44 @@
+{
+  "rehearsals": [
+    {
+      "asset": "demo-a",
+      "exercise_id": "ex-1",
+      "baseline": "B1",
+      "bundle_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "incident_at": "2026-12-12T12:00:00Z",
+      "finished_at": "2026-12-12T12:05:00Z",
+      "restored_point_at": "2026-12-12T11:59:00Z",
+      "outcome": "success"
+    },
+    {
+      "asset": "demo-b",
+      "exercise_id": "ex-2",
+      "baseline": "B1",
+      "bundle_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "incident_at": "2026-12-12T12:00:00Z",
+      "finished_at": "2026-12-12T12:06:00Z",
+      "restored_point_at": "2026-12-12T11:58:59Z",
+      "outcome": "success"
+    },
+    {
+      "asset": "demo-c",
+      "exercise_id": "ex-3",
+      "baseline": "B1",
+      "bundle_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "incident_at": "2026-12-12T12:00:00Z",
+      "finished_at": "2026-12-12T12:05:00Z",
+      "restored_point_at": "2026-12-12T11:59:00Z",
+      "outcome": "success"
+    },
+    {
+      "asset": "demo-d",
+      "exercise_id": "ex-4",
+      "baseline": "B1",
+      "bundle_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "incident_at": "2026-12-12T12:00:00Z",
+      "finished_at": "2026-12-12T12:05:00Z",
+      "restored_point_at": null,
+      "outcome": "failed"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "NULLIFY OT Restore Rehearsal Gate",
+  "version": "0.1.0",
+  "description": "Qualify declared OT restore rehearsals against exact recovery baselines and time objectives.",
+  "codeRepository": "https://github.com/mitty93-lang/NULLIFY",
+  "author": {
+    "@type": "Person",
+    "name": "Adam Joseph Rivers"
+  }
+}

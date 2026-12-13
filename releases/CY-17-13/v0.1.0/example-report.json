@@ -1,0 +1,65 @@
+{
+  "as_of": "2026-12-12T13:00:00Z",
+  "assets": [
+    {
+      "asset": "demo-a",
+      "baseline": "B1",
+      "evidence_age_seconds": 3300,
+      "exercise_id": "ex-1",
+      "expected_bundle_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "incompatible_receipts": 0,
+      "reasons": [],
+      "recovery_point_loss_seconds": 60,
+      "restore_duration_seconds": 300,
+      "status": "meets_objectives"
+    },
+    {
+      "asset": "demo-b",
+      "baseline": "B1",
+      "evidence_age_seconds": 3240,
+      "exercise_id": "ex-2",
+      "expected_bundle_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "incompatible_receipts": 0,
+      "reasons": [
+        "rto_exceeded",
+        "rpo_exceeded"
+      ],
+      "recovery_point_loss_seconds": 61,
+      "restore_duration_seconds": 360,
+      "status": "review_required"
+    },
+    {
+      "asset": "demo-c",
+      "baseline": "B1",
+      "expected_bundle_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "incompatible_receipts": 1,
+      "reasons": [
+        "no_compatible_rehearsal"
+      ],
+      "status": "review_required"
+    },
+    {
+      "asset": "demo-d",
+      "baseline": "B1",
+      "evidence_age_seconds": 3300,
+      "exercise_id": "ex-4",
+      "expected_bundle_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "incompatible_receipts": 0,
+      "reasons": [
+        "last_rehearsal_failed"
+      ],
+      "recovery_point_loss_seconds": null,
+      "restore_duration_seconds": 300,
+      "status": "review_required"
+    }
+  ],
+  "counts": {
+    "meets_objectives": 1,
+    "review_required": 3
+  },
+  "input_sha256": {
+    "evidence": "62171dc7e0edcf894b7f76c2ca1c9296e1e8c8d5ead215654871266f5b04fab1",
+    "policy": "0f6c52271dd847218247a4d7ac082ef0dd8578e7cad61aceb33270b3c586987b"
+  },
+  "schema_version": 1
+}

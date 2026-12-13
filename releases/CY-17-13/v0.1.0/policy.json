@@ -1,0 +1,36 @@
+{
+  "assets": [
+    {
+      "asset": "demo-a",
+      "baseline": "B1",
+      "bundle_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "max_age_seconds": 3600,
+      "rto_seconds": 300,
+      "rpo_seconds": 60
+    },
+    {
+      "asset": "demo-b",
+      "baseline": "B1",
+      "bundle_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "max_age_seconds": 3600,
+      "rto_seconds": 300,
+      "rpo_seconds": 60
+    },
+    {
+      "asset": "demo-c",
+      "baseline": "B1",
+      "bundle_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "max_age_seconds": 3600,
+      "rto_seconds": 300,
+      "rpo_seconds": 60
+    },
+    {
+      "asset": "demo-d",
+      "baseline": "B1",
+      "bundle_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "max_age_seconds": 3600,
+      "rto_seconds": 300,
+      "rpo_seconds": 60
+    }
+  ]
+}
