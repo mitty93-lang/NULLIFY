@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-13 16:27 UTC): EventBuckets (CY-12-04) v0.1.0.** Turn exported security events into counts by time, source, and outcome. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/bad65002c136be913c1ffd20e45103338c075853/releases/CY-12-04/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/bad65002c136be913c1ffd20e45103338c075853/releases/CY-12-04/NULLIFY-CY-12-04-v0.1.0.zip) · 17/17 tests passed.
+**Latest verified release at this README update (2026-12-13 16:45 UTC): BuilderWitness (CY-09-02) v0.1.0.** Check whether each build has the provenance its release policy requires. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/e14af5c6d31c3fd2cbabb4821508d1ede23c2753/releases/CY-09-02/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/e14af5c6d31c3fd2cbabb4821508d1ede23c2753/releases/CY-09-02/NULLIFY-CY-09-02-v0.1.0.zip) · 17/17 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -548,6 +548,13 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **EventBuckets (CY-12-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/bad65002c136be913c1ffd20e45103338c075853/releases/CY-12-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/bad65002c136be913c1ffd20e45103338c075853/releases/CY-12-04/NULLIFY-CY-12-04-v0.1.0.zip) · 17/17 tests passed.
 
+
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.86.json)
+
+Previous featured release: [source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/bad65002c136be913c1ffd20e45103338c075853/releases/CY-12-04/v0.1.0) · [direct ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/bad65002c136be913c1ffd20e45103338c075853/releases/CY-12-04/NULLIFY-CY-12-04-v0.1.0.zip).
+
+- **BuilderWitness (CY-09-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/e14af5c6d31c3fd2cbabb4821508d1ede23c2753/releases/CY-09-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/e14af5c6d31c3fd2cbabb4821508d1ede23c2753/releases/CY-09-02/NULLIFY-CY-09-02-v0.1.0.zip) · 17/17 tests passed.
+
 <a name="catalogue-current-pointer"></a>
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.86.json)
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.87.json)

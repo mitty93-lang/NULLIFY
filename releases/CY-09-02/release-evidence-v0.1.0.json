@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-09-02",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T16:45:19.626Z",
+  "build_tests": {
+    "passed": 17,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "ea6dbe32ae1ce0a788a78ab4e9f9ca273b9fe4dd2c82a0600dac980051d5c534",
+  "archive_git_blob": "e6eb83a66821f729e44acbff61cc52aeabfcb51b",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/e14af5c6d31c3fd2cbabb4821508d1ede23c2753/releases/CY-09-02/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/e14af5c6d31c3fd2cbabb4821508d1ede23c2753/releases/CY-09-02/NULLIFY-CY-09-02-v0.1.0.zip",
+  "artifact_commit": "e14af5c6d31c3fd2cbabb4821508d1ede23c2753",
+  "catalogue": "catalogue/manifest-v0.1.87.json",
+  "expected_base_commit": "eee68db5167d459fe3dbbcc58daf6303502214f5",
+  "category": "Build provenance and attestations",
+  "purpose": "Offline release provenance validation of builder, source revision, subject digest and required input materials."
+}
