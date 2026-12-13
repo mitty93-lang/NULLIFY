@@ -226,3 +226,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **FunctionSentry Runtime Policy Check (CY-10-12) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/e7d437fe1fbd3f1c0a2809a640307799db28d9ae/releases/CY-10-12/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/e7d437fe1fbd3f1c0a2809a640307799db28d9ae/releases/CY-10-12/NULLIFY-CY-10-12-v0.1.0.zip) · 13/13 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.56.json)
+
+- **DeskLatch (CY-02-10) v0.1.0**: create a separate restricted Remote Desktop profile. [Source](https://github.com/mitty93-lang/NULLIFY/tree/b99bfad21b4b797a161715d75bac0e8c1fb7d36f/releases/CY-02-10/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/b99bfad21b4b797a161715d75bac0e8c1fb7d36f/releases/CY-02-10/NULLIFY-CY-02-10-v0.1.0.zip) · [Receipt](releases/CY-02-10/release-evidence-v0.1.0.json); 14/14 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.57.json)

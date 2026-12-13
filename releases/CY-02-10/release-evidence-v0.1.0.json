@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-02-10",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T07:20:39.019154+00:00",
+  "build_tests": {
+    "passed": 14,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "7bee6845ced289d5f9cfe7f245872a78b7ecec6c8bb033e89586d995674adc3b",
+  "archive_git_blob": "c02e4179928878597a597fa996a76b077eb68b8d",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/b99bfad21b4b797a161715d75bac0e8c1fb7d36f/releases/CY-02-10/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/b99bfad21b4b797a161715d75bac0e8c1fb7d36f/releases/CY-02-10/NULLIFY-CY-02-10-v0.1.0.zip",
+  "artifact_commit": "b99bfad21b4b797a161715d75bac0e8c1fb7d36f",
+  "catalogue": "catalogue/manifest-v0.1.57.json",
+  "expected_base_commit": "38d2a1f48a91b98dfa10987994535e79bb355ee1",
+  "category": "VDI and thin-client security",
+  "purpose": "Audit unsigned Windows-format Remote Desktop exports and make a separate copy with 13 explicit restricted redirection and audio settings; no connection is made."
+}
