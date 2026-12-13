@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-13 18:16 UTC): ExtensionFence (CY-07-06) v0.1.0.** Find installed browser extensions with unapproved versions or permissions. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/85e93e8299a08aba683d8d6daa947c9ec1b66b84/releases/CY-07-06/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/85e93e8299a08aba683d8d6daa947c9ec1b66b84/releases/CY-07-06/NULLIFY-CY-07-06-v0.1.0.zip) · 17/17 tests passed.
+**Latest verified release at this README update (2026-12-13 18:28 UTC): KeyCycle (CY-11-06) v0.1.0.** Find vault keys that need rotation or lack a rotation record. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/5ad95d23b7e7b685db2d8a8d4346ee32ef4e3a30/releases/CY-11-06/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/5ad95d23b7e7b685db2d8a8d4346ee32ef4e3a30/releases/CY-11-06/NULLIFY-CY-11-06-v0.1.0.zip) · 17/17 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -597,6 +597,13 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **ExtensionFence (CY-07-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/85e93e8299a08aba683d8d6daa947c9ec1b66b84/releases/CY-07-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/85e93e8299a08aba683d8d6daa947c9ec1b66b84/releases/CY-07-06/NULLIFY-CY-07-06-v0.1.0.zip) · 17/17 tests passed.
 
+
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.93.json)
+
+Previous featured release: [source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/85e93e8299a08aba683d8d6daa947c9ec1b66b84/releases/CY-07-06/v0.1.0) · [direct ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/85e93e8299a08aba683d8d6daa947c9ec1b66b84/releases/CY-07-06/NULLIFY-CY-07-06-v0.1.0.zip).
+
+- **KeyCycle (CY-11-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/5ad95d23b7e7b685db2d8a8d4346ee32ef4e3a30/releases/CY-11-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/5ad95d23b7e7b685db2d8a8d4346ee32ef4e3a30/releases/CY-11-06/NULLIFY-CY-11-06-v0.1.0.zip) · 17/17 tests passed.
+
 <a name="catalogue-current-pointer"></a>
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.93.json)
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.94.json)

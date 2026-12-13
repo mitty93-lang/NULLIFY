@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-11-06",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T18:28:22.300Z",
+  "build_tests": {
+    "passed": 17,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "6b01921d4e4a4c1bb147e14be72e279bbb4cfe1865bbedb68e6fa616b1b6e997",
+  "archive_git_blob": "19a286192e9616ff3b875701f4a1ee21a899d42a",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/5ad95d23b7e7b685db2d8a8d4346ee32ef4e3a30/releases/CY-11-06/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/5ad95d23b7e7b685db2d8a8d4346ee32ef4e3a30/releases/CY-11-06/NULLIFY-CY-11-06-v0.1.0.zip",
+  "artifact_commit": "5ad95d23b7e7b685db2d8a8d4346ee32ef4e3a30",
+  "catalogue": "catalogue/manifest-v0.1.94.json",
+  "expected_base_commit": "1a388e952ff38746b1fb91cb738670773beffa9f",
+  "category": "Key management, vaults and hardware security modules",
+  "purpose": "Offline operational rotation queue from approved policies and supplied vault/HSM inventory metadata."
+}
