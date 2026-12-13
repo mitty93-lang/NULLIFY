@@ -1,0 +1,3 @@
+# local demonstration
+EXAMPLE_API_KEY=simulated-fixture-value
+-----BEGIN PRIVATE KEY-----
