@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-13 10:47 UTC): PatchQueue (CY-13-04) v0.1.0.** [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/526bf69be5b243b9b3a66bd0027aa02c30cc4e7d/releases/CY-13-04/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/526bf69be5b243b9b3a66bd0027aa02c30cc4e7d/releases/CY-13-04/NULLIFY-CY-13-04-v0.1.0.zip) · 13/13 tests passed.
+**Latest verified release at this README update (2026-12-13 11:18 UTC): GrantBoundary (CY-11-16) v0.1.0.** Reconcile exported data access with time-limited approvals. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/10aae09ecc09a2a9da46c211653cab81d2ce7223/releases/CY-11-16/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/10aae09ecc09a2a9da46c211653cab81d2ce7223/releases/CY-11-16/NULLIFY-CY-11-16-v0.1.0.zip) · 16/16 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -393,6 +393,13 @@ Read the [incident report index](docs/automation-incident-register.md) for dated
 
 - **PatchQueue (CY-13-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/526bf69be5b243b9b3a66bd0027aa02c30cc4e7d/releases/CY-13-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/526bf69be5b243b9b3a66bd0027aa02c30cc4e7d/releases/CY-13-04/NULLIFY-CY-13-04-v0.1.0.zip) · 13/13 tests passed.
 
+
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.64.json)
+
+Previous featured release: [source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/526bf69be5b243b9b3a66bd0027aa02c30cc4e7d/releases/CY-13-04/v0.1.0) · [direct ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/526bf69be5b243b9b3a66bd0027aa02c30cc4e7d/releases/CY-13-04/NULLIFY-CY-13-04-v0.1.0.zip).
+
+- **GrantBoundary (CY-11-16) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/10aae09ecc09a2a9da46c211653cab81d2ce7223/releases/CY-11-16/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/10aae09ecc09a2a9da46c211653cab81d2ce7223/releases/CY-11-16/NULLIFY-CY-11-16-v0.1.0.zip) · 16/16 tests passed.
+
 <a name="catalogue-current-pointer"></a>
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.64.json)
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.65.json)

@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-11-16",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T11:18:05.949Z",
+  "build_tests": {
+    "passed": 16,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "b2400ac3d210db784e303231f7e2096d3474d2627022e1841d7514255c37d2c5",
+  "archive_git_blob": "15e2e581e68f39756742d31508c4f97b756c48f6",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/10aae09ecc09a2a9da46c211653cab81d2ce7223/releases/CY-11-16/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/10aae09ecc09a2a9da46c211653cab81d2ce7223/releases/CY-11-16/NULLIFY-CY-11-16-v0.1.0.zip",
+  "artifact_commit": "10aae09ecc09a2a9da46c211653cab81d2ce7223",
+  "catalogue": "catalogue/manifest-v0.1.65.json",
+  "expected_base_commit": "ab566813930c3d24c6c08693c945f34e7518635d",
+  "category": "Data access governance and audit",
+  "purpose": "Offline reconciliation of exported subject/resource/role grants against declared UTC approval windows, with a decision queue and JSON/CSV outputs."
+}
