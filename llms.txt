@@ -198,3 +198,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **Data Residency Route Mapper (CY-11-12) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/2a4e9455b90a72675b425cf4489df2e22f824a71/releases/CY-11-12/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/2a4e9455b90a72675b425cf4489df2e22f824a71/releases/CY-11-12/NULLIFY-CY-11-12-v0.1.0.zip) · 11/11 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.49.json)
+
+- **Web Asset Integrity Lock (CY-07-09) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/7201f0a5efd57280fa33da2168afc5026ccfbe9f/releases/CY-07-09/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/7201f0a5efd57280fa33da2168afc5026ccfbe9f/releases/CY-07-09/NULLIFY-CY-07-09-v0.1.0.zip) · 12/12 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.50.json)

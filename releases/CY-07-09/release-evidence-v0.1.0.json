@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-07-09",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T04:16:46.500Z",
+  "build_tests": {
+    "passed": 12,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "6978819a6a78df29b7f5a9273a741130f6c982ccc3492b065203da6a24f13580",
+  "archive_git_blob": "7cbccc2da3697274aeceda061976fc4206a23621",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/7201f0a5efd57280fa33da2168afc5026ccfbe9f/releases/CY-07-09/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/7201f0a5efd57280fa33da2168afc5026ccfbe9f/releases/CY-07-09/NULLIFY-CY-07-09-v0.1.0.zip",
+  "artifact_commit": "7201f0a5efd57280fa33da2168afc5026ccfbe9f",
+  "catalogue": "catalogue/manifest-v0.1.50.json",
+  "expected_base_commit": "12dacba6beab0d661e9707d5d47c0b7e92d8e79a",
+  "category": "Client-side web and payment-page integrity",
+  "purpose": "Generate versionable SHA-384 or SHA-512 asset locks and ordered SRI tags from approved local release files, then verify staging copies without fetching network resources."
+}
