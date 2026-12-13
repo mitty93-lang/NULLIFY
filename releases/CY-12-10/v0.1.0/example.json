@@ -1,0 +1,24 @@
+{
+  "controls": [
+    {
+      "cadence_seconds": 60,
+      "grace_seconds": 15,
+      "id": "job",
+      "owner": "ops"
+    },
+    {
+      "cadence_seconds": 60,
+      "grace_seconds": 15,
+      "id": "backup",
+      "owner": "ops"
+    }
+  ],
+  "events": [
+    {
+      "control": "job",
+      "health": "ok",
+      "when": "2026-12-13T12:26:00Z"
+    }
+  ],
+  "future_tolerance_seconds": 5
+}
