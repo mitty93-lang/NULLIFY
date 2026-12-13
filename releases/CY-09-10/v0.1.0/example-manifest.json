@@ -1,0 +1,10 @@
+{
+  "files": [
+    {
+      "bytes": 12,
+      "name": "example-payload.txt",
+      "sha256": "2dbbac98523e9930516ea41f352287b9e9f2ffe92fe79f3ee1bcce84650fdd2c"
+    }
+  ],
+  "release": "example-0.1.0"
+}
