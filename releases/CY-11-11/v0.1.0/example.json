@@ -1,0 +1,35 @@
+{
+  "k": 2,
+  "records": [
+    {
+      "category": "common",
+      "cohort": "recruiting",
+      "subject": "sub-1"
+    },
+    {
+      "category": "common",
+      "cohort": "recruiting",
+      "subject": "sub-2"
+    },
+    {
+      "category": "common",
+      "cohort": "recruiting",
+      "subject": "sub-3"
+    },
+    {
+      "category": "rare",
+      "cohort": "recruiting",
+      "subject": "sub-4"
+    },
+    {
+      "category": "balanced",
+      "cohort": "recruiting",
+      "subject": "sub-5"
+    },
+    {
+      "category": "balanced",
+      "cohort": "recruiting",
+      "subject": "sub-6"
+    }
+  ]
+}
