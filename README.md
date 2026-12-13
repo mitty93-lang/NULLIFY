@@ -320,3 +320,7 @@ Read the [incident report index](docs/automation-incident-register.md) for dated
 - **SafeTensors Header Inventory (CY-18-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/79ec70a619ebf09fa39b4054075b1943263d2511/releases/CY-18-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/79ec70a619ebf09fa39b4054075b1943263d2511/releases/CY-18-02/NULLIFY-CY-18-02-v0.1.0.zip) · 13/13 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.47.json)
+
+- **OT Restore Rehearsal Gate (CY-17-13) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/bab1d2b170c4b0fa15eb64ebc15d265e6b67f04b/releases/CY-17-13/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/bab1d2b170c4b0fa15eb64ebc15d265e6b67f04b/releases/CY-17-13/NULLIFY-CY-17-13-v0.1.0.zip) · 11/11 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.48.json)

@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-17-13",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T03:44:42.236Z",
+  "build_tests": {
+    "passed": 11,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "a9b593dce223829f8eaccf08d1a0074c65ff03d245090304b63976a708989285",
+  "archive_git_blob": "80109252cee1e85c92a807e75e9abc0d03e5f81d",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/bab1d2b170c4b0fa15eb64ebc15d265e6b67f04b/releases/CY-17-13/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/bab1d2b170c4b0fa15eb64ebc15d265e6b67f04b/releases/CY-17-13/NULLIFY-CY-17-13-v0.1.0.zip",
+  "artifact_commit": "bab1d2b170c4b0fa15eb64ebc15d265e6b67f04b",
+  "catalogue": "catalogue/manifest-v0.1.48.json",
+  "expected_base_commit": "43275aa0ad06e81d8a3c1d593c3050e8961cce29",
+  "category": "Critical infrastructure incident readiness and recovery",
+  "purpose": "Qualify the latest compatible reported restore rehearsal against exact baseline and backup-bundle IDs, evidence age, recovery time objective and recovery point objective; never perform a restore."
+}
