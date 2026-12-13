@@ -1,0 +1,31 @@
+{
+  "controls": [
+    {
+      "id": "active",
+      "owner": null,
+      "state": "active"
+    },
+    {
+      "id": "retired",
+      "owner": "risk",
+      "state": "retired"
+    },
+    {
+      "id": "extra",
+      "owner": "risk",
+      "state": "active"
+    }
+  ],
+  "policies": [
+    {
+      "controls": [
+        "active",
+        "retired",
+        "missing"
+      ],
+      "id": "p-1",
+      "next_review": "2026-12-13",
+      "owner": "risk"
+    }
+  ]
+}
