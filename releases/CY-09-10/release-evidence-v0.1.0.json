@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-09-10",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T15:14:53.393Z",
+  "build_tests": {
+    "passed": 18,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "690e499c827a473b4cff811aacbbc1f958dc301b048d340d5141a34d403c85fb",
+  "archive_git_blob": "c0b8e4086500e596dcbf2a39fd3f3c6a82b7ceb9",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/971324e6a989cabd567b12fee1b51504bbfcff13/releases/CY-09-10/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/971324e6a989cabd567b12fee1b51504bbfcff13/releases/CY-09-10/NULLIFY-CY-09-10-v0.1.0.zip",
+  "artifact_commit": "971324e6a989cabd567b12fee1b51504bbfcff13",
+  "catalogue": "catalogue/manifest-v0.1.81.json",
+  "expected_base_commit": "6b67e21b57446dad6af01dc642a8b4171d5f330d",
+  "category": "Secure artifact and package distribution",
+  "purpose": "Verify local release downloads against a trusted exact-byte manifest with streaming sizes and SHA-256."
+}

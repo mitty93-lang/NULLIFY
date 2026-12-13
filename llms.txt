@@ -321,4 +321,8 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 
 - **CountCloak (CY-11-11) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/015f60d0d9ea928f48ab851d7cb4b09b59f71ead/releases/CY-11-11/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/015f60d0d9ea928f48ab851d7cb4b09b59f71ead/releases/CY-11-11/NULLIFY-CY-11-11-v0.1.0.zip) · 17/17 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.80.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.80.json)
+
+- **ByteReceipt (CY-09-10) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/971324e6a989cabd567b12fee1b51504bbfcff13/releases/CY-09-10/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/971324e6a989cabd567b12fee1b51504bbfcff13/releases/CY-09-10/NULLIFY-CY-09-10-v0.1.0.zip) · 18/18 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.81.json)

@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-13 14:59 UTC): CountCloak (CY-11-11) v0.1.0.** Share categorical counts without publishing raw records or sparse results. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/015f60d0d9ea928f48ab851d7cb4b09b59f71ead/releases/CY-11-11/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/015f60d0d9ea928f48ab851d7cb4b09b59f71ead/releases/CY-11-11/NULLIFY-CY-11-11-v0.1.0.zip) · 17/17 tests passed.
+**Latest verified release at this README update (2026-12-13 15:14 UTC): ByteReceipt (CY-09-10) v0.1.0.** Check whether mirrored downloads match the publisher’s release files. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/971324e6a989cabd567b12fee1b51504bbfcff13/releases/CY-09-10/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/971324e6a989cabd567b12fee1b51504bbfcff13/releases/CY-09-10/NULLIFY-CY-09-10-v0.1.0.zip) · 18/18 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -506,6 +506,13 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **CountCloak (CY-11-11) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/015f60d0d9ea928f48ab851d7cb4b09b59f71ead/releases/CY-11-11/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/015f60d0d9ea928f48ab851d7cb4b09b59f71ead/releases/CY-11-11/NULLIFY-CY-11-11-v0.1.0.zip) · 17/17 tests passed.
 
+
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.80.json)
+
+Previous featured release: [source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/015f60d0d9ea928f48ab851d7cb4b09b59f71ead/releases/CY-11-11/v0.1.0) · [direct ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/015f60d0d9ea928f48ab851d7cb4b09b59f71ead/releases/CY-11-11/NULLIFY-CY-11-11-v0.1.0.zip).
+
+- **ByteReceipt (CY-09-10) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/971324e6a989cabd567b12fee1b51504bbfcff13/releases/CY-09-10/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/971324e6a989cabd567b12fee1b51504bbfcff13/releases/CY-09-10/NULLIFY-CY-09-10-v0.1.0.zip) · 18/18 tests passed.
+
 <a name="catalogue-current-pointer"></a>
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.80.json)
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.81.json)
