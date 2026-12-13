@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-10-05",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T17:46:18.773Z",
+  "build_tests": {
+    "passed": 17,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "3ec7788b4499ed2cd84ad35a7e09132eae39e4506a34b1dec9896023199382e9",
+  "archive_git_blob": "4d83ccf80389e8581b65ee84dd09bd7ec623381f",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/00739a21eb129fcdbfaf0f6979dee37b0ca98b6b/releases/CY-10-05/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/00739a21eb129fcdbfaf0f6979dee37b0ca98b6b/releases/CY-10-05/NULLIFY-CY-10-05-v0.1.0.zip",
+  "artifact_commit": "00739a21eb129fcdbfaf0f6979dee37b0ca98b6b",
+  "catalogue": "catalogue/manifest-v0.1.91.json",
+  "expected_base_commit": "216a026442a9023e2c9c5ebd2c22b2c58bb73817",
+  "category": "Kubernetes and container security",
+  "purpose": "Offline Kubernetes manifest review for selected namespace, privilege and capability controls."
+}

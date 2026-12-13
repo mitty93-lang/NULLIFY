@@ -361,4 +361,8 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 
 - **ShareEnvelope (CY-14-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/d760aeaadb5d523d32276b42c73812056124a865/releases/CY-14-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/d760aeaadb5d523d32276b42c73812056124a865/releases/CY-14-03/NULLIFY-CY-14-03-v0.1.0.zip) · 17/17 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.90.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.90.json)
+
+- **PodPreflight (CY-10-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/00739a21eb129fcdbfaf0f6979dee37b0ca98b6b/releases/CY-10-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/00739a21eb129fcdbfaf0f6979dee37b0ca98b6b/releases/CY-10-05/NULLIFY-CY-10-05-v0.1.0.zip) · 17/17 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.91.json)
