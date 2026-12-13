@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "algorithm": "sha384",
+  "assets": [
+    {"path":"demo.css","url":"/demo.css","kind":"style"},
+    {"path":"demo.js","url":"/demo.js","kind":"script"}
+  ]
+}

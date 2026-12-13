@@ -1,0 +1,20 @@
+{
+  "algorithm": "sha384",
+  "assets": [
+    {
+      "bytes": 108,
+      "integrity": "sha384-XjpiIC9lQMbdRt96oDIY3u+fTofCbS0GsTr9GpMZaozZr3+FoZLzpau/EaIVpb4u",
+      "kind": "style",
+      "path": "demo.css",
+      "url": "/demo.css"
+    },
+    {
+      "bytes": 108,
+      "integrity": "sha384-CDoqFTZ96quk/Skowe1UWxjxyCSn5WefCOoloSFvD5wV3DiOf4Klhuglga/w5Rk5",
+      "kind": "script",
+      "path": "demo.js",
+      "url": "/demo.js"
+    }
+  ],
+  "schema_version": 1
+}

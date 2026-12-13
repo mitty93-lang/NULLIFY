@@ -1,0 +1,18 @@
+test_bad_urls (test_sri_lock.IntegrityTests.test_bad_urls) ... ok
+test_changed_and_removed_assets (test_sri_lock.IntegrityTests.test_changed_and_removed_assets) ... ok
+test_cli_end_to_end (test_sri_lock.IntegrityTests.test_cli_end_to_end) ... ok
+test_cross_origin_and_modules (test_sri_lock.IntegrityTests.test_cross_origin_and_modules) ... ok
+test_duplicate_json_key (test_sri_lock.IntegrityTests.test_duplicate_json_key) ... ok
+test_duplicate_url (test_sri_lock.IntegrityTests.test_duplicate_url) ... ok
+test_exact_integrity_and_order (test_sri_lock.IntegrityTests.test_exact_integrity_and_order) ... ok
+test_invalid_lock (test_sri_lock.IntegrityTests.test_invalid_lock) ... ok
+test_max_file_size (test_sri_lock.IntegrityTests.test_max_file_size) ... ok
+test_missing_rejected_during_build (test_sri_lock.IntegrityTests.test_missing_rejected_during_build) ... ok
+test_no_escape_or_symlink (test_sri_lock.IntegrityTests.test_no_escape_or_symlink) ... ok
+test_sha512 (test_sri_lock.IntegrityTests.test_sha512) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.114s
+
+OK
+Chromium loaded the pinned stylesheet and script; refused a changed script.

@@ -1,0 +1,12 @@
+{
+  "name": "NULLIFY Web Asset Integrity Lock",
+  "catalogue_id": "CY-07-09",
+  "version": "0.1.0",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "creator": "Adam Joseph Rivers",
+  "publisher": "Synthicsoft Labs LLC",
+  "assistance": "Clue (ChatGPT)",
+  "repository": "https://github.com/mitty93-lang/NULLIFY",
+  "runtime": "Python 3.10+",
+  "test_count": 12
+}
