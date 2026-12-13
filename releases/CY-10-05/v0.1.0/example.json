@@ -1,0 +1,25 @@
+{
+  "kind": "Pod",
+  "metadata": {
+    "name": "workload"
+  },
+  "spec": {
+    "containers": [
+      {
+        "name": "worker",
+        "securityContext": {
+          "allowPrivilegeEscalation": false,
+          "capabilities": {
+            "drop": [
+              "ALL"
+            ]
+          }
+        }
+      }
+    ],
+    "hostNetwork": true,
+    "securityContext": {
+      "runAsNonRoot": true
+    }
+  }
+}
