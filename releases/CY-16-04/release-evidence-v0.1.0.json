@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-16-04",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T14:17:06.454Z",
+  "build_tests": {
+    "passed": 17,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "f372b490b6b3d7f3f559ce065de231bd21d418a26e0f205985a6de4a4fd66198",
+  "archive_git_blob": "e2ecbbb3eaa4870e0f6786870d6f2ccc6a085d63",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/313ee497aefa376218bb6d7293bd73d1382a9274/releases/CY-16-04/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/313ee497aefa376218bb6d7293bd73d1382a9274/releases/CY-16-04/NULLIFY-CY-16-04-v0.1.0.zip",
+  "artifact_commit": "313ee497aefa376218bb6d7293bd73d1382a9274",
+  "catalogue": "catalogue/manifest-v0.1.77.json",
+  "expected_base_commit": "76ca295abdae6b421ec029dd9e21d104549c053a",
+  "category": "Third-party and supply-chain risk",
+  "purpose": "Offline analysis of direct and upstream supplier dependency paths and critical-service concentration."
+}

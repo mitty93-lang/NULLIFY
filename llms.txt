@@ -305,4 +305,8 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 
 - **FactorBridge (CY-04-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/11f052bb0a98100cde0b5882c47a5a0d78094d48/releases/CY-04-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/11f052bb0a98100cde0b5882c47a5a0d78094d48/releases/CY-04-02/NULLIFY-CY-04-02-v0.1.0.zip) · 17/17 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.76.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.76.json)
+
+- **VendorSpan (CY-16-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/313ee497aefa376218bb6d7293bd73d1382a9274/releases/CY-16-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/313ee497aefa376218bb6d7293bd73d1382a9274/releases/CY-16-04/NULLIFY-CY-16-04-v0.1.0.zip) · 17/17 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.77.json)

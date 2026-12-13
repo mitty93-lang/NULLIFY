@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-13 13:56 UTC): FactorBridge (CY-04-02) v0.1.0.** See who needs to enroll an approved sign-in method before an MFA rollout. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/11f052bb0a98100cde0b5882c47a5a0d78094d48/releases/CY-04-02/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/11f052bb0a98100cde0b5882c47a5a0d78094d48/releases/CY-04-02/NULLIFY-CY-04-02-v0.1.0.zip) · 17/17 tests passed.
+**Latest verified release at this README update (2026-12-13 14:17 UTC): VendorSpan (CY-16-04) v0.1.0.** See where several critical services rely on the same vendor. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/313ee497aefa376218bb6d7293bd73d1382a9274/releases/CY-16-04/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/313ee497aefa376218bb6d7293bd73d1382a9274/releases/CY-16-04/NULLIFY-CY-16-04-v0.1.0.zip) · 17/17 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -478,6 +478,13 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **FactorBridge (CY-04-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/11f052bb0a98100cde0b5882c47a5a0d78094d48/releases/CY-04-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/11f052bb0a98100cde0b5882c47a5a0d78094d48/releases/CY-04-02/NULLIFY-CY-04-02-v0.1.0.zip) · 17/17 tests passed.
 
+
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.76.json)
+
+Previous featured release: [source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/11f052bb0a98100cde0b5882c47a5a0d78094d48/releases/CY-04-02/v0.1.0) · [direct ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/11f052bb0a98100cde0b5882c47a5a0d78094d48/releases/CY-04-02/NULLIFY-CY-04-02-v0.1.0.zip).
+
+- **VendorSpan (CY-16-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/313ee497aefa376218bb6d7293bd73d1382a9274/releases/CY-16-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/313ee497aefa376218bb6d7293bd73d1382a9274/releases/CY-16-04/NULLIFY-CY-16-04-v0.1.0.zip) · 17/17 tests passed.
+
 <a name="catalogue-current-pointer"></a>
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.76.json)
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.77.json)
