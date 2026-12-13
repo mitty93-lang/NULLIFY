@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-13 21:45 UTC): MobileSignal (CY-02-07) v0.1.0.** Turn exported mobile security alerts into an owner-prioritized review list. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/5699d42685750a57d65224a8436529086518a390/releases/CY-02-07/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/5699d42685750a57d65224a8436529086518a390/releases/CY-02-07/NULLIFY-CY-02-07-v0.1.0.zip) · 17/17 tests passed.
+**Latest verified release at this README update (2026-12-13 21:46 UTC): ReleaseSieve (CY-11-03) v0.1.0.** Check whether proposed outbound transfers match their data-handling policy. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/a352be2bafed0c2559a1016b1c04f5f719991434/releases/CY-11-03/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/a352be2bafed0c2559a1016b1c04f5f719991434/releases/CY-11-03/NULLIFY-CY-11-03-v0.1.0.zip) · 17/17 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -681,6 +681,13 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **MobileSignal (CY-02-07) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/5699d42685750a57d65224a8436529086518a390/releases/CY-02-07/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/5699d42685750a57d65224a8436529086518a390/releases/CY-02-07/NULLIFY-CY-02-07-v0.1.0.zip) · 17/17 tests passed.
 
+
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.105.json)
+
+Previous featured release: [source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/5699d42685750a57d65224a8436529086518a390/releases/CY-02-07/v0.1.0) · [direct ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/5699d42685750a57d65224a8436529086518a390/releases/CY-02-07/NULLIFY-CY-02-07-v0.1.0.zip).
+
+- **ReleaseSieve (CY-11-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/a352be2bafed0c2559a1016b1c04f5f719991434/releases/CY-11-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/a352be2bafed0c2559a1016b1c04f5f719991434/releases/CY-11-03/NULLIFY-CY-11-03-v0.1.0.zip) · 17/17 tests passed.
+
 <a name="catalogue-current-pointer"></a>
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.105.json)
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.106.json)

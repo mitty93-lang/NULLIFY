@@ -1,0 +1,21 @@
+{
+  "catalogue_id": "CY-11-03",
+  "scheduled_slot": "2026-12-13T21:26:39Z",
+  "publication_mode": "catch_up_after_scheduler_read_failure",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T21:46:25.429Z",
+  "build_tests": {
+    "passed": 17,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "90fd1162898ce0d3438e1bbf422b11d6f1312e7106838b2120e41f0413963f0b",
+  "archive_git_blob": "b12d9ab150e64c760e0d2934816f6d8a59f3b1a0",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/a352be2bafed0c2559a1016b1c04f5f719991434/releases/CY-11-03/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/a352be2bafed0c2559a1016b1c04f5f719991434/releases/CY-11-03/NULLIFY-CY-11-03-v0.1.0.zip",
+  "artifact_commit": "a352be2bafed0c2559a1016b1c04f5f719991434",
+  "catalogue": "catalogue/manifest-v0.1.106.json",
+  "expected_base_commit": "3e0fbd803e74f5a7d571baafbe02160d7d888257",
+  "category": "Data loss prevention (DLP)",
+  "purpose": "Offline data-loss prevention preflight against declared destination/channel limits and exact expiring approvals."
+}
