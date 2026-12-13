@@ -1,0 +1,82 @@
+{
+  "as_of": "2026-12-13",
+  "input_sha256": {
+    "stdin": "aaae79d481c166ed61aff737e3a2b0d97bc6dcb536ccbfbf668f2e2ac746a418"
+  },
+  "requirements": [
+    {
+      "accepted_register_ids": [
+        "A1",
+        "A2"
+      ],
+      "action": null,
+      "control": "ACCESS",
+      "due_on": "2026-12-10",
+      "excluded_rows": {
+        "outside_required_window": 0,
+        "pending": 0,
+        "rejected": 0,
+        "stale_review": 0
+      },
+      "kind": "review",
+      "overdue": false,
+      "owner": "identity-team",
+      "status": "covered",
+      "uncovered_date_intervals": []
+    },
+    {
+      "accepted_register_ids": [
+        "C1"
+      ],
+      "action": "collect_or_review_evidence",
+      "control": "CHANGE",
+      "due_on": "2026-12-15",
+      "excluded_rows": {
+        "outside_required_window": 0,
+        "pending": 0,
+        "rejected": 1,
+        "stale_review": 0
+      },
+      "kind": "approval",
+      "overdue": false,
+      "owner": "release-team",
+      "status": "evidence_gap",
+      "uncovered_date_intervals": [
+        [
+          "2026-11-21",
+          "2026-11-30"
+        ]
+      ]
+    },
+    {
+      "accepted_register_ids": [],
+      "action": "collect_or_review_evidence",
+      "control": "RECOVERY",
+      "due_on": "2026-12-12",
+      "excluded_rows": {
+        "outside_required_window": 0,
+        "pending": 1,
+        "rejected": 0,
+        "stale_review": 1
+      },
+      "kind": "exercise",
+      "overdue": true,
+      "owner": "operations",
+      "status": "evidence_gap",
+      "uncovered_date_intervals": [
+        [
+          "2026-11-01",
+          "2026-11-30"
+        ]
+      ]
+    }
+  ],
+  "schema": "attestprep.register.v1",
+  "summary": {
+    "covered": 1,
+    "evidence_gap": 2,
+    "overdue": 1,
+    "requirements": 3,
+    "unmatched_register_rows": 1
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "plan": {
+    "requirements": [
+      {
+        "control": "ACCESS",
+        "kind": "review",
+        "owner": "identity-team",
+        "window_start": "2026-11-01",
+        "window_end": "2026-11-30",
+        "due_on": "2026-12-10",
+        "max_review_age_days": 45
+      },
+      {
+        "control": "RECOVERY",
+        "kind": "exercise",
+        "owner": "operations",
+        "window_start": "2026-11-01",
+        "window_end": "2026-11-30",
+        "due_on": "2026-12-12",
+        "max_review_age_days": 20
+      },
+      {
+        "control": "CHANGE",
+        "kind": "approval",
+        "owner": "release-team",
+        "window_start": "2026-11-01",
+        "window_end": "2026-11-30",
+        "due_on": "2026-12-15",
+        "max_review_age_days": 45
+      }
+    ]
+  },
+  "evidence_register": {
+    "evidence": [
+      {
+        "id": "A1",
+        "control": "ACCESS",
+        "kind": "review",
+        "window_start": "2026-11-01",
+        "window_end": "2026-11-15",
+        "status": "accepted",
+        "reviewed_on": "2026-11-16",
+        "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      {
+        "id": "A2",
+        "control": "ACCESS",
+        "kind": "review",
+        "window_start": "2026-11-16",
+        "window_end": "2026-11-30",
+        "status": "accepted",
+        "reviewed_on": "2026-12-01",
+        "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+      },
+      {
+        "id": "R1",
+        "control": "RECOVERY",
+        "kind": "exercise",
+        "window_start": "2026-11-01",
+        "window_end": "2026-11-15",
+        "status": "accepted",
+        "reviewed_on": "2026-11-18",
+        "sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+      },
+      {
+        "id": "R2",
+        "control": "RECOVERY",
+        "kind": "exercise",
+        "window_start": "2026-11-16",
+        "window_end": "2026-11-30",
+        "status": "pending",
+        "reviewed_on": null,
+        "sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+      },
+      {
+        "id": "C1",
+        "control": "CHANGE",
+        "kind": "approval",
+        "window_start": "2026-11-01",
+        "window_end": "2026-11-20",
+        "status": "accepted",
+        "reviewed_on": "2026-11-21",
+        "sha256": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+      },
+      {
+        "id": "C2",
+        "control": "CHANGE",
+        "kind": "approval",
+        "window_start": "2026-11-25",
+        "window_end": "2026-11-30",
+        "status": "rejected",
+        "reviewed_on": "2026-12-01",
+        "sha256": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      },
+      {
+        "id": "Z1",
+        "control": "UNRELATED",
+        "kind": "exercise",
+        "window_start": "2026-11-01",
+        "window_end": "2026-11-30",
+        "status": "accepted",
+        "reviewed_on": "2026-12-01",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    ]
+  }
+}

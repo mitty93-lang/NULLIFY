@@ -1,0 +1,18 @@
+test_actual_cli_csv_and_invalid_input (test_attestprep.Checks.test_actual_cli_csv_and_invalid_input) ... ok
+test_actual_cli_json_and_gate (test_attestprep.Checks.test_actual_cli_json_and_gate) ... ok
+test_adjacent_inclusive_intervals (test_attestprep.Checks.test_adjacent_inclusive_intervals) ... ok
+test_digest_shape (test_attestprep.Checks.test_digest_shape) ... ok
+test_due_boundary (test_attestprep.Checks.test_due_boundary) ... ok
+test_duplicate_register_id (test_attestprep.Checks.test_duplicate_register_id) ... ok
+test_future_review_rejected (test_attestprep.Checks.test_future_review_rejected) ... ok
+test_overlap_does_not_double_count (test_attestprep.Checks.test_overlap_does_not_double_count) ... ok
+test_partial_date_gap (test_attestprep.Checks.test_partial_date_gap) ... ok
+test_sample (test_attestprep.Checks.test_sample) ... ok
+test_stale_and_pending (test_attestprep.Checks.test_stale_and_pending) ... ok
+test_ten_thousand_register_rows (test_attestprep.Checks.test_ten_thousand_register_rows) ... ok
+test_wrong_kind_not_counted (test_attestprep.Checks.test_wrong_kind_not_counted) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.383s
+
+OK
