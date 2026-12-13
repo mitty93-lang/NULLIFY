@@ -1,0 +1,20 @@
+{
+  "declared": [
+    {
+      "exposure": "private",
+      "method": "GET",
+      "owner": "ops",
+      "path": "/v1/item/{id}",
+      "service": "records"
+    }
+  ],
+  "gateway": [
+    {
+      "exposure": "public",
+      "method": "GET",
+      "owner": null,
+      "path": "/v1/item/{id}",
+      "service": "records"
+    }
+  ]
+}
