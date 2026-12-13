@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-16-06",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T12:21:32.911Z",
+  "build_tests": {
+    "passed": 17,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "24bd82c6d2ed94a86509520ff90896ca93023d5780369f713a98ee9710b69e35",
+  "archive_git_blob": "d4db6b061d928b1c3835039c8704bc351bb14d21",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/2e2db7cfc9a203109975521b4953130809ea0597/releases/CY-16-06/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/2e2db7cfc9a203109975521b4953130809ea0597/releases/CY-16-06/NULLIFY-CY-16-06-v0.1.0.zip",
+  "artifact_commit": "2e2db7cfc9a203109975521b4953130809ea0597",
+  "catalogue": "catalogue/manifest-v0.1.69.json",
+  "expected_base_commit": "fdd1ab87d14b475cc0345e9eed3e953e801c7169",
+  "category": "Cyber risk quantification",
+  "purpose": "Seeded offline annual-loss simulation from explicit frequency, loss severity and control-effect assumptions, with paired scenarios."
+}

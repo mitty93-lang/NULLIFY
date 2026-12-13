@@ -273,4 +273,8 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 
 - **BuildDiff (CY-09-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/a45433ab7b3addf9327662f0ee8c95291686bbd4/releases/CY-09-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/a45433ab7b3addf9327662f0ee8c95291686bbd4/releases/CY-09-06/NULLIFY-CY-09-06-v0.1.0.zip) · 14/14 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.68.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.68.json)
+
+- **RiskRange (CY-16-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/2e2db7cfc9a203109975521b4953130809ea0597/releases/CY-16-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/2e2db7cfc9a203109975521b4953130809ea0597/releases/CY-16-06/NULLIFY-CY-16-06-v0.1.0.zip) · 17/17 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.69.json)
