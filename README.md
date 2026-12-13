@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-13 21:46 UTC): URLPolicyCheck (CY-07-05) v0.1.0.** Rehearse declared web-filter rules without opening any URL. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/4e32fc60e47d758f6af3cdb73ba504f716cc7481/releases/CY-07-05/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/4e32fc60e47d758f6af3cdb73ba504f716cc7481/releases/CY-07-05/NULLIFY-CY-07-05-v0.1.0.zip) · 17/17 tests passed.
+**Latest verified release at this README update (2026-12-13 21:58 UTC): EvidenceBinder (CY-16-03) v0.1.0.** Build a checked evidence handoff without changing the original files. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/448d218275beef6e09ee8ea4d4b57dd9755830f3/releases/CY-16-03/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/448d218275beef6e09ee8ea4d4b57dd9755830f3/releases/CY-16-03/NULLIFY-CY-16-03-v0.1.0.zip) · 14/14 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -695,6 +695,13 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **URLPolicyCheck (CY-07-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/4e32fc60e47d758f6af3cdb73ba504f716cc7481/releases/CY-07-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/4e32fc60e47d758f6af3cdb73ba504f716cc7481/releases/CY-07-05/NULLIFY-CY-07-05-v0.1.0.zip) · 17/17 tests passed.
 
+
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.107.json)
+
+Previous featured release: [source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/4e32fc60e47d758f6af3cdb73ba504f716cc7481/releases/CY-07-05/v0.1.0) · [direct ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/4e32fc60e47d758f6af3cdb73ba504f716cc7481/releases/CY-07-05/NULLIFY-CY-07-05-v0.1.0.zip).
+
+- **EvidenceBinder (CY-16-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/448d218275beef6e09ee8ea4d4b57dd9755830f3/releases/CY-16-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/448d218275beef6e09ee8ea4d4b57dd9755830f3/releases/CY-16-03/NULLIFY-CY-16-03-v0.1.0.zip) · 14/14 tests passed.
+
 <a name="catalogue-current-pointer"></a>
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.107.json)
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.108.json)
