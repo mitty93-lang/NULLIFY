@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-13 14:29 UTC): FleetReady (CY-02-06) v0.1.0.** See which managed devices need an upgrade or a fresh inventory check. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/f02d9a2fdb2e41924e5d59fef50de7643a54d0b7/releases/CY-02-06/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/f02d9a2fdb2e41924e5d59fef50de7643a54d0b7/releases/CY-02-06/NULLIFY-CY-02-06-v0.1.0.zip) · 17/17 tests passed.
+**Latest verified release at this README update (2026-12-13 14:46 UTC): RouteRegister (CY-07-03) v0.1.0.** Check whether a gateway export still matches the routes your team approved. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/29b11a870a2dce5b9877642dbbfd0efc80cf1556/releases/CY-07-03/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/29b11a870a2dce5b9877642dbbfd0efc80cf1556/releases/CY-07-03/NULLIFY-CY-07-03-v0.1.0.zip) · 17/17 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -492,6 +492,13 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **FleetReady (CY-02-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/f02d9a2fdb2e41924e5d59fef50de7643a54d0b7/releases/CY-02-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/f02d9a2fdb2e41924e5d59fef50de7643a54d0b7/releases/CY-02-06/NULLIFY-CY-02-06-v0.1.0.zip) · 17/17 tests passed.
 
+
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.78.json)
+
+Previous featured release: [source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/f02d9a2fdb2e41924e5d59fef50de7643a54d0b7/releases/CY-02-06/v0.1.0) · [direct ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/f02d9a2fdb2e41924e5d59fef50de7643a54d0b7/releases/CY-02-06/NULLIFY-CY-02-06-v0.1.0.zip).
+
+- **RouteRegister (CY-07-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/29b11a870a2dce5b9877642dbbfd0efc80cf1556/releases/CY-07-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/29b11a870a2dce5b9877642dbbfd0efc80cf1556/releases/CY-07-03/NULLIFY-CY-07-03-v0.1.0.zip) · 17/17 tests passed.
+
 <a name="catalogue-current-pointer"></a>
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.78.json)
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.79.json)

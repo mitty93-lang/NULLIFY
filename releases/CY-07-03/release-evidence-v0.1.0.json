@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-07-03",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T14:46:09.272Z",
+  "build_tests": {
+    "passed": 17,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "8c98d03c37b8f8c2adca235908d85028f9f8b3d4383c14f6855f04b0791f106e",
+  "archive_git_blob": "0c1b8cd84c98f29a8a358cb5104c5c52b392c067",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/29b11a870a2dce5b9877642dbbfd0efc80cf1556/releases/CY-07-03/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/29b11a870a2dce5b9877642dbbfd0efc80cf1556/releases/CY-07-03/NULLIFY-CY-07-03-v0.1.0.zip",
+  "artifact_commit": "29b11a870a2dce5b9877642dbbfd0efc80cf1556",
+  "catalogue": "catalogue/manifest-v0.1.79.json",
+  "expected_base_commit": "f1a499f557d3c39499fdf072aed3c1f2622744f5",
+  "category": "API discovery and posture",
+  "purpose": "Offline reconciliation of declared API routes and gateway exports for exposure, inventory and ownership drift."
+}

@@ -313,4 +313,8 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 
 - **FleetReady (CY-02-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/f02d9a2fdb2e41924e5d59fef50de7643a54d0b7/releases/CY-02-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/f02d9a2fdb2e41924e5d59fef50de7643a54d0b7/releases/CY-02-06/NULLIFY-CY-02-06-v0.1.0.zip) · 17/17 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.78.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.78.json)
+
+- **RouteRegister (CY-07-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/29b11a870a2dce5b9877642dbbfd0efc80cf1556/releases/CY-07-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/29b11a870a2dce5b9877642dbbfd0efc80cf1556/releases/CY-07-03/NULLIFY-CY-07-03-v0.1.0.zip) · 17/17 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.79.json)
