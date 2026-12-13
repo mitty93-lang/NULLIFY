@@ -1,0 +1,21 @@
+{
+  "catalogue_id": "CY-15-11",
+  "scheduled_slot": "2026-12-13T22:26:39Z",
+  "publication_mode": "scheduled_fresh",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T22:28:57.977Z",
+  "build_tests": {
+    "passed": 17,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "f8cef5da9d7e0ff5fc6fca0c416098b270cf4f271212d45de74279c224cb55a4",
+  "archive_git_blob": "4dc627fb7a46ec41c1708f874017938955f50b87",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/38da216819cfc5a42f4b2e520ac5e345e09b8b78/releases/CY-15-11/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/38da216819cfc5a42f4b2e520ac5e345e09b8b78/releases/CY-15-11/NULLIFY-CY-15-11-v0.1.0.zip",
+  "artifact_commit": "38da216819cfc5a42f4b2e520ac5e345e09b8b78",
+  "catalogue": "catalogue/manifest-v0.1.110.json",
+  "expected_base_commit": "ce23c65dcc5f1c58f72da082a922d9109b81ea23",
+  "category": "Breach notification and response support",
+  "purpose": "Offline incident notification readiness, explicit deadlines, evidence and approval consistency; no notice transmission or deadline selection."
+}

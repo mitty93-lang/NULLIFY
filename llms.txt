@@ -437,4 +437,8 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 
 - **RoleSeparation (CY-04-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/7cdc77b52a77b230004aa887c57f9a725e191b62/releases/CY-04-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/7cdc77b52a77b230004aa887c57f9a725e191b62/releases/CY-04-03/NULLIFY-CY-04-03-v0.1.0.zip) · 17/17 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.109.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.109.json)
+
+- **NoticeReady (CY-15-11) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/38da216819cfc5a42f4b2e520ac5e345e09b8b78/releases/CY-15-11/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/38da216819cfc5a42f4b2e520ac5e345e09b8b78/releases/CY-15-11/NULLIFY-CY-15-11-v0.1.0.zip) · 17/17 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.110.json)

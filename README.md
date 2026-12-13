@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-13 22:19 UTC): RoleSeparation (CY-04-03) v0.1.0.** Find mutually exclusive roles in a local entitlement export. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/7cdc77b52a77b230004aa887c57f9a725e191b62/releases/CY-04-03/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/7cdc77b52a77b230004aa887c57f9a725e191b62/releases/CY-04-03/NULLIFY-CY-04-03-v0.1.0.zip) · 17/17 tests passed.
+**Latest verified release at this README update (2026-12-13 22:28 UTC): NoticeReady (CY-15-11) v0.1.0.** Track notification readiness and deadlines your response team supplied. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/38da216819cfc5a42f4b2e520ac5e345e09b8b78/releases/CY-15-11/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/38da216819cfc5a42f4b2e520ac5e345e09b8b78/releases/CY-15-11/NULLIFY-CY-15-11-v0.1.0.zip) · 17/17 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -709,6 +709,13 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **RoleSeparation (CY-04-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/7cdc77b52a77b230004aa887c57f9a725e191b62/releases/CY-04-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/7cdc77b52a77b230004aa887c57f9a725e191b62/releases/CY-04-03/NULLIFY-CY-04-03-v0.1.0.zip) · 17/17 tests passed.
 
+
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.109.json)
+
+Previous featured release: [source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/7cdc77b52a77b230004aa887c57f9a725e191b62/releases/CY-04-03/v0.1.0) · [direct ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/7cdc77b52a77b230004aa887c57f9a725e191b62/releases/CY-04-03/NULLIFY-CY-04-03-v0.1.0.zip).
+
+- **NoticeReady (CY-15-11) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/38da216819cfc5a42f4b2e520ac5e345e09b8b78/releases/CY-15-11/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/38da216819cfc5a42f4b2e520ac5e345e09b8b78/releases/CY-15-11/NULLIFY-CY-15-11-v0.1.0.zip) · 17/17 tests passed.
+
 <a name="catalogue-current-pointer"></a>
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.109.json)
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.110.json)
