@@ -1,0 +1,47 @@
+{
+  "links": [
+    {
+      "consumer": "a",
+      "supplier": "c"
+    },
+    {
+      "consumer": "b",
+      "supplier": "c"
+    },
+    {
+      "consumer": "a",
+      "supplier": "d"
+    },
+    {
+      "consumer": "c",
+      "supplier": "e"
+    },
+    {
+      "consumer": "d",
+      "supplier": "e"
+    }
+  ],
+  "services": [
+    {
+      "critical": true,
+      "id": "a",
+      "owner": "operations"
+    },
+    {
+      "critical": true,
+      "id": "b",
+      "owner": "operations"
+    },
+    {
+      "critical": false,
+      "id": "untracked",
+      "owner": "operations"
+    }
+  ],
+  "suppliers": [
+    "c",
+    "d",
+    "e"
+  ],
+  "threshold": 2
+}
