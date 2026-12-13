@@ -1,0 +1,20 @@
+{
+  "cases": [
+    {
+      "acknowledged": null,
+      "assignee": null,
+      "category": "report-a",
+      "id": "case-1",
+      "received": "2026-12-13T15:56:39Z",
+      "state": "new"
+    }
+  ],
+  "policy": [
+    {
+      "acknowledgement_minutes": 30,
+      "category": "report-a",
+      "escalation_minutes": 60,
+      "owner": "moderation"
+    }
+  ]
+}
