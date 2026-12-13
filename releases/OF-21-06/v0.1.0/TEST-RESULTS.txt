@@ -1,0 +1,18 @@
+test_bad_date (test_course_weave.Tests.test_bad_date) ... ok
+test_bad_roster (test_course_weave.Tests.test_bad_roster) ... ok
+test_bad_score (test_course_weave.Tests.test_bad_score) ... ok
+test_cli_matches_expected (test_course_weave.Tests.test_cli_matches_expected) ... ok
+test_current (test_course_weave.Tests.test_current) ... ok
+test_exact_expiry (test_course_weave.Tests.test_exact_expiry) ... ok
+test_failed (test_course_weave.Tests.test_failed) ... ok
+test_future (test_course_weave.Tests.test_future) ... ok
+test_later_failed_retest_keeps_valid_pass (test_course_weave.Tests.test_later_failed_retest_keeps_valid_pass) ... ok
+test_missing (test_course_weave.Tests.test_missing) ... ok
+test_multi_role_work_dedup_and_summary (test_course_weave.Tests.test_multi_role_work_dedup_and_summary) ... ok
+test_ten_thousand_people (test_course_weave.Tests.test_ten_thousand_people) ... ok
+test_wrong_version (test_course_weave.Tests.test_wrong_version) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests
+
+OK

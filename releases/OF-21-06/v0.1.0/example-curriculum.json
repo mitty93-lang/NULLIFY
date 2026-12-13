@@ -1,0 +1,7 @@
+{
+  "courses": {
+    "evidence-01": {"version": "v2", "skills": ["artifact-handling"], "passing_score": 80, "valid_days": 365, "minutes": 45},
+    "privacy-01": {"version": "v1", "skills": ["data-minimization"], "passing_score": 75, "valid_days": 180, "minutes": 30}
+  },
+  "roles": {"analyst": ["evidence-01","privacy-01"],"reviewer": ["privacy-01"]}
+}

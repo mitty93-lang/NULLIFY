@@ -1,0 +1,76 @@
+{
+  "as_of": "2026-12-13",
+  "ignored_transcript_rows": 0,
+  "participants": [
+    {
+      "curriculum": {
+        "evidence-01": {
+          "estimated_minutes": 45,
+          "evidence_date": null,
+          "score": null,
+          "skills": [
+            "artifact-handling"
+          ],
+          "status": "update_version",
+          "version": "v2"
+        },
+        "privacy-01": {
+          "estimated_minutes": 0,
+          "evidence_date": "2026-10-01",
+          "score": 75,
+          "skills": [
+            "data-minimization"
+          ],
+          "status": "current",
+          "version": "v1"
+        }
+      },
+      "estimated_minutes": 45,
+      "next_actions": [
+        "evidence-01"
+      ],
+      "person_id": "learner-1",
+      "roles": [
+        "analyst",
+        "reviewer"
+      ]
+    },
+    {
+      "curriculum": {
+        "privacy-01": {
+          "estimated_minutes": 30,
+          "evidence_date": "2026-11-25",
+          "score": 55,
+          "skills": [
+            "data-minimization"
+          ],
+          "status": "reassess",
+          "version": "v1"
+        }
+      },
+      "estimated_minutes": 30,
+      "next_actions": [
+        "privacy-01"
+      ],
+      "person_id": "learner-2",
+      "roles": [
+        "reviewer"
+      ]
+    }
+  ],
+  "roles": {
+    "analyst": {
+      "course_requirements": 2,
+      "current_requirements": 1,
+      "fully_current": 0,
+      "people": 1
+    },
+    "reviewer": {
+      "course_requirements": 2,
+      "current_requirements": 1,
+      "fully_current": 1,
+      "people": 2
+    }
+  },
+  "schema_version": 1
+}

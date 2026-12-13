@@ -1,0 +1,4 @@
+person_id,course_id,version,completed_on,score
+learner-1,evidence-01,v1,2026-12-01,98
+learner-1,privacy-01,v1,2026-10-01,75
+learner-2,privacy-01,v1,2026-11-25,55

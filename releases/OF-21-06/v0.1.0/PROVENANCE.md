@@ -1,0 +1,1 @@
+Original project code. The sample learner records and courses are fictional and are not employee data. The NIST NICE workforce framework describes the relationship between work roles and skill statements; the release uses local role and skill IDs rather than endorsing any specific curriculum. Primary source: https://csrc.nist.gov/pubs/sp/800/181/r1/final .
