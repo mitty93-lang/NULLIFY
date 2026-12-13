@@ -1,0 +1,20 @@
+{
+  "alerts": [
+    {
+      "device": "mobile-a",
+      "episode": "incident-x",
+      "id": "alert1",
+      "kind": "device_integrity",
+      "observed": "2026-12-13T21:00:00Z",
+      "severity": "high",
+      "state": "open"
+    }
+  ],
+  "devices": [
+    {
+      "id": "mobile-a",
+      "owner": "devices"
+    }
+  ],
+  "expires_hours": 2
+}
