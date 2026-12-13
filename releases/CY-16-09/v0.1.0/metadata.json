@@ -1,0 +1,10 @@
+{
+  "dependencies": [],
+  "id": "CY-16-09",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "name": "BoardPulse",
+  "publisher": "Synthicsoft Labs LLC",
+  "requires_python": ">=3.11",
+  "tests": 17,
+  "version": "0.1.0"
+}

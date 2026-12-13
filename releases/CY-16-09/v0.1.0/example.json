@@ -1,0 +1,26 @@
+{
+  "current": "dec",
+  "definitions": [
+    {
+      "direction": "at_least",
+      "id": "backup-exercise",
+      "owner": "operations",
+      "target_basis_points": 9500
+    }
+  ],
+  "measurements": [
+    {
+      "denominator": 10,
+      "id": "backup-exercise",
+      "numerator": 9,
+      "period": "dec"
+    },
+    {
+      "denominator": 10,
+      "id": "backup-exercise",
+      "numerator": 8,
+      "period": "nov"
+    }
+  ],
+  "previous": "nov"
+}
