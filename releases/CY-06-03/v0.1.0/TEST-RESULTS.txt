@@ -1,0 +1,18 @@
+test_duplicate_tag_prefers_no_guess (test_mailpolicy.MailPolicyTests.test_duplicate_tag_prefers_no_guess) ... ok
+test_historic_sampling_and_test_mode (test_mailpolicy.MailPolicyTests.test_historic_sampling_and_test_mode) ... ok
+test_invalid_subdomain_rule (test_mailpolicy.MailPolicyTests.test_invalid_subdomain_rule) ... ok
+test_inventory_cli_and_gate (test_mailpolicy.MailPolicyTests.test_inventory_cli_and_gate) ... ok
+test_missing_p_invalid_rua (test_mailpolicy.MailPolicyTests.test_missing_p_invalid_rua) ... ok
+test_multichunk_rr (test_mailpolicy.MailPolicyTests.test_multichunk_rr) ... ok
+test_multiple_dmarc_records_discarded (test_mailpolicy.MailPolicyTests.test_multiple_dmarc_records_discarded) ... ok
+test_nonmatching_txt_not_duplicate (test_mailpolicy.MailPolicyTests.test_nonmatching_txt_not_duplicate) ... ok
+test_reporting_address_minimization (test_mailpolicy.MailPolicyTests.test_reporting_address_minimization) ... ok
+test_reporting_fallback (test_mailpolicy.MailPolicyTests.test_reporting_fallback) ... ok
+test_ten_thousand_row_batch (test_mailpolicy.MailPolicyTests.test_ten_thousand_row_batch) ... ok
+test_txt_cli_and_non_ascii (test_mailpolicy.MailPolicyTests.test_txt_cli_and_non_ascii) ... ok
+test_version_position_and_case (test_mailpolicy.MailPolicyTests.test_version_position_and_case) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.193s
+
+OK

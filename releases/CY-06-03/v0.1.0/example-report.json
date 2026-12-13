@@ -1,0 +1,101 @@
+{
+  "counts": {
+    "policies": 4,
+    "review": 3
+  },
+  "input_sha256": "befda0719664bf2d9cf7ebd39dd25f0ecfbffd5d0f77af71f3e95e4f35bba6a4",
+  "policies": [
+    {
+      "dmarc_candidate_records": 1,
+      "id": "customer-mail",
+      "input_records": 1,
+      "issues": [],
+      "policy": {
+        "condition": "declared_valid_policy",
+        "dkim_alignment": "s",
+        "existing_subdomain_if_org_policy": "quarantine",
+        "existing_subdomain_test_mode_preference": "quarantine",
+        "nonexistent_subdomain_if_org_policy": "reject",
+        "nonexistent_subdomain_test_mode_preference": "reject",
+        "queried_domain_declared": "reject",
+        "queried_domain_test_mode_preference": "reject",
+        "spf_alignment": "r",
+        "test_mode": false
+      },
+      "reporting": {
+        "rua": {
+          "historic_size_suffixes": 0,
+          "invalid_uri_shapes": 0,
+          "valid_uri_shapes": 1
+        }
+      }
+    },
+    {
+      "dmarc_candidate_records": 2,
+      "id": "duplicate-rrset",
+      "input_records": 3,
+      "issues": [
+        "multiple_dmarc_records_discarded"
+      ],
+      "policy": null,
+      "reporting": {}
+    },
+    {
+      "dmarc_candidate_records": 1,
+      "id": "legacy-mail",
+      "input_records": 1,
+      "issues": [
+        "historic_tag:pct",
+        "historic_reporting_size_suffix:rua",
+        "test_mode_requested"
+      ],
+      "policy": {
+        "condition": "declared_valid_policy",
+        "dkim_alignment": "r",
+        "existing_subdomain_if_org_policy": "quarantine",
+        "existing_subdomain_test_mode_preference": "none",
+        "nonexistent_subdomain_if_org_policy": "quarantine",
+        "nonexistent_subdomain_test_mode_preference": "none",
+        "queried_domain_declared": "quarantine",
+        "queried_domain_test_mode_preference": "none",
+        "spf_alignment": "r",
+        "test_mode": true
+      },
+      "reporting": {
+        "rua": {
+          "historic_size_suffixes": 1,
+          "invalid_uri_shapes": 0,
+          "valid_uri_shapes": 1
+        }
+      }
+    },
+    {
+      "dmarc_candidate_records": 1,
+      "id": "missing-policy",
+      "input_records": 1,
+      "issues": [
+        "recommended_p_tag_missing"
+      ],
+      "policy": {
+        "condition": "rfc9989_aggregate_reporting_fallback",
+        "dkim_alignment": "r",
+        "existing_subdomain_if_org_policy": "none",
+        "existing_subdomain_test_mode_preference": "none",
+        "nonexistent_subdomain_if_org_policy": "none",
+        "nonexistent_subdomain_test_mode_preference": "none",
+        "queried_domain_declared": "none",
+        "queried_domain_test_mode_preference": "none",
+        "spf_alignment": "r",
+        "test_mode": false
+      },
+      "reporting": {
+        "rua": {
+          "historic_size_suffixes": 0,
+          "invalid_uri_shapes": 0,
+          "valid_uri_shapes": 1
+        }
+      }
+    }
+  ],
+  "schema": "mailpolicy-lens.rfc9989.v1"
+}

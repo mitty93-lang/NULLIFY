@@ -1,0 +1,6 @@
+{"policies":[
+  {"id":"customer-mail","txt_records":[["v=DMARC1; p=reject; sp=quarantine; ","np=reject; rua=mailto:aggregate@example.test; adkim=s"]]},
+  {"id":"legacy-mail","txt_records":["v=DMARC1; p=quarantine; pct=20; t=y; rua=mailto:reports@example.test!5m"]},
+  {"id":"missing-policy","txt_records":["v=DMARC1; rua=mailto:reports@example.test"]},
+  {"id":"duplicate-rrset","txt_records":["unrelated-verification=illustrative","v=DMARC1; p=none","v=DMARC1; p=reject"]}
+]}
