@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-11-04",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T20:15:21.826Z",
+  "build_tests": {
+    "passed": 17,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "8b832761d4927c15bdf80c5816c50bf0ff5ca4d0b4545f5ba4498b1f0ab5e261",
+  "archive_git_blob": "341be7eec1ae546f5387d73c8c09d9d3c8f911e6",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/7c81eb0ff6ca2f04d97a60b1febd744387a2c365/releases/CY-11-04/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/7c81eb0ff6ca2f04d97a60b1febd744387a2c365/releases/CY-11-04/NULLIFY-CY-11-04-v0.1.0.zip",
+  "artifact_commit": "7c81eb0ff6ca2f04d97a60b1febd744387a2c365",
+  "catalogue": "catalogue/manifest-v0.1.101.json",
+  "expected_base_commit": "64f8e07c5b5222f47ad2d4cffcddd386b4e2e003",
+  "category": "Database activity monitoring and access control",
+  "purpose": "Offline database metadata aggregation and comparison against declared actor/resource/action budgets."
+}

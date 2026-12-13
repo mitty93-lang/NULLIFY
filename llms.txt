@@ -401,4 +401,8 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 
 - **DependencyWatch (CY-09-07) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/d3e21845244c7ad4da29d8cb5f41fef955957535/releases/CY-09-07/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/d3e21845244c7ad4da29d8cb5f41fef955957535/releases/CY-09-07/NULLIFY-CY-09-07-v0.1.0.zip) · 17/17 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.100.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.100.json)
+
+- **QueryBudget (CY-11-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/7c81eb0ff6ca2f04d97a60b1febd744387a2c365/releases/CY-11-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/7c81eb0ff6ca2f04d97a60b1febd744387a2c365/releases/CY-11-04/NULLIFY-CY-11-04-v0.1.0.zip) · 17/17 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.101.json)
