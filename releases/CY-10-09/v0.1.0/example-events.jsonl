@@ -1,0 +1,4 @@
+{"specversion":"1.0","id":"job-2","source":"/example/storage","type":"example.snapshot.done","time":"2026-12-13T01:02:03.000000002Z","data":{"note":"example content"}}
+{"specversion":"1.0","id":"job-1","source":"/example/storage","type":"example.snapshot.started","time":"2026-12-12T19:02:03.000000001-06:00"}
+{"specversion":"1.0","id":"job-2","source":"/example/storage","type":"example.snapshot.done","time":"2026-12-13T01:02:03.000000002Z","data":{"note":"example content"}}
+{"specversion":"1.0","id":"job-3","source":"/example/reporting","type":"example.summary.arrived"}

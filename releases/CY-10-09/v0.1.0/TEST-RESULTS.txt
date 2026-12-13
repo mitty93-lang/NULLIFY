@@ -1,0 +1,3 @@
+NULLIFY Cloud Event Timeline v0.1.0 / CY-10-09.
+12 tests passed from source and a fresh ZIP. Four sample occurrences became two timed records and one untimed record; the repeated event retained both source line numbers. Tests exercised UTC boundary conversion, sub-microsecond ordering, omitted payload, structured arrays and objects, separate sources, precise duplicate conflict detection, malformed data limits, input SHA-256 and CLI behavior. The archive is reproduced by python package.py; verify SHA256SUMS after extraction.
+Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC.
