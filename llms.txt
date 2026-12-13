@@ -329,4 +329,8 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 
 - **PortBaseline (CY-03-12) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/610ef1aa8e1759c74121bfb0be15eef3a060e884/releases/CY-03-12/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/610ef1aa8e1759c74121bfb0be15eef3a060e884/releases/CY-03-12/NULLIFY-CY-03-12-v0.1.0.zip) · 17/17 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.82.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.82.json)
+
+- **PolicyLine (CY-16-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/9be8992849242fc9035b414012ba7646bd3cccb9/releases/CY-16-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/9be8992849242fc9035b414012ba7646bd3cccb9/releases/CY-16-02/NULLIFY-CY-16-02-v0.1.0.zip) · 17/17 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.83.json)

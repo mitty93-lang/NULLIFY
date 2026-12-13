@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-13 15:28 UTC): PortBaseline (CY-03-12) v0.1.0.** Find switch-port configuration drift before a change review. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/610ef1aa8e1759c74121bfb0be15eef3a060e884/releases/CY-03-12/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/610ef1aa8e1759c74121bfb0be15eef3a060e884/releases/CY-03-12/NULLIFY-CY-03-12-v0.1.0.zip) · 17/17 tests passed.
+**Latest verified release at this README update (2026-12-13 15:58 UTC): PolicyLine (CY-16-02) v0.1.0.** Find overdue security policies and broken control links. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/9be8992849242fc9035b414012ba7646bd3cccb9/releases/CY-16-02/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/9be8992849242fc9035b414012ba7646bd3cccb9/releases/CY-16-02/NULLIFY-CY-16-02-v0.1.0.zip) · 17/17 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -520,6 +520,13 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **PortBaseline (CY-03-12) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/610ef1aa8e1759c74121bfb0be15eef3a060e884/releases/CY-03-12/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/610ef1aa8e1759c74121bfb0be15eef3a060e884/releases/CY-03-12/NULLIFY-CY-03-12-v0.1.0.zip) · 17/17 tests passed.
 
+
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.82.json)
+
+Previous featured release: [source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/610ef1aa8e1759c74121bfb0be15eef3a060e884/releases/CY-03-12/v0.1.0) · [direct ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/610ef1aa8e1759c74121bfb0be15eef3a060e884/releases/CY-03-12/NULLIFY-CY-03-12-v0.1.0.zip).
+
+- **PolicyLine (CY-16-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/9be8992849242fc9035b414012ba7646bd3cccb9/releases/CY-16-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/9be8992849242fc9035b414012ba7646bd3cccb9/releases/CY-16-02/NULLIFY-CY-16-02-v0.1.0.zip) · 17/17 tests passed.
+
 <a name="catalogue-current-pointer"></a>
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.82.json)
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.83.json)

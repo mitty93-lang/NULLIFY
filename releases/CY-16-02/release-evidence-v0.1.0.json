@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-16-02",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T15:58:01.977Z",
+  "build_tests": {
+    "passed": 17,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "924e9b4d77576f64897dda042e1e80d671584c1b1f009a867d6c498bf4853e20",
+  "archive_git_blob": "39e6c57b4d01145254adc6e19776968f056d1016",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/9be8992849242fc9035b414012ba7646bd3cccb9/releases/CY-16-02/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/9be8992849242fc9035b414012ba7646bd3cccb9/releases/CY-16-02/NULLIFY-CY-16-02-v0.1.0.zip",
+  "artifact_commit": "9be8992849242fc9035b414012ba7646bd3cccb9",
+  "catalogue": "catalogue/manifest-v0.1.83.json",
+  "expected_base_commit": "edccee2b0fee5d28138a9a76b055593232175e3b",
+  "category": "Security policy and control management",
+  "purpose": "Offline policy and control ownership, lifecycle, and review-deadline validation for governance registers."
+}
