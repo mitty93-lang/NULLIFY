@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-23-07",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T05:49:39.995Z",
+  "build_tests": {
+    "passed": 11,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "c89746316749099a0ab6bd9e8ea09519f8d2e246ce1f23053cb9c7b7d882b140",
+  "archive_git_blob": "df04dd8389057b1c3e6c532c3ded854f8857f798",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/0a816a93d9e0bb858092dc4ddb313012358ae4a7/releases/CY-23-07/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/0a816a93d9e0bb858092dc4ddb313012358ae4a7/releases/CY-23-07/NULLIFY-CY-23-07-v0.1.0.zip",
+  "artifact_commit": "0a816a93d9e0bb858092dc4ddb313012358ae4a7",
+  "catalogue": "catalogue/manifest-v0.1.54.json",
+  "expected_base_commit": "59dc73e918b79b9f3127f401ef098d829414b68b",
+  "category": "Private backup and personal recovery",
+  "purpose": "Creates encrypted age backups of personal folders, verifies manifest integrity, and restores to a fresh destination; no source modification, no existing destination overwrite."
+}

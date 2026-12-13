@@ -344,3 +344,7 @@ Read the [incident report index](docs/automation-incident-register.md) for dated
 - **Workload Identity Inventory (CY-04-08) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/1ddbc56c3b994585f7569e0e102f73e1b15e23b2/releases/CY-04-08/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/1ddbc56c3b994585f7569e0e102f73e1b15e23b2/releases/CY-04-08/NULLIFY-CY-04-08-v0.1.0.zip) · 11/11 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.53.json)
+
+- **QuietVault Private Folder Backup (CY-23-07) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/0a816a93d9e0bb858092dc4ddb313012358ae4a7/releases/CY-23-07/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/0a816a93d9e0bb858092dc4ddb313012358ae4a7/releases/CY-23-07/NULLIFY-CY-23-07-v0.1.0.zip) · 11/11 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.54.json)
