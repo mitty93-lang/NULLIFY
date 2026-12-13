@@ -1,0 +1,4 @@
+NULLIFY Control Maturity Progression v0.1.0 / CY-20-09
+11 tests passed from source and fresh ZIP extraction. The sample shows one improvement, one decline, one unchanged, one unrated shared control, one addition and one removal. Only three of the four shared controls contributed to the transition denominator. Executed tests cover orientation, rated zero, missing data, empty comparable cohorts, input ordering, repeated snapshots, evidence requirements, formatting and CLI output.
+Rebuild with python package.py, check SHA256SUMS, and run python -m unittest -q in a fresh extraction.
+Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC.

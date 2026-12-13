@@ -1,0 +1,20 @@
+{
+  "schema":"nullify.maturity-snapshots.v1",
+  "scale_id":"internal-v1",
+  "snapshots":[
+    {"date":"2026-11-30","controls":[
+       {"id":"Backup","level":3,"evidence":"R-11"},
+       {"id":"Logging","level":null,"evidence":null},
+       {"id":"Recovery","level":2,"evidence":"R-12"},
+       {"id":"Access","level":2,"evidence":"R-13"},
+       {"id":"Training","level":1,"evidence":"R-14"}
+    ]},
+    {"date":"2026-10-31","controls":[
+       {"id":"Backup","level":2,"evidence":"R-01"},
+       {"id":"Logging","level":3,"evidence":"R-02"},
+       {"id":"Recovery","level":3,"evidence":"R-03"},
+       {"id":"Access","level":2,"evidence":"R-04"},
+       {"id":"Email","level":0,"evidence":"R-05"}
+    ]}
+  ]
+}
