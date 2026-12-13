@@ -1,0 +1,24 @@
+{
+  "rules": [
+    {
+      "id": "encrypt",
+      "op": "equals",
+      "path": "/storage_encrypted",
+      "type": "aws_db_instance",
+      "value": true
+    },
+    {
+      "id": "retention",
+      "op": "minimum",
+      "path": "/backup_retention_period",
+      "type": "aws_db_instance",
+      "value": 7
+    },
+    {
+      "id": "no-delete",
+      "op": "deny_delete",
+      "path": "",
+      "type": "aws_db_instance"
+    }
+  ]
+}

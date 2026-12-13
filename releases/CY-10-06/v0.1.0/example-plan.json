@@ -1,0 +1,20 @@
+{
+  "format_version": "1.2",
+  "resource_changes": [
+    {
+      "address": "aws_db_instance.events",
+      "change": {
+        "actions": [
+          "create"
+        ],
+        "after": {
+          "backup_retention_period": 14,
+          "storage_encrypted": false
+        },
+        "after_unknown": {}
+      },
+      "mode": "managed",
+      "type": "aws_db_instance"
+    }
+  ]
+}

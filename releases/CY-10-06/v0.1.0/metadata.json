@@ -1,0 +1,10 @@
+{
+  "dependencies": [],
+  "id": "CY-10-06",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "name": "PlanAnchor",
+  "publisher": "Synthicsoft Labs LLC",
+  "requires_python": ">=3.11",
+  "tests": 19,
+  "version": "0.1.0"
+}
