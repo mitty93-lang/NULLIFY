@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-11-13",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T12:57:39.454Z",
+  "build_tests": {
+    "passed": 17,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "69f5e3a24660e1deaf898ebb428fb6be101bb61349ca267579892d98f77d1fab",
+  "archive_git_blob": "e0bab386ea80f754ecb8002b4d3e05b191c41d14",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/13446d04048af37590ae3667d4f3b26b1084a505/releases/CY-11-13/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/13446d04048af37590ae3667d4f3b26b1084a505/releases/CY-11-13/NULLIFY-CY-11-13-v0.1.0.zip",
+  "artifact_commit": "13446d04048af37590ae3667d4f3b26b1084a505",
+  "catalogue": "catalogue/manifest-v0.1.72.json",
+  "expected_base_commit": "77d86a850de17b07e1eebe24ab5e1a77f9f6b994",
+  "category": "Post-quantum migration and crypto agility",
+  "purpose": "Offline crypto migration prioritization using declared asset capabilities, replacement rules and deadlines."
+}

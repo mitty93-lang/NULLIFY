@@ -285,4 +285,8 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 
 - **FixFold (CY-08-11) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/9fd51677fe1369aa3df5f45f2071af10c1fa4b00/releases/CY-08-11/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/9fd51677fe1369aa3df5f45f2071af10c1fa4b00/releases/CY-08-11/NULLIFY-CY-08-11-v0.1.0.zip) · 17/17 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.71.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.71.json)
+
+- **CryptoHandoff (CY-11-13) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/13446d04048af37590ae3667d4f3b26b1084a505/releases/CY-11-13/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/13446d04048af37590ae3667d4f3b26b1084a505/releases/CY-11-13/NULLIFY-CY-11-13-v0.1.0.zip) · 17/17 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.72.json)
