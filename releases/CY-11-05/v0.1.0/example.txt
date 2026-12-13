@@ -1,0 +1,1 @@
+A benign FileSeal fixture for local encryption and recovery.

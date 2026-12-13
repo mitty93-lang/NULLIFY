@@ -1,0 +1,25 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "name": "cryptography",
+      "purl": "pkg:pypi/cryptography@50.0.0",
+      "type": "library",
+      "version": "50.0.0"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "licenses": [
+        {
+          "expression": "LicenseRef-NULLIFY-Attribution-1.0"
+        }
+      ],
+      "name": "FileSeal",
+      "type": "application",
+      "version": "0.1.0"
+    }
+  },
+  "specVersion": "1.5",
+  "version": 1
+}

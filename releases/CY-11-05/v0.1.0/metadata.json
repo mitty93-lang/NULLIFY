@@ -1,0 +1,12 @@
+{
+  "dependencies": [
+    "cryptography==50.0.0"
+  ],
+  "id": "CY-11-05",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "name": "FileSeal",
+  "publisher": "Synthicsoft Labs LLC",
+  "requires_python": ">=3.11",
+  "tests": 21,
+  "version": "0.1.0"
+}
