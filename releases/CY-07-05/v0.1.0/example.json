@@ -1,0 +1,16 @@
+{
+  "default": "allow",
+  "requests": [
+    {
+      "id": "q1",
+      "url": "https://docs.example.test/private?token=inert-sample"
+    }
+  ],
+  "rules": [
+    {
+      "decision": "block",
+      "host": "example.test",
+      "mode": "subtree"
+    }
+  ]
+}
