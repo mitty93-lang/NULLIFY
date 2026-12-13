@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-18-02",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T03:17:40.845Z",
+  "build_tests": {
+    "passed": 13,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "e49612861cdbc4b53b61725ebba3720fd7eaf313c49781b493cd6e8807df94d8",
+  "archive_git_blob": "a839f3d7a7ae9ae01491f77dcd94ec687f7ed119",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/79ec70a619ebf09fa39b4054075b1943263d2511/releases/CY-18-02/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/79ec70a619ebf09fa39b4054075b1943263d2511/releases/CY-18-02/NULLIFY-CY-18-02-v0.1.0.zip",
+  "artifact_commit": "79ec70a619ebf09fa39b4054075b1943263d2511",
+  "catalogue": "catalogue/manifest-v0.1.47.json",
+  "expected_base_commit": "9d474079fbf3de5263b595fbb71f28c56a99eff9",
+  "category": "Model and AI supply-chain integrity",
+  "purpose": "Validate bounded SafeTensors declarations and contiguous byte spans against file size without reading weights; emit a deterministic header inventory and SHA-256."
+}

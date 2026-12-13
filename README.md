@@ -316,3 +316,7 @@ Read the [incident report index](docs/automation-incident-register.md) for dated
 - **Scam Report Receipt (CY-23-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/4960dde2822ebc640003f3524414e713c2173dd0/releases/CY-23-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/4960dde2822ebc640003f3524414e713c2173dd0/releases/CY-23-05/NULLIFY-CY-23-05-v0.1.0.zip) · 11/11 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.46.json)
+
+- **SafeTensors Header Inventory (CY-18-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/79ec70a619ebf09fa39b4054075b1943263d2511/releases/CY-18-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/79ec70a619ebf09fa39b4054075b1943263d2511/releases/CY-18-02/NULLIFY-CY-18-02-v0.1.0.zip) · 13/13 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.47.json)
