@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-06-03",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T09:30:04.697Z",
+  "build_tests": {
+    "passed": 13,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "d94343b0a41556284718e6b1c868effe9e8ef80100968df9d7cbb5f3510fe29f",
+  "archive_git_blob": "3ae19fe5672820ffd930dbf1e185fc3b4709cffc",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/a4b32b87e02b417120759e2f5c724e96760caf9d/releases/CY-06-03/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/a4b32b87e02b417120759e2f5c724e96760caf9d/releases/CY-06-03/NULLIFY-CY-06-03-v0.1.0.zip",
+  "artifact_commit": "a4b32b87e02b417120759e2f5c724e96760caf9d",
+  "catalogue": "catalogue/manifest-v0.1.59.json",
+  "expected_base_commit": "2b7ce4638669723b62fb3c0bdfe86a44fae7b33a",
+  "category": "Domain and sender authentication (SPF, DKIM, DMARC)",
+  "purpose": "Implements offline review of exported DMARC TXT records against RFC 9989: detects duplicate records and tags, reports policy preferences, test mode, legacy tags and aggregate-reporting fallback, and excludes reporting addresses. No DNS, SPF/DKIM verification, or mail activity."
+}
