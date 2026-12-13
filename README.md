@@ -308,3 +308,7 @@ Read the [incident report index](docs/automation-incident-register.md) for dated
 - **Cloud Event Timeline (CY-10-09) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/d71e5648a8288e69187a3ff3a54d4e9ddad1d5b6/releases/CY-10-09/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/d71e5648a8288e69187a3ff3a54d4e9ddad1d5b6/releases/CY-10-09/NULLIFY-CY-10-09-v0.1.0.zip) · 12/12 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.44.json)
+
+- **Control Maturity Progression (CY-20-09) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/0694814a591662a654798c48dfa2212a65033402/releases/CY-20-09/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/0694814a591662a654798c48dfa2212a65033402/releases/CY-20-09/NULLIFY-CY-20-09-v0.1.0.zip) · 11/11 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.45.json)

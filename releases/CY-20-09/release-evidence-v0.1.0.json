@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-20-09",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T02:16:37.106Z",
+  "build_tests": {
+    "passed": 11,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "e962476e54fe40ca325582ad543c8fdb07ab36fc181fcfd34572f0b006633d7d",
+  "archive_git_blob": "caf90ec6a1ba751094e013cfb3ce25c0fa31ac58",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/0694814a591662a654798c48dfa2212a65033402/releases/CY-20-09/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/0694814a591662a654798c48dfa2212a65033402/releases/CY-20-09/NULLIFY-CY-20-09-v0.1.0.zip",
+  "artifact_commit": "0694814a591662a654798c48dfa2212a65033402",
+  "catalogue": "catalogue/manifest-v0.1.45.json",
+  "expected_base_commit": "b3528a6e506684b1e11e54797f05208a00bc19df",
+  "category": "Cyber program measurement and maturity assessment",
+  "purpose": "Compares consecutive internal maturity snapshots and produces transition matrices and CSV evidence rows, with scope changes, missing ratings and exact comparable denominators."
+}
