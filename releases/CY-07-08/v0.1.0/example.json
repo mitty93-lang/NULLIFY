@@ -1,0 +1,20 @@
+{
+  "expected": [
+    {
+      "cache_allowed": false,
+      "id": "account-area",
+      "max_ttl": 30,
+      "require_auth_bypass": true,
+      "require_cookie_bypass": true
+    }
+  ],
+  "observed": [
+    {
+      "auth_bypass": false,
+      "cache_enabled": true,
+      "cookie_bypass": null,
+      "id": "account-area",
+      "ttl": 40
+    }
+  ]
+}
