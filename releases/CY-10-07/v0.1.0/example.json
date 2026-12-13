@@ -1,0 +1,27 @@
+{
+  "profiles": [
+    {
+      "disable_guest_links": true,
+      "id": "standard",
+      "max_age_days": 3,
+      "require_admin_mfa": true,
+      "require_audit_export": true
+    }
+  ],
+  "snapshots": [
+    {
+      "admin_mfa": true,
+      "audit_export": true,
+      "guest_links": true,
+      "observed": "2026-12-13",
+      "tenant": "workspace-7"
+    }
+  ],
+  "tenants": [
+    {
+      "id": "workspace-7",
+      "owner": "apps",
+      "profile": "standard"
+    }
+  ]
+}
