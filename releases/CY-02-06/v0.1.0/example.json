@@ -1,0 +1,32 @@
+{
+  "devices": [
+    {
+      "id": "mobile-1",
+      "owner": "platform",
+      "platform": "platform-a"
+    },
+    {
+      "id": "mobile-2",
+      "owner": "platform",
+      "platform": "platform-a"
+    }
+  ],
+  "rules": [
+    {
+      "encrypted": true,
+      "freshness_days": 3,
+      "managed": true,
+      "minimum_version": "12.2",
+      "platform": "platform-a"
+    }
+  ],
+  "snapshots": [
+    {
+      "encrypted": false,
+      "id": "mobile-1",
+      "managed": true,
+      "observed": "2026-12-13",
+      "version": "12.10"
+    }
+  ]
+}
