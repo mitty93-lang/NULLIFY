@@ -1,0 +1,15 @@
+{
+  "bundle": "audit-example",
+  "evidence": [
+    {
+      "control": "ACCESS",
+      "name": "alpha.txt",
+      "sha256": "c97db23012ec209c7affb9e6bcacb9b2ddddf2316be69d2fc9c5bd2df35e8065"
+    },
+    {
+      "control": "BACKUP",
+      "name": "beta.txt",
+      "sha256": "14ae84b585b0a9a01cfa8d7d6514af4acbb0e4217f59c86c49a7ffed3491cca8"
+    }
+  ]
+}
