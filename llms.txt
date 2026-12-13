@@ -309,4 +309,8 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 
 - **VendorSpan (CY-16-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/313ee497aefa376218bb6d7293bd73d1382a9274/releases/CY-16-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/313ee497aefa376218bb6d7293bd73d1382a9274/releases/CY-16-04/NULLIFY-CY-16-04-v0.1.0.zip) · 17/17 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.77.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.77.json)
+
+- **FleetReady (CY-02-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/f02d9a2fdb2e41924e5d59fef50de7643a54d0b7/releases/CY-02-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/f02d9a2fdb2e41924e5d59fef50de7643a54d0b7/releases/CY-02-06/NULLIFY-CY-02-06-v0.1.0.zip) · 17/17 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.78.json)

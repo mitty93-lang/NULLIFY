@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "CY-02-06",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T14:29:13.447Z",
+  "build_tests": {
+    "passed": 17,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "7a2d848e948817ca77ef80672cf82510af59a0cc850ae4e3cc7f42ec85cfdbe4",
+  "archive_git_blob": "e9d42ae4edff7724ca9eff89f95dad27501c297d",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/f02d9a2fdb2e41924e5d59fef50de7643a54d0b7/releases/CY-02-06/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/f02d9a2fdb2e41924e5d59fef50de7643a54d0b7/releases/CY-02-06/NULLIFY-CY-02-06-v0.1.0.zip",
+  "artifact_commit": "f02d9a2fdb2e41924e5d59fef50de7643a54d0b7",
+  "catalogue": "catalogue/manifest-v0.1.78.json",
+  "expected_base_commit": "814e6808960c06f3d7e25a4e2c506528648baddc",
+  "category": "Unified endpoint management and mobile device management",
+  "purpose": "Offline readiness of device fleets from exported OS version, encryption, management and inventory freshness evidence."
+}
