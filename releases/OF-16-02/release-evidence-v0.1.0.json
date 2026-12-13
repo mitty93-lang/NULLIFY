@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "OF-16-02",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T10:27:34.658Z",
+  "build_tests": {
+    "passed": 13,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "6648ef0e297ccf224efa565c59725a03f01fb3e569dd9df126a1351d47f0ff23",
+  "archive_git_blob": "065ec293f2d0e1b544d86512ea3f1c985c853295",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/4dde0ba45d50b628bd4d963201072939b4cdbea9/releases/OF-16-02/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/4dde0ba45d50b628bd4d963201072939b4cdbea9/releases/OF-16-02/NULLIFY-OF-16-02-v0.1.0.zip",
+  "artifact_commit": "4dde0ba45d50b628bd4d963201072939b4cdbea9",
+  "catalogue": "catalogue/manifest-v0.1.63.json",
+  "expected_base_commit": "166b114bc2835a3dd317cc505fb03f1621a54b72",
+  "category": "SOC 2 readiness assessment | Assessment and advisory | Buyer: Compliance and customer trust | Deliverable: Control gap report, evidence plan and remediation ownership",
+  "purpose": "Validates a caller-defined readiness evidence plan and register, merges eligible date intervals, identifies uncovered periods and overdue remediation owners, and outputs JSON or CSV without accessing underlying records or certifying compliance."
+}

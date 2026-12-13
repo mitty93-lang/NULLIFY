@@ -379,4 +379,8 @@ Read the [incident report index](docs/automation-incident-register.md) for dated
 
 - **SignalFerry (CY-12-12) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/2a5736324d9452ec0e94cda811687b825b50707a/releases/CY-12-12/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/2a5736324d9452ec0e94cda811687b825b50707a/releases/CY-12-12/NULLIFY-CY-12-12-v0.1.0.zip) · 12/12 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.62.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.62.json)
+
+- **AttestPrep Evidence Register (OF-16-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/4dde0ba45d50b628bd4d963201072939b4cdbea9/releases/OF-16-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/4dde0ba45d50b628bd4d963201072939b4cdbea9/releases/OF-16-02/NULLIFY-OF-16-02-v0.1.0.zip) · 13/13 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.63.json)
