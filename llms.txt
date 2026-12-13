@@ -453,4 +453,8 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 
 - **SealTrail (CY-01-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/2f41cca555c7d8dba0f00335d479e5d6e89c7342/releases/CY-01-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/2f41cca555c7d8dba0f00335d479e5d6e89c7342/releases/CY-01-05/NULLIFY-CY-01-05-v0.1.0.zip) · 17/17 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.113.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.113.json)
+
+- **CounterWindow (CY-17-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/68aeccd41fcc8675f9ad6add2ec91a1bfa0ebe2e/releases/CY-17-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/68aeccd41fcc8675f9ad6add2ec91a1bfa0ebe2e/releases/CY-17-02/NULLIFY-CY-17-02-v0.1.0.zip) · 17/17 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.114.json)

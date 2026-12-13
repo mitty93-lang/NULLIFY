@@ -1,0 +1,21 @@
+{
+  "catalogue_id": "CY-17-02",
+  "scheduled_slot": "2026-12-13T23:26:39Z",
+  "publication_mode": "scheduled_fresh",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-13T23:27:12.525Z",
+  "build_tests": {
+    "passed": 17,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "c5483327e72971f45e6ff608384a2f243b57f86ab11c3ec13f15e17766d3bf55",
+  "archive_git_blob": "ec120a1d86512147728056136ed360537bda6a92",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/68aeccd41fcc8675f9ad6add2ec91a1bfa0ebe2e/releases/CY-17-02/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/68aeccd41fcc8675f9ad6add2ec91a1bfa0ebe2e/releases/CY-17-02/NULLIFY-CY-17-02-v0.1.0.zip",
+  "artifact_commit": "68aeccd41fcc8675f9ad6add2ec91a1bfa0ebe2e",
+  "catalogue": "catalogue/manifest-v0.1.114.json",
+  "expected_base_commit": "df384fc1dbfad4e5707b16e594627c480cb0e4b9",
+  "category": "Industrial network monitoring",
+  "purpose": "Offline comparison of industrial monitoring counter snapshots for drop/error budgets, resets and gaps; no device or packet access."
+}

@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-13 23:14 UTC): SealTrail (CY-01-05) v0.1.0.** Reconcile seal inspection exports without contacting the asset. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/2f41cca555c7d8dba0f00335d479e5d6e89c7342/releases/CY-01-05/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/2f41cca555c7d8dba0f00335d479e5d6e89c7342/releases/CY-01-05/NULLIFY-CY-01-05-v0.1.0.zip) · 17/17 tests passed.
+**Latest verified release at this README update (2026-12-13 23:27 UTC): CounterWindow (CY-17-02) v0.1.0.** Review exported industrial monitor counters for gaps and budget overages. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/68aeccd41fcc8675f9ad6add2ec91a1bfa0ebe2e/releases/CY-17-02/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/68aeccd41fcc8675f9ad6add2ec91a1bfa0ebe2e/releases/CY-17-02/NULLIFY-CY-17-02-v0.1.0.zip) · 17/17 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -737,6 +737,13 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **SealTrail (CY-01-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/2f41cca555c7d8dba0f00335d479e5d6e89c7342/releases/CY-01-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/2f41cca555c7d8dba0f00335d479e5d6e89c7342/releases/CY-01-05/NULLIFY-CY-01-05-v0.1.0.zip) · 17/17 tests passed.
 
+
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.113.json)
+
+Previous featured release: [source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/2f41cca555c7d8dba0f00335d479e5d6e89c7342/releases/CY-01-05/v0.1.0) · [direct ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/2f41cca555c7d8dba0f00335d479e5d6e89c7342/releases/CY-01-05/NULLIFY-CY-01-05-v0.1.0.zip).
+
+- **CounterWindow (CY-17-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/68aeccd41fcc8675f9ad6add2ec91a1bfa0ebe2e/releases/CY-17-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/68aeccd41fcc8675f9ad6add2ec91a1bfa0ebe2e/releases/CY-17-02/NULLIFY-CY-17-02-v0.1.0.zip) · 17/17 tests passed.
+
 <a name="catalogue-current-pointer"></a>
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.113.json)
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.114.json)
