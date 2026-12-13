@@ -1,0 +1,22 @@
+{
+  "assignments": [
+    {
+      "principal": "user-x",
+      "role": "submit",
+      "scope": "team-a"
+    },
+    {
+      "principal": "user-x",
+      "role": "approve",
+      "scope": "team-a"
+    }
+  ],
+  "exceptions": [],
+  "rules": [
+    {
+      "id": "duty",
+      "left_role": "submit",
+      "right_role": "approve"
+    }
+  ]
+}
