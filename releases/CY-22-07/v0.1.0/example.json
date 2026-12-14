@@ -1,0 +1,61 @@
+{
+  "restart": {
+    "waves": [
+      [
+        "identity"
+      ],
+      [
+        "files"
+      ]
+    ],
+    "planned_services": 2,
+    "blocked": {
+      "archive": {
+        "own_clearance_missing": true,
+        "blocked_dependencies": []
+      }
+    }
+  },
+  "costs": {
+    "invoices": [
+      {
+        "invoice": "a",
+        "currency": "USD",
+        "evidence": "doc-a",
+        "allocated_minor": 123,
+        "unallocated_minor": 3
+      },
+      {
+        "invoice": "b",
+        "currency": "EUR",
+        "evidence": "doc-b",
+        "allocated_minor": 456,
+        "unallocated_minor": 0
+      },
+      {
+        "invoice": "c",
+        "currency": "USD",
+        "evidence": "doc-c",
+        "allocated_minor": 2,
+        "unallocated_minor": 0
+      }
+    ]
+  },
+  "coordination": [
+    {
+      "service": "files",
+      "owner": "ir",
+      "coordination_ref": "case1",
+      "invoice_ids": [
+        "a",
+        "b"
+      ]
+    },
+    {
+      "service": "archive",
+      "owner": "restore",
+      "coordination_ref": null,
+      "invoice_ids": []
+    }
+  ]
+}
