@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-14 07:57 UTC): ConsentRoster (CY-10-08) v0.1.0.** Reconcile application permissions with approved scopes and current tenant posture. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/ab7580017817672abe129035f6700fd69f5de6e4/releases/CY-10-08/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/ab7580017817672abe129035f6700fd69f5de6e4/releases/CY-10-08/NULLIFY-CY-10-08-v0.1.0.zip) · 9/9 tests passed.
+**Latest verified release at this README update (2026-12-14 08:15 UTC): RecoveryBrief (CY-22-07) v0.1.0.** Combine recovery waves, held services and incident expense evidence in one handoff. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/529f70534262426b53f6f84891999d8973ab9c1c/releases/CY-22-07/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/529f70534262426b53f6f84891999d8973ab9c1c/releases/CY-22-07/NULLIFY-CY-22-07-v0.1.0.zip) · 9/9 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -955,4 +955,10 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **ConsentRoster (CY-10-08) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/ab7580017817672abe129035f6700fd69f5de6e4/releases/CY-10-08/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/ab7580017817672abe129035f6700fd69f5de6e4/releases/CY-10-08/NULLIFY-CY-10-08-v0.1.0.zip) · 9/9 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.148.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.148.json)
+
+**Previously featured release (2026-12-14 07:57 UTC): ConsentRoster (CY-10-08) v0.1.0.** Reconcile application permissions with approved scopes and current tenant posture. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/ab7580017817672abe129035f6700fd69f5de6e4/releases/CY-10-08/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/ab7580017817672abe129035f6700fd69f5de6e4/releases/CY-10-08/NULLIFY-CY-10-08-v0.1.0.zip) · 9/9 tests passed.
+
+- **RecoveryBrief (CY-22-07) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/529f70534262426b53f6f84891999d8973ab9c1c/releases/CY-22-07/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/529f70534262426b53f6f84891999d8973ab9c1c/releases/CY-22-07/NULLIFY-CY-22-07-v0.1.0.zip) · 9/9 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.149.json)

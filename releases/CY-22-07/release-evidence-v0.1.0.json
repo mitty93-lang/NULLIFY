@@ -1,0 +1,31 @@
+{
+  "catalogue_id": "CY-22-07",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T08:15:20.031Z",
+  "scheduled_slot_utc": "2026-12-14T08:15:00Z",
+  "publication_mode": "scheduled continuity",
+  "integration": {
+    "upstream": [
+      "CY-15-06 RestartWaves",
+      "CY-22-04 LossPacket"
+    ],
+    "services": 5,
+    "held_services": 2,
+    "unassigned_invoices": 1
+  },
+  "archive_bytes": 14705,
+  "build_tests": {
+    "passed": 9,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "5154563b7309565697f8686523a06fa2b670ffc4d41311e8e443767c6e079718",
+  "archive_git_blob": "5822e04471d4ab6a97b11fccb37f7670c9b36bc8",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/529f70534262426b53f6f84891999d8973ab9c1c/releases/CY-22-07/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/529f70534262426b53f6f84891999d8973ab9c1c/releases/CY-22-07/NULLIFY-CY-22-07-v0.1.0.zip",
+  "artifact_commit": "529f70534262426b53f6f84891999d8973ab9c1c",
+  "catalogue": "catalogue/manifest-v0.1.149.json",
+  "expected_base_commit": "328fde1a7b7fade81657be9551db3bc9f08d96cd",
+  "category": "Insurer-coordinated response and recovery",
+  "purpose": "Offline insurer-coordinated recovery handoff records with service status, expense references and attribution; initial functional coverage."
+}
