@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-14 00:28 UTC): OriginPin (CY-09-04) v0.1.0.** Check whether Python dependencies resolved from the registry and exact artifact your team approved. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/bb0190206cd98fa0c55792221a4cabba60a4f51a/releases/CY-09-04/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/bb0190206cd98fa0c55792221a4cabba60a4f51a/releases/CY-09-04/NULLIFY-CY-09-04-v0.1.0.zip) · 17/17 tests passed.
+**Latest verified release at this README update (2026-12-14 00:46 UTC): ColumnSignal (CY-11-01) v0.1.0.** Find CSV columns that warrant a sensitivity review without exposing their data. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/4c753e428e6e643a1e917d97f90b27057e43fca8/releases/CY-11-01/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/4c753e428e6e643a1e917d97f90b27057e43fca8/releases/CY-11-01/NULLIFY-CY-11-01-v0.1.0.zip) · 17/17 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -772,6 +772,13 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **OriginPin (CY-09-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/bb0190206cd98fa0c55792221a4cabba60a4f51a/releases/CY-09-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/bb0190206cd98fa0c55792221a4cabba60a4f51a/releases/CY-09-04/NULLIFY-CY-09-04-v0.1.0.zip) · 17/17 tests passed.
 
+
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.118.json)
+
+Previous featured release: [source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/bb0190206cd98fa0c55792221a4cabba60a4f51a/releases/CY-09-04/v0.1.0) · [direct ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/bb0190206cd98fa0c55792221a4cabba60a4f51a/releases/CY-09-04/NULLIFY-CY-09-04-v0.1.0.zip).
+
+- **ColumnSignal (CY-11-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/4c753e428e6e643a1e917d97f90b27057e43fca8/releases/CY-11-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/4c753e428e6e643a1e917d97f90b27057e43fca8/releases/CY-11-01/NULLIFY-CY-11-01-v0.1.0.zip) · 17/17 tests passed.
+
 <a name="catalogue-current-pointer"></a>
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.118.json)
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.119.json)

@@ -1,0 +1,21 @@
+{
+  "catalogue_id": "CY-11-01",
+  "scheduled_slot": "2026-12-14T00:45:00Z",
+  "publication_mode": "scheduled_fresh",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T00:46:26.701Z",
+  "build_tests": {
+    "passed": 17,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "6e8d24307d140a7697008688ae2daed4b11bffc844db0c59c52988ec97696bae",
+  "archive_git_blob": "63af3379b8a48df13fe22fa4d373ddf514b7ec60",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/4c753e428e6e643a1e917d97f90b27057e43fca8/releases/CY-11-01/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/4c753e428e6e643a1e917d97f90b27057e43fca8/releases/CY-11-01/NULLIFY-CY-11-01-v0.1.0.zip",
+  "artifact_commit": "4c753e428e6e643a1e917d97f90b27057e43fca8",
+  "catalogue": "catalogue/manifest-v0.1.119.json",
+  "expected_base_commit": "0ab9ac9fe267f009bc74934c91e776d63436a4a1",
+  "category": "Sensitive-data discovery and classification",
+  "purpose": "Offline column-level shape counts for possible sensitive cells without reporting raw values or headers."
+}
