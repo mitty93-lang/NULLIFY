@@ -1,0 +1,44 @@
+{
+  "rules": [
+    {
+      "vid": "AB12",
+      "pid": "0001",
+      "serial": null,
+      "zone": "office",
+      "decision": "allow"
+    },
+    {
+      "vid": "AB12",
+      "pid": "0001",
+      "serial": "retired-id",
+      "zone": "office",
+      "decision": "deny"
+    }
+  ],
+  "observations": [
+    {
+      "host": "pc",
+      "record": "1",
+      "vid": "ab12",
+      "pid": "0001",
+      "serial": "approved-id",
+      "zone": "office"
+    },
+    {
+      "host": "pc",
+      "record": "2",
+      "vid": "ab12",
+      "pid": "0001",
+      "serial": "retired-id",
+      "zone": "office"
+    },
+    {
+      "host": "pc",
+      "record": "3",
+      "vid": "ab12",
+      "pid": "0001",
+      "serial": null,
+      "zone": "office"
+    }
+  ]
+}
