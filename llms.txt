@@ -490,3 +490,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **RestartWaves (CY-15-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/c17fe751b1394b8e20d345a3b511d73fbe74949d/releases/CY-15-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/c17fe751b1394b8e20d345a3b511d73fbe74949d/releases/CY-15-06/NULLIFY-CY-15-06-v0.1.0.zip) · 11/11 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.122.json)
+
+- **VolumeCover (CY-10-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/761ef62bccf62873afa950adb1f63f69ed2dfcd7/releases/CY-10-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/761ef62bccf62873afa950adb1f63f69ed2dfcd7/releases/CY-10-01/NULLIFY-CY-10-01-v0.1.0.zip) · 11/11 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.123.json)

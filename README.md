@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-14 05:36 UTC): RestartWaves (CY-15-06) v0.1.0.** Plan dependency-safe service restart waves using recorded clearance. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/c17fe751b1394b8e20d345a3b511d73fbe74949d/releases/CY-15-06/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/c17fe751b1394b8e20d345a3b511d73fbe74949d/releases/CY-15-06/NULLIFY-CY-15-06-v0.1.0.zip) · 11/11 tests passed.
+**Latest verified release at this README update (2026-12-14 05:39 UTC): VolumeCover (CY-10-01) v0.1.0.** Find unencrypted cloud volumes and stale or unobserved backups in saved exports. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/761ef62bccf62873afa950adb1f63f69ed2dfcd7/releases/CY-10-01/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/761ef62bccf62873afa950adb1f63f69ed2dfcd7/releases/CY-10-01/NULLIFY-CY-10-01-v0.1.0.zip) · 11/11 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -799,4 +799,10 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **RestartWaves (CY-15-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/c17fe751b1394b8e20d345a3b511d73fbe74949d/releases/CY-15-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/c17fe751b1394b8e20d345a3b511d73fbe74949d/releases/CY-15-06/NULLIFY-CY-15-06-v0.1.0.zip) · 11/11 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.122.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.122.json)
+
+**Previously featured release (2026-12-14 05:36 UTC): RestartWaves (CY-15-06) v0.1.0.** Plan dependency-safe service restart waves using recorded clearance. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/c17fe751b1394b8e20d345a3b511d73fbe74949d/releases/CY-15-06/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/c17fe751b1394b8e20d345a3b511d73fbe74949d/releases/CY-15-06/NULLIFY-CY-15-06-v0.1.0.zip) · 11/11 tests passed.
+
+- **VolumeCover (CY-10-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/761ef62bccf62873afa950adb1f63f69ed2dfcd7/releases/CY-10-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/761ef62bccf62873afa950adb1f63f69ed2dfcd7/releases/CY-10-01/NULLIFY-CY-10-01-v0.1.0.zip) · 11/11 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.123.json)
