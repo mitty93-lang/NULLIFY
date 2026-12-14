@@ -710,3 +710,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **StatusPack (CY-22-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/2b85ce32031d5c2a5319bf370c3d4fb1a30dc6a6/releases/CY-22-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/2b85ce32031d5c2a5319bf370c3d4fb1a30dc6a6/releases/CY-22-06/NULLIFY-CY-22-06-v0.1.0.zip) · 9/9 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.177.json)
+
+- **ExitHandoff (CY-19-07) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/928168f9e140b79b0a10b911d66b13d699092e6a/releases/CY-19-07/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/928168f9e140b79b0a10b911d66b13d699092e6a/releases/CY-19-07/NULLIFY-CY-19-07-v0.1.0.zip) · 8/8 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.178.json)
