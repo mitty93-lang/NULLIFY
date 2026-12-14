@@ -1,0 +1,32 @@
+{
+  "case": "fixture-case",
+  "events": [
+    {
+      "id": "receipt-A",
+      "item": "evidence",
+      "event": "collected",
+      "time": "2026-12-14T01:00:00Z",
+      "holder_from": null,
+      "holder_to": "collector",
+      "content_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "id": "receipt-B",
+      "item": "evidence",
+      "event": "transferred",
+      "time": "2026-12-14T01:01:00Z",
+      "holder_from": "collector",
+      "holder_to": "custodian",
+      "content_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "id": "receipt-C",
+      "item": "evidence",
+      "event": "verified_copy",
+      "time": "2026-12-14T01:02:00Z",
+      "holder_from": "custodian",
+      "holder_to": "custodian",
+      "content_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    }
+  ]
+}
