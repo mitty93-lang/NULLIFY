@@ -1267,4 +1267,8 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **CapsuleRoster (OF-17-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/0c3a94ea01e45cb822904325be9765c5523d12c5/releases/OF-17-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/0c3a94ea01e45cb822904325be9765c5523d12c5/releases/OF-17-06/NULLIFY-OF-17-06-v0.1.0.zip) · 3/3 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.205.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.205.json)
+
+- **SchemaCustody (OF-11-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/d9a39609716870d03c7666d599a51760e0d954c3/releases/OF-11-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/d9a39609716870d03c7666d599a51760e0d954c3/releases/OF-11-01/NULLIFY-OF-11-01-v0.1.0.zip) · 3/3 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.206.json)
