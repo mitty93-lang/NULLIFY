@@ -1,0 +1,66 @@
+{
+  "bulletins": {
+    "notices": [
+      {
+        "publisher": "vendorA",
+        "notice": "noticeA",
+        "revision": 2,
+        "state": "changed"
+      },
+      {
+        "publisher": "vendorA",
+        "notice": "noticeB",
+        "revision": 1,
+        "state": "withdrawn"
+      },
+      {
+        "publisher": "vendorB",
+        "notice": "noticeA",
+        "revision": 1,
+        "state": "new"
+      }
+    ]
+  },
+  "mappings": [
+    {
+      "publisher": "vendorA",
+      "notice": "noticeA",
+      "revision": 2,
+      "component": "crypto-lib",
+      "affected_versions": [
+        "1.2.3"
+      ],
+      "remedy_ref": "internal/patch-plan"
+    },
+    {
+      "publisher": "vendorA",
+      "notice": "noticeB",
+      "revision": 1,
+      "component": "crypto-lib",
+      "affected_versions": [
+        "1.2.3"
+      ],
+      "remedy_ref": "internal/patch-plan"
+    }
+  ],
+  "deployments": [
+    {
+      "deployment": "first",
+      "component": "crypto-lib",
+      "version": "1.2.3",
+      "owner": "ops"
+    },
+    {
+      "deployment": "second",
+      "component": "crypto-lib",
+      "version": null,
+      "owner": "platform"
+    },
+    {
+      "deployment": "third",
+      "component": "crypto-lib",
+      "version": "1.2.30",
+      "owner": "ops"
+    }
+  ]
+}
