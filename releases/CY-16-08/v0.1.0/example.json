@@ -1,0 +1,22 @@
+{
+  "seed": "published-seed-1",
+  "limits": {
+    "access": 1,
+    "change": 2,
+    "backup": 1
+  },
+  "items": [
+    {
+      "stratum": "access",
+      "id": "A1"
+    },
+    {
+      "stratum": "access",
+      "id": "A2"
+    },
+    {
+      "stratum": "change",
+      "id": "C1"
+    }
+  ]
+}
