@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-14 06:59 UTC): MaintenanceProof (CY-17-03) v0.1.0.** Reconcile industrial support-session records with maintenance permits and recording evidence. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/ac9fb2d56c4edec88b20fcb372285553e0f255f4/releases/CY-17-03/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/ac9fb2d56c4edec88b20fcb372285553e0f255f4/releases/CY-17-03/NULLIFY-CY-17-03-v0.1.0.zip) · 9/9 tests passed.
+**Latest verified release at this README update (2026-12-14 06:59 UTC): CustodyHandoff (CY-24-03) v0.1.0.** Reconcile digital-asset custody records without handling funds or keys. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/9911658ca543a2e33b55a44ce3ca34eb2ac00260/releases/CY-24-03/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/9911658ca543a2e33b55a44ce3ca34eb2ac00260/releases/CY-24-03/NULLIFY-CY-24-03-v0.1.0.zip) · 9/9 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -919,4 +919,10 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **MaintenanceProof (CY-17-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/ac9fb2d56c4edec88b20fcb372285553e0f255f4/releases/CY-17-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/ac9fb2d56c4edec88b20fcb372285553e0f255f4/releases/CY-17-03/NULLIFY-CY-17-03-v0.1.0.zip) · 9/9 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.142.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.142.json)
+
+**Previously featured release (2026-12-14 06:59 UTC): MaintenanceProof (CY-17-03) v0.1.0.** Reconcile industrial support-session records with maintenance permits and recording evidence. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/ac9fb2d56c4edec88b20fcb372285553e0f255f4/releases/CY-17-03/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/ac9fb2d56c4edec88b20fcb372285553e0f255f4/releases/CY-17-03/NULLIFY-CY-17-03-v0.1.0.zip) · 9/9 tests passed.
+
+- **CustodyHandoff (CY-24-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/9911658ca543a2e33b55a44ce3ca34eb2ac00260/releases/CY-24-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/9911658ca543a2e33b55a44ce3ca34eb2ac00260/releases/CY-24-03/NULLIFY-CY-24-03-v0.1.0.zip) · 9/9 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.143.json)

@@ -570,3 +570,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **MaintenanceProof (CY-17-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/ac9fb2d56c4edec88b20fcb372285553e0f255f4/releases/CY-17-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/ac9fb2d56c4edec88b20fcb372285553e0f255f4/releases/CY-17-03/NULLIFY-CY-17-03-v0.1.0.zip) · 9/9 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.142.json)
+
+- **CustodyHandoff (CY-24-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/9911658ca543a2e33b55a44ce3ca34eb2ac00260/releases/CY-24-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/9911658ca543a2e33b55a44ce3ca34eb2ac00260/releases/CY-24-03/NULLIFY-CY-24-03-v0.1.0.zip) · 9/9 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.143.json)

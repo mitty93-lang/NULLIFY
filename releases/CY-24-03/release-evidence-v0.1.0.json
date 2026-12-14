@@ -1,0 +1,22 @@
+{
+  "catalogue_id": "CY-24-03",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T06:59:52.799Z",
+  "scheduled_slot_utc": "2026-12-14T05:15:00Z",
+  "publication_mode": "verified catch-up",
+  "archive_bytes": 12898,
+  "build_tests": {
+    "passed": 9,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "ddf8d9f66b4410f22fe80d5d30ba07dabb179215941a6ded0b0236c201e281ae",
+  "archive_git_blob": "c3402c8fdb3637c1eb91053dc909d7189ca180ad",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/9911658ca543a2e33b55a44ce3ca34eb2ac00260/releases/CY-24-03/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/9911658ca543a2e33b55a44ce3ca34eb2ac00260/releases/CY-24-03/NULLIFY-CY-24-03-v0.1.0.zip",
+  "artifact_commit": "9911658ca543a2e33b55a44ce3ca34eb2ac00260",
+  "catalogue": "catalogue/manifest-v0.1.143.json",
+  "expected_base_commit": "875865b073b59fdc246b5f343dad2f571e6253b8",
+  "category": "Custody controls and distributed key management",
+  "purpose": "Offline custody handoff history with recorded custodian continuity, chronology, and witness separation; initial functional coverage."
+}
