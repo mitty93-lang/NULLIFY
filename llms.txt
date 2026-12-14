@@ -678,3 +678,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **ContainReceipt (CY-02-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/2e6cba8f1301bdeede1f15e0ee0bae66ff588fa1/releases/CY-02-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/2e6cba8f1301bdeede1f15e0ee0bae66ff588fa1/releases/CY-02-03/NULLIFY-CY-02-03-v0.1.0.zip) · 9/9 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.169.json)
+
+- **ProfileGauge (CY-03-13) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/b40ed0cc4aebcbc163bf20dabf394ff29676191c/releases/CY-03-13/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/b40ed0cc4aebcbc163bf20dabf394ff29676191c/releases/CY-03-13/NULLIFY-CY-03-13-v0.1.0.zip) · 10/10 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.170.json)

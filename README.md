@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-14 13:16 UTC): ContainReceipt (CY-02-03) v0.1.0.** Reconcile endpoint response orders with saved observations without taking action. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/2e6cba8f1301bdeede1f15e0ee0bae66ff588fa1/releases/CY-02-03/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/2e6cba8f1301bdeede1f15e0ee0bae66ff588fa1/releases/CY-02-03/NULLIFY-CY-02-03-v0.1.0.zip) · 9/9 tests passed.
+**Latest verified release at this README update (2026-12-14 13:29 UTC): ProfileGauge (CY-03-13) v0.1.0.** Compare a saved redacted Windows Wi-Fi profile with declared policy before deployment. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/b40ed0cc4aebcbc163bf20dabf394ff29676191c/releases/CY-03-13/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/b40ed0cc4aebcbc163bf20dabf394ff29676191c/releases/CY-03-13/NULLIFY-CY-03-13-v0.1.0.zip) · 10/10 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -1081,4 +1081,10 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **ContainReceipt (CY-02-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/2e6cba8f1301bdeede1f15e0ee0bae66ff588fa1/releases/CY-02-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/2e6cba8f1301bdeede1f15e0ee0bae66ff588fa1/releases/CY-02-03/NULLIFY-CY-02-03-v0.1.0.zip) · 9/9 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.169.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.169.json)
+
+**Previously featured release (2026-12-14 13:16 UTC): ContainReceipt (CY-02-03) v0.1.0.** Reconcile endpoint response orders with saved observations without taking action. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/2e6cba8f1301bdeede1f15e0ee0bae66ff588fa1/releases/CY-02-03/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/2e6cba8f1301bdeede1f15e0ee0bae66ff588fa1/releases/CY-02-03/NULLIFY-CY-02-03-v0.1.0.zip) · 9/9 tests passed.
+
+- **ProfileGauge (CY-03-13) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/b40ed0cc4aebcbc163bf20dabf394ff29676191c/releases/CY-03-13/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/b40ed0cc4aebcbc163bf20dabf394ff29676191c/releases/CY-03-13/NULLIFY-CY-03-13-v0.1.0.zip) · 10/10 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.170.json)
