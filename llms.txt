@@ -730,3 +730,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **RetireReceipt (OF-11-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/271cc775ea543ece52131c86114e03c1d19c64d7/releases/OF-11-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/271cc775ea543ece52131c86114e03c1d19c64d7/releases/OF-11-06/NULLIFY-OF-11-06-v0.1.0.zip) · 9/9 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.182.json)
+
+- **MergeRoad (OF-20-07) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/48c0b65bfc2218146d49d26051477ad713a70053/releases/OF-20-07/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/48c0b65bfc2218146d49d26051477ad713a70053/releases/OF-20-07/NULLIFY-OF-20-07-v0.1.0.zip) · 9/9 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.183.json)

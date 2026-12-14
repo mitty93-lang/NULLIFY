@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-14 16:27 UTC): RetireReceipt (OF-11-06) v0.1.0.** Identify assets that need more custody or review evidence before closing a retirement batch. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/271cc775ea543ece52131c86114e03c1d19c64d7/releases/OF-11-06/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/271cc775ea543ece52131c86114e03c1d19c64d7/releases/OF-11-06/NULLIFY-OF-11-06-v0.1.0.zip) · 9/9 tests passed.
+**Latest verified release at this README update (2026-12-14 16:45 UTC): MergeRoad (OF-20-07) v0.1.0.** Build one staffing-aware security integration roadmap and flag milestones that will miss their deadlines. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/48c0b65bfc2218146d49d26051477ad713a70053/releases/OF-20-07/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/48c0b65bfc2218146d49d26051477ad713a70053/releases/OF-20-07/NULLIFY-OF-20-07-v0.1.0.zip) · 9/9 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -1159,4 +1159,10 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **RetireReceipt (OF-11-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/271cc775ea543ece52131c86114e03c1d19c64d7/releases/OF-11-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/271cc775ea543ece52131c86114e03c1d19c64d7/releases/OF-11-06/NULLIFY-OF-11-06-v0.1.0.zip) · 9/9 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.182.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.182.json)
+
+**Previously featured release (2026-12-14 16:27 UTC): RetireReceipt (OF-11-06) v0.1.0.** Identify assets that need more custody or review evidence before closing a retirement batch. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/271cc775ea543ece52131c86114e03c1d19c64d7/releases/OF-11-06/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/271cc775ea543ece52131c86114e03c1d19c64d7/releases/OF-11-06/NULLIFY-OF-11-06-v0.1.0.zip) · 9/9 tests passed.
+
+- **MergeRoad (OF-20-07) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/48c0b65bfc2218146d49d26051477ad713a70053/releases/OF-20-07/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/48c0b65bfc2218146d49d26051477ad713a70053/releases/OF-20-07/NULLIFY-OF-20-07-v0.1.0.zip) · 9/9 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.183.json)

@@ -1,0 +1,22 @@
+{
+  "catalogue_id": "OF-20-07",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T16:45:32.742Z",
+  "scheduled_slot_utc": "2026-12-14T16:45:00Z",
+  "publication_mode": "scheduled continuity",
+  "archive_bytes": 16756,
+  "build_tests": {
+    "passed": 9,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "3c9416e691043afb1b42763456bd559bb76bc9667da270c01193f8c1087fc639",
+  "archive_git_blob": "de7cfbc03002aafbbae44d33121af49fc335c07f",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/48c0b65bfc2218146d49d26051477ad713a70053/releases/OF-20-07/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/48c0b65bfc2218146d49d26051477ad713a70053/releases/OF-20-07/NULLIFY-OF-20-07-v0.1.0.zip",
+  "artifact_commit": "48c0b65bfc2218146d49d26051477ad713a70053",
+  "catalogue": "catalogue/manifest-v0.1.183.json",
+  "expected_base_commit": "2f263fdfb897a833007f6465a6089fd5dd2cd47e",
+  "category": "Post-merger security integration | Professional or incident services | Buyer: CISO and integration office | Deliverable: Unified security roadmap, ownership and migration milestones",
+  "purpose": "Sequences approved post-merger milestones with named owners, dependencies, concurrent lanes and explicit deadline/ capacity conflicts. Offline planning only."
+}
