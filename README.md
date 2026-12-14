@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-14 14:16 UTC): PlantTriage (OF-17-03) v0.1.0.** Turn saved industrial timing summaries into a verified local plant monitoring handoff. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/e7ee099efa776ec408d14e3783e96ab791a3416d/releases/OF-17-03/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/e7ee099efa776ec408d14e3783e96ab791a3416d/releases/OF-17-03/NULLIFY-OF-17-03-v0.1.0.zip) · 9/9 tests passed.
+**Latest verified release at this README update (2026-12-14 14:27 UTC): WalletDrill (CY-24-02) v0.1.0.** Verify that saved wallet recovery exercise receipts match the current recorded policy. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/30b1c469e7b50da0fdbd00557206d693b23112e8/releases/CY-24-02/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/30b1c469e7b50da0fdbd00557206d693b23112e8/releases/CY-24-02/NULLIFY-CY-24-02-v0.1.0.zip) · 9/9 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -1105,4 +1105,10 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **PlantTriage (OF-17-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/e7ee099efa776ec408d14e3783e96ab791a3416d/releases/OF-17-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/e7ee099efa776ec408d14e3783e96ab791a3416d/releases/OF-17-03/NULLIFY-OF-17-03-v0.1.0.zip) · 9/9 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.173.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.173.json)
+
+**Previously featured release (2026-12-14 14:16 UTC): PlantTriage (OF-17-03) v0.1.0.** Turn saved industrial timing summaries into a verified local plant monitoring handoff. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/e7ee099efa776ec408d14e3783e96ab791a3416d/releases/OF-17-03/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/e7ee099efa776ec408d14e3783e96ab791a3416d/releases/OF-17-03/NULLIFY-OF-17-03-v0.1.0.zip) · 9/9 tests passed.
+
+- **WalletDrill (CY-24-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/30b1c469e7b50da0fdbd00557206d693b23112e8/releases/CY-24-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/30b1c469e7b50da0fdbd00557206d693b23112e8/releases/CY-24-02/NULLIFY-CY-24-02-v0.1.0.zip) · 9/9 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.174.json)

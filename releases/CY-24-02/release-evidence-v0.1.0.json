@@ -1,0 +1,22 @@
+{
+  "catalogue_id": "CY-24-02",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T14:27:38.155Z",
+  "scheduled_slot_utc": "2026-12-14T14:26:39Z",
+  "publication_mode": "scheduled primary",
+  "archive_bytes": 15713,
+  "build_tests": {
+    "passed": 9,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "b9878f5a6251cda26d202f61f42d333559dc7496ed58978c98da717ed4a457ed",
+  "archive_git_blob": "398ad77d9691239b1a5e3ab089b00d23151b7f80",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/30b1c469e7b50da0fdbd00557206d693b23112e8/releases/CY-24-02/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/30b1c469e7b50da0fdbd00557206d693b23112e8/releases/CY-24-02/NULLIFY-CY-24-02-v0.1.0.zip",
+  "artifact_commit": "30b1c469e7b50da0fdbd00557206d693b23112e8",
+  "catalogue": "catalogue/manifest-v0.1.174.json",
+  "expected_base_commit": "2f3e8439359d679e2d51b2afaa363333e68fcbdb",
+  "category": "Digital wallet security",
+  "purpose": "Offline wallet recovery exercise receipt readiness reconciliation without credentials or funds; initial functional coverage."
+}

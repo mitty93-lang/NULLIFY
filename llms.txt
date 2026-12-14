@@ -694,3 +694,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **PlantTriage (OF-17-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/e7ee099efa776ec408d14e3783e96ab791a3416d/releases/OF-17-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/e7ee099efa776ec408d14e3783e96ab791a3416d/releases/OF-17-03/NULLIFY-OF-17-03-v0.1.0.zip) · 9/9 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.173.json)
+
+- **WalletDrill (CY-24-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/30b1c469e7b50da0fdbd00557206d693b23112e8/releases/CY-24-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/30b1c469e7b50da0fdbd00557206d693b23112e8/releases/CY-24-02/NULLIFY-CY-24-02-v0.1.0.zip) · 9/9 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.174.json)
