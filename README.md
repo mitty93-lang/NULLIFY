@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-14 13:45 UTC): EvidenceCalendar (OF-16-01) v0.1.0.** Generate a local evidence-review queue and task calendar from a control register. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/bbe66c0141e0140660c9b67d200b3cdcaa9de626/releases/OF-16-01/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/bbe66c0141e0140660c9b67d200b3cdcaa9de626/releases/OF-16-01/NULLIFY-OF-16-01-v0.1.0.zip) · 9/9 tests passed.
+**Latest verified release at this README update (2026-12-14 13:59 UTC): BenchmarkFence (CY-26-07) v0.1.0.** Audit defensive benchmark splits for duplicate content, group leakage and missing label coverage. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/7532659417c5b6f8392d843743f3024e6461be9a/releases/CY-26-07/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/7532659417c5b6f8392d843743f3024e6461be9a/releases/CY-26-07/NULLIFY-CY-26-07-v0.1.0.zip) · 10/10 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -1093,4 +1093,10 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **EvidenceCalendar (OF-16-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/bbe66c0141e0140660c9b67d200b3cdcaa9de626/releases/OF-16-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/bbe66c0141e0140660c9b67d200b3cdcaa9de626/releases/OF-16-01/NULLIFY-OF-16-01-v0.1.0.zip) · 9/9 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.171.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.171.json)
+
+**Previously featured release (2026-12-14 13:45 UTC): EvidenceCalendar (OF-16-01) v0.1.0.** Generate a local evidence-review queue and task calendar from a control register. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/bbe66c0141e0140660c9b67d200b3cdcaa9de626/releases/OF-16-01/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/bbe66c0141e0140660c9b67d200b3cdcaa9de626/releases/OF-16-01/NULLIFY-OF-16-01-v0.1.0.zip) · 9/9 tests passed.
+
+- **BenchmarkFence (CY-26-07) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/7532659417c5b6f8392d843743f3024e6461be9a/releases/CY-26-07/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/7532659417c5b6f8392d843743f3024e6461be9a/releases/CY-26-07/NULLIFY-CY-26-07-v0.1.0.zip) · 10/10 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.172.json)

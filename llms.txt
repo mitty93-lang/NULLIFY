@@ -686,3 +686,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **EvidenceCalendar (OF-16-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/bbe66c0141e0140660c9b67d200b3cdcaa9de626/releases/OF-16-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/bbe66c0141e0140660c9b67d200b3cdcaa9de626/releases/OF-16-01/NULLIFY-OF-16-01-v0.1.0.zip) · 9/9 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.171.json)
+
+- **BenchmarkFence (CY-26-07) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/7532659417c5b6f8392d843743f3024e6461be9a/releases/CY-26-07/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/7532659417c5b6f8392d843743f3024e6461be9a/releases/CY-26-07/NULLIFY-CY-26-07-v0.1.0.zip) · 10/10 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.172.json)
