@@ -1,0 +1,50 @@
+{
+  "registry": [
+    {
+      "provider": "alpha",
+      "account": "shared",
+      "owner": "ops",
+      "environment": "prod",
+      "logging_required": true
+    },
+    {
+      "provider": "beta",
+      "account": "shared",
+      "owner": "labs",
+      "environment": "test",
+      "logging_required": false
+    },
+    {
+      "provider": "gamma",
+      "account": "shared",
+      "owner": "core",
+      "environment": "test",
+      "logging_required": false
+    }
+  ],
+  "clouds": [
+    {
+      "provider": "alpha",
+      "complete": true,
+      "accounts": [
+        {
+          "account": "shared",
+          "owner": null,
+          "environment": "prod",
+          "audit_logging": false
+        },
+        {
+          "account": "unknown",
+          "owner": "ops",
+          "environment": "test",
+          "audit_logging": true
+        }
+      ]
+    },
+    {
+      "provider": "beta",
+      "complete": false,
+      "accounts": []
+    }
+  ]
+}
