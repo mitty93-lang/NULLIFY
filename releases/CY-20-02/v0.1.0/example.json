@@ -1,0 +1,47 @@
+{
+  "zones": [
+    {
+      "id": "internal",
+      "kind": "restricted"
+    },
+    {
+      "id": "public-facing",
+      "kind": "external"
+    }
+  ],
+  "services": [
+    {
+      "id": "ledger",
+      "zone": "internal",
+      "owner": "prod"
+    },
+    {
+      "id": "builder",
+      "zone": "public-facing",
+      "owner": null
+    },
+    {
+      "id": "helper",
+      "zone": "internal",
+      "owner": "prod"
+    }
+  ],
+  "flows": [
+    {
+      "id": "f1",
+      "source": "ledger",
+      "target": "builder",
+      "data_class": "restricted",
+      "purpose": "publish",
+      "approval": null
+    },
+    {
+      "id": "f2",
+      "source": "ledger",
+      "target": "helper",
+      "data_class": "internal",
+      "purpose": "prepare",
+      "approval": null
+    }
+  ]
+}
