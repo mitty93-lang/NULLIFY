@@ -1231,4 +1231,8 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **PolicyDiffGate (CY-03-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/e8945d170fa3f7378cdf785b24c41852e913b51e/releases/CY-03-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/e8945d170fa3f7378cdf785b24c41852e913b51e/releases/CY-03-01/NULLIFY-CY-03-01-v0.1.0.zip) · 4/4 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.196.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.196.json)
+
+- **BaselineRollout (OF-02-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/dac98c620aeead593554e0a27d1b80d79a236d38/releases/OF-02-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/dac98c620aeead593554e0a27d1b80d79a236d38/releases/OF-02-02/NULLIFY-OF-02-02-v0.1.0.zip) · 4/4 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.197.json)

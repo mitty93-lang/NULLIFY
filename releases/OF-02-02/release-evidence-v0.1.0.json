@@ -1,0 +1,26 @@
+{
+  "catalogue_id": "OF-02-02",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T20:22:24.541Z",
+  "build_tests": {
+    "passed": 4,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "3fa2fce47354fba5a4f380504d8e6b57b61205c9f7a1ae6b11b2fa56b4297ab2",
+  "archive_git_blob": "9addfc8625f79b0b9a808a7df1d8233d92f0dbb5",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/dac98c620aeead593554e0a27d1b80d79a236d38/releases/OF-02-02/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/dac98c620aeead593554e0a27d1b80d79a236d38/releases/OF-02-02/NULLIFY-OF-02-02-v0.1.0.zip",
+  "artifact_commit": "dac98c620aeead593554e0a27d1b80d79a236d38",
+  "catalogue": "catalogue/manifest-v0.1.197.json",
+  "expected_base_commit": "aa4f53f8c5ebd0c366920712dca5c79065e969b8",
+  "category": "Endpoint hardening rollout | Implementation and integration | Buyer: IT operations | Deliverable: Enforced baselines, deployment status and exception records",
+  "purpose": "Offline endpoint hardening rollout gate: reconcile approved controls, saved checks, and exceptions, and block on missing evidence or expired exception.",
+  "workflow": {
+    "slot": "2026-12-14T20:15:00Z",
+    "endpoints": 40,
+    "waves": 2,
+    "valid_exception_accepted": true,
+    "missing_and_expired_blocked": true
+  }
+}
