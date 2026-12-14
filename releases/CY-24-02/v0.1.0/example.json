@@ -1,0 +1,67 @@
+{
+  "as_of": "2026-12-14",
+  "policies": [
+    {
+      "wallet": "fixture-wallet",
+      "current_revision": "r2",
+      "public_metadata_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "max_age_days": 7,
+      "owner": "treasury",
+      "minimum_reviewers": 1
+    },
+    {
+      "wallet": "second",
+      "current_revision": "r2",
+      "public_metadata_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "max_age_days": 7,
+      "owner": "treasury",
+      "minimum_reviewers": 1
+    },
+    {
+      "wallet": "third",
+      "current_revision": "r2",
+      "public_metadata_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "max_age_days": 7,
+      "owner": "treasury",
+      "minimum_reviewers": 1
+    }
+  ],
+  "drills": [
+    {
+      "wallet": "fixture-wallet",
+      "revision": "r2",
+      "public_metadata_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "observed": "2026-12-13",
+      "receipt": "drill-one",
+      "method": "read_only_dry_run",
+      "result": "verified",
+      "reviewers": [
+        "audit"
+      ]
+    },
+    {
+      "wallet": "second",
+      "revision": "r1",
+      "public_metadata_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "observed": "2026-12-13",
+      "receipt": "old-revision",
+      "method": "read_only_dry_run",
+      "result": "verified",
+      "reviewers": [
+        "audit"
+      ]
+    },
+    {
+      "wallet": "third",
+      "revision": "r2",
+      "public_metadata_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "observed": "2026-12-13",
+      "receipt": "tabletop",
+      "method": "tabletop",
+      "result": "verified",
+      "reviewers": [
+        "treasury"
+      ]
+    }
+  ]
+}
