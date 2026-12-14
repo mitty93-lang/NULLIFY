@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-14 13:29 UTC): ProfileGauge (CY-03-13) v0.1.0.** Compare a saved redacted Windows Wi-Fi profile with declared policy before deployment. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/b40ed0cc4aebcbc163bf20dabf394ff29676191c/releases/CY-03-13/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/b40ed0cc4aebcbc163bf20dabf394ff29676191c/releases/CY-03-13/NULLIFY-CY-03-13-v0.1.0.zip) · 10/10 tests passed.
+**Latest verified release at this README update (2026-12-14 13:45 UTC): EvidenceCalendar (OF-16-01) v0.1.0.** Generate a local evidence-review queue and task calendar from a control register. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/bbe66c0141e0140660c9b67d200b3cdcaa9de626/releases/OF-16-01/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/bbe66c0141e0140660c9b67d200b3cdcaa9de626/releases/OF-16-01/NULLIFY-OF-16-01-v0.1.0.zip) · 9/9 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -1087,4 +1087,10 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **ProfileGauge (CY-03-13) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/b40ed0cc4aebcbc163bf20dabf394ff29676191c/releases/CY-03-13/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/b40ed0cc4aebcbc163bf20dabf394ff29676191c/releases/CY-03-13/NULLIFY-CY-03-13-v0.1.0.zip) · 10/10 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.170.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.170.json)
+
+**Previously featured release (2026-12-14 13:29 UTC): ProfileGauge (CY-03-13) v0.1.0.** Compare a saved redacted Windows Wi-Fi profile with declared policy before deployment. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/b40ed0cc4aebcbc163bf20dabf394ff29676191c/releases/CY-03-13/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/b40ed0cc4aebcbc163bf20dabf394ff29676191c/releases/CY-03-13/NULLIFY-CY-03-13-v0.1.0.zip) · 10/10 tests passed.
+
+- **EvidenceCalendar (OF-16-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/bbe66c0141e0140660c9b67d200b3cdcaa9de626/releases/OF-16-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/bbe66c0141e0140660c9b67d200b3cdcaa9de626/releases/OF-16-01/NULLIFY-OF-16-01-v0.1.0.zip) · 9/9 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.171.json)
