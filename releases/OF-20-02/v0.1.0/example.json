@@ -1,0 +1,41 @@
+{
+  "as_of": "2026-12-14",
+  "decisions": [
+    {
+      "id": "example-risk",
+      "revision": 1,
+      "dated": "2026-12-01",
+      "state": "open",
+      "successor": "integration-lead",
+      "due": "2026-12-30",
+      "reference": "saved-decision-1"
+    },
+    {
+      "id": "example-risk",
+      "revision": 2,
+      "dated": "2026-12-02",
+      "state": "open",
+      "successor": "integration-lead",
+      "due": "2026-12-30",
+      "reference": "saved-decision-2"
+    },
+    {
+      "id": "example-risk",
+      "revision": 3,
+      "dated": "2026-12-03",
+      "state": "draft",
+      "successor": "integration-lead",
+      "due": "2026-12-30",
+      "reference": "saved-decision-3"
+    }
+  ],
+  "acknowledgements": [
+    {
+      "id": "example-risk",
+      "revision": 2,
+      "successor": "integration-lead",
+      "accepted": "2026-12-13",
+      "reference": "saved-handoff"
+    }
+  ]
+}
