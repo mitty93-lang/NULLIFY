@@ -618,3 +618,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **RightsTrim (CY-11-09) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/a0a3bb7646a5b556f90288fe1af10e06f859bd4c/releases/CY-11-09/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/a0a3bb7646a5b556f90288fe1af10e06f859bd4c/releases/CY-11-09/NULLIFY-CY-11-09-v0.1.0.zip) · 10/10 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.154.json)
+
+- **DisclosureClock (CY-09-09) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/446dc05fdbebea7b49631a5985c3bafaf3111ceb/releases/CY-09-09/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/446dc05fdbebea7b49631a5985c3bafaf3111ceb/releases/CY-09-09/NULLIFY-CY-09-09-v0.1.0.zip) · 9/9 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.155.json)

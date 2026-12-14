@@ -1,0 +1,22 @@
+{
+  "catalogue_id": "CY-09-09",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T09:44:35.644Z",
+  "scheduled_slot_utc": "2026-12-14T09:45:00Z",
+  "publication_mode": "scheduled continuity",
+  "archive_bytes": 13607,
+  "build_tests": {
+    "passed": 9,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "994366232287113d68e2c1a9680037059dacf7082b5f3a44a8f004123552c427",
+  "archive_git_blob": "9ab08a7da828fd5790b6615e0156762b221bd3f2",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/446dc05fdbebea7b49631a5985c3bafaf3111ceb/releases/CY-09-09/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/446dc05fdbebea7b49631a5985c3bafaf3111ceb/releases/CY-09-09/NULLIFY-CY-09-09-v0.1.0.zip",
+  "artifact_commit": "446dc05fdbebea7b49631a5985c3bafaf3111ceb",
+  "catalogue": "catalogue/manifest-v0.1.155.json",
+  "expected_base_commit": "ec8e39e4043446fb0a933a96b7baf8b88a3a698a",
+  "category": "Vulnerability disclosure and product security response",
+  "purpose": "Offline product security intake chronology, deadline and state transition reconciliation; initial functional coverage."
+}

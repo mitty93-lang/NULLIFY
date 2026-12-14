@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-14 09:28 UTC): RightsTrim (CY-11-09) v0.1.0.** Produce a file-sharing cleanup proposal that never broadens permissions. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/a0a3bb7646a5b556f90288fe1af10e06f859bd4c/releases/CY-11-09/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/a0a3bb7646a5b556f90288fe1af10e06f859bd4c/releases/CY-11-09/NULLIFY-CY-11-09-v0.1.0.zip) · 10/10 tests passed.
+**Latest verified release at this README update (2026-12-14 09:44 UTC): DisclosureClock (CY-09-09) v0.1.0.** Track coordinated disclosure response targets without handling submitted technical content. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/446dc05fdbebea7b49631a5985c3bafaf3111ceb/releases/CY-09-09/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/446dc05fdbebea7b49631a5985c3bafaf3111ceb/releases/CY-09-09/NULLIFY-CY-09-09-v0.1.0.zip) · 9/9 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -991,4 +991,10 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **RightsTrim (CY-11-09) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/a0a3bb7646a5b556f90288fe1af10e06f859bd4c/releases/CY-11-09/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/a0a3bb7646a5b556f90288fe1af10e06f859bd4c/releases/CY-11-09/NULLIFY-CY-11-09-v0.1.0.zip) · 10/10 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.154.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.154.json)
+
+**Previously featured release (2026-12-14 09:28 UTC): RightsTrim (CY-11-09) v0.1.0.** Produce a file-sharing cleanup proposal that never broadens permissions. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/a0a3bb7646a5b556f90288fe1af10e06f859bd4c/releases/CY-11-09/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/a0a3bb7646a5b556f90288fe1af10e06f859bd4c/releases/CY-11-09/NULLIFY-CY-11-09-v0.1.0.zip) · 10/10 tests passed.
+
+- **DisclosureClock (CY-09-09) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/446dc05fdbebea7b49631a5985c3bafaf3111ceb/releases/CY-09-09/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/446dc05fdbebea7b49631a5985c3bafaf3111ceb/releases/CY-09-09/NULLIFY-CY-09-09-v0.1.0.zip) · 9/9 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.155.json)
