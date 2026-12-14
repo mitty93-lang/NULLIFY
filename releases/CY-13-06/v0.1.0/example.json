@@ -1,0 +1,66 @@
+{
+  "baseline": {
+    "captured": "2026-12-13",
+    "volume": {
+      "as_of": "2026-12-13",
+      "volumes_checked": 2,
+      "volumes": [
+        {
+          "account": "cloud",
+          "volume": "db",
+          "issues": [
+            "not_encrypted"
+          ]
+        },
+        {
+          "account": "cloud",
+          "volume": "archive",
+          "issues": [
+            "backup_stale"
+          ]
+        }
+      ]
+    },
+    "resolver": {
+      "devices": {
+        "dev": {
+          "unapproved": [],
+          "encrypted_transport": "observed",
+          "review": false
+        }
+      }
+    }
+  },
+  "current": {
+    "captured": "2026-12-14",
+    "volume": {
+      "as_of": "2026-12-14",
+      "volumes_checked": 2,
+      "volumes": [
+        {
+          "account": "cloud",
+          "volume": "db",
+          "issues": [
+            "backup_stale"
+          ]
+        },
+        {
+          "account": "cloud",
+          "volume": "new",
+          "issues": []
+        }
+      ]
+    },
+    "resolver": {
+      "devices": {
+        "dev": {
+          "unapproved": [
+            "192.0.2.70"
+          ],
+          "encrypted_transport": "unknown",
+          "review": true
+        }
+      }
+    }
+  }
+}
