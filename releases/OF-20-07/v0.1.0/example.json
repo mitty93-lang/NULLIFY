@@ -1,0 +1,41 @@
+{
+  "owners": {
+    "security": 1,
+    "integration": 1
+  },
+  "milestones": [
+    {
+      "id": "inventory",
+      "owner": "security",
+      "days": 2,
+      "deadline": 4,
+      "predecessors": []
+    },
+    {
+      "id": "freeze-review",
+      "owner": "security",
+      "days": 2,
+      "deadline": 4,
+      "predecessors": []
+    },
+    {
+      "id": "verify",
+      "owner": "security",
+      "days": 3,
+      "deadline": 7,
+      "predecessors": [
+        "inventory",
+        "freeze-review"
+      ]
+    },
+    {
+      "id": "retire",
+      "owner": "integration",
+      "days": 1,
+      "deadline": 8,
+      "predecessors": [
+        "verify"
+      ]
+    }
+  ]
+}
