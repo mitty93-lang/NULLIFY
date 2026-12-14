@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-14 05:40 UTC): FieldCurtain (CY-18-04) v0.1.0.** Remove named fields before sharing structured JSON with a model. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/3a2e2de22ff91885d22100582be939712fafe7f6/releases/CY-18-04/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/3a2e2de22ff91885d22100582be939712fafe7f6/releases/CY-18-04/NULLIFY-CY-18-04-v0.1.0.zip) · 11/11 tests passed.
+**Latest verified release at this README update (2026-12-14 05:41 UTC): FeedGrid (CY-19-04) v0.1.0.** Find missing hourly telemetry partitions in saved delivery receipts. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/a6c9a664c49d41af902b44538e6ce7267fbe3aa2/releases/CY-19-04/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/a6c9a664c49d41af902b44538e6ce7267fbe3aa2/releases/CY-19-04/NULLIFY-CY-19-04-v0.1.0.zip) · 4/4 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -817,4 +817,10 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **FieldCurtain (CY-18-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/3a2e2de22ff91885d22100582be939712fafe7f6/releases/CY-18-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/3a2e2de22ff91885d22100582be939712fafe7f6/releases/CY-18-04/NULLIFY-CY-18-04-v0.1.0.zip) · 11/11 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.125.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.125.json)
+
+**Previously featured release (2026-12-14 05:40 UTC): FieldCurtain (CY-18-04) v0.1.0.** Remove named fields before sharing structured JSON with a model. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/3a2e2de22ff91885d22100582be939712fafe7f6/releases/CY-18-04/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/3a2e2de22ff91885d22100582be939712fafe7f6/releases/CY-18-04/NULLIFY-CY-18-04-v0.1.0.zip) · 11/11 tests passed.
+
+- **FeedGrid (CY-19-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/a6c9a664c49d41af902b44538e6ce7267fbe3aa2/releases/CY-19-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/a6c9a664c49d41af902b44538e6ce7267fbe3aa2/releases/CY-19-04/NULLIFY-CY-19-04-v0.1.0.zip) · 4/4 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.126.json)
