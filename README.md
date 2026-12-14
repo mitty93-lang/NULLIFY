@@ -8,9 +8,9 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-14 18:26 UTC): WitnessMatrix (OF-21-07) v0.1.0.** Check whether saved interoperability results have enough distinct vendors and independent witnesses. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/ded32f2c43f6f681a1fd8d11b42401856fea46f8/releases/OF-21-07/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/ded32f2c43f6f681a1fd8d11b42401856fea46f8/releases/OF-21-07/NULLIFY-OF-21-07-v0.1.0.zip) · 8/8 tests passed.
+**Previously featured verified release (2026-12-14 18:26 UTC): WitnessMatrix (OF-21-07) v0.1.0.** Check whether saved interoperability results have enough distinct vendors and independent witnesses. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/ded32f2c43f6f681a1fd8d11b42401856fea46f8/releases/OF-21-07/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/ded32f2c43f6f681a1fd8d11b42401856fea46f8/releases/OF-21-07/NULLIFY-OF-21-07-v0.1.0.zip) · 8/8 tests passed.
 
-[Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
+[Find software and downloads](#how-to-obtain-and-use-the-software) · [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.211.json) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
 ## About this project
 
@@ -369,7 +369,7 @@ Read the [incident report index](docs/automation-incident-register.md) for dated
 
 - **CourseWeave (OF-21-06) v0.1.0**: role-specific training plans from LMS exports. [Source](https://github.com/mitty93-lang/NULLIFY/tree/d67f98a7d1f98f75256249f850ea0fa03701f413/releases/OF-21-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/d67f98a7d1f98f75256249f850ea0fa03701f413/releases/OF-21-06/NULLIFY-OF-21-06-v0.1.0.zip) · 13 tests passed.
 
-[Current catalogue v0.1.58](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.58.json)
+[Historical catalogue v0.1.58](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.58.json)
 
 - **MailPolicy Lens (CY-06-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/a4b32b87e02b417120759e2f5c724e96760caf9d/releases/CY-06-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/a4b32b87e02b417120759e2f5c724e96760caf9d/releases/CY-06-03/NULLIFY-CY-06-03-v0.1.0.zip) · 13/13 tests passed.
 
