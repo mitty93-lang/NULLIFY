@@ -662,3 +662,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **CleanRoomReceipt (OF-15-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/36e54b388bcccb7ed4cd89c53e26051d99c98623/releases/OF-15-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/36e54b388bcccb7ed4cd89c53e26051d99c98623/releases/OF-15-05/NULLIFY-OF-15-05-v0.1.0.zip) · 9/9 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.165.json)
+
+- **ProcureWeave (OF-20-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/9379fe82d51906648c17a4210db7e0abda07c9ec/releases/OF-20-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/9379fe82d51906648c17a4210db7e0abda07c9ec/releases/OF-20-05/NULLIFY-OF-20-05-v0.1.0.zip) · 9/9 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.166.json)

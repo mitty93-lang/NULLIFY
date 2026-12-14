@@ -1,0 +1,22 @@
+{
+  "catalogue_id": "OF-20-05",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T12:28:12.550Z",
+  "scheduled_slot_utc": "2026-12-14T12:26:39Z",
+  "publication_mode": "scheduled primary",
+  "archive_bytes": 14484,
+  "build_tests": {
+    "passed": 9,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "3315a6e8fd96c371b15475e2ef61fe9ed97b920d397c1bbb169da5571bcf6479",
+  "archive_git_blob": "50ef4b7c98c15943f9ac3812bc3a9f88416dc2da",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/9379fe82d51906648c17a4210db7e0abda07c9ec/releases/OF-20-05/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/9379fe82d51906648c17a4210db7e0abda07c9ec/releases/OF-20-05/NULLIFY-OF-20-05-v0.1.0.zip",
+  "artifact_commit": "9379fe82d51906648c17a4210db7e0abda07c9ec",
+  "catalogue": "catalogue/manifest-v0.1.166.json",
+  "expected_base_commit": "43f7f6dc5f5f9f6c345b402e4f7c16581bd34c50",
+  "category": "Security vendor selection and procurement advisory | Professional or incident services | Buyer: Procurement and CISO | Deliverable: Requirements, evaluation criteria and supplier decision record",
+  "purpose": "Offline evidence-bound procurement scoring, mandatory gates and deterministic score intervals; initial functional coverage."
+}
