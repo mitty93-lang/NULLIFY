@@ -1,0 +1,36 @@
+{
+  "as_of": "2026-12-14",
+  "roster": {
+    "assignments": {
+      "user1": "alpha",
+      "user2": "beta"
+    },
+    "unscheduled": {
+      "user3": "capacity"
+    },
+    "seats_remaining": {
+      "alpha": 0,
+      "beta": 0
+    }
+  },
+  "due": {
+    "alpha": "2026-12-13",
+    "beta": "2026-12-13"
+  },
+  "completions": [
+    {
+      "id": "c1",
+      "person": "user1",
+      "session": "alpha",
+      "completed": "2026-12-13",
+      "result": "passed"
+    },
+    {
+      "id": "wrong",
+      "person": "user2",
+      "session": "alpha",
+      "completed": "2026-12-13",
+      "result": "passed"
+    }
+  ]
+}
