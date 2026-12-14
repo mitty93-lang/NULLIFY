@@ -1,0 +1,14 @@
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary=case-example
+
+--case-example
+Content-Type: text/plain; charset=utf-8
+
+Fictional review fixture.
+--case-example
+Content-Type: application/octet-stream
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="fixture.exe"
+
+TVouLi4=
+--case-example--
