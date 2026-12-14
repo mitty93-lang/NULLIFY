@@ -1,0 +1,45 @@
+{
+  "batch": "fixture",
+  "assets": [
+    {
+      "asset": "disk-004",
+      "custodian": "IT",
+      "receiver": "retirement-desk",
+      "required_method": "purge"
+    }
+  ],
+  "custody": [
+    {
+      "asset": "disk-004",
+      "transfers": [
+        {
+          "sender": "IT",
+          "receiver": "transport",
+          "at": "2026-12-02T09:00:00Z",
+          "receipt": "handoff-01"
+        },
+        {
+          "sender": "transport",
+          "receiver": "retirement-desk",
+          "at": "2026-12-02T10:00:00Z",
+          "receipt": "handoff-02"
+        }
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "asset": "disk-004",
+      "performed_at": "2026-12-02T10:10:00Z",
+      "method": "purge",
+      "evidence_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "operator": "operator",
+      "verified_at": "2026-12-02T10:20:00Z",
+      "verifier": "qa",
+      "verification": "pass",
+      "validated_at": "2026-12-02T10:30:00Z",
+      "validator": "owner",
+      "validation": "accept"
+    }
+  ]
+}
