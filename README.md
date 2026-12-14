@@ -1283,4 +1283,8 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **PatchCloseout (OF-02-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/9c967eff7ccc2fa0911ec91c5afe27d3cd7747dc/releases/OF-02-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/9c967eff7ccc2fa0911ec91c5afe27d3cd7747dc/releases/OF-02-03/NULLIFY-OF-02-03-v0.1.0.zip) · 3/3 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.209.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.209.json)
+
+- **CertTurnover (OF-11-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/06fb0202203f97fb29bd7e9aff32b34dd15d1c3a/releases/OF-11-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/06fb0202203f97fb29bd7e9aff32b34dd15d1c3a/releases/OF-11-03/NULLIFY-OF-11-03-v0.1.0.zip) · 3/3 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.210.json)

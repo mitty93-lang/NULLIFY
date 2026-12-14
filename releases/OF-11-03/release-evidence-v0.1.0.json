@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-11-03",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T23:26:49.206Z",
+  "build_tests": {
+    "passed": 3,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "6a33fa1475a002f62b0401a8f99ebc95aeaaf2a229f73cd8713829f671988595",
+  "archive_git_blob": "baa2b3225c7ed673f6ba9b5d59c86ee42579bf01",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/06fb0202203f97fb29bd7e9aff32b34dd15d1c3a/releases/OF-11-03/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/06fb0202203f97fb29bd7e9aff32b34dd15d1c3a/releases/OF-11-03/NULLIFY-OF-11-03-v0.1.0.zip",
+  "artifact_commit": "06fb0202203f97fb29bd7e9aff32b34dd15d1c3a",
+  "catalogue": "catalogue/manifest-v0.1.210.json",
+  "expected_base_commit": "638e54288f975bbefa2f41cf147e6931be629160",
+  "category": "Managed key and certificate lifecycle | Managed operations | Buyer: PKI and infrastructure | Deliverable: Renewal records, rotation reports and certificate inventory",
+  "purpose": "Offline public-certificate renewal and SHA-256 pin review using OpenSSL. No private keys, network calls or trust decisions.",
+  "workflow": {
+    "slot": "2026-12-14T23:26:39Z",
+    "fixture": "ISRG Root X1 public certificate",
+    "match_accepted": true,
+    "mismatch_and_renewal_held": true
+  }
+}
