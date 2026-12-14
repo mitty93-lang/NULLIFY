@@ -846,3 +846,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **ClassAdmission (OF-03-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/f109b667f702558f8a42c12d23dd0f484b20b6de/releases/OF-03-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/f109b667f702558f8a42c12d23dd0f484b20b6de/releases/OF-03-06/NULLIFY-OF-03-06-v0.1.0.zip) · 3/3 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.211.json)
+
+- **MailCaseReplay (OF-15-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/dc6f029f69e9acdcd35f82e411f66c42c8723108/releases/OF-15-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/dc6f029f69e9acdcd35f82e411f66c42c8723108/releases/OF-15-03/NULLIFY-OF-15-03-v0.1.0.zip) · 3/3 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.212.json)

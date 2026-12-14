@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-15-03",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T23:57:42.568Z",
+  "build_tests": {
+    "passed": 3,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "ac47ec547471e858a659ea4a46a47d383232364dd1c1ac4022db299e84230e97",
+  "archive_git_blob": "57570de8b7029d98715c3cbd629e475dcd9f1ea5",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/dc6f029f69e9acdcd35f82e411f66c42c8723108/releases/OF-15-03/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/dc6f029f69e9acdcd35f82e411f66c42c8723108/releases/OF-15-03/NULLIFY-OF-15-03-v0.1.0.zip",
+  "artifact_commit": "dc6f029f69e9acdcd35f82e411f66c42c8723108",
+  "catalogue": "catalogue/manifest-v0.1.212.json",
+  "expected_base_commit": "b2f46a3508409cf92214e5d897652fe9518d7400",
+  "category": "Business email compromise response | Professional or incident services | Buyer: Incident response and finance | Deliverable: Incident timeline, affected accounts and recovery actions",
+  "purpose": "Offline incident containment and recovery timeline review over saved opaque mailbox receipts. No account or external operations.",
+  "workflow": {
+    "slot": "2026-12-14T23:56:39Z",
+    "accepted_mailboxes": 12,
+    "negative_holds": 2,
+    "isolated_cli": true
+  }
+}
