@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-14 08:27 UTC): GrantLedger (CY-18-05) v0.1.0.** Find AI agent tool assignments that exceed recorded approvals or lack independent review. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/71933de4ea8ce5ed6d3d281484dbe12c9400c624/releases/CY-18-05/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/71933de4ea8ce5ed6d3d281484dbe12c9400c624/releases/CY-18-05/NULLIFY-CY-18-05-v0.1.0.zip) · 11/11 tests passed.
+**Latest verified release at this README update (2026-12-14 08:46 UTC): SampleVerdict (CY-16-07) v0.1.0.** Tie audit reviews to the frozen selection and separate full passes from shortfalls. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/e4d34c68b06ceb6c93c90036f1e5b58c16151f4e/releases/CY-16-07/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/e4d34c68b06ceb6c93c90036f1e5b58c16151f4e/releases/CY-16-07/NULLIFY-CY-16-07-v0.1.0.zip) · 9/9 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -967,4 +967,10 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **GrantLedger (CY-18-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/71933de4ea8ce5ed6d3d281484dbe12c9400c624/releases/CY-18-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/71933de4ea8ce5ed6d3d281484dbe12c9400c624/releases/CY-18-05/NULLIFY-CY-18-05-v0.1.0.zip) · 11/11 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.150.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.150.json)
+
+**Previously featured release (2026-12-14 08:27 UTC): GrantLedger (CY-18-05) v0.1.0.** Find AI agent tool assignments that exceed recorded approvals or lack independent review. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/71933de4ea8ce5ed6d3d281484dbe12c9400c624/releases/CY-18-05/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/71933de4ea8ce5ed6d3d281484dbe12c9400c624/releases/CY-18-05/NULLIFY-CY-18-05-v0.1.0.zip) · 11/11 tests passed.
+
+- **SampleVerdict (CY-16-07) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/e4d34c68b06ceb6c93c90036f1e5b58c16151f4e/releases/CY-16-07/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/e4d34c68b06ceb6c93c90036f1e5b58c16151f4e/releases/CY-16-07/NULLIFY-CY-16-07-v0.1.0.zip) · 9/9 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.151.json)

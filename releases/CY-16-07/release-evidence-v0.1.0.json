@@ -1,0 +1,29 @@
+{
+  "catalogue_id": "CY-16-07",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T08:46:06.874Z",
+  "scheduled_slot_utc": "2026-12-14T08:45:00Z",
+  "publication_mode": "scheduled continuity",
+  "integration": {
+    "upstream": [
+      "CY-16-08 FramePick"
+    ],
+    "ready_strata": 1,
+    "follow_up_strata": 2
+  },
+  "archive_bytes": 14307,
+  "build_tests": {
+    "passed": 9,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "0ff724ebebabda4acb1d4df3aab275928f9111554ebea8ce82fc6e4c75cbcba6",
+  "archive_git_blob": "412ac6519d0f8a02b3eb730f3c361097a40fb6d6",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/e4d34c68b06ceb6c93c90036f1e5b58c16151f4e/releases/CY-16-07/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/e4d34c68b06ceb6c93c90036f1e5b58c16151f4e/releases/CY-16-07/NULLIFY-CY-16-07-v0.1.0.zip",
+  "artifact_commit": "e4d34c68b06ceb6c93c90036f1e5b58c16151f4e",
+  "catalogue": "catalogue/manifest-v0.1.151.json",
+  "expected_base_commit": "0295cecd8cd050940501b0c09909b3c495591929",
+  "category": "Audit management and continuous controls monitoring",
+  "purpose": "Offline continuous-control sample review reconciliation, independence check and evidence references; initial functional coverage."
+}
