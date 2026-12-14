@@ -1,0 +1,41 @@
+{
+  "as_of": "2026-12-14",
+  "window_days": 7,
+  "identities": [
+    {
+      "identity": "billing-job",
+      "owner": "finops",
+      "enabled": true
+    },
+    {
+      "identity": "retired-etl",
+      "owner": null,
+      "enabled": false
+    },
+    {
+      "identity": "fresh-job",
+      "owner": null,
+      "enabled": true
+    }
+  ],
+  "credentials": [
+    {
+      "credential": "record-1",
+      "identity": "billing-job",
+      "expires": "2026-12-21",
+      "active": true
+    },
+    {
+      "credential": "record-2",
+      "identity": "retired-etl",
+      "expires": "2026-12-13",
+      "active": true
+    },
+    {
+      "credential": "record-3",
+      "identity": "not-imported",
+      "expires": null,
+      "active": true
+    }
+  ]
+}
