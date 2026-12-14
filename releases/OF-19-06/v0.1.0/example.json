@@ -1,0 +1,34 @@
+{
+  "start": "2026-12-01T00:00Z",
+  "end": "2026-12-01T06:00Z",
+  "minimums": [
+    {
+      "role": "analyst",
+      "minimum": 2,
+      "activation_limit_minutes": 30
+    }
+  ],
+  "windows": [
+    {
+      "role": "analyst",
+      "person": "staff-value-a",
+      "start": "2026-12-01T00:00Z",
+      "end": "2026-12-01T06:00Z",
+      "activation_minutes": 15
+    },
+    {
+      "role": "analyst",
+      "person": "staff-value-b",
+      "start": "2026-12-01T02:00Z",
+      "end": "2026-12-01T06:00Z",
+      "activation_minutes": 30
+    },
+    {
+      "role": "analyst",
+      "person": "staff-value-c",
+      "start": "2026-12-01T00:00Z",
+      "end": "2026-12-01T02:00Z",
+      "activation_minutes": 45
+    }
+  ]
+}
