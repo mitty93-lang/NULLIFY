@@ -1,0 +1,29 @@
+{
+  "as_of": "2026-12-14",
+  "sample": {
+    "scheme": "FramePick-v1",
+    "seed": "frozen",
+    "frame_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "strata": {
+      "access": {
+        "population": 2,
+        "requested": 1,
+        "shortfall": 0,
+        "selected": [
+          "rec1"
+        ]
+      },
+      "backup": {
+        "population": 0,
+        "requested": 1,
+        "shortfall": 1,
+        "selected": []
+      }
+    }
+  },
+  "owners": {
+    "access": "owner",
+    "backup": "ops"
+  },
+  "reviews": []
+}
