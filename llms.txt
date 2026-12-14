@@ -630,3 +630,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **TextHarbor (CY-07-07) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/c8c00a291b6412d0d00291cc00e0026263d8528a/releases/CY-07-07/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/c8c00a291b6412d0d00291cc00e0026263d8528a/releases/CY-07-07/NULLIFY-CY-07-07-v0.1.0.zip) · 10/10 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.157.json)
+
+- **AttestAnchor (CY-01-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/930d27ccc63bd203fa69f246d97ebb9889df8cb4/releases/CY-01-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/930d27ccc63bd203fa69f246d97ebb9889df8cb4/releases/CY-01-03/NULLIFY-CY-01-03-v0.1.0.zip) · 10/10 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.158.json)

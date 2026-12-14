@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-14 10:16 UTC): TextHarbor (CY-07-07) v0.1.0.** Read a saved webpage as inert text without loading scripts, images or links. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/c8c00a291b6412d0d00291cc00e0026263d8528a/releases/CY-07-07/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/c8c00a291b6412d0d00291cc00e0026263d8528a/releases/CY-07-07/NULLIFY-CY-07-07-v0.1.0.zip) · 10/10 tests passed.
+**Latest verified release at this README update (2026-12-14 10:27 UTC): AttestAnchor (CY-01-03) v0.1.0.** Verify a detached device evidence signature against pinned identity, challenge and measurement values. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/930d27ccc63bd203fa69f246d97ebb9889df8cb4/releases/CY-01-03/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/930d27ccc63bd203fa69f246d97ebb9889df8cb4/releases/CY-01-03/NULLIFY-CY-01-03-v0.1.0.zip) · 10/10 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -1009,4 +1009,10 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **TextHarbor (CY-07-07) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/c8c00a291b6412d0d00291cc00e0026263d8528a/releases/CY-07-07/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/c8c00a291b6412d0d00291cc00e0026263d8528a/releases/CY-07-07/NULLIFY-CY-07-07-v0.1.0.zip) · 10/10 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.157.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.157.json)
+
+**Previously featured release (2026-12-14 10:16 UTC): TextHarbor (CY-07-07) v0.1.0.** Read a saved webpage as inert text without loading scripts, images or links. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/c8c00a291b6412d0d00291cc00e0026263d8528a/releases/CY-07-07/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/c8c00a291b6412d0d00291cc00e0026263d8528a/releases/CY-07-07/NULLIFY-CY-07-07-v0.1.0.zip) · 10/10 tests passed.
+
+- **AttestAnchor (CY-01-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/930d27ccc63bd203fa69f246d97ebb9889df8cb4/releases/CY-01-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/930d27ccc63bd203fa69f246d97ebb9889df8cb4/releases/CY-01-03/NULLIFY-CY-01-03-v0.1.0.zip) · 10/10 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.158.json)

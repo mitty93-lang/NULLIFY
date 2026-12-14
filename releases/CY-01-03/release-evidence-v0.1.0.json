@@ -1,0 +1,27 @@
+{
+  "catalogue_id": "CY-01-03",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T10:27:32.882Z",
+  "scheduled_slot_utc": "2026-12-14T10:26:39Z",
+  "publication_mode": "scheduled primary",
+  "integration": {
+    "openssl": "3.5.10",
+    "example_ed25519_verified": true,
+    "modified_bytes_rejected": true
+  },
+  "archive_bytes": 16800,
+  "build_tests": {
+    "passed": 10,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "598015685ad0c63bdc58b33853fa5d0f4b7a5990c4a2ab038ac0acb887da96ff",
+  "archive_git_blob": "69c3434d64672fae998c01b73902356527805d3b",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/930d27ccc63bd203fa69f246d97ebb9889df8cb4/releases/CY-01-03/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/930d27ccc63bd203fa69f246d97ebb9889df8cb4/releases/CY-01-03/NULLIFY-CY-01-03-v0.1.0.zip",
+  "artifact_commit": "930d27ccc63bd203fa69f246d97ebb9889df8cb4",
+  "catalogue": "catalogue/manifest-v0.1.158.json",
+  "expected_base_commit": "9c2109977d5ed6bbfc89b175b3ccb3c88a65c2fa",
+  "category": "Device and remote attestation",
+  "purpose": "Offline Ed25519 statement, pinned key, measurement and challenge verification with explicit freshness; initial functional coverage."
+}
