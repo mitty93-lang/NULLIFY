@@ -562,3 +562,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **ModelConsent (CY-18-10) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/3306cd3d1bc8bb5d4f25f0d9486b666486254a57/releases/CY-18-10/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/3306cd3d1bc8bb5d4f25f0d9486b666486254a57/releases/CY-18-10/NULLIFY-CY-18-10-v0.1.0.zip) · 9/9 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.140.json)
+
+- **QueueBridge (CY-12-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/8f5a9c75907cc62e5229d0c47518e2ad6cfe879b/releases/CY-12-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/8f5a9c75907cc62e5229d0c47518e2ad6cfe879b/releases/CY-12-05/NULLIFY-CY-12-05-v0.1.0.zip) · 9/9 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.141.json)

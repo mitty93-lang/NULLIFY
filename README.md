@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-14 06:48 UTC): ModelConsent (CY-18-10) v0.1.0.** Tie AI release reviews to the exact weights, data receipt, evaluation and declared uses. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/3306cd3d1bc8bb5d4f25f0d9486b666486254a57/releases/CY-18-10/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/3306cd3d1bc8bb5d4f25f0d9486b666486254a57/releases/CY-18-10/NULLIFY-CY-18-10-v0.1.0.zip) · 9/9 tests passed.
+**Latest verified release at this README update (2026-12-14 06:58 UTC): QueueBridge (CY-12-05) v0.1.0.** Reconcile control and identity findings with already-tracked incident work. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/8f5a9c75907cc62e5229d0c47518e2ad6cfe879b/releases/CY-12-05/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/8f5a9c75907cc62e5229d0c47518e2ad6cfe879b/releases/CY-12-05/NULLIFY-CY-12-05-v0.1.0.zip) · 9/9 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -907,4 +907,10 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **ModelConsent (CY-18-10) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/3306cd3d1bc8bb5d4f25f0d9486b666486254a57/releases/CY-18-10/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/3306cd3d1bc8bb5d4f25f0d9486b666486254a57/releases/CY-18-10/NULLIFY-CY-18-10-v0.1.0.zip) · 9/9 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.140.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.140.json)
+
+**Previously featured release (2026-12-14 06:48 UTC): ModelConsent (CY-18-10) v0.1.0.** Tie AI release reviews to the exact weights, data receipt, evaluation and declared uses. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/3306cd3d1bc8bb5d4f25f0d9486b666486254a57/releases/CY-18-10/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/3306cd3d1bc8bb5d4f25f0d9486b666486254a57/releases/CY-18-10/NULLIFY-CY-18-10-v0.1.0.zip) · 9/9 tests passed.
+
+- **QueueBridge (CY-12-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/8f5a9c75907cc62e5229d0c47518e2ad6cfe879b/releases/CY-12-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/8f5a9c75907cc62e5229d0c47518e2ad6cfe879b/releases/CY-12-05/NULLIFY-CY-12-05-v0.1.0.zip) · 9/9 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.141.json)

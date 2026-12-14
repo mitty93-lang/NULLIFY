@@ -1,0 +1,30 @@
+{
+  "catalogue_id": "CY-12-05",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T06:58:24.814Z",
+  "scheduled_slot_utc": "2026-12-14T06:56:39Z",
+  "publication_mode": "scheduled primary",
+  "integration": {
+    "upstream": [
+      "CY-21-03 ControlDispatch",
+      "CY-04-09 WorkloadRenewal"
+    ],
+    "findings": 10,
+    "closed_ticket_recurrence_detected": true
+  },
+  "archive_bytes": 14114,
+  "build_tests": {
+    "passed": 9,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "06a186d95a82ce64257d5b4252fa8df54b5f0213276093628add108565f50bb7",
+  "archive_git_blob": "4a49565f2032623fd6f92d55c2583e518a5cf587",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/8f5a9c75907cc62e5229d0c47518e2ad6cfe879b/releases/CY-12-05/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/8f5a9c75907cc62e5229d0c47518e2ad6cfe879b/releases/CY-12-05/NULLIFY-CY-12-05-v0.1.0.zip",
+  "artifact_commit": "8f5a9c75907cc62e5229d0c47518e2ad6cfe879b",
+  "catalogue": "catalogue/manifest-v0.1.141.json",
+  "expected_base_commit": "92e155d1db0b6719fc0014fd8d2e29db18bdb8fb",
+  "category": "Security orchestration and incident workflows (SOAR)",
+  "purpose": "Offline orchestration queue integration, deterministic finding identity, and ticket recurrence detection; initial functional coverage."
+}
