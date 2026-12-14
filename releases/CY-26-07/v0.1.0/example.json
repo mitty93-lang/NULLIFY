@@ -1,0 +1,46 @@
+{
+  "min_test_per_label": 1,
+  "require_holdout_sources": true,
+  "records": [
+    {
+      "id": "a",
+      "group": "g1",
+      "label": "alert",
+      "split": "train",
+      "source": "site-a",
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "id": "b",
+      "group": "g2",
+      "label": "alert",
+      "split": "validation",
+      "source": "site-a",
+      "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    },
+    {
+      "id": "c",
+      "group": "g3",
+      "label": "alert",
+      "split": "test",
+      "source": "site-b",
+      "sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+    },
+    {
+      "id": "d",
+      "group": "g4",
+      "label": "benign",
+      "split": "train",
+      "source": "site-a",
+      "sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+    },
+    {
+      "id": "e",
+      "group": "g5",
+      "label": "benign",
+      "split": "test",
+      "source": "site-b",
+      "sha256": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    }
+  ]
+}
