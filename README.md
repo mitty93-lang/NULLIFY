@@ -1211,4 +1211,8 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **SpecWindow (OF-26-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/001e18a54df08ea1541672cefddca8245b1afeb2/releases/OF-26-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/001e18a54df08ea1541672cefddca8245b1afeb2/releases/OF-26-05/NULLIFY-OF-26-05-v0.1.0.zip) · 6/6 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.191.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.191.json)
+
+- **DesignReceipt (OF-20-10) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/fcaec69f0c272b3724d4e0ec8f10ef25ebe3a668/releases/OF-20-10/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/fcaec69f0c272b3724d4e0ec8f10ef25ebe3a668/releases/OF-20-10/NULLIFY-OF-20-10-v0.1.0.zip) · 6/6 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.192.json)

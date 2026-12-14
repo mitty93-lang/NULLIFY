@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "OF-20-10",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T18:58:24.151Z",
+  "build_tests": {
+    "passed": 6,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "3d1095c13d75beebda51af05d9485dcabb9f1d5b5bdcde579a1fcff05b2124c4",
+  "archive_git_blob": "2020c529cab4b1442d79e98e06037c1ae9ba7146",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/fcaec69f0c272b3724d4e0ec8f10ef25ebe3a668/releases/OF-20-10/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/fcaec69f0c272b3724d4e0ec8f10ef25ebe3a668/releases/OF-20-10/NULLIFY-OF-20-10-v0.1.0.zip",
+  "artifact_commit": "fcaec69f0c272b3724d4e0ec8f10ef25ebe3a668",
+  "catalogue": "catalogue/manifest-v0.1.192.json",
+  "expected_base_commit": "049c41fe2f5e062ec2c5ba83d8cd8e718d13fca9",
+  "category": "Security architecture and engineering advisory | Professional or incident services | Buyer: CTO and architecture | Deliverable: Reference architecture, design decisions and implementation requirements",
+  "purpose": "Offline architecture handover mapping to saved requirement receipts with independence checks, missing or orphaned evidence, and no external actions."
+}
