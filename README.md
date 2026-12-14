@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-14 06:00 UTC): RunnerLane (CY-09-05) v0.1.0.** Find CI jobs that can match incompatible runners in saved configuration. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/a71ec62a5b536318bfab31fbf382571664139934/releases/CY-09-05/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/a71ec62a5b536318bfab31fbf382571664139934/releases/CY-09-05/NULLIFY-CY-09-05-v0.1.0.zip) · 10/10 tests passed.
+**Latest verified release at this README update (2026-12-14 06:15 UTC): HardeningDelta (CY-13-06) v0.1.0.** Compare infrastructure posture snapshots and distinguish fixes from unobserved records. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/2f1edae2f6a51c3ea0e04b9908a688ad3413f1ba/releases/CY-13-06/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/2f1edae2f6a51c3ea0e04b9908a688ad3413f1ba/releases/CY-13-06/NULLIFY-CY-13-06-v0.1.0.zip) · 10/10 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -853,4 +853,10 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **RunnerLane (CY-09-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/a71ec62a5b536318bfab31fbf382571664139934/releases/CY-09-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/a71ec62a5b536318bfab31fbf382571664139934/releases/CY-09-05/NULLIFY-CY-09-05-v0.1.0.zip) · 10/10 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.131.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.131.json)
+
+**Previously featured release (2026-12-14 06:00 UTC): RunnerLane (CY-09-05) v0.1.0.** Find CI jobs that can match incompatible runners in saved configuration. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/a71ec62a5b536318bfab31fbf382571664139934/releases/CY-09-05/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/a71ec62a5b536318bfab31fbf382571664139934/releases/CY-09-05/NULLIFY-CY-09-05-v0.1.0.zip) · 10/10 tests passed.
+
+- **HardeningDelta (CY-13-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/2f1edae2f6a51c3ea0e04b9908a688ad3413f1ba/releases/CY-13-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/2f1edae2f6a51c3ea0e04b9908a688ad3413f1ba/releases/CY-13-06/NULLIFY-CY-13-06-v0.1.0.zip) · 10/10 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.132.json)

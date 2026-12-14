@@ -526,3 +526,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **RunnerLane (CY-09-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/a71ec62a5b536318bfab31fbf382571664139934/releases/CY-09-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/a71ec62a5b536318bfab31fbf382571664139934/releases/CY-09-05/NULLIFY-CY-09-05-v0.1.0.zip) · 10/10 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.131.json)
+
+- **HardeningDelta (CY-13-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/2f1edae2f6a51c3ea0e04b9908a688ad3413f1ba/releases/CY-13-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/2f1edae2f6a51c3ea0e04b9908a688ad3413f1ba/releases/CY-13-06/NULLIFY-CY-13-06-v0.1.0.zip) · 10/10 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.132.json)

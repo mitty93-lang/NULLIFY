@@ -1,0 +1,30 @@
+{
+  "catalogue_id": "CY-13-06",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T06:15:15.663Z",
+  "scheduled_slot_utc": "2026-12-14T06:15:00Z",
+  "publication_mode": "scheduled continuity",
+  "integration": {
+    "upstream": [
+      "CY-10-01 VolumeCover",
+      "CY-03-09 ResolverRoster"
+    ],
+    "immutable_package_cli_outputs_combined": true,
+    "no_change_control": 0
+  },
+  "archive_bytes": 14960,
+  "build_tests": {
+    "passed": 10,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "8ab2b51812475448fbc22db5dfeeaa4e12e7bc73dc926fc93658494be1c0f13d",
+  "archive_git_blob": "2427eb5d4bdbb3df4391afe2474f6dc7f465b6dc",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/2f1edae2f6a51c3ea0e04b9908a688ad3413f1ba/releases/CY-13-06/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/2f1edae2f6a51c3ea0e04b9908a688ad3413f1ba/releases/CY-13-06/NULLIFY-CY-13-06-v0.1.0.zip",
+  "artifact_commit": "2f1edae2f6a51c3ea0e04b9908a688ad3413f1ba",
+  "catalogue": "catalogue/manifest-v0.1.132.json",
+  "expected_base_commit": "4a7f046c8757caeaeee9328e3dfdfd11abc08676",
+  "category": "Configuration and security baseline assessment",
+  "purpose": "Offline baseline drift and confirmed-fix reconciliation using VolumeCover and ResolverRoster output; initial functional coverage."
+}
