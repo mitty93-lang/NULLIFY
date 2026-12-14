@@ -654,3 +654,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **ServicePulse (CY-12-07) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/a0e865cef437d125a24e213505b8457fbfa392c6/releases/CY-12-07/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/a0e865cef437d125a24e213505b8457fbfa392c6/releases/CY-12-07/NULLIFY-CY-12-07-v0.1.0.zip) · 10/10 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.163.json)
+
+- **AttachmentShelf (CY-06-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/a5b37d3398ad6b85b5c7ce331b49f51b464bbc6b/releases/CY-06-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/a5b37d3398ad6b85b5c7ce331b49f51b464bbc6b/releases/CY-06-01/NULLIFY-CY-06-01-v0.1.0.zip) · 10/10 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.164.json)

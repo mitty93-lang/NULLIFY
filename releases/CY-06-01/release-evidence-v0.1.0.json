@@ -1,0 +1,22 @@
+{
+  "catalogue_id": "CY-06-01",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T11:56:45.424Z",
+  "scheduled_slot_utc": "2026-12-14T11:56:39Z",
+  "publication_mode": "scheduled primary",
+  "archive_bytes": 14061,
+  "build_tests": {
+    "passed": 10,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "0e52169b19d21d41beeb7005965171d5c805d133d102b4b4c3d95f6cc11584ca",
+  "archive_git_blob": "70cff812aabc325ee51e3b334fa858aafe75e2a5",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/a5b37d3398ad6b85b5c7ce331b49f51b464bbc6b/releases/CY-06-01/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/a5b37d3398ad6b85b5c7ce331b49f51b464bbc6b/releases/CY-06-01/NULLIFY-CY-06-01-v0.1.0.zip",
+  "artifact_commit": "a5b37d3398ad6b85b5c7ce331b49f51b464bbc6b",
+  "catalogue": "catalogue/manifest-v0.1.164.json",
+  "expected_base_commit": "18b995f15114889e92b024aaabc13d48fe1b7dc6",
+  "category": "Secure email gateways",
+  "purpose": "Offline defensive MIME attachment inventory, content hashes and review cues without unpacking or executing blobs; initial functional coverage."
+}
