@@ -1,0 +1,8 @@
+{
+  "device": "fixture-01",
+  "challenge": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "expected_measurement": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+  "now": "2026-12-14T10:05:00Z",
+  "max_age_seconds": 600,
+  "key_sha256": "5b4946855799126654f163768e126e5a7e227a87a14375f81943ef60eb9c8f48"
+}
