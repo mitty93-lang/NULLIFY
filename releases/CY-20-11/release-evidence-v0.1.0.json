@@ -1,0 +1,22 @@
+{
+  "catalogue_id": "CY-20-11",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T05:32:42.180Z",
+  "scheduled_slot_utc": "2026-12-14T00:56:39Z",
+  "publication_mode": "verified catch-up",
+  "archive_bytes": 14141,
+  "build_tests": {
+    "passed": 11,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "4147d06558ecbfc898a18b64b47d7e6b9c3e2e58501a4deeafbdb28ad0a6cf80",
+  "archive_git_blob": "63ac5c24396e2faaa64326e7a3e82d901923c920",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/2ecde144cb104a09d062c5544999895bf4006eea/releases/CY-20-11/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/2ecde144cb104a09d062c5544999895bf4006eea/releases/CY-20-11/NULLIFY-CY-20-11-v0.1.0.zip",
+  "artifact_commit": "2ecde144cb104a09d062c5544999895bf4006eea",
+  "catalogue": "catalogue/manifest-v0.1.120.json",
+  "expected_base_commit": "232824da206e182bedf5da125170320aacfbb960",
+  "category": "Training program design and exercises",
+  "purpose": "Maximum-cardinality assignment of participants to declared available training sessions with validated capacity and reproducible reports; initial functional coverage."
+}

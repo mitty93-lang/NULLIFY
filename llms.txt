@@ -478,3 +478,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **ColumnSignal (CY-11-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/4c753e428e6e643a1e917d97f90b27057e43fca8/releases/CY-11-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/4c753e428e6e643a1e917d97f90b27057e43fca8/releases/CY-11-01/NULLIFY-CY-11-01-v0.1.0.zip) · 17/17 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.119.json)
+
+- **SeatWeave (CY-20-11) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/2ecde144cb104a09d062c5544999895bf4006eea/releases/CY-20-11/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/2ecde144cb104a09d062c5544999895bf4006eea/releases/CY-20-11/NULLIFY-CY-20-11-v0.1.0.zip) · 11/11 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.120.json)
