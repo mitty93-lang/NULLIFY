@@ -1,0 +1,1 @@
+{"decisions":[{"id":"ADR-1","owner":"architecture","requirements":["REQ-1"]}],"requirements":[{"id":"REQ-1","implementer":"platform","reviewer":"assurance","evidence":"receipt-1"}]}
