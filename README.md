@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-14 07:19 UTC): CloudRoster (CY-10-14) v0.1.0.** Reconcile cloud account governance across provider snapshots without mistaking missing evidence for drift. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/419b4dc9014b415441beca10388aa90248b335c7/releases/CY-10-14/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/419b4dc9014b415441beca10388aa90248b335c7/releases/CY-10-14/NULLIFY-CY-10-14-v0.1.0.zip) · 9/9 tests passed.
+**Latest verified release at this README update (2026-12-14 07:28 UTC): DataShelter (CY-11-02) v0.1.0.** Tie dataset sensitivity signals to cloud inventory issues without exporting source data. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/eb841bee6575ea7675abfcbb00ca38f84aaf5150/releases/CY-11-02/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/eb841bee6575ea7675abfcbb00ca38f84aaf5150/releases/CY-11-02/NULLIFY-CY-11-02-v0.1.0.zip) · 9/9 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -937,4 +937,10 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **CloudRoster (CY-10-14) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/419b4dc9014b415441beca10388aa90248b335c7/releases/CY-10-14/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/419b4dc9014b415441beca10388aa90248b335c7/releases/CY-10-14/NULLIFY-CY-10-14-v0.1.0.zip) · 9/9 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.145.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.145.json)
+
+**Previously featured release (2026-12-14 07:19 UTC): CloudRoster (CY-10-14) v0.1.0.** Reconcile cloud account governance across provider snapshots without mistaking missing evidence for drift. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/419b4dc9014b415441beca10388aa90248b335c7/releases/CY-10-14/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/419b4dc9014b415441beca10388aa90248b335c7/releases/CY-10-14/NULLIFY-CY-10-14-v0.1.0.zip) · 9/9 tests passed.
+
+- **DataShelter (CY-11-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/eb841bee6575ea7675abfcbb00ca38f84aaf5150/releases/CY-11-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/eb841bee6575ea7675abfcbb00ca38f84aaf5150/releases/CY-11-02/NULLIFY-CY-11-02-v0.1.0.zip) · 9/9 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.146.json)

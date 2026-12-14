@@ -1,0 +1,29 @@
+{
+  "catalogue_id": "CY-11-02",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T07:28:56.960Z",
+  "scheduled_slot_utc": "2026-12-14T07:26:39Z",
+  "publication_mode": "scheduled primary",
+  "integration": {
+    "upstream": [
+      "CY-10-14 CloudRoster",
+      "CY-11-01 ColumnSignal"
+    ],
+    "actual_combined_cases": 1
+  },
+  "archive_bytes": 15032,
+  "build_tests": {
+    "passed": 9,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "7e1399e4a95d5eaf533c208808f3619885b1108898ee0db3daafa5c45c972d44",
+  "archive_git_blob": "14460a18b4a5ab9c0699574330b811953f7950e1",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/eb841bee6575ea7675abfcbb00ca38f84aaf5150/releases/CY-11-02/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/eb841bee6575ea7675abfcbb00ca38f84aaf5150/releases/CY-11-02/NULLIFY-CY-11-02-v0.1.0.zip",
+  "artifact_commit": "eb841bee6575ea7675abfcbb00ca38f84aaf5150",
+  "catalogue": "catalogue/manifest-v0.1.146.json",
+  "expected_base_commit": "f4a593bde902e7874d0b636e2b622f6a78e688e9",
+  "category": "Data security posture management (DSPM)",
+  "purpose": "Offline data security posture reconciliation using real packaged classifier and account-governance outputs; initial functional coverage."
+}

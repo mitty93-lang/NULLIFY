@@ -582,3 +582,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **CloudRoster (CY-10-14) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/419b4dc9014b415441beca10388aa90248b335c7/releases/CY-10-14/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/419b4dc9014b415441beca10388aa90248b335c7/releases/CY-10-14/NULLIFY-CY-10-14-v0.1.0.zip) · 9/9 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.145.json)
+
+- **DataShelter (CY-11-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/eb841bee6575ea7675abfcbb00ca38f84aaf5150/releases/CY-11-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/eb841bee6575ea7675abfcbb00ca38f84aaf5150/releases/CY-11-02/NULLIFY-CY-11-02-v0.1.0.zip) · 9/9 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.146.json)
