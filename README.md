@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-14 17:17 UTC): SurgeWindow (OF-19-06) v0.1.0.** Find the exact intervals when a surge staffing plan falls below its required role coverage. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/8d25c33e3162f7076cbf99651c994847f93fa791/releases/OF-19-06/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/8d25c33e3162f7076cbf99651c994847f93fa791/releases/OF-19-06/NULLIFY-OF-19-06-v0.1.0.zip) · 9/9 tests passed.
+**Latest verified release at this README update (2026-12-14 17:26 UTC): BoundaryDocket (OF-25-01) v0.1.0.** See which cloud controls have evidence for the actual authorization boundary before review. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/d3e9eea63d1fc4e8f5efd33bba95fe6831fca9ca/releases/OF-25-01/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/d3e9eea63d1fc4e8f5efd33bba95fe6831fca9ca/releases/OF-25-01/NULLIFY-OF-25-01-v0.1.0.zip) · 9/9 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -1177,4 +1177,10 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **SurgeWindow (OF-19-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/8d25c33e3162f7076cbf99651c994847f93fa791/releases/OF-19-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/8d25c33e3162f7076cbf99651c994847f93fa791/releases/OF-19-06/NULLIFY-OF-19-06-v0.1.0.zip) · 9/9 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.185.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.185.json)
+
+**Previously featured release (2026-12-14 17:17 UTC): SurgeWindow (OF-19-06) v0.1.0.** Find the exact intervals when a surge staffing plan falls below its required role coverage. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/8d25c33e3162f7076cbf99651c994847f93fa791/releases/OF-19-06/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/8d25c33e3162f7076cbf99651c994847f93fa791/releases/OF-19-06/NULLIFY-OF-19-06-v0.1.0.zip) · 9/9 tests passed.
+
+- **BoundaryDocket (OF-25-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/d3e9eea63d1fc4e8f5efd33bba95fe6831fca9ca/releases/OF-25-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/d3e9eea63d1fc4e8f5efd33bba95fe6831fca9ca/releases/OF-25-01/NULLIFY-OF-25-01-v0.1.0.zip) · 9/9 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.186.json)
