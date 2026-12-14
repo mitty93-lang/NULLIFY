@@ -830,3 +830,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **ReviewClosure (OF-04-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/f58be10b5b7a5d0de79bd2b91fe9d52c93cd45b9/releases/OF-04-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/f58be10b5b7a5d0de79bd2b91fe9d52c93cd45b9/releases/OF-04-06/NULLIFY-OF-04-06-v0.1.0.zip) · 3/3 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.207.json)
+
+- **SmallDesk (OF-23-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/b5928fdbba4a0a0d1977e359b42f191fcd0fece3/releases/OF-23-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/b5928fdbba4a0a0d1977e359b42f191fcd0fece3/releases/OF-23-02/NULLIFY-OF-23-02-v0.1.0.zip) · 3/3 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.208.json)

@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-23-02",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T23:17:31.658Z",
+  "build_tests": {
+    "passed": 3,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "5f20ec49eb7b5bdbf955f5216873f7cc07928ca5de3747819d510ed81e53d204",
+  "archive_git_blob": "e9839dd96662fcaa10c413dd1b9e7be0102768d8",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/b5928fdbba4a0a0d1977e359b42f191fcd0fece3/releases/OF-23-02/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/b5928fdbba4a0a0d1977e359b42f191fcd0fece3/releases/OF-23-02/NULLIFY-OF-23-02-v0.1.0.zip",
+  "artifact_commit": "b5928fdbba4a0a0d1977e359b42f191fcd0fece3",
+  "catalogue": "catalogue/manifest-v0.1.208.json",
+  "expected_base_commit": "82ac9dd4daf1a851f272f317aa058e03d7ff3c3b",
+  "category": "Small-business security bundle | Managed operations | Buyer: Small-business owner | Deliverable: Managed endpoint, email and recovery controls with a support contact",
+  "purpose": "Integrated offline small-business endpoint, exported mail policy and SQLite restore readiness workflow with support ownership.",
+  "workflow": {
+    "slot": "2026-12-14T23:15:00Z",
+    "lanes_verified": 3,
+    "negative_mail_and_restore_held": true,
+    "isolated_cli": true
+  }
+}
