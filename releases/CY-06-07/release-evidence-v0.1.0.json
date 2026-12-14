@@ -1,0 +1,30 @@
+{
+  "catalogue_id": "CY-06-07",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T09:16:23.781Z",
+  "scheduled_slot_utc": "2026-12-14T09:15:00Z",
+  "publication_mode": "scheduled continuity",
+  "integration": {
+    "upstream": [
+      "CY-20-11 SeatWeave"
+    ],
+    "passed_on_time": 1,
+    "overdue": 1,
+    "wrong_session_records": 1
+  },
+  "archive_bytes": 13554,
+  "build_tests": {
+    "passed": 9,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "9019939372db7c374a14f3c92f907dfcc639f0d24f8ee34c4e664a43af0bf064",
+  "archive_git_blob": "642d81509432f941e441538b166b370f24256a8a",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/fe7bcf4275d7d419dc3a781a922a72aef68df993/releases/CY-06-07/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/fe7bcf4275d7d419dc3a781a922a72aef68df993/releases/CY-06-07/NULLIFY-CY-06-07-v0.1.0.zip",
+  "artifact_commit": "fe7bcf4275d7d419dc3a781a922a72aef68df993",
+  "catalogue": "catalogue/manifest-v0.1.153.json",
+  "expected_base_commit": "5f2cc2a20f8b58c7fee5ab30612ed64fa5ca7f3b",
+  "category": "Security awareness and human risk management",
+  "purpose": "Offline security training outcome and roster reconciliation using the existing SeatWeave tool; initial functional coverage."
+}
