@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-14 17:45 UTC): RenewalDesk (OF-22-03) v0.1.0.** Track the paperwork and internal reviews due before a commercial cyber policy renewal. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/d480f8d1c4e48b59f5770e3af42420fab1ecc7db/releases/OF-22-03/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/d480f8d1c4e48b59f5770e3af42420fab1ecc7db/releases/OF-22-03/NULLIFY-OF-22-03-v0.1.0.zip) · 8/8 tests passed.
+**Latest verified release at this README update (2026-12-14 17:58 UTC): SupportSpan (OF-26-02) v0.1.0.** Find installed versions that need attention before their documented support expires. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/34645fda34344342259eb6e9124544652cac04e6/releases/OF-26-02/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/34645fda34344342259eb6e9124544652cac04e6/releases/OF-26-02/NULLIFY-OF-26-02-v0.1.0.zip) · 8/8 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -1189,4 +1189,10 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **RenewalDesk (OF-22-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/d480f8d1c4e48b59f5770e3af42420fab1ecc7db/releases/OF-22-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/d480f8d1c4e48b59f5770e3af42420fab1ecc7db/releases/OF-22-03/NULLIFY-OF-22-03-v0.1.0.zip) · 8/8 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.187.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.187.json)
+
+**Previously featured release (2026-12-14 17:45 UTC): RenewalDesk (OF-22-03) v0.1.0.** Track the paperwork and internal reviews due before a commercial cyber policy renewal. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/d480f8d1c4e48b59f5770e3af42420fab1ecc7db/releases/OF-22-03/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/d480f8d1c4e48b59f5770e3af42420fab1ecc7db/releases/OF-22-03/NULLIFY-OF-22-03-v0.1.0.zip) · 8/8 tests passed.
+
+- **SupportSpan (OF-26-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/34645fda34344342259eb6e9124544652cac04e6/releases/OF-26-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/34645fda34344342259eb6e9124544652cac04e6/releases/OF-26-02/NULLIFY-OF-26-02-v0.1.0.zip) · 8/8 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.188.json)
