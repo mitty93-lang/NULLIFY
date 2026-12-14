@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-14 08:15 UTC): RecoveryBrief (CY-22-07) v0.1.0.** Combine recovery waves, held services and incident expense evidence in one handoff. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/529f70534262426b53f6f84891999d8973ab9c1c/releases/CY-22-07/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/529f70534262426b53f6f84891999d8973ab9c1c/releases/CY-22-07/NULLIFY-CY-22-07-v0.1.0.zip) · 9/9 tests passed.
+**Latest verified release at this README update (2026-12-14 08:27 UTC): GrantLedger (CY-18-05) v0.1.0.** Find AI agent tool assignments that exceed recorded approvals or lack independent review. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/71933de4ea8ce5ed6d3d281484dbe12c9400c624/releases/CY-18-05/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/71933de4ea8ce5ed6d3d281484dbe12c9400c624/releases/CY-18-05/NULLIFY-CY-18-05-v0.1.0.zip) · 11/11 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -961,4 +961,10 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **RecoveryBrief (CY-22-07) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/529f70534262426b53f6f84891999d8973ab9c1c/releases/CY-22-07/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/529f70534262426b53f6f84891999d8973ab9c1c/releases/CY-22-07/NULLIFY-CY-22-07-v0.1.0.zip) · 9/9 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.149.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.149.json)
+
+**Previously featured release (2026-12-14 08:15 UTC): RecoveryBrief (CY-22-07) v0.1.0.** Combine recovery waves, held services and incident expense evidence in one handoff. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/529f70534262426b53f6f84891999d8973ab9c1c/releases/CY-22-07/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/529f70534262426b53f6f84891999d8973ab9c1c/releases/CY-22-07/NULLIFY-CY-22-07-v0.1.0.zip) · 9/9 tests passed.
+
+- **GrantLedger (CY-18-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/71933de4ea8ce5ed6d3d281484dbe12c9400c624/releases/CY-18-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/71933de4ea8ce5ed6d3d281484dbe12c9400c624/releases/CY-18-05/NULLIFY-CY-18-05-v0.1.0.zip) · 11/11 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.150.json)
