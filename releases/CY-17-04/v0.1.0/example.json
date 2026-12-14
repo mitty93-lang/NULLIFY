@@ -1,0 +1,59 @@
+{
+  "max_roundtrip_ms": 100,
+  "events": [
+    {
+      "segment": "line",
+      "protocol": "telemetry",
+      "session": "collector-session",
+      "exchange": "e1",
+      "phase": "request",
+      "observed": "2026-12-14T01:00:00.000Z",
+      "result": null
+    },
+    {
+      "segment": "line",
+      "protocol": "telemetry",
+      "session": "collector-session",
+      "exchange": "e1",
+      "phase": "response",
+      "observed": "2026-12-14T01:00:00.100Z",
+      "result": "ok"
+    },
+    {
+      "segment": "line",
+      "protocol": "telemetry",
+      "session": "collector-session",
+      "exchange": "e2",
+      "phase": "request",
+      "observed": "2026-12-14T01:00:00.000Z",
+      "result": null
+    },
+    {
+      "segment": "line",
+      "protocol": "telemetry",
+      "session": "collector-session",
+      "exchange": "e2",
+      "phase": "response",
+      "observed": "2026-12-14T01:00:00.250Z",
+      "result": "error"
+    },
+    {
+      "segment": "line",
+      "protocol": "telemetry",
+      "session": "collector-session",
+      "exchange": "e3",
+      "phase": "request",
+      "observed": "2026-12-14T01:00:00.000Z",
+      "result": null
+    },
+    {
+      "segment": "line",
+      "protocol": "telemetry",
+      "session": "independent-session",
+      "exchange": "e1",
+      "phase": "response",
+      "observed": "2026-12-14T01:00:00.000Z",
+      "result": "unknown"
+    }
+  ]
+}
