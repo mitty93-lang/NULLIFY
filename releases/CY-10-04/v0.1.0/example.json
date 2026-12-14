@@ -1,0 +1,71 @@
+{
+  "as_of": "2026-12-14",
+  "days": 7,
+  "cloud": {
+    "accounts": [
+      {
+        "provider": "alpha",
+        "account": "a",
+        "issues": []
+      },
+      {
+        "provider": "beta",
+        "account": "a",
+        "issues": [
+          "not_evaluable_partial_snapshot"
+        ]
+      }
+    ]
+  },
+  "windows": [
+    {
+      "provider": "alpha",
+      "account": "a",
+      "start": "2026-12-08",
+      "end": "2026-12-14",
+      "complete": true
+    }
+  ],
+  "grants": [
+    {
+      "provider": "alpha",
+      "account": "a",
+      "grant": "id",
+      "principal": "svc",
+      "role": "read-role",
+      "assigned": "2026-11-01",
+      "last_used": null,
+      "protected": false
+    },
+    {
+      "provider": "alpha",
+      "account": "a",
+      "grant": "protected",
+      "principal": "svc",
+      "role": "read-role",
+      "assigned": "2026-11-01",
+      "last_used": null,
+      "protected": true
+    },
+    {
+      "provider": "beta",
+      "account": "a",
+      "grant": "id",
+      "principal": "svc",
+      "role": "read-role",
+      "assigned": "2026-11-01",
+      "last_used": null,
+      "protected": false
+    },
+    {
+      "provider": "alpha",
+      "account": "a",
+      "grant": "recent",
+      "principal": "svc",
+      "role": "read-role",
+      "assigned": "2026-11-01",
+      "last_used": "2026-12-08",
+      "protected": false
+    }
+  ]
+}
