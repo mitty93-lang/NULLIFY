@@ -1,0 +1,64 @@
+{
+  "as_of": "2026-12-14",
+  "allowed": [
+    {
+      "file": "report",
+      "principal": "team",
+      "rights": [
+        "view",
+        "download"
+      ],
+      "expires": "2026-12-20"
+    }
+  ],
+  "sharing": [
+    {
+      "file": "report",
+      "principal": "team",
+      "rights": [
+        "view",
+        "edit"
+      ],
+      "expires": null,
+      "record": "r1",
+      "source": "direct",
+      "inherits_from": null
+    },
+    {
+      "file": "report",
+      "principal": "external",
+      "rights": [
+        "view",
+        "edit"
+      ],
+      "expires": null,
+      "record": "r2",
+      "source": "inherited",
+      "inherits_from": "folder"
+    },
+    {
+      "file": "report",
+      "principal": "expired",
+      "rights": [
+        "view",
+        "edit"
+      ],
+      "expires": "2026-12-13",
+      "record": "r3",
+      "source": "direct",
+      "inherits_from": null
+    },
+    {
+      "file": "report",
+      "principal": "unlisted",
+      "rights": [
+        "view",
+        "edit"
+      ],
+      "expires": null,
+      "record": "r4",
+      "source": "direct",
+      "inherits_from": null
+    }
+  ]
+}
