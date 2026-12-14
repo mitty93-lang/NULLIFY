@@ -1,0 +1,9 @@
+[
+  {
+    "id": "first",
+    "is_enabled": "true",
+    "observed": "2026-12-14T04:00:00-06:00",
+    "count": "8",
+    "amount": "1.2"
+  }
+]

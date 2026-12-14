@@ -1,0 +1,7 @@
+{
+  "fixtures": [
+    "example-contract.json",
+    "example.csv",
+    "example-export.json"
+  ]
+}

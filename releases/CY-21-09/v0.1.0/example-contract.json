@@ -1,0 +1,40 @@
+{
+  "key": "record",
+  "fields": [
+    {
+      "name": "record",
+      "type": "text",
+      "nullable": false,
+      "csv": "item",
+      "json": "id"
+    },
+    {
+      "name": "enabled",
+      "type": "boolean",
+      "nullable": false,
+      "csv": "enabled",
+      "json": "is_enabled"
+    },
+    {
+      "name": "seen",
+      "type": "instant",
+      "nullable": false,
+      "csv": "seen_at",
+      "json": "observed"
+    },
+    {
+      "name": "count",
+      "type": "integer",
+      "nullable": false,
+      "csv": "count",
+      "json": "count"
+    },
+    {
+      "name": "amount",
+      "type": "decimal",
+      "nullable": false,
+      "csv": "amount",
+      "json": "amount"
+    }
+  ]
+}
