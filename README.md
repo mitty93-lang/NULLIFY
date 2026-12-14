@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-14 16:58 UTC): TenantBrief (OF-19-05) v0.1.0.** Build a monthly security service report for one customer or consolidated totals without carrying customer identifiers into the fleet report. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/8a58add1c0decef32e4fbe4d8a12f4117ac99b46/releases/OF-19-05/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/8a58add1c0decef32e4fbe4d8a12f4117ac99b46/releases/OF-19-05/NULLIFY-OF-19-05-v0.1.0.zip) · 9/9 tests passed.
+**Latest verified release at this README update (2026-12-14 17:17 UTC): SurgeWindow (OF-19-06) v0.1.0.** Find the exact intervals when a surge staffing plan falls below its required role coverage. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/8d25c33e3162f7076cbf99651c994847f93fa791/releases/OF-19-06/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/8d25c33e3162f7076cbf99651c994847f93fa791/releases/OF-19-06/NULLIFY-OF-19-06-v0.1.0.zip) · 9/9 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -1171,4 +1171,10 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **TenantBrief (OF-19-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/8a58add1c0decef32e4fbe4d8a12f4117ac99b46/releases/OF-19-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/8a58add1c0decef32e4fbe4d8a12f4117ac99b46/releases/OF-19-05/NULLIFY-OF-19-05-v0.1.0.zip) · 9/9 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.184.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.184.json)
+
+**Previously featured release (2026-12-14 16:58 UTC): TenantBrief (OF-19-05) v0.1.0.** Build a monthly security service report for one customer or consolidated totals without carrying customer identifiers into the fleet report. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/8a58add1c0decef32e4fbe4d8a12f4117ac99b46/releases/OF-19-05/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/8a58add1c0decef32e4fbe4d8a12f4117ac99b46/releases/OF-19-05/NULLIFY-OF-19-05-v0.1.0.zip) · 9/9 tests passed.
+
+- **SurgeWindow (OF-19-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/8d25c33e3162f7076cbf99651c994847f93fa791/releases/OF-19-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/8d25c33e3162f7076cbf99651c994847f93fa791/releases/OF-19-06/NULLIFY-OF-19-06-v0.1.0.zip) · 9/9 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.185.json)
