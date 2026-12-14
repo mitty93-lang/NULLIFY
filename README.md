@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-14 11:56 UTC): AttachmentShelf (CY-06-01) v0.1.0.** Inventory local email attachments without opening, executing or unpacking content. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/a5b37d3398ad6b85b5c7ce331b49f51b464bbc6b/releases/CY-06-01/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/a5b37d3398ad6b85b5c7ce331b49f51b464bbc6b/releases/CY-06-01/NULLIFY-CY-06-01-v0.1.0.zip) · 10/10 tests passed.
+**Latest verified release at this README update (2026-12-14 12:17 UTC): CleanRoomReceipt (OF-15-05) v0.1.0.** Check recorded clean-room restore timings and evidence against approved recovery waves. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/36e54b388bcccb7ed4cd89c53e26051d99c98623/releases/OF-15-05/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/36e54b388bcccb7ed4cd89c53e26051d99c98623/releases/OF-15-05/NULLIFY-OF-15-05-v0.1.0.zip) · 9/9 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -1051,4 +1051,10 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **AttachmentShelf (CY-06-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/a5b37d3398ad6b85b5c7ce331b49f51b464bbc6b/releases/CY-06-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/a5b37d3398ad6b85b5c7ce331b49f51b464bbc6b/releases/CY-06-01/NULLIFY-CY-06-01-v0.1.0.zip) · 10/10 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.164.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.164.json)
+
+**Previously featured release (2026-12-14 11:56 UTC): AttachmentShelf (CY-06-01) v0.1.0.** Inventory local email attachments without opening, executing or unpacking content. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/a5b37d3398ad6b85b5c7ce331b49f51b464bbc6b/releases/CY-06-01/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/a5b37d3398ad6b85b5c7ce331b49f51b464bbc6b/releases/CY-06-01/NULLIFY-CY-06-01-v0.1.0.zip) · 10/10 tests passed.
+
+- **CleanRoomReceipt (OF-15-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/36e54b388bcccb7ed4cd89c53e26051d99c98623/releases/OF-15-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/36e54b388bcccb7ed4cd89c53e26051d99c98623/releases/OF-15-05/NULLIFY-OF-15-05-v0.1.0.zip) · 9/9 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.165.json)

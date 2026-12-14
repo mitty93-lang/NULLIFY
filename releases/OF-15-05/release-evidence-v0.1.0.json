@@ -1,0 +1,30 @@
+{
+  "catalogue_id": "OF-15-05",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T12:17:41.941Z",
+  "scheduled_slot_utc": "2026-12-14T12:15:00Z",
+  "publication_mode": "scheduled continuity",
+  "integration": {
+    "upstream": [
+      "CY-15-06 RestartWaves"
+    ],
+    "verified_record": 1,
+    "review": 4,
+    "held": 2
+  },
+  "archive_bytes": 15288,
+  "build_tests": {
+    "passed": 9,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "5868712cce58979e5d351822f011edee1891eca220889e70991031ea9ff551a9",
+  "archive_git_blob": "398413251509275e9f0aa437f1df031e7a9294db",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/36e54b388bcccb7ed4cd89c53e26051d99c98623/releases/OF-15-05/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/36e54b388bcccb7ed4cd89c53e26051d99c98623/releases/OF-15-05/NULLIFY-OF-15-05-v0.1.0.zip",
+  "artifact_commit": "36e54b388bcccb7ed4cd89c53e26051d99c98623",
+  "catalogue": "catalogue/manifest-v0.1.165.json",
+  "expected_base_commit": "9e2f5f5a8db72273448e864f86b88bf14f5f2b08",
+  "category": "Backup and clean-room recovery validation | Assessment and advisory | Buyer: Business continuity | Deliverable: Tested restore evidence, recovery timings and unresolved gaps",
+  "purpose": "Offline backup and clean-room recovery qualification evidence reconciliation using saved RestartWaves plans; initial functional coverage."
+}
