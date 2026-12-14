@@ -698,3 +698,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **WalletDrill (CY-24-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/30b1c469e7b50da0fdbd00557206d693b23112e8/releases/CY-24-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/30b1c469e7b50da0fdbd00557206d693b23112e8/releases/CY-24-02/NULLIFY-CY-24-02-v0.1.0.zip) · 9/9 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.174.json)
+
+- **ControlCatalog (CY-26-09) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/54ea6453e7dd1e569f6b4f260b26da2d4dc41bfe/releases/CY-26-09/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/54ea6453e7dd1e569f6b4f260b26da2d4dc41bfe/releases/CY-26-09/NULLIFY-CY-26-09-v0.1.0.zip) · 9/9 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.175.json)

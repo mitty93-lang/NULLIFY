@@ -1,0 +1,31 @@
+{
+  "catalogue_id": "CY-26-09",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T14:46:27.595Z",
+  "scheduled_slot_utc": "2026-12-14T14:45:00Z",
+  "publication_mode": "scheduled continuity",
+  "integration": {
+    "upstream": [
+      "CY-20-02 BoundaryCanvas"
+    ],
+    "pass": 1,
+    "no_receipt": 1,
+    "unmapped": 1,
+    "design_review": 1
+  },
+  "archive_bytes": 15423,
+  "build_tests": {
+    "passed": 9,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "eba3e84bca94418d68ff9f4084b5585cc02e9d6f648f244a7787621e3ca2ad99",
+  "archive_git_blob": "51024b8e2dc95d5277fa4ac4a0434cd6b77ecbb8",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/54ea6453e7dd1e569f6b4f260b26da2d4dc41bfe/releases/CY-26-09/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/54ea6453e7dd1e569f6b4f260b26da2d4dc41bfe/releases/CY-26-09/NULLIFY-CY-26-09-v0.1.0.zip",
+  "artifact_commit": "54ea6453e7dd1e569f6b4f260b26da2d4dc41bfe",
+  "catalogue": "catalogue/manifest-v0.1.175.json",
+  "expected_base_commit": "e66716af78d9799e928c2bfc9140da122901a190",
+  "category": "Security architecture reference and control libraries",
+  "purpose": "Offline architecture control library projection, evidence traceability and unmapped-flow reporting; initial functional coverage."
+}
