@@ -1,0 +1,8 @@
+{
+  "dependencies": [],
+  "id": "CY-15-03",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "name": "BlockReceipt",
+  "tests": 17,
+  "version": "0.1.0"
+}
