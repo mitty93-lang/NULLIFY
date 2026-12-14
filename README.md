@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-14 11:16 UTC): BoundaryCanvas (CY-20-02) v0.1.0.** Turn a declared design into a trust-boundary diagram and defensive review worksheet. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/a13c93b6de9c9862999480d7d4380a63721e9028/releases/CY-20-02/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/a13c93b6de9c9862999480d7d4380a63721e9028/releases/CY-20-02/NULLIFY-CY-20-02-v0.1.0.zip) · 9/9 tests passed.
+**Latest verified release at this README update (2026-12-14 11:30 UTC): FederationReady (CY-04-01) v0.1.0.** Reconcile workforce SSO cutover test coverage against the current configuration revision. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/9d89741ea274b14e24292f651956ce951abbe089/releases/CY-04-01/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/9d89741ea274b14e24292f651956ce951abbe089/releases/CY-04-01/NULLIFY-CY-04-01-v0.1.0.zip) · 10/10 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -1033,4 +1033,10 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **BoundaryCanvas (CY-20-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/a13c93b6de9c9862999480d7d4380a63721e9028/releases/CY-20-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/a13c93b6de9c9862999480d7d4380a63721e9028/releases/CY-20-02/NULLIFY-CY-20-02-v0.1.0.zip) · 9/9 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.161.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.161.json)
+
+**Previously featured release (2026-12-14 11:16 UTC): BoundaryCanvas (CY-20-02) v0.1.0.** Turn a declared design into a trust-boundary diagram and defensive review worksheet. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/a13c93b6de9c9862999480d7d4380a63721e9028/releases/CY-20-02/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/a13c93b6de9c9862999480d7d4380a63721e9028/releases/CY-20-02/NULLIFY-CY-20-02-v0.1.0.zip) · 9/9 tests passed.
+
+- **FederationReady (CY-04-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/9d89741ea274b14e24292f651956ce951abbe089/releases/CY-04-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/9d89741ea274b14e24292f651956ce951abbe089/releases/CY-04-01/NULLIFY-CY-04-01-v0.1.0.zip) · 10/10 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.162.json)
