@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-14 11:30 UTC): FederationReady (CY-04-01) v0.1.0.** Reconcile workforce SSO cutover test coverage against the current configuration revision. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/9d89741ea274b14e24292f651956ce951abbe089/releases/CY-04-01/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/9d89741ea274b14e24292f651956ce951abbe089/releases/CY-04-01/NULLIFY-CY-04-01-v0.1.0.zip) · 10/10 tests passed.
+**Latest verified release at this README update (2026-12-14 11:44 UTC): ServicePulse (CY-12-07) v0.1.0.** Compare aggregate service-identity activity with a robust historical baseline. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/a0e865cef437d125a24e213505b8457fbfa392c6/releases/CY-12-07/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/a0e865cef437d125a24e213505b8457fbfa392c6/releases/CY-12-07/NULLIFY-CY-12-07-v0.1.0.zip) · 10/10 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -1039,4 +1039,10 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **FederationReady (CY-04-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/9d89741ea274b14e24292f651956ce951abbe089/releases/CY-04-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/9d89741ea274b14e24292f651956ce951abbe089/releases/CY-04-01/NULLIFY-CY-04-01-v0.1.0.zip) · 10/10 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.162.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.162.json)
+
+**Previously featured release (2026-12-14 11:30 UTC): FederationReady (CY-04-01) v0.1.0.** Reconcile workforce SSO cutover test coverage against the current configuration revision. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/9d89741ea274b14e24292f651956ce951abbe089/releases/CY-04-01/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/9d89741ea274b14e24292f651956ce951abbe089/releases/CY-04-01/NULLIFY-CY-04-01-v0.1.0.zip) · 10/10 tests passed.
+
+- **ServicePulse (CY-12-07) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/a0e865cef437d125a24e213505b8457fbfa392c6/releases/CY-12-07/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/a0e865cef437d125a24e213505b8457fbfa392c6/releases/CY-12-07/NULLIFY-CY-12-07-v0.1.0.zip) · 10/10 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.163.json)
