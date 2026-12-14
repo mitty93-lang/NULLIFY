@@ -810,3 +810,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **TransferGate (OF-11-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/ced10b42d6c7f34584a7ff282c79f37b76e75622/releases/OF-11-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/ced10b42d6c7f34584a7ff282c79f37b76e75622/releases/OF-11-02/NULLIFY-OF-11-02-v0.1.0.zip) · 3/3 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.202.json)
+
+- **DepOrigin (OF-09-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/250432a528ffcb2b1ab8da7c4b4c62972edc1e6d/releases/OF-09-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/250432a528ffcb2b1ab8da7c4b4c62972edc1e6d/releases/OF-09-03/NULLIFY-OF-09-03-v0.1.0.zip) · 3/3 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.203.json)

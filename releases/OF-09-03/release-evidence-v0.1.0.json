@@ -1,0 +1,24 @@
+{
+  "catalogue_id": "OF-09-03",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T21:45:18.376Z",
+  "build_tests": {
+    "passed": 3,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "9e2b0c4170ddbbffcd9d788751c382c667f1e25e5552669ceb50e58195af7f5d",
+  "archive_git_blob": "197943a9c3485500c0c59a3cc4b89f2c803f0f60",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/250432a528ffcb2b1ab8da7c4b4c62972edc1e6d/releases/OF-09-03/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/250432a528ffcb2b1ab8da7c4b4c62972edc1e6d/releases/OF-09-03/NULLIFY-OF-09-03-v0.1.0.zip",
+  "artifact_commit": "250432a528ffcb2b1ab8da7c4b4c62972edc1e6d",
+  "catalogue": "catalogue/manifest-v0.1.203.json",
+  "expected_base_commit": "4c68b0d1ced58706f243148344c646c4c2a52139",
+  "category": "Third-party dependency assurance | Assessment and advisory | Buyer: Product security | Deliverable: Dependency risk inventory and replacement or mitigation decisions",
+  "purpose": "Offline saved dependency provenance with exact version, digest, source matching and owner-bound mitigation. No package installs or network interactions.",
+  "workflow": {
+    "slot": "2026-12-14T21:45:00Z",
+    "consistent_pins": 32,
+    "origin_missing_and_digest_rejected": true
+  }
+}
