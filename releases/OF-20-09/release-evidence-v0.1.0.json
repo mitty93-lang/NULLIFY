@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "OF-20-09",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T19:26:35.890Z",
+  "build_tests": {
+    "passed": 6,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "acc6917c7ce51ffa579670beef43cc2d0b45474293fa327986b5666758127a47",
+  "archive_git_blob": "44d41f8f1916555f5dd92c037cb17c10df59e953",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/4a306c57e2833794a76f907e9f266d327f0ae67a/releases/OF-20-09/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/4a306c57e2833794a76f907e9f266d327f0ae67a/releases/OF-20-09/NULLIFY-OF-20-09-v0.1.0.zip",
+  "artifact_commit": "4a306c57e2833794a76f907e9f266d327f0ae67a",
+  "catalogue": "catalogue/manifest-v0.1.194.json",
+  "expected_base_commit": "735fc190b72043fb1d2df0a4d6601b9756f52071",
+  "category": "Independent board cyber advisory | Assessment and advisory | Buyer: Board and audit committee | Deliverable: Board briefings, risk questions and oversight recommendations",
+  "purpose": "Offline review docket for material risks requiring committee questions, no notifications or audit opinion."
+}

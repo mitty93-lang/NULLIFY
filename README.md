@@ -1219,4 +1219,8 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **LessonRoute (OF-23-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/d1cbab08355c04c19c1cb593b220f0010a95ca9c/releases/OF-23-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/d1cbab08355c04c19c1cb593b220f0010a95ca9c/releases/OF-23-05/NULLIFY-OF-23-05-v0.1.0.zip) · 6/6 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.193.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.193.json)
+
+- **BoardQuestion (OF-20-09) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/4a306c57e2833794a76f907e9f266d327f0ae67a/releases/OF-20-09/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/4a306c57e2833794a76f907e9f266d327f0ae67a/releases/OF-20-09/NULLIFY-OF-20-09-v0.1.0.zip) · 6/6 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.194.json)
