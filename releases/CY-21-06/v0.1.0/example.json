@@ -1,0 +1,38 @@
+{
+  "opened": "2026-12-14T03:00:00Z",
+  "injects": [
+    {
+      "id": "contact",
+      "role": "comms",
+      "deadline_seconds": 600
+    },
+    {
+      "id": "evidence",
+      "role": "ir",
+      "deadline_seconds": 120
+    }
+  ],
+  "actions": [
+    {
+      "inject": "contact",
+      "role": "comms",
+      "id": "first",
+      "time": "2026-12-14T03:01:00Z",
+      "kind": "accepted"
+    },
+    {
+      "inject": "contact",
+      "role": "analyst",
+      "id": "wrong",
+      "time": "2026-12-14T03:02:00Z",
+      "kind": "completed"
+    },
+    {
+      "inject": "contact",
+      "role": "comms",
+      "id": "end",
+      "time": "2026-12-14T03:10:00Z",
+      "kind": "completed"
+    }
+  ]
+}
