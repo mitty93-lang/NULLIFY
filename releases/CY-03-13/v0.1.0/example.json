@@ -1,0 +1,6 @@
+{
+  "fixtures": [
+    "example.xml",
+    "policy.json"
+  ]
+}

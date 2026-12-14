@@ -1,0 +1,13 @@
+{
+  "authentication": [
+    "WPA2"
+  ],
+  "encryption": [
+    "AES"
+  ],
+  "useOneX": true,
+  "connectionMode": [
+    "manual"
+  ],
+  "transitionMode": false
+}
