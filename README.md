@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-14 06:15 UTC): HardeningDelta (CY-13-06) v0.1.0.** Compare infrastructure posture snapshots and distinguish fixes from unobserved records. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/2f1edae2f6a51c3ea0e04b9908a688ad3413f1ba/releases/CY-13-06/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/2f1edae2f6a51c3ea0e04b9908a688ad3413f1ba/releases/CY-13-06/NULLIFY-CY-13-06-v0.1.0.zip) · 10/10 tests passed.
+**Latest verified release at this README update (2026-12-14 06:16 UTC): CaseFold (CY-12-08) v0.1.0.** Turn repeated alerts into stable review cases with owners and preserved alert IDs. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/bd2c531b47a15f5cb723316ce4b824a4ffd33c5e/releases/CY-12-08/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/bd2c531b47a15f5cb723316ce4b824a4ffd33c5e/releases/CY-12-08/NULLIFY-CY-12-08-v0.1.0.zip) · 9/9 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -859,4 +859,10 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **HardeningDelta (CY-13-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/2f1edae2f6a51c3ea0e04b9908a688ad3413f1ba/releases/CY-13-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/2f1edae2f6a51c3ea0e04b9908a688ad3413f1ba/releases/CY-13-06/NULLIFY-CY-13-06-v0.1.0.zip) · 10/10 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.132.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.132.json)
+
+**Previously featured release (2026-12-14 06:15 UTC): HardeningDelta (CY-13-06) v0.1.0.** Compare infrastructure posture snapshots and distinguish fixes from unobserved records. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/2f1edae2f6a51c3ea0e04b9908a688ad3413f1ba/releases/CY-13-06/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/2f1edae2f6a51c3ea0e04b9908a688ad3413f1ba/releases/CY-13-06/NULLIFY-CY-13-06-v0.1.0.zip) · 10/10 tests passed.
+
+- **CaseFold (CY-12-08) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/bd2c531b47a15f5cb723316ce4b824a4ffd33c5e/releases/CY-12-08/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/bd2c531b47a15f5cb723316ce4b824a4ffd33c5e/releases/CY-12-08/NULLIFY-CY-12-08-v0.1.0.zip) · 9/9 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.133.json)

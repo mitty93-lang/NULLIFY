@@ -530,3 +530,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **HardeningDelta (CY-13-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/2f1edae2f6a51c3ea0e04b9908a688ad3413f1ba/releases/CY-13-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/2f1edae2f6a51c3ea0e04b9908a688ad3413f1ba/releases/CY-13-06/NULLIFY-CY-13-06-v0.1.0.zip) · 10/10 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.132.json)
+
+- **CaseFold (CY-12-08) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/bd2c531b47a15f5cb723316ce4b824a4ffd33c5e/releases/CY-12-08/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/bd2c531b47a15f5cb723316ce4b824a4ffd33c5e/releases/CY-12-08/NULLIFY-CY-12-08-v0.1.0.zip) · 9/9 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.133.json)
