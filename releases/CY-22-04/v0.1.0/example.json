@@ -1,0 +1,36 @@
+{
+  "invoices": [
+    {
+      "id": "a",
+      "currency": "USD",
+      "amount_minor": 10000,
+      "evidence": "invoice-A"
+    },
+    {
+      "id": "b",
+      "currency": "EUR",
+      "amount_minor": 2500,
+      "evidence": "invoice-B"
+    }
+  ],
+  "allocations": [
+    {
+      "id": "x",
+      "invoice": "a",
+      "category": "recovery",
+      "amount_minor": 2000
+    },
+    {
+      "id": "y",
+      "invoice": "a",
+      "category": "analysis",
+      "amount_minor": 3000
+    },
+    {
+      "id": "z",
+      "invoice": "b",
+      "category": "recovery",
+      "amount_minor": 1500
+    }
+  ]
+}
