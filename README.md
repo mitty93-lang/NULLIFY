@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-14 05:41 UTC): FeedGrid (CY-19-04) v0.1.0.** Find missing hourly telemetry partitions in saved delivery receipts. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/a6c9a664c49d41af902b44538e6ce7267fbe3aa2/releases/CY-19-04/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/a6c9a664c49d41af902b44538e6ce7267fbe3aa2/releases/CY-19-04/NULLIFY-CY-19-04-v0.1.0.zip) · 4/4 tests passed.
+**Latest verified release at this README update (2026-12-14 05:44 UTC): VendorCallback (CY-06-04) v0.1.0.** Flag vendor payment-change requests that need verification against established contact records. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/2396b1858f1c11d22526419b57bf7e011a8a7ee5/releases/CY-06-04/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/2396b1858f1c11d22526419b57bf7e011a8a7ee5/releases/CY-06-04/NULLIFY-CY-06-04-v0.1.0.zip) · 9/9 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -823,4 +823,10 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **FeedGrid (CY-19-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/a6c9a664c49d41af902b44538e6ce7267fbe3aa2/releases/CY-19-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/a6c9a664c49d41af902b44538e6ce7267fbe3aa2/releases/CY-19-04/NULLIFY-CY-19-04-v0.1.0.zip) · 4/4 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.126.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.126.json)
+
+**Previously featured release (2026-12-14 05:41 UTC): FeedGrid (CY-19-04) v0.1.0.** Find missing hourly telemetry partitions in saved delivery receipts. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/a6c9a664c49d41af902b44538e6ce7267fbe3aa2/releases/CY-19-04/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/a6c9a664c49d41af902b44538e6ce7267fbe3aa2/releases/CY-19-04/NULLIFY-CY-19-04-v0.1.0.zip) · 4/4 tests passed.
+
+- **VendorCallback (CY-06-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/2396b1858f1c11d22526419b57bf7e011a8a7ee5/releases/CY-06-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/2396b1858f1c11d22526419b57bf7e011a8a7ee5/releases/CY-06-04/NULLIFY-CY-06-04-v0.1.0.zip) · 9/9 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.127.json)

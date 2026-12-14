@@ -1,0 +1,22 @@
+{
+  "catalogue_id": "CY-06-04",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T05:44:58.785Z",
+  "scheduled_slot_utc": "2026-12-14T05:45:00Z",
+  "publication_mode": "scheduled continuity",
+  "archive_bytes": 12304,
+  "build_tests": {
+    "passed": 9,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "76fd7a8391ddfe2f0717af4f904cf431a6eb299b39c2ec5acdcc0bbcbe0e921e",
+  "archive_git_blob": "91a2fdc47e3352b4d91452dc4650da85308bcf70",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/2396b1858f1c11d22526419b57bf7e011a8a7ee5/releases/CY-06-04/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/2396b1858f1c11d22526419b57bf7e011a8a7ee5/releases/CY-06-04/NULLIFY-CY-06-04-v0.1.0.zip",
+  "artifact_commit": "2396b1858f1c11d22526419b57bf7e011a8a7ee5",
+  "catalogue": "catalogue/manifest-v0.1.127.json",
+  "expected_base_commit": "931ddf651f4562628cd36d860dcee48ce5e5e2bc",
+  "category": "Business email compromise and impersonation protection",
+  "purpose": "Offline exact sender, reply and payment destination comparison against an owner-maintained vendor registry; initial functional coverage."
+}

@@ -506,3 +506,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **FeedGrid (CY-19-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/a6c9a664c49d41af902b44538e6ce7267fbe3aa2/releases/CY-19-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/a6c9a664c49d41af902b44538e6ce7267fbe3aa2/releases/CY-19-04/NULLIFY-CY-19-04-v0.1.0.zip) · 4/4 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.126.json)
+
+- **VendorCallback (CY-06-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/2396b1858f1c11d22526419b57bf7e011a8a7ee5/releases/CY-06-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/2396b1858f1c11d22526419b57bf7e011a8a7ee5/releases/CY-06-04/NULLIFY-CY-06-04-v0.1.0.zip) · 9/9 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.127.json)
