@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-14 05:45 UTC): ResolverRoster (CY-03-09) v0.1.0.** Find DNS resolver overrides and missing encrypted-transport evidence in saved configuration. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/983e3a7579d29cbc16658c0f028b767b6b1efc3f/releases/CY-03-09/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/983e3a7579d29cbc16658c0f028b767b6b1efc3f/releases/CY-03-09/NULLIFY-CY-03-09-v0.1.0.zip) · 9/9 tests passed.
+**Latest verified release at this README update (2026-12-14 05:58 UTC): ControlDispatch (CY-21-03) v0.1.0.** Turn cloud and telemetry exceptions into one queue with owners and due dates. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/a8df17d0cf50b018935033a261010c014b410997/releases/CY-21-03/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/a8df17d0cf50b018935033a261010c014b410997/releases/CY-21-03/NULLIFY-CY-21-03-v0.1.0.zip) · 10/10 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -835,4 +835,10 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **ResolverRoster (CY-03-09) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/983e3a7579d29cbc16658c0f028b767b6b1efc3f/releases/CY-03-09/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/983e3a7579d29cbc16658c0f028b767b6b1efc3f/releases/CY-03-09/NULLIFY-CY-03-09-v0.1.0.zip) · 9/9 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.128.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.128.json)
+
+**Previously featured release (2026-12-14 05:45 UTC): ResolverRoster (CY-03-09) v0.1.0.** Find DNS resolver overrides and missing encrypted-transport evidence in saved configuration. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/983e3a7579d29cbc16658c0f028b767b6b1efc3f/releases/CY-03-09/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/983e3a7579d29cbc16658c0f028b767b6b1efc3f/releases/CY-03-09/NULLIFY-CY-03-09-v0.1.0.zip) · 9/9 tests passed.
+
+- **ControlDispatch (CY-21-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/a8df17d0cf50b018935033a261010c014b410997/releases/CY-21-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/a8df17d0cf50b018935033a261010c014b410997/releases/CY-21-03/NULLIFY-CY-21-03-v0.1.0.zip) · 10/10 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.129.json)

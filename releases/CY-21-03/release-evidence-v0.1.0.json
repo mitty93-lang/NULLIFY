@@ -1,0 +1,30 @@
+{
+  "catalogue_id": "CY-21-03",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T05:58:20.465Z",
+  "scheduled_slot_utc": "2026-12-14T05:56:39Z",
+  "publication_mode": "scheduled primary",
+  "integration": {
+    "upstream": [
+      "CY-10-01 VolumeCover",
+      "CY-19-04 FeedGrid"
+    ],
+    "immutable_package_cli_outputs_combined": true,
+    "unassigned_observations": 5
+  },
+  "archive_bytes": 14840,
+  "build_tests": {
+    "passed": 10,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "0595b0f7a321381e4d1a7d2f89b18ea1e4e339c5ce7c5f069fd6c13253404ef5",
+  "archive_git_blob": "a06309c4869d041fe86d18a7e5f648c29741fd37",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/a8df17d0cf50b018935033a261010c014b410997/releases/CY-21-03/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/a8df17d0cf50b018935033a261010c014b410997/releases/CY-21-03/NULLIFY-CY-21-03-v0.1.0.zip",
+  "artifact_commit": "a8df17d0cf50b018935033a261010c014b410997",
+  "catalogue": "catalogue/manifest-v0.1.129.json",
+  "expected_base_commit": "4f86cc710c41fcbd24cf0d884536bab1ff03e3f7",
+  "category": "Continuous control assurance",
+  "purpose": "Integrated offline assurance exception triage using VolumeCover and FeedGrid reports; initial functional coverage."
+}

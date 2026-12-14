@@ -514,3 +514,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **ResolverRoster (CY-03-09) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/983e3a7579d29cbc16658c0f028b767b6b1efc3f/releases/CY-03-09/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/983e3a7579d29cbc16658c0f028b767b6b1efc3f/releases/CY-03-09/NULLIFY-CY-03-09-v0.1.0.zip) · 9/9 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.128.json)
+
+- **ControlDispatch (CY-21-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/a8df17d0cf50b018935033a261010c014b410997/releases/CY-21-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/a8df17d0cf50b018935033a261010c014b410997/releases/CY-21-03/NULLIFY-CY-21-03-v0.1.0.zip) · 10/10 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.129.json)
