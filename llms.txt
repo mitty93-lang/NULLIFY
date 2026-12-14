@@ -558,3 +558,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **DrillHandoff (CY-21-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/16f487360106a319d4e7eddacd2a641e7714e34a/releases/CY-21-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/16f487360106a319d4e7eddacd2a641e7714e34a/releases/CY-21-06/NULLIFY-CY-21-06-v0.1.0.zip) · 9/9 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.139.json)
+
+- **ModelConsent (CY-18-10) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/3306cd3d1bc8bb5d4f25f0d9486b666486254a57/releases/CY-18-10/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/3306cd3d1bc8bb5d4f25f0d9486b666486254a57/releases/CY-18-10/NULLIFY-CY-18-10-v0.1.0.zip) · 9/9 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.140.json)

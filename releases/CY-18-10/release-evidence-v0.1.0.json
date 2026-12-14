@@ -1,0 +1,22 @@
+{
+  "catalogue_id": "CY-18-10",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T06:48:26.055Z",
+  "scheduled_slot_utc": "2026-12-14T04:45:00Z",
+  "publication_mode": "verified catch-up",
+  "archive_bytes": 13683,
+  "build_tests": {
+    "passed": 9,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "acd6143d9e371bc1d2ea449ac0034cc9a4c94718d5d7b3a8a31a20e09ef9c659",
+  "archive_git_blob": "e03a162cfa4d87c81d33a1b6f3fe012dba3cc009",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/3306cd3d1bc8bb5d4f25f0d9486b666486254a57/releases/CY-18-10/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/3306cd3d1bc8bb5d4f25f0d9486b666486254a57/releases/CY-18-10/NULLIFY-CY-18-10-v0.1.0.zip",
+  "artifact_commit": "3306cd3d1bc8bb5d4f25f0d9486b666486254a57",
+  "catalogue": "catalogue/manifest-v0.1.140.json",
+  "expected_base_commit": "3adc3f6f222a3c4e29ea250365aa5d69824843e4",
+  "category": "AI trust, risk and governance tooling",
+  "purpose": "Offline model governance approval reconciliation with digest-bound review metadata; initial functional coverage."
+}
