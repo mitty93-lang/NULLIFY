@@ -1,0 +1,45 @@
+{
+  "period": "2026-11",
+  "tenants": [
+    {
+      "tenant": "North",
+      "open": 2,
+      "new": 3,
+      "closed": 1,
+      "escalated": 1,
+      "overdue": 0
+    },
+    {
+      "tenant": "South",
+      "open": 3,
+      "new": 3,
+      "closed": 1,
+      "escalated": 0,
+      "overdue": 1
+    },
+    {
+      "tenant": "East",
+      "open": 4,
+      "new": 3,
+      "closed": 1,
+      "escalated": 0,
+      "overdue": 0
+    },
+    {
+      "tenant": "West",
+      "open": 5,
+      "new": 3,
+      "closed": 1,
+      "escalated": 0,
+      "overdue": 1
+    },
+    {
+      "tenant": "Central",
+      "open": 6,
+      "new": 3,
+      "closed": 1,
+      "escalated": 0,
+      "overdue": 0
+    }
+  ]
+}
