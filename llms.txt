@@ -722,3 +722,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **PreserveChain (OF-15-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/4fda3c60bd30681fbf43dc583d3e835890000115/releases/OF-15-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/4fda3c60bd30681fbf43dc583d3e835890000115/releases/OF-15-02/NULLIFY-OF-15-02-v0.1.0.zip) · 9/9 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.180.json)
+
+- **EvidencePort (CY-26-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/2693b80e32c0d3873ac5bb6f80f6d4e14df52b85/releases/CY-26-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/2693b80e32c0d3873ac5bb6f80f6d4e14df52b85/releases/CY-26-02/NULLIFY-CY-26-02-v0.1.0.zip) · 10/10 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.181.json)

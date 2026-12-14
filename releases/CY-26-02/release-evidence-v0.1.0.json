@@ -1,0 +1,31 @@
+{
+  "catalogue_id": "CY-26-02",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T16:16:53.145Z",
+  "scheduled_slot_utc": "2026-12-14T16:15:00Z",
+  "publication_mode": "scheduled continuity",
+  "integration": {
+    "upstream": [
+      "CY-19-04 FeedGrid",
+      "CY-10-01 VolumeCover",
+      "CY-06-07 TrainingReceipt"
+    ],
+    "exact_upstream_cli_outputs": 3,
+    "normalized_csv_metric_rows": 15
+  },
+  "archive_bytes": 16962,
+  "build_tests": {
+    "passed": 10,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "22ac0c1541cda9298303a5808a0ad98624391cd21db07d120c10811849aab065",
+  "archive_git_blob": "c3dcbcb1a474f8874688dbf08ba6547927b6aaa1",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/2693b80e32c0d3873ac5bb6f80f6d4e14df52b85/releases/CY-26-02/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/2693b80e32c0d3873ac5bb6f80f6d4e14df52b85/releases/CY-26-02/NULLIFY-CY-26-02-v0.1.0.zip",
+  "artifact_commit": "2693b80e32c0d3873ac5bb6f80f6d4e14df52b85",
+  "catalogue": "catalogue/manifest-v0.1.181.json",
+  "expected_base_commit": "1dd746054b3b5f4a9b8910215f92f49c157dbdb4",
+  "category": "Security APIs, integrations and connectors",
+  "purpose": "Offline evidence interchange adapter for three existing defensive tool formats, without connectors or execution capabilities; initial functional coverage."
+}

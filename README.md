@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-14 15:58 UTC): PreserveChain (OF-15-02) v0.1.0.** Verify ordered digital custody records against a separately retained hash checkpoint. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/4fda3c60bd30681fbf43dc583d3e835890000115/releases/OF-15-02/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/4fda3c60bd30681fbf43dc583d3e835890000115/releases/OF-15-02/NULLIFY-OF-15-02-v0.1.0.zip) · 9/9 tests passed.
+**Latest verified release at this README update (2026-12-14 16:16 UTC): EvidencePort (CY-26-02) v0.1.0.** Convert saved defensive tool reports into one aggregate metrics format. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/2693b80e32c0d3873ac5bb6f80f6d4e14df52b85/releases/CY-26-02/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/2693b80e32c0d3873ac5bb6f80f6d4e14df52b85/releases/CY-26-02/NULLIFY-CY-26-02-v0.1.0.zip) · 10/10 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -1147,4 +1147,10 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **PreserveChain (OF-15-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/4fda3c60bd30681fbf43dc583d3e835890000115/releases/OF-15-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/4fda3c60bd30681fbf43dc583d3e835890000115/releases/OF-15-02/NULLIFY-OF-15-02-v0.1.0.zip) · 9/9 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.180.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.180.json)
+
+**Previously featured release (2026-12-14 15:58 UTC): PreserveChain (OF-15-02) v0.1.0.** Verify ordered digital custody records against a separately retained hash checkpoint. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/4fda3c60bd30681fbf43dc583d3e835890000115/releases/OF-15-02/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/4fda3c60bd30681fbf43dc583d3e835890000115/releases/OF-15-02/NULLIFY-OF-15-02-v0.1.0.zip) · 9/9 tests passed.
+
+- **EvidencePort (CY-26-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/2693b80e32c0d3873ac5bb6f80f6d4e14df52b85/releases/CY-26-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/2693b80e32c0d3873ac5bb6f80f6d4e14df52b85/releases/CY-26-02/NULLIFY-CY-26-02-v0.1.0.zip) · 10/10 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.181.json)
