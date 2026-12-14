@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-14 14:46 UTC): ControlCatalog (CY-26-09) v0.1.0.** Compile a control traceability worksheet from declared defensive architecture flows. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/54ea6453e7dd1e569f6b4f260b26da2d4dc41bfe/releases/CY-26-09/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/54ea6453e7dd1e569f6b4f260b26da2d4dc41bfe/releases/CY-26-09/NULLIFY-CY-26-09-v0.1.0.zip) · 9/9 tests passed.
+**Latest verified release at this README update (2026-12-14 14:56 UTC): RemediationDelta (CY-13-03) v0.1.0.** Reconcile saved vulnerability inventory evidence without mistaking a missing finding for a fix. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/3b85bd7ce7194868fba5bb6987712a3af2b58407/releases/CY-13-03/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/3b85bd7ce7194868fba5bb6987712a3af2b58407/releases/CY-13-03/NULLIFY-CY-13-03-v0.1.0.zip) · 9/9 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -1117,4 +1117,10 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **ControlCatalog (CY-26-09) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/54ea6453e7dd1e569f6b4f260b26da2d4dc41bfe/releases/CY-26-09/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/54ea6453e7dd1e569f6b4f260b26da2d4dc41bfe/releases/CY-26-09/NULLIFY-CY-26-09-v0.1.0.zip) · 9/9 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.175.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.175.json)
+
+**Previously featured release (2026-12-14 14:46 UTC): ControlCatalog (CY-26-09) v0.1.0.** Compile a control traceability worksheet from declared defensive architecture flows. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/54ea6453e7dd1e569f6b4f260b26da2d4dc41bfe/releases/CY-26-09/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/54ea6453e7dd1e569f6b4f260b26da2d4dc41bfe/releases/CY-26-09/NULLIFY-CY-26-09-v0.1.0.zip) · 9/9 tests passed.
+
+- **RemediationDelta (CY-13-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/3b85bd7ce7194868fba5bb6987712a3af2b58407/releases/CY-13-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/3b85bd7ce7194868fba5bb6987712a3af2b58407/releases/CY-13-03/NULLIFY-CY-13-03-v0.1.0.zip) · 9/9 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.176.json)

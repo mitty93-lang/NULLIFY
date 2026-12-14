@@ -1,0 +1,22 @@
+{
+  "catalogue_id": "CY-13-03",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T14:56:38.827Z",
+  "scheduled_slot_utc": "2026-12-14T14:56:39Z",
+  "publication_mode": "scheduled primary",
+  "archive_bytes": 15246,
+  "build_tests": {
+    "passed": 9,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "0d1cd50178bdb5dc95af73ffba5a19fa9431f6491cfa27c03bda0a5334db2588",
+  "archive_git_blob": "d089d740edff66c0029396cfa38cccbc8301afd4",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/3b85bd7ce7194868fba5bb6987712a3af2b58407/releases/CY-13-03/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/3b85bd7ce7194868fba5bb6987712a3af2b58407/releases/CY-13-03/NULLIFY-CY-13-03-v0.1.0.zip",
+  "artifact_commit": "3b85bd7ce7194868fba5bb6987712a3af2b58407",
+  "catalogue": "catalogue/manifest-v0.1.176.json",
+  "expected_base_commit": "6fc2a4ad54517abb931b5ee6d02a99e8558b24c9",
+  "category": "Vulnerability assessment and inventory",
+  "purpose": "Offline defensive assessment inventory and independent remediation receipt reconciliation, no scanning or reproduction; initial functional coverage."
+}
