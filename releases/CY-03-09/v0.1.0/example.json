@@ -1,0 +1,23 @@
+{
+  "approved": [
+    "192.0.2.10",
+    "2001:db8::1"
+  ],
+  "devices": [
+    {
+      "id": "alpha",
+      "servers": [
+        "::ffff:192.0.2.10",
+        "2001:db8:0:0::1"
+      ],
+      "encrypted_transport": "observed"
+    },
+    {
+      "id": "beta",
+      "servers": [
+        "192.0.2.11"
+      ],
+      "encrypted_transport": "unknown"
+    }
+  ]
+}
