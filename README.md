@@ -1259,4 +1259,8 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **DepOrigin (OF-09-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/250432a528ffcb2b1ab8da7c4b4c62972edc1e6d/releases/OF-09-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/250432a528ffcb2b1ab8da7c4b4c62972edc1e6d/releases/OF-09-03/NULLIFY-OF-09-03-v0.1.0.zip) · 3/3 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.203.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.203.json)
+
+- **EscalationClock (OF-15-07) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/35d8d3694c8006abf4ac055e83213b0568933c04/releases/OF-15-07/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/35d8d3694c8006abf4ac055e83213b0568933c04/releases/OF-15-07/NULLIFY-OF-15-07-v0.1.0.zip) · 3/3 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.204.json)

@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-15-07",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T22:00:42.531Z",
+  "build_tests": {
+    "passed": 3,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "e6359cd885d94ec0bdc11215454971ee03e2dd13a5c65351e27ad813a6744c8f",
+  "archive_git_blob": "976dae8b36c21dc31d5a4c74cbad16e553d310cc",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/35d8d3694c8006abf4ac055e83213b0568933c04/releases/OF-15-07/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/35d8d3694c8006abf4ac055e83213b0568933c04/releases/OF-15-07/NULLIFY-OF-15-07-v0.1.0.zip",
+  "artifact_commit": "35d8d3694c8006abf4ac055e83213b0568933c04",
+  "catalogue": "catalogue/manifest-v0.1.204.json",
+  "expected_base_commit": "ef18931364326d0c0e85c278cc18eb36300ce21d",
+  "category": "Incident readiness assessment | Assessment and advisory | Buyer: Incident response | Deliverable: Response role map, escalation gaps and revised playbook",
+  "purpose": "Offline incident readiness drill checks ordered primary/fallback response acknowledgements and prevents premature downstream handoff. No messages or infrastructure.",
+  "workflow": {
+    "slot": "2026-12-14T21:56:39Z",
+    "stages": 3,
+    "valid_fallback_accepted": true,
+    "late_fallback_and_downstream_blocked": true
+  }
+}
