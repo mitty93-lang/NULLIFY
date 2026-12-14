@@ -1,0 +1,54 @@
+{
+  "runners": [
+    {
+      "id": "dedicated",
+      "labels": [
+        "linux",
+        "test"
+      ],
+      "isolated": true,
+      "ephemeral": true,
+      "enabled": true,
+      "secrets_allowed": false
+    },
+    {
+      "id": "shared",
+      "labels": [
+        "linux",
+        "test",
+        "release"
+      ],
+      "isolated": false,
+      "ephemeral": false,
+      "enabled": true,
+      "secrets_allowed": true
+    }
+  ],
+  "jobs": [
+    {
+      "id": "pr-tests",
+      "labels": [
+        "linux",
+        "test"
+      ],
+      "trigger": "untrusted",
+      "needs_secrets": false
+    },
+    {
+      "id": "release",
+      "labels": [
+        "release"
+      ],
+      "trigger": "trusted",
+      "needs_secrets": true
+    },
+    {
+      "id": "absent",
+      "labels": [
+        "windows"
+      ],
+      "trigger": "trusted",
+      "needs_secrets": false
+    }
+  ]
+}
