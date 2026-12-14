@@ -1,0 +1,56 @@
+{
+  "reports": [
+    {
+      "report_key": "r1",
+      "source": "feedgrid",
+      "report": {
+        "privateFeed": {
+          "observed": 1,
+          "missing": [
+            "2026-12-14T01:00:00Z"
+          ]
+        }
+      }
+    },
+    {
+      "report_key": "r2",
+      "source": "volumecover",
+      "report": {
+        "as_of": "2026-12-14",
+        "volumes_checked": 1,
+        "volumes_to_review": 1,
+        "issue_counts": {
+          "backup_stale": 1
+        },
+        "volumes": [
+          {
+            "account": "privateAccount",
+            "volume": "privateVolume",
+            "backup_age_days": 20,
+            "issues": [
+              "backup_stale"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "report_key": "r3",
+      "source": "trainingreceipt",
+      "report": {
+        "people": [
+          {
+            "person": "privatePerson",
+            "session": "x",
+            "state": "overdue",
+            "result_id": null
+          }
+        ],
+        "counts": {
+          "overdue": 1
+        },
+        "out_of_roster_records": []
+      }
+    }
+  ]
+}
