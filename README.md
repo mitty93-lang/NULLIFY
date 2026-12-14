@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-14 05:39 UTC): FramePick (CY-16-08) v0.1.0.** Reproduce independent evidence sampling from a frozen audit roster. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/13c8793b43b0a1c2dbc71ba2def691aab4bb9989/releases/CY-16-08/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/13c8793b43b0a1c2dbc71ba2def691aab4bb9989/releases/CY-16-08/NULLIFY-CY-16-08-v0.1.0.zip) · 11/11 tests passed.
+**Latest verified release at this README update (2026-12-14 05:40 UTC): FieldCurtain (CY-18-04) v0.1.0.** Remove named fields before sharing structured JSON with a model. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/3a2e2de22ff91885d22100582be939712fafe7f6/releases/CY-18-04/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/3a2e2de22ff91885d22100582be939712fafe7f6/releases/CY-18-04/NULLIFY-CY-18-04-v0.1.0.zip) · 11/11 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -811,4 +811,10 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **FramePick (CY-16-08) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/13c8793b43b0a1c2dbc71ba2def691aab4bb9989/releases/CY-16-08/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/13c8793b43b0a1c2dbc71ba2def691aab4bb9989/releases/CY-16-08/NULLIFY-CY-16-08-v0.1.0.zip) · 11/11 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.124.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.124.json)
+
+**Previously featured release (2026-12-14 05:39 UTC): FramePick (CY-16-08) v0.1.0.** Reproduce independent evidence sampling from a frozen audit roster. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/13c8793b43b0a1c2dbc71ba2def691aab4bb9989/releases/CY-16-08/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/13c8793b43b0a1c2dbc71ba2def691aab4bb9989/releases/CY-16-08/NULLIFY-CY-16-08-v0.1.0.zip) · 11/11 tests passed.
+
+- **FieldCurtain (CY-18-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/3a2e2de22ff91885d22100582be939712fafe7f6/releases/CY-18-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/3a2e2de22ff91885d22100582be939712fafe7f6/releases/CY-18-04/NULLIFY-CY-18-04-v0.1.0.zip) · 11/11 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.125.json)

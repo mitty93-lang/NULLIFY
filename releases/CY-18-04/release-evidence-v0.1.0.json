@@ -1,0 +1,22 @@
+{
+  "catalogue_id": "CY-18-04",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T05:40:54.293Z",
+  "scheduled_slot_utc": "2026-12-14T02:15:00Z",
+  "publication_mode": "verified catch-up",
+  "archive_bytes": 11655,
+  "build_tests": {
+    "passed": 11,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "46c0b3856c8fb4f399e89acd6b85d7adb2147b9c50b5bda26f5a9e80a35b73da",
+  "archive_git_blob": "c7034ea9b17c1da7995ea44a58c158a6d01bd306",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/3a2e2de22ff91885d22100582be939712fafe7f6/releases/CY-18-04/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/3a2e2de22ff91885d22100582be939712fafe7f6/releases/CY-18-04/NULLIFY-CY-18-04-v0.1.0.zip",
+  "artifact_commit": "3a2e2de22ff91885d22100582be939712fafe7f6",
+  "catalogue": "catalogue/manifest-v0.1.125.json",
+  "expected_base_commit": "3a11f125f2d41fa76f65c6055ab10ff1e4972f7d",
+  "category": "AI data leakage prevention",
+  "purpose": "Offline JSON field removal with exact paths, array rules, fail-closed unmatched-rule option and removal counts; initial functional coverage."
+}
