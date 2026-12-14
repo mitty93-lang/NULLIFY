@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-14 05:58 UTC): ControlDispatch (CY-21-03) v0.1.0.** Turn cloud and telemetry exceptions into one queue with owners and due dates. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/a8df17d0cf50b018935033a261010c014b410997/releases/CY-21-03/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/a8df17d0cf50b018935033a261010c014b410997/releases/CY-21-03/NULLIFY-CY-21-03-v0.1.0.zip) · 10/10 tests passed.
+**Latest verified release at this README update (2026-12-14 05:59 UTC): WorkloadRenewal (CY-04-09) v0.1.0.** Build a workload identity ownership and renewal queue from two inventories. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/3452a8d7b49d6c094022500c81c3daa51c5a9c02/releases/CY-04-09/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/3452a8d7b49d6c094022500c81c3daa51c5a9c02/releases/CY-04-09/NULLIFY-CY-04-09-v0.1.0.zip) · 10/10 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -841,4 +841,10 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **ControlDispatch (CY-21-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/a8df17d0cf50b018935033a261010c014b410997/releases/CY-21-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/a8df17d0cf50b018935033a261010c014b410997/releases/CY-21-03/NULLIFY-CY-21-03-v0.1.0.zip) · 10/10 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.129.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.129.json)
+
+**Previously featured release (2026-12-14 05:58 UTC): ControlDispatch (CY-21-03) v0.1.0.** Turn cloud and telemetry exceptions into one queue with owners and due dates. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/a8df17d0cf50b018935033a261010c014b410997/releases/CY-21-03/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/a8df17d0cf50b018935033a261010c014b410997/releases/CY-21-03/NULLIFY-CY-21-03-v0.1.0.zip) · 10/10 tests passed.
+
+- **WorkloadRenewal (CY-04-09) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/3452a8d7b49d6c094022500c81c3daa51c5a9c02/releases/CY-04-09/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/3452a8d7b49d6c094022500c81c3daa51c5a9c02/releases/CY-04-09/NULLIFY-CY-04-09-v0.1.0.zip) · 10/10 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.130.json)

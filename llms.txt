@@ -518,3 +518,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **ControlDispatch (CY-21-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/a8df17d0cf50b018935033a261010c014b410997/releases/CY-21-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/a8df17d0cf50b018935033a261010c014b410997/releases/CY-21-03/NULLIFY-CY-21-03-v0.1.0.zip) · 10/10 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.129.json)
+
+- **WorkloadRenewal (CY-04-09) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/3452a8d7b49d6c094022500c81c3daa51c5a9c02/releases/CY-04-09/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/3452a8d7b49d6c094022500c81c3daa51c5a9c02/releases/CY-04-09/NULLIFY-CY-04-09-v0.1.0.zip) · 10/10 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.130.json)
