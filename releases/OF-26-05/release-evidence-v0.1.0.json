@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "OF-26-05",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T18:45:05.375Z",
+  "build_tests": {
+    "passed": 6,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "751249fd5115a513e398bad1f2d7398fe72e069a26c5705af6252644fc8be6e7",
+  "archive_git_blob": "faaaf81e26f2f735564b74f3367e6fb62ddbc445",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/001e18a54df08ea1541672cefddca8245b1afeb2/releases/OF-26-05/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/001e18a54df08ea1541672cefddca8245b1afeb2/releases/OF-26-05/NULLIFY-OF-26-05-v0.1.0.zip",
+  "artifact_commit": "001e18a54df08ea1541672cefddca8245b1afeb2",
+  "catalogue": "catalogue/manifest-v0.1.191.json",
+  "expected_base_commit": "59f27c6e2b0d25fc6d1207c3e6bb4e4e3c318f16",
+  "category": "Open standards and interoperability program | Public and ecosystem services | Buyer: Vendors and buyers | Deliverable: Published specifications, schemas and participation channels",
+  "purpose": "Offline publication register with predecessor and document reference checks and dated comment windows. No external operations."
+}

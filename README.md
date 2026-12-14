@@ -1207,4 +1207,8 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **WitnessMatrix (OF-21-07) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/ded32f2c43f6f681a1fd8d11b42401856fea46f8/releases/OF-21-07/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/ded32f2c43f6f681a1fd8d11b42401856fea46f8/releases/OF-21-07/NULLIFY-OF-21-07-v0.1.0.zip) · 8/8 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.190.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.190.json)
+
+- **SpecWindow (OF-26-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/001e18a54df08ea1541672cefddca8245b1afeb2/releases/OF-26-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/001e18a54df08ea1541672cefddca8245b1afeb2/releases/OF-26-05/NULLIFY-OF-26-05-v0.1.0.zip) · 6/6 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.191.json)
