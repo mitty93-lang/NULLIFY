@@ -1,0 +1,56 @@
+{
+  "routes": [
+    {
+      "segment": "line",
+      "protocol": "telemetry",
+      "owner": "line-ops",
+      "min_valid_pairs": 2,
+      "p95_budget_ms": 200
+    }
+  ],
+  "ledger": {
+    "exchanges": [
+      {
+        "segment": "line",
+        "protocol": "telemetry",
+        "session": "fixture",
+        "exchange": "x1",
+        "state": "paired",
+        "duration_ms": 100,
+        "response_result": "ok"
+      },
+      {
+        "segment": "line",
+        "protocol": "telemetry",
+        "session": "fixture",
+        "exchange": "x2",
+        "state": "outside_roundtrip_budget",
+        "duration_ms": 250,
+        "response_result": "error"
+      },
+      {
+        "segment": "line",
+        "protocol": "telemetry",
+        "session": "fixture",
+        "exchange": "x3",
+        "state": "response_not_observed",
+        "duration_ms": null,
+        "response_result": null
+      }
+    ],
+    "counts": {
+      "paired": 1,
+      "outside_roundtrip_budget": 1,
+      "response_not_observed": 1
+    },
+    "latencies": [
+      {
+        "segment": "line",
+        "protocol": "telemetry",
+        "valid_pairs": 2,
+        "p50_ms": 100,
+        "p95_ms": 250
+      }
+    ]
+  }
+}
