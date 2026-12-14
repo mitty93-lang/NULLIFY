@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-14 05:59 UTC): WorkloadRenewal (CY-04-09) v0.1.0.** Build a workload identity ownership and renewal queue from two inventories. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/3452a8d7b49d6c094022500c81c3daa51c5a9c02/releases/CY-04-09/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/3452a8d7b49d6c094022500c81c3daa51c5a9c02/releases/CY-04-09/NULLIFY-CY-04-09-v0.1.0.zip) · 10/10 tests passed.
+**Latest verified release at this README update (2026-12-14 06:00 UTC): RunnerLane (CY-09-05) v0.1.0.** Find CI jobs that can match incompatible runners in saved configuration. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/a71ec62a5b536318bfab31fbf382571664139934/releases/CY-09-05/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/a71ec62a5b536318bfab31fbf382571664139934/releases/CY-09-05/NULLIFY-CY-09-05-v0.1.0.zip) · 10/10 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -847,4 +847,10 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **WorkloadRenewal (CY-04-09) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/3452a8d7b49d6c094022500c81c3daa51c5a9c02/releases/CY-04-09/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/3452a8d7b49d6c094022500c81c3daa51c5a9c02/releases/CY-04-09/NULLIFY-CY-04-09-v0.1.0.zip) · 10/10 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.130.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.130.json)
+
+**Previously featured release (2026-12-14 05:59 UTC): WorkloadRenewal (CY-04-09) v0.1.0.** Build a workload identity ownership and renewal queue from two inventories. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/3452a8d7b49d6c094022500c81c3daa51c5a9c02/releases/CY-04-09/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/3452a8d7b49d6c094022500c81c3daa51c5a9c02/releases/CY-04-09/NULLIFY-CY-04-09-v0.1.0.zip) · 10/10 tests passed.
+
+- **RunnerLane (CY-09-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/a71ec62a5b536318bfab31fbf382571664139934/releases/CY-09-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/a71ec62a5b536318bfab31fbf382571664139934/releases/CY-09-05/NULLIFY-CY-09-05-v0.1.0.zip) · 10/10 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.131.json)
