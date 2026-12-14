@@ -1,0 +1,46 @@
+{
+  "as_of": "2026-12-14T04:00:00Z",
+  "maximum_delay_minutes": 5,
+  "orders": [
+    {
+      "order": "first",
+      "endpoint": "asset",
+      "requested": "2026-12-14T03:00:00Z",
+      "desired": "quarantine",
+      "approved_by": "response-lead"
+    },
+    {
+      "order": "second",
+      "endpoint": "asset",
+      "requested": "2026-12-14T03:10:00Z",
+      "desired": "release",
+      "approved_by": "response-lead"
+    }
+  ],
+  "observations": [
+    {
+      "order": "first",
+      "endpoint": "asset",
+      "observed": "2026-12-14T03:03:00Z",
+      "state": "quarantine",
+      "evidence_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "receipt": "match"
+    },
+    {
+      "order": "first",
+      "endpoint": "asset",
+      "observed": "2026-12-14T03:20:00Z",
+      "state": "quarantine",
+      "evidence_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "receipt": "late-original"
+    },
+    {
+      "order": "second",
+      "endpoint": "asset",
+      "observed": "2026-12-14T03:12:00Z",
+      "state": "quarantine",
+      "evidence_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "receipt": "contradicts"
+    }
+  ]
+}
