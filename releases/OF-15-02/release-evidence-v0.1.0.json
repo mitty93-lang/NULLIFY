@@ -1,0 +1,22 @@
+{
+  "catalogue_id": "OF-15-02",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T15:58:27.940Z",
+  "scheduled_slot_utc": "2026-12-14T15:56:39Z",
+  "publication_mode": "scheduled primary",
+  "archive_bytes": 15180,
+  "build_tests": {
+    "passed": 9,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "57e446b196003fbe4e5cb7e6fa22c681d78ce162998b6d6c2e96b0e445759f35",
+  "archive_git_blob": "072f2e589974287a43f88210acfe2b0cb35165cb",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/4fda3c60bd30681fbf43dc583d3e835890000115/releases/OF-15-02/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/4fda3c60bd30681fbf43dc583d3e835890000115/releases/OF-15-02/NULLIFY-OF-15-02-v0.1.0.zip",
+  "artifact_commit": "4fda3c60bd30681fbf43dc583d3e835890000115",
+  "catalogue": "catalogue/manifest-v0.1.180.json",
+  "expected_base_commit": "6fa50cb637e582ed6e576adf31ad33a632bc06f2",
+  "category": "Digital forensics and evidence preservation | Professional or incident services | Buyer: Incident response and legal | Deliverable: Collected evidence, chain of custody and findings report",
+  "purpose": "Offline chain-of-custody metadata checkpoints and append-prefix verification; initial functional coverage."
+}

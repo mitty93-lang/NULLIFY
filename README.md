@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-14 15:47 UTC): GuardMetrics (CY-18-06) v0.1.0.** Test whether aggregate safeguard qualification counts support predeclared defensive bounds. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/227706e9db18d7c5298d9014ca6f3cce6d5f1ad0/releases/CY-18-06/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/227706e9db18d7c5298d9014ca6f3cce6d5f1ad0/releases/CY-18-06/NULLIFY-CY-18-06-v0.1.0.zip) · 9/9 tests passed.
+**Latest verified release at this README update (2026-12-14 15:58 UTC): PreserveChain (OF-15-02) v0.1.0.** Verify ordered digital custody records against a separately retained hash checkpoint. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/4fda3c60bd30681fbf43dc583d3e835890000115/releases/OF-15-02/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/4fda3c60bd30681fbf43dc583d3e835890000115/releases/OF-15-02/NULLIFY-OF-15-02-v0.1.0.zip) · 9/9 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -1141,4 +1141,10 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **GuardMetrics (CY-18-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/227706e9db18d7c5298d9014ca6f3cce6d5f1ad0/releases/CY-18-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/227706e9db18d7c5298d9014ca6f3cce6d5f1ad0/releases/CY-18-06/NULLIFY-CY-18-06-v0.1.0.zip) · 9/9 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.179.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.179.json)
+
+**Previously featured release (2026-12-14 15:47 UTC): GuardMetrics (CY-18-06) v0.1.0.** Test whether aggregate safeguard qualification counts support predeclared defensive bounds. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/227706e9db18d7c5298d9014ca6f3cce6d5f1ad0/releases/CY-18-06/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/227706e9db18d7c5298d9014ca6f3cce6d5f1ad0/releases/CY-18-06/NULLIFY-CY-18-06-v0.1.0.zip) · 9/9 tests passed.
+
+- **PreserveChain (OF-15-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/4fda3c60bd30681fbf43dc583d3e835890000115/releases/OF-15-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/4fda3c60bd30681fbf43dc583d3e835890000115/releases/OF-15-02/NULLIFY-OF-15-02-v0.1.0.zip) · 9/9 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.180.json)

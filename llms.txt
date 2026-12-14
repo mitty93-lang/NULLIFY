@@ -718,3 +718,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **GuardMetrics (CY-18-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/227706e9db18d7c5298d9014ca6f3cce6d5f1ad0/releases/CY-18-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/227706e9db18d7c5298d9014ca6f3cce6d5f1ad0/releases/CY-18-06/NULLIFY-CY-18-06-v0.1.0.zip) · 9/9 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.179.json)
+
+- **PreserveChain (OF-15-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/4fda3c60bd30681fbf43dc583d3e835890000115/releases/OF-15-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/4fda3c60bd30681fbf43dc583d3e835890000115/releases/OF-15-02/NULLIFY-OF-15-02-v0.1.0.zip) · 9/9 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.180.json)
