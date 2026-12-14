@@ -798,3 +798,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **PostureRollup (OF-10-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/78dd9d91f1014636c7ef0aff25ff47289e1a61fc/releases/OF-10-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/78dd9d91f1014636c7ef0aff25ff47289e1a61fc/releases/OF-10-05/NULLIFY-OF-10-05-v0.1.0.zip) · 3/3 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.199.json)
+
+- **FeedAccept (OF-12-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/86423c01e34adaf0a6e22c726fc9d7999c41b197/releases/OF-12-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/86423c01e34adaf0a6e22c726fc9d7999c41b197/releases/OF-12-02/NULLIFY-OF-12-02-v0.1.0.zip) · 3/3 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.200.json)
