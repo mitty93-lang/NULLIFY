@@ -1,0 +1,35 @@
+{
+  "profile": "fictional-export-profile",
+  "implementations": [
+    {
+      "id": "edition-a",
+      "organization": "orgA"
+    },
+    {
+      "id": "edition-b",
+      "organization": "orgB"
+    }
+  ],
+  "checks": [
+    {
+      "id": "document-roundtrip",
+      "min_organizations": 2
+    }
+  ],
+  "results": [
+    {
+      "check": "document-roundtrip",
+      "implementation": "edition-a",
+      "reviewer": "independent-lab",
+      "outcome": "pass",
+      "evidence": "case-edition-a"
+    },
+    {
+      "check": "document-roundtrip",
+      "implementation": "edition-b",
+      "reviewer": "independent-lab",
+      "outcome": "pass",
+      "evidence": "case-edition-b"
+    }
+  ]
+}
