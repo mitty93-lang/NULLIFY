@@ -1,0 +1,31 @@
+{
+  "catalogue_id": "CY-10-08",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T07:57:12.376Z",
+  "scheduled_slot_utc": "2026-12-14T07:56:39Z",
+  "publication_mode": "scheduled primary",
+  "integration": {
+    "upstream": [
+      "CY-10-07 SaaSCensus"
+    ],
+    "verified_findings": [
+      "app_not_approved",
+      "tenant_posture_review"
+    ]
+  },
+  "archive_bytes": 13916,
+  "build_tests": {
+    "passed": 9,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "2ac2ae9d6b3ec746581973da8822d2addee50eecbcc91180b221f333eb50ecfe",
+  "archive_git_blob": "88384a35c1a3fcc98bd37aaabe7235245a219d1c",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/ab7580017817672abe129035f6700fd69f5de6e4/releases/CY-10-08/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/ab7580017817672abe129035f6700fd69f5de6e4/releases/CY-10-08/NULLIFY-CY-10-08-v0.1.0.zip",
+  "artifact_commit": "ab7580017817672abe129035f6700fd69f5de6e4",
+  "catalogue": "catalogue/manifest-v0.1.148.json",
+  "expected_base_commit": "aa09763f4405458eb694f96689bc79e666d67448",
+  "category": "Cloud access security broker (CASB)",
+  "purpose": "Offline SaaS grant reconciliation across owner, scope approval, expiry and an existing tenant posture report; initial functional coverage."
+}

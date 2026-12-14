@@ -590,3 +590,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **TransitWindow (CY-15-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/51457431494b08cafd66232cf88b8f3b87d285fb/releases/CY-15-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/51457431494b08cafd66232cf88b8f3b87d285fb/releases/CY-15-05/NULLIFY-CY-15-05-v0.1.0.zip) · 11/11 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.147.json)
+
+- **ConsentRoster (CY-10-08) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/ab7580017817672abe129035f6700fd69f5de6e4/releases/CY-10-08/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/ab7580017817672abe129035f6700fd69f5de6e4/releases/CY-10-08/NULLIFY-CY-10-08-v0.1.0.zip) · 9/9 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.148.json)
