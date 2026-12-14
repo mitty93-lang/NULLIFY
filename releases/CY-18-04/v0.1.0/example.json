@@ -1,0 +1,16 @@
+{
+  "record": {
+    "r": [
+      {
+        "x": "private",
+        "keep": 1
+      },
+      {
+        "x": "private"
+      }
+    ]
+  },
+  "rules": [
+    "r.*.x"
+  ]
+}
