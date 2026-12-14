@@ -1,0 +1,21 @@
+{
+  "catalogue_id": "CY-09-04",
+  "scheduled_slot": "2026-12-14T00:26:39Z",
+  "publication_mode": "scheduled_fresh",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T00:28:41.184Z",
+  "build_tests": {
+    "passed": 17,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "a48e169113bb9d2fe007930a9a5ccad91d9baccb18ea586061c36ac847868619",
+  "archive_git_blob": "234b5c22dfd7bc3af68761f738fbd3bebcab314f",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/bb0190206cd98fa0c55792221a4cabba60a4f51a/releases/CY-09-04/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/bb0190206cd98fa0c55792221a4cabba60a4f51a/releases/CY-09-04/NULLIFY-CY-09-04-v0.1.0.zip",
+  "artifact_commit": "bb0190206cd98fa0c55792221a4cabba60a4f51a",
+  "catalogue": "catalogue/manifest-v0.1.118.json",
+  "expected_base_commit": "e36698e4a90aee4dad17e086edab1bdf3b52b3e8",
+  "category": "Dependency and package registry security",
+  "purpose": "Offline Python package resolution pin review for normalized project identities, exact versions, registry labels and SHA-256."
+}

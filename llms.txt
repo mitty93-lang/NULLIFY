@@ -469,4 +469,8 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 
 - **BlockReceipt (CY-15-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/655f590690f45c03da565dbbcd11b3db0b1f67f2/releases/CY-15-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/655f590690f45c03da565dbbcd11b3db0b1f67f2/releases/CY-15-03/NULLIFY-CY-15-03-v0.1.0.zip) · 17/17 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.117.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.117.json)
+
+- **OriginPin (CY-09-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/bb0190206cd98fa0c55792221a4cabba60a4f51a/releases/CY-09-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/bb0190206cd98fa0c55792221a4cabba60a4f51a/releases/CY-09-04/NULLIFY-CY-09-04-v0.1.0.zip) · 17/17 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.118.json)
