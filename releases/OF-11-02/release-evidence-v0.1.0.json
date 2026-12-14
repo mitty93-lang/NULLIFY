@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-11-02",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T21:28:23.680Z",
+  "build_tests": {
+    "passed": 3,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "51467dce6084246466b523096b842fde285379590913554a4b7f839791aab8d3",
+  "archive_git_blob": "55b29dd58dcc7fcf958f5f3e08e6e859703a8416",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/ced10b42d6c7f34584a7ff282c79f37b76e75622/releases/OF-11-02/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/ced10b42d6c7f34584a7ff282c79f37b76e75622/releases/OF-11-02/NULLIFY-OF-11-02-v0.1.0.zip",
+  "artifact_commit": "ced10b42d6c7f34584a7ff282c79f37b76e75622",
+  "catalogue": "catalogue/manifest-v0.1.202.json",
+  "expected_base_commit": "ad35421e86275882d84b2bdd0c4d982164392a34",
+  "category": "Data loss prevention rollout | Implementation and integration | Buyer: Data security | Deliverable: Protection policies, enforcement tests and override controls",
+  "purpose": "Offline exact-policy receipt and override gate for defensive DLP rollout; no content, transfers or live operation.",
+  "workflow": {
+    "slot": "2026-12-14T21:26:39Z",
+    "tested_decisions": 24,
+    "approved_override_accepted": true,
+    "expired_stale_and_missing_blocked": true
+  }
+}
