@@ -758,3 +758,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **SuccessionDesk (OF-20-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/34a555d7112edac108301670660f015f72aee6f2/releases/OF-20-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/34a555d7112edac108301670660f015f72aee6f2/releases/OF-20-02/NULLIFY-OF-20-02-v0.1.0.zip) · 8/8 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.189.json)
+
+- **WitnessMatrix (OF-21-07) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/ded32f2c43f6f681a1fd8d11b42401856fea46f8/releases/OF-21-07/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/ded32f2c43f6f681a1fd8d11b42401856fea46f8/releases/OF-21-07/NULLIFY-OF-21-07-v0.1.0.zip) · 8/8 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.190.json)

@@ -1,0 +1,22 @@
+{
+  "catalogue_id": "OF-21-07",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T18:26:30.947Z",
+  "scheduled_slot_utc": "2026-12-14T18:26:39Z",
+  "publication_mode": "scheduled primary",
+  "archive_bytes": 15175,
+  "build_tests": {
+    "passed": 8,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "df51a1915535001fafdeda001ba748ad76f28817de40055d332c122999930300",
+  "archive_git_blob": "3c27c60cb5ee2cf17ce1e68e66f8aeb5a8983870",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/ded32f2c43f6f681a1fd8d11b42401856fea46f8/releases/OF-21-07/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/ded32f2c43f6f681a1fd8d11b42401856fea46f8/releases/OF-21-07/NULLIFY-OF-21-07-v0.1.0.zip",
+  "artifact_commit": "ded32f2c43f6f681a1fd8d11b42401856fea46f8",
+  "catalogue": "catalogue/manifest-v0.1.190.json",
+  "expected_base_commit": "e56001a95278c0ff864f3f00c2c185ccecb865e3",
+  "category": "Conformance and interoperability testing | Independent assurance | Buyer: Product and procurement | Deliverable: Test records and conformance findings",
+  "purpose": "Offline per-check acceptance matrix with vendor deduplication, excluded self-review and visible failures. No test execution against any systems."
+}
