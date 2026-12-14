@@ -566,3 +566,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **QueueBridge (CY-12-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/8f5a9c75907cc62e5229d0c47518e2ad6cfe879b/releases/CY-12-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/8f5a9c75907cc62e5229d0c47518e2ad6cfe879b/releases/CY-12-05/NULLIFY-CY-12-05-v0.1.0.zip) · 9/9 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.141.json)
+
+- **MaintenanceProof (CY-17-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/ac9fb2d56c4edec88b20fcb372285553e0f255f4/releases/CY-17-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/ac9fb2d56c4edec88b20fcb372285553e0f255f4/releases/CY-17-03/NULLIFY-CY-17-03-v0.1.0.zip) · 9/9 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.142.json)

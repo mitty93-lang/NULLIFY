@@ -1,0 +1,22 @@
+{
+  "catalogue_id": "CY-17-03",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T06:59:07.637Z",
+  "scheduled_slot_utc": "2026-12-14T04:56:39Z",
+  "publication_mode": "verified catch-up",
+  "archive_bytes": 13555,
+  "build_tests": {
+    "passed": 9,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "13453ecf0d940882317788b1678872aac0b68295301b4395569f94b0e7d06d83",
+  "archive_git_blob": "0973f5b3abf19584d4db1a2c20b4d70a7e1c0da3",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/ac9fb2d56c4edec88b20fcb372285553e0f255f4/releases/CY-17-03/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/ac9fb2d56c4edec88b20fcb372285553e0f255f4/releases/CY-17-03/NULLIFY-CY-17-03-v0.1.0.zip",
+  "artifact_commit": "ac9fb2d56c4edec88b20fcb372285553e0f255f4",
+  "catalogue": "catalogue/manifest-v0.1.142.json",
+  "expected_base_commit": "85ad708291d7127018023b99daa85c7ec5c6d12a",
+  "category": "OT remote access and segmentation",
+  "purpose": "Offline OT maintenance permit and session reconciliation covering scope, window, overlap, and recording metadata; initial functional coverage."
+}

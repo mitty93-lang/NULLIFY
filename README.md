@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-14 06:58 UTC): QueueBridge (CY-12-05) v0.1.0.** Reconcile control and identity findings with already-tracked incident work. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/8f5a9c75907cc62e5229d0c47518e2ad6cfe879b/releases/CY-12-05/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/8f5a9c75907cc62e5229d0c47518e2ad6cfe879b/releases/CY-12-05/NULLIFY-CY-12-05-v0.1.0.zip) · 9/9 tests passed.
+**Latest verified release at this README update (2026-12-14 06:59 UTC): MaintenanceProof (CY-17-03) v0.1.0.** Reconcile industrial support-session records with maintenance permits and recording evidence. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/ac9fb2d56c4edec88b20fcb372285553e0f255f4/releases/CY-17-03/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/ac9fb2d56c4edec88b20fcb372285553e0f255f4/releases/CY-17-03/NULLIFY-CY-17-03-v0.1.0.zip) · 9/9 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -913,4 +913,10 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **QueueBridge (CY-12-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/8f5a9c75907cc62e5229d0c47518e2ad6cfe879b/releases/CY-12-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/8f5a9c75907cc62e5229d0c47518e2ad6cfe879b/releases/CY-12-05/NULLIFY-CY-12-05-v0.1.0.zip) · 9/9 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.141.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.141.json)
+
+**Previously featured release (2026-12-14 06:58 UTC): QueueBridge (CY-12-05) v0.1.0.** Reconcile control and identity findings with already-tracked incident work. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/8f5a9c75907cc62e5229d0c47518e2ad6cfe879b/releases/CY-12-05/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/8f5a9c75907cc62e5229d0c47518e2ad6cfe879b/releases/CY-12-05/NULLIFY-CY-12-05-v0.1.0.zip) · 9/9 tests passed.
+
+- **MaintenanceProof (CY-17-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/ac9fb2d56c4edec88b20fcb372285553e0f255f4/releases/CY-17-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/ac9fb2d56c4edec88b20fcb372285553e0f255f4/releases/CY-17-03/NULLIFY-CY-17-03-v0.1.0.zip) · 9/9 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.142.json)
