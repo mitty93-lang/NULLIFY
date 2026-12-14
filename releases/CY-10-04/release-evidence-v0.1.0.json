@@ -1,0 +1,28 @@
+{
+  "catalogue_id": "CY-10-04",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T10:45:33.566Z",
+  "scheduled_slot_utc": "2026-12-14T10:45:00Z",
+  "publication_mode": "scheduled continuity",
+  "integration": {
+    "upstream": [
+      "CY-10-14 CloudRoster"
+    ],
+    "decisions_exercised": 4
+  },
+  "archive_bytes": 15352,
+  "build_tests": {
+    "passed": 10,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "66d6c841c601d8de078c4b41cfb4f374ba55d67c25014cfd0f9d45f7582a32f6",
+  "archive_git_blob": "00b91044ebf1c2af5ff2b88dcb797a7f3c4dbe0a",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/ce9db68f8659b7324f9611f923223cf8135863b4/releases/CY-10-04/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/ce9db68f8659b7324f9611f923223cf8135863b4/releases/CY-10-04/NULLIFY-CY-10-04-v0.1.0.zip",
+  "artifact_commit": "ce9db68f8659b7324f9611f923223cf8135863b4",
+  "catalogue": "catalogue/manifest-v0.1.159.json",
+  "expected_base_commit": "af33dd74f33451f636123489fc4afb4c7fd4c295",
+  "category": "Cloud infrastructure entitlement management (CIEM)",
+  "purpose": "Offline cloud entitlement activity and coverage reconciliation with a non-actionable review queue; initial functional coverage."
+}

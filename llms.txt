@@ -634,3 +634,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **AttestAnchor (CY-01-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/930d27ccc63bd203fa69f246d97ebb9889df8cb4/releases/CY-01-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/930d27ccc63bd203fa69f246d97ebb9889df8cb4/releases/CY-01-03/NULLIFY-CY-01-03-v0.1.0.zip) · 10/10 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.158.json)
+
+- **EntitlementWindow (CY-10-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/ce9db68f8659b7324f9611f923223cf8135863b4/releases/CY-10-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/ce9db68f8659b7324f9611f923223cf8135863b4/releases/CY-10-04/NULLIFY-CY-10-04-v0.1.0.zip) · 10/10 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.159.json)

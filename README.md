@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-14 10:27 UTC): AttestAnchor (CY-01-03) v0.1.0.** Verify a detached device evidence signature against pinned identity, challenge and measurement values. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/930d27ccc63bd203fa69f246d97ebb9889df8cb4/releases/CY-01-03/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/930d27ccc63bd203fa69f246d97ebb9889df8cb4/releases/CY-01-03/NULLIFY-CY-01-03-v0.1.0.zip) · 10/10 tests passed.
+**Latest verified release at this README update (2026-12-14 10:45 UTC): EntitlementWindow (CY-10-04) v0.1.0.** Find cloud grants eligible for an inactivity review only when account and usage evidence are complete. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/ce9db68f8659b7324f9611f923223cf8135863b4/releases/CY-10-04/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/ce9db68f8659b7324f9611f923223cf8135863b4/releases/CY-10-04/NULLIFY-CY-10-04-v0.1.0.zip) · 10/10 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -1015,4 +1015,10 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **AttestAnchor (CY-01-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/930d27ccc63bd203fa69f246d97ebb9889df8cb4/releases/CY-01-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/930d27ccc63bd203fa69f246d97ebb9889df8cb4/releases/CY-01-03/NULLIFY-CY-01-03-v0.1.0.zip) · 10/10 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.158.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.158.json)
+
+**Previously featured release (2026-12-14 10:27 UTC): AttestAnchor (CY-01-03) v0.1.0.** Verify a detached device evidence signature against pinned identity, challenge and measurement values. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/930d27ccc63bd203fa69f246d97ebb9889df8cb4/releases/CY-01-03/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/930d27ccc63bd203fa69f246d97ebb9889df8cb4/releases/CY-01-03/NULLIFY-CY-01-03-v0.1.0.zip) · 10/10 tests passed.
+
+- **EntitlementWindow (CY-10-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/ce9db68f8659b7324f9611f923223cf8135863b4/releases/CY-10-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/ce9db68f8659b7324f9611f923223cf8135863b4/releases/CY-10-04/NULLIFY-CY-10-04-v0.1.0.zip) · 10/10 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.159.json)
