@@ -578,3 +578,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **DeskGuard (CY-23-08) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/dfa9b85004423e4802a461e37342b57badf8f5b9/releases/CY-23-08/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/dfa9b85004423e4802a461e37342b57badf8f5b9/releases/CY-23-08/NULLIFY-CY-23-08-v0.1.0.zip) · 9/9 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.144.json)
+
+- **CloudRoster (CY-10-14) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/419b4dc9014b415441beca10388aa90248b335c7/releases/CY-10-14/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/419b4dc9014b415441beca10388aa90248b335c7/releases/CY-10-14/NULLIFY-CY-10-14-v0.1.0.zip) · 9/9 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.145.json)
