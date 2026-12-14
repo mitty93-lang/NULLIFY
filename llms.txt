@@ -465,4 +465,8 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 
 - **SettlementWatch (CY-05-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/d84257209e12f13847ba03b25e2e6572dabdf477/releases/CY-05-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/d84257209e12f13847ba03b25e2e6572dabdf477/releases/CY-05-04/NULLIFY-CY-05-04-v0.1.0.zip) · 17/17 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.116.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.116.json)
+
+- **BlockReceipt (CY-15-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/655f590690f45c03da565dbbcd11b3db0b1f67f2/releases/CY-15-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/655f590690f45c03da565dbbcd11b3db0b1f67f2/releases/CY-15-03/NULLIFY-CY-15-03-v0.1.0.zip) · 17/17 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.117.json)

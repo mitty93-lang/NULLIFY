@@ -1,0 +1,21 @@
+{
+  "catalogue_id": "CY-15-03",
+  "scheduled_slot": "2026-12-14T00:15:00Z",
+  "publication_mode": "scheduled_fresh",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T00:17:08.456Z",
+  "build_tests": {
+    "passed": 17,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "0570ffe0126398dc7250be241f70104f153bc6cfe3c83efc8b9da89ec3cd97b4",
+  "archive_git_blob": "26dab6220137aa858fa50431eaabc802ac22e770",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/655f590690f45c03da565dbbcd11b3db0b1f67f2/releases/CY-15-03/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/655f590690f45c03da565dbbcd11b3db0b1f67f2/releases/CY-15-03/NULLIFY-CY-15-03-v0.1.0.zip",
+  "artifact_commit": "655f590690f45c03da565dbbcd11b3db0b1f67f2",
+  "catalogue": "catalogue/manifest-v0.1.117.json",
+  "expected_base_commit": "71d5a6356d3f26b7888019d25c3fff082ae91cd9",
+  "category": "Endpoint, memory and disk forensics",
+  "purpose": "Offline read-only fixed-block localization and byte identity evidence from two explicitly supplied regular files."
+}
