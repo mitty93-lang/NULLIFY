@@ -1,0 +1,27 @@
+name: NULLIFY release receipt verification
+on:
+  push:
+    branches: [main]
+    paths:
+      - "catalogue/manifest-*.json"
+      - "releases/**"
+      - ".github/workflows/release-receipt.yml"
+      - "tools/verify_release_receipt.py"
+permissions:
+  contents: read
+jobs:
+  data-only:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - name: Fetch exact public commit without credentials
+        env:
+          RELEASE_SHA: ${{ github.sha }}
+        run: |
+          test "${#RELEASE_SHA}" -eq 40
+          git init -q .
+          git -c credential.helper= fetch --depth 1 https://github.com/mitty93-lang/NULLIFY.git "$RELEASE_SHA"
+          git checkout --detach -q FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "$RELEASE_SHA"
+      - name: Compare archive bytes, receipts and source without executing packages
+        run: python3 -I tools/verify_release_receipt.py
