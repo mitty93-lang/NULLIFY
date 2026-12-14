@@ -1,0 +1,32 @@
+{
+  "model_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "criteria": {
+    "confidence_percent": 95,
+    "minimum_n": 40,
+    "minimum_flagged_positive_ppm": 800000,
+    "maximum_flagged_negative_ppm": 100000
+  },
+  "cohorts": [
+    {
+      "cohort": "review-ready",
+      "flagged_positive": 99,
+      "total_positive": 100,
+      "flagged_negative": 1,
+      "total_negative": 100
+    },
+    {
+      "cohort": "needs-more-trials",
+      "flagged_positive": 9,
+      "total_positive": 10,
+      "flagged_negative": 0,
+      "total_negative": 10
+    },
+    {
+      "cohort": "uncertain",
+      "flagged_positive": 80,
+      "total_positive": 100,
+      "flagged_negative": 9,
+      "total_negative": 100
+    }
+  ]
+}
