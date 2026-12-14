@@ -1,0 +1,22 @@
+{
+  "catalogue_id": "CY-15-05",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T07:47:30.208Z",
+  "scheduled_slot_utc": "2026-12-14T07:45:00Z",
+  "publication_mode": "scheduled continuity",
+  "archive_bytes": 14180,
+  "build_tests": {
+    "passed": 11,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "698acf177522a0aa5c9d0c18540e62df9fa7b0b23594f44c4f985a8cfb107c5d",
+  "archive_git_blob": "1441138ec7a74c84d3a289842c12f2d14441835e",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/51457431494b08cafd66232cf88b8f3b87d285fb/releases/CY-15-05/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/51457431494b08cafd66232cf88b8f3b87d285fb/releases/CY-15-05/NULLIFY-CY-15-05-v0.1.0.zip",
+  "artifact_commit": "51457431494b08cafd66232cf88b8f3b87d285fb",
+  "catalogue": "catalogue/manifest-v0.1.147.json",
+  "expected_base_commit": "a7391058c538f20650dde9c6cb522e3a9ed6317e",
+  "category": "Network and email forensics",
+  "purpose": "Offline timestamp normalization, trace correlation, cross-match ambiguity and evidence-reference handoff; initial functional coverage."
+}
