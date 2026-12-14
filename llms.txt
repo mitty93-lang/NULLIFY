@@ -550,3 +550,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **PeripheralRoster (CY-01-11) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/31768453703746c4a1523acc4795fbd69a6efd8e/releases/CY-01-11/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/31768453703746c4a1523acc4795fbd69a6efd8e/releases/CY-01-11/NULLIFY-CY-01-11-v0.1.0.zip) · 9/9 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.137.json)
+
+- **BulletinQueue (CY-14-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/04c6ba3204a753cac82cefb2e61748b4fb3ccbbd/releases/CY-14-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/04c6ba3204a753cac82cefb2e61748b4fb3ccbbd/releases/CY-14-01/NULLIFY-CY-14-01-v0.1.0.zip) · 10/10 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.138.json)

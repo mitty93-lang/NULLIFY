@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-14 06:29 UTC): PeripheralRoster (CY-01-11) v0.1.0.** Reconcile saved peripheral inventory with zone-specific hardware rules. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/31768453703746c4a1523acc4795fbd69a6efd8e/releases/CY-01-11/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/31768453703746c4a1523acc4795fbd69a6efd8e/releases/CY-01-11/NULLIFY-CY-01-11-v0.1.0.zip) · 9/9 tests passed.
+**Latest verified release at this README update (2026-12-14 06:46 UTC): BulletinQueue (CY-14-01) v0.1.0.** Separate new, revised and withdrawn advisories from already-reviewed notices. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/04c6ba3204a753cac82cefb2e61748b4fb3ccbbd/releases/CY-14-01/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/04c6ba3204a753cac82cefb2e61748b4fb3ccbbd/releases/CY-14-01/NULLIFY-CY-14-01-v0.1.0.zip) · 10/10 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -889,4 +889,10 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **PeripheralRoster (CY-01-11) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/31768453703746c4a1523acc4795fbd69a6efd8e/releases/CY-01-11/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/31768453703746c4a1523acc4795fbd69a6efd8e/releases/CY-01-11/NULLIFY-CY-01-11-v0.1.0.zip) · 9/9 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.137.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.137.json)
+
+**Previously featured release (2026-12-14 06:29 UTC): PeripheralRoster (CY-01-11) v0.1.0.** Reconcile saved peripheral inventory with zone-specific hardware rules. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/31768453703746c4a1523acc4795fbd69a6efd8e/releases/CY-01-11/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/31768453703746c4a1523acc4795fbd69a6efd8e/releases/CY-01-11/NULLIFY-CY-01-11-v0.1.0.zip) · 9/9 tests passed.
+
+- **BulletinQueue (CY-14-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/04c6ba3204a753cac82cefb2e61748b4fb3ccbbd/releases/CY-14-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/04c6ba3204a753cac82cefb2e61748b4fb3ccbbd/releases/CY-14-01/NULLIFY-CY-14-01-v0.1.0.zip) · 10/10 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.138.json)

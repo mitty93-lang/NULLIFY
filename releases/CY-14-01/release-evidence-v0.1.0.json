@@ -1,0 +1,22 @@
+{
+  "catalogue_id": "CY-14-01",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T06:46:53.057Z",
+  "scheduled_slot_utc": "2026-12-14T06:45:00Z",
+  "publication_mode": "scheduled continuity",
+  "archive_bytes": 13973,
+  "build_tests": {
+    "passed": 10,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "95e01db8a017c6af08287a5472def67ab58806f5a641f772ac8067200888235b",
+  "archive_git_blob": "a0b1e90a9664616bc8fe25ab231139ef976db88b",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/04c6ba3204a753cac82cefb2e61748b4fb3ccbbd/releases/CY-14-01/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/04c6ba3204a753cac82cefb2e61748b4fb3ccbbd/releases/CY-14-01/NULLIFY-CY-14-01-v0.1.0.zip",
+  "artifact_commit": "04c6ba3204a753cac82cefb2e61748b4fb3ccbbd",
+  "catalogue": "catalogue/manifest-v0.1.138.json",
+  "expected_base_commit": "de90dc70993c020491958d58fdc358a297320f39",
+  "category": "Threat intelligence platforms",
+  "purpose": "Offline defensive advisory lifecycle reconciliation using versioned bulletins and acknowledgment records; initial functional coverage."
+}
