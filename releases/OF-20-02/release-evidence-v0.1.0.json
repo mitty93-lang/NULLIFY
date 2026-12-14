@@ -1,0 +1,22 @@
+{
+  "catalogue_id": "OF-20-02",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T18:15:06.360Z",
+  "scheduled_slot_utc": "2026-12-14T18:15:00Z",
+  "publication_mode": "scheduled continuity",
+  "archive_bytes": 16041,
+  "build_tests": {
+    "passed": 8,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "a09b1e3474cde15055cceec1ab27edfe6c17b7845b0d539d76018bfd6e1262f3",
+  "archive_git_blob": "226e9242bdd07b978a82665879fd3bb3b49789e9",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/34a555d7112edac108301670660f015f72aee6f2/releases/OF-20-02/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/34a555d7112edac108301670660f015f72aee6f2/releases/OF-20-02/NULLIFY-OF-20-02-v0.1.0.zip",
+  "artifact_commit": "34a555d7112edac108301670660f015f72aee6f2",
+  "catalogue": "catalogue/manifest-v0.1.189.json",
+  "expected_base_commit": "207cd654ee561179a680231cfebf35ae8ca66270",
+  "category": "Interim CISO placement | Professional or incident services | Buyer: CEO and board | Deliverable: Program continuity, active decision log and successor handover",
+  "purpose": "Offline approved decision history review with exact revision acknowledgements and successor ownership. No messages or changes."
+}

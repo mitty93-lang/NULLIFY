@@ -754,3 +754,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **SupportSpan (OF-26-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/34645fda34344342259eb6e9124544652cac04e6/releases/OF-26-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/34645fda34344342259eb6e9124544652cac04e6/releases/OF-26-02/NULLIFY-OF-26-02-v0.1.0.zip) · 8/8 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.188.json)
+
+- **SuccessionDesk (OF-20-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/34a555d7112edac108301670660f015f72aee6f2/releases/OF-20-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/34a555d7112edac108301670660f015f72aee6f2/releases/OF-20-02/NULLIFY-OF-20-02-v0.1.0.zip) · 8/8 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.189.json)
