@@ -1,0 +1,40 @@
+{
+  "as_of": "2026-12-14",
+  "boundary": "project-boundary",
+  "controls": [
+    {
+      "id": "control-03",
+      "service": "storage-core",
+      "owner": "assurance-office",
+      "responsibility": "shared",
+      "agency_refs": [
+        "e-local"
+      ],
+      "provider_refs": [
+        "e-inherited"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "e-local",
+      "party": "agency",
+      "control": "control-03",
+      "service": "storage-core",
+      "boundary": "project-boundary",
+      "issued": "2026-10-01",
+      "expires": "2026-12-31",
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "id": "e-inherited",
+      "party": "provider",
+      "control": "control-03",
+      "service": "storage-core",
+      "boundary": "project-boundary",
+      "issued": "2026-10-01",
+      "expires": "2026-12-31",
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    }
+  ]
+}
