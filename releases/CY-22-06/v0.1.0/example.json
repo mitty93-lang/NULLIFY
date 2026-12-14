@@ -1,0 +1,31 @@
+{
+  "as_of": "2026-12-14T05:40:00Z",
+  "services": [
+    {
+      "id": "front",
+      "public_label": "Customer Portal"
+    }
+  ],
+  "records": [
+    {
+      "receipt": "internal-a",
+      "case": "private-case",
+      "service": "front",
+      "observed": "2026-12-14T05:00:00Z",
+      "stage": "investigating",
+      "impact": "degraded",
+      "approved_for_public": true,
+      "next_update": "2026-12-14T06:00:00Z"
+    },
+    {
+      "receipt": "private-b",
+      "case": "withheld",
+      "service": "front",
+      "observed": "2026-12-14T05:00:00Z",
+      "stage": "investigating",
+      "impact": "degraded",
+      "approved_for_public": false,
+      "next_update": "2026-12-14T06:00:00Z"
+    }
+  ]
+}
