@@ -1,0 +1,38 @@
+[
+  {
+    "service": "identity",
+    "priority": 0,
+    "cleared": true,
+    "requires": []
+  },
+  {
+    "service": "files",
+    "priority": 1,
+    "cleared": true,
+    "requires": [
+      "identity"
+    ]
+  },
+  {
+    "service": "billing",
+    "priority": 0,
+    "cleared": true,
+    "requires": [
+      "files"
+    ]
+  },
+  {
+    "service": "archive",
+    "priority": 1,
+    "cleared": false,
+    "requires": []
+  },
+  {
+    "service": "audit",
+    "priority": 2,
+    "cleared": true,
+    "requires": [
+      "archive"
+    ]
+  }
+]
