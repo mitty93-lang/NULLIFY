@@ -1,0 +1,54 @@
+{
+  "policy": {
+    "id": "exchange-v1",
+    "source_boundary": "internal",
+    "target_boundary": "review",
+    "fields": [
+      {
+        "path": [
+          "status",
+          "state"
+        ],
+        "output": "state",
+        "type": "enum",
+        "required": true,
+        "choices": [
+          "ready",
+          "held"
+        ]
+      },
+      {
+        "path": [
+          "status",
+          "count"
+        ],
+        "output": "count",
+        "type": "count",
+        "required": false,
+        "choices": []
+      }
+    ]
+  },
+  "records": [
+    {
+      "id": "private-source-id",
+      "values": {
+        "status": {
+          "state": "ready",
+          "count": 4,
+          "other": "private"
+        },
+        "unlisted": "private"
+      }
+    },
+    {
+      "id": "private-second",
+      "values": {
+        "status": {
+          "state": "held"
+        },
+        "ignored": "private"
+      }
+    }
+  ]
+}
