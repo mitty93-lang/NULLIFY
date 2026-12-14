@@ -1,0 +1,32 @@
+{
+  "permits": [
+    {
+      "id": "p",
+      "vendor": "vendor",
+      "cell": "line-a",
+      "start": "2026-12-14T03:00:00Z",
+      "end": "2026-12-14T04:00:00Z",
+      "approval": "approved"
+    }
+  ],
+  "sessions": [
+    {
+      "id": "a",
+      "permit": "p",
+      "vendor": "vendor",
+      "cell": "line-a",
+      "start": "2026-12-14T03:00:00Z",
+      "end": "2026-12-14T04:00:00Z",
+      "recorded": true
+    },
+    {
+      "id": "b",
+      "permit": "p",
+      "vendor": "vendor",
+      "cell": "line-a",
+      "start": "2026-12-14T03:55:00Z",
+      "end": "2026-12-14T04:05:00Z",
+      "recorded": false
+    }
+  ]
+}
