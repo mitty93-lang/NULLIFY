@@ -482,3 +482,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **SeatWeave (CY-20-11) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/2ecde144cb104a09d062c5544999895bf4006eea/releases/CY-20-11/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/2ecde144cb104a09d062c5544999895bf4006eea/releases/CY-20-11/NULLIFY-CY-20-11-v0.1.0.zip) · 11/11 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.120.json)
+
+- **AccountSteps (CY-23-09) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/8afb50cf51c955eec029b6e8a400b32477737359/releases/CY-23-09/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/8afb50cf51c955eec029b6e8a400b32477737359/releases/CY-23-09/NULLIFY-CY-23-09-v0.1.0.zip) · 11/11 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.121.json)

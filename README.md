@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-14 05:32 UTC): SeatWeave (CY-20-11) v0.1.0.** Assign staff to available defensive training sessions without overbooking. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/2ecde144cb104a09d062c5544999895bf4006eea/releases/CY-20-11/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/2ecde144cb104a09d062c5544999895bf4006eea/releases/CY-20-11/NULLIFY-CY-20-11-v0.1.0.zip) · 11/11 tests passed.
+**Latest verified release at this README update (2026-12-14 05:35 UTC): AccountSteps (CY-23-09) v0.1.0.** Find the next unfinished step in a saved account-recovery record. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/8afb50cf51c955eec029b6e8a400b32477737359/releases/CY-23-09/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/8afb50cf51c955eec029b6e8a400b32477737359/releases/CY-23-09/NULLIFY-CY-23-09-v0.1.0.zip) · 11/11 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -787,4 +787,10 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **SeatWeave (CY-20-11) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/2ecde144cb104a09d062c5544999895bf4006eea/releases/CY-20-11/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/2ecde144cb104a09d062c5544999895bf4006eea/releases/CY-20-11/NULLIFY-CY-20-11-v0.1.0.zip) · 11/11 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.120.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.120.json)
+
+**Previously featured release (2026-12-14 05:32 UTC): SeatWeave (CY-20-11) v0.1.0.** Assign staff to available defensive training sessions without overbooking. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/2ecde144cb104a09d062c5544999895bf4006eea/releases/CY-20-11/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/2ecde144cb104a09d062c5544999895bf4006eea/releases/CY-20-11/NULLIFY-CY-20-11-v0.1.0.zip) · 11/11 tests passed.
+
+- **AccountSteps (CY-23-09) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/8afb50cf51c955eec029b6e8a400b32477737359/releases/CY-23-09/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/8afb50cf51c955eec029b6e8a400b32477737359/releases/CY-23-09/NULLIFY-CY-23-09-v0.1.0.zip) · 11/11 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.121.json)
