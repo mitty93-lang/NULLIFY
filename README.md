@@ -1279,4 +1279,8 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **SmallDesk (OF-23-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/b5928fdbba4a0a0d1977e359b42f191fcd0fece3/releases/OF-23-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/b5928fdbba4a0a0d1977e359b42f191fcd0fece3/releases/OF-23-02/NULLIFY-OF-23-02-v0.1.0.zip) · 3/3 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.208.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.208.json)
+
+- **PatchCloseout (OF-02-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/9c967eff7ccc2fa0911ec91c5afe27d3cd7747dc/releases/OF-02-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/9c967eff7ccc2fa0911ec91c5afe27d3cd7747dc/releases/OF-02-03/NULLIFY-OF-02-03-v0.1.0.zip) · 3/3 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.209.json)

@@ -1,0 +1,26 @@
+{
+  "catalogue_id": "OF-02-03",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T23:18:03.906Z",
+  "build_tests": {
+    "passed": 3,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "faa65a251b63c627c381ab8af35d96bd03771c67effbb54173de63c63cd2a53a",
+  "archive_git_blob": "49d1cf3422c761fc7902ec31f1c90424d8ce9259",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/9c967eff7ccc2fa0911ec91c5afe27d3cd7747dc/releases/OF-02-03/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/9c967eff7ccc2fa0911ec91c5afe27d3cd7747dc/releases/OF-02-03/NULLIFY-OF-02-03-v0.1.0.zip",
+  "artifact_commit": "9c967eff7ccc2fa0911ec91c5afe27d3cd7747dc",
+  "catalogue": "catalogue/manifest-v0.1.209.json",
+  "expected_base_commit": "87d5139ba391fc6d56b959f0f58a95b9e17761c8",
+  "category": "Managed patch operations | Managed operations | Buyer: IT operations | Deliverable: Patch schedule, compliance reports and rollback records",
+  "purpose": "Offline patch and rollback evidence reconciliation against approved timing and version windows; reconstructed and requalified delayed 22:45 UTC cycle.",
+  "workflow": {
+    "slot": "2026-12-14T22:45:00Z",
+    "qualification": "reconstructed and requalified",
+    "positive": 24,
+    "negative": 3,
+    "isolated_cli": true
+  }
+}
