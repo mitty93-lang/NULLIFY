@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-14 06:27 UTC): UpdateTrail (CY-23-01) v0.1.0.** Turn saved device-update attempts into a support timeline against a trusted build list. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/37e815c90440e87c17525b8d97b5b4285a909830/releases/CY-23-01/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/37e815c90440e87c17525b8d97b5b4285a909830/releases/CY-23-01/NULLIFY-CY-23-01-v0.1.0.zip) · 10/10 tests passed.
+**Latest verified release at this README update (2026-12-14 06:28 UTC): LossPacket (CY-22-04) v0.1.0.** Reconcile incident expense allocations with invoice evidence by currency. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/b050a98f07c0cdd27d7dabb5ad1b369505fd4734/releases/CY-22-04/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/b050a98f07c0cdd27d7dabb5ad1b369505fd4734/releases/CY-22-04/NULLIFY-CY-22-04-v0.1.0.zip) · 10/10 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -877,4 +877,10 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **UpdateTrail (CY-23-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/37e815c90440e87c17525b8d97b5b4285a909830/releases/CY-23-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/37e815c90440e87c17525b8d97b5b4285a909830/releases/CY-23-01/NULLIFY-CY-23-01-v0.1.0.zip) · 10/10 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.135.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.135.json)
+
+**Previously featured release (2026-12-14 06:27 UTC): UpdateTrail (CY-23-01) v0.1.0.** Turn saved device-update attempts into a support timeline against a trusted build list. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/37e815c90440e87c17525b8d97b5b4285a909830/releases/CY-23-01/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/37e815c90440e87c17525b8d97b5b4285a909830/releases/CY-23-01/NULLIFY-CY-23-01-v0.1.0.zip) · 10/10 tests passed.
+
+- **LossPacket (CY-22-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/b050a98f07c0cdd27d7dabb5ad1b369505fd4734/releases/CY-22-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/b050a98f07c0cdd27d7dabb5ad1b369505fd4734/releases/CY-22-04/NULLIFY-CY-22-04-v0.1.0.zip) · 10/10 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.136.json)

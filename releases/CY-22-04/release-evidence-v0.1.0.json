@@ -1,0 +1,22 @@
+{
+  "catalogue_id": "CY-22-04",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T06:28:26.024Z",
+  "scheduled_slot_utc": "2026-12-14T03:56:39Z",
+  "publication_mode": "verified catch-up",
+  "archive_bytes": 12716,
+  "build_tests": {
+    "passed": 10,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "6ad940eb045e8ee3d0e9d66a11e6456d7e6f8a96eed59d7cfb513449fc662b1c",
+  "archive_git_blob": "9550a5941feb969c54edbe9e393b9ccf7f9c59d2",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/b050a98f07c0cdd27d7dabb5ad1b369505fd4734/releases/CY-22-04/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/b050a98f07c0cdd27d7dabb5ad1b369505fd4734/releases/CY-22-04/NULLIFY-CY-22-04-v0.1.0.zip",
+  "artifact_commit": "b050a98f07c0cdd27d7dabb5ad1b369505fd4734",
+  "catalogue": "catalogue/manifest-v0.1.136.json",
+  "expected_base_commit": "44958dac9d23bacc99e775acdc38763a37b2cf05",
+  "category": "Cyber claims management and loss adjustment",
+  "purpose": "Offline claims cost reconciliation, exact minor-unit accounting and evidence references; initial functional coverage."
+}

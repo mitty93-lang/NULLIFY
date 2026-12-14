@@ -542,3 +542,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **UpdateTrail (CY-23-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/37e815c90440e87c17525b8d97b5b4285a909830/releases/CY-23-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/37e815c90440e87c17525b8d97b5b4285a909830/releases/CY-23-01/NULLIFY-CY-23-01-v0.1.0.zip) · 10/10 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.135.json)
+
+- **LossPacket (CY-22-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/b050a98f07c0cdd27d7dabb5ad1b369505fd4734/releases/CY-22-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/b050a98f07c0cdd27d7dabb5ad1b369505fd4734/releases/CY-22-04/NULLIFY-CY-22-04-v0.1.0.zip) · 10/10 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.136.json)
