@@ -626,3 +626,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **DutyBridge (CY-19-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/e53ca7f43d4c6ee02835338b30e79908bc0a9b60/releases/CY-19-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/e53ca7f43d4c6ee02835338b30e79908bc0a9b60/releases/CY-19-03/NULLIFY-CY-19-03-v0.1.0.zip) · 9/9 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.156.json)
+
+- **TextHarbor (CY-07-07) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/c8c00a291b6412d0d00291cc00e0026263d8528a/releases/CY-07-07/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/c8c00a291b6412d0d00291cc00e0026263d8528a/releases/CY-07-07/NULLIFY-CY-07-07-v0.1.0.zip) · 10/10 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.157.json)

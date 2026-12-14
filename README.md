@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-14 09:58 UTC): DutyBridge (CY-19-03) v0.1.0.** Reconcile current SOC staffing with case acknowledgments before shift handoff. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/e53ca7f43d4c6ee02835338b30e79908bc0a9b60/releases/CY-19-03/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/e53ca7f43d4c6ee02835338b30e79908bc0a9b60/releases/CY-19-03/NULLIFY-CY-19-03-v0.1.0.zip) · 9/9 tests passed.
+**Latest verified release at this README update (2026-12-14 10:16 UTC): TextHarbor (CY-07-07) v0.1.0.** Read a saved webpage as inert text without loading scripts, images or links. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/c8c00a291b6412d0d00291cc00e0026263d8528a/releases/CY-07-07/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/c8c00a291b6412d0d00291cc00e0026263d8528a/releases/CY-07-07/NULLIFY-CY-07-07-v0.1.0.zip) · 10/10 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -1003,4 +1003,10 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **DutyBridge (CY-19-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/e53ca7f43d4c6ee02835338b30e79908bc0a9b60/releases/CY-19-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/e53ca7f43d4c6ee02835338b30e79908bc0a9b60/releases/CY-19-03/NULLIFY-CY-19-03-v0.1.0.zip) · 9/9 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.156.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.156.json)
+
+**Previously featured release (2026-12-14 09:58 UTC): DutyBridge (CY-19-03) v0.1.0.** Reconcile current SOC staffing with case acknowledgments before shift handoff. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/e53ca7f43d4c6ee02835338b30e79908bc0a9b60/releases/CY-19-03/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/e53ca7f43d4c6ee02835338b30e79908bc0a9b60/releases/CY-19-03/NULLIFY-CY-19-03-v0.1.0.zip) · 9/9 tests passed.
+
+- **TextHarbor (CY-07-07) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/c8c00a291b6412d0d00291cc00e0026263d8528a/releases/CY-07-07/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/c8c00a291b6412d0d00291cc00e0026263d8528a/releases/CY-07-07/NULLIFY-CY-07-07-v0.1.0.zip) · 10/10 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.157.json)

@@ -1,0 +1,22 @@
+{
+  "catalogue_id": "CY-07-07",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T10:16:36.571Z",
+  "scheduled_slot_utc": "2026-12-14T10:15:00Z",
+  "publication_mode": "scheduled continuity",
+  "archive_bytes": 13261,
+  "build_tests": {
+    "passed": 10,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "3cf5c823933abb53564c4f84f71789bc9eafa187c08fb43cf4e6e2f4165ee3ab",
+  "archive_git_blob": "fef8c4af12c88c99cf393ba8ad6eb4a56228a945",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/c8c00a291b6412d0d00291cc00e0026263d8528a/releases/CY-07-07/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/c8c00a291b6412d0d00291cc00e0026263d8528a/releases/CY-07-07/NULLIFY-CY-07-07-v0.1.0.zip",
+  "artifact_commit": "c8c00a291b6412d0d00291cc00e0026263d8528a",
+  "catalogue": "catalogue/manifest-v0.1.157.json",
+  "expected_base_commit": "9e588cf9397f76b02f2d5c9b175679424741e0a4",
+  "category": "Remote browser isolation",
+  "purpose": "Offline HTML disarm-to-text extraction, with no remote browsers, execution or network access; initial functional coverage."
+}
