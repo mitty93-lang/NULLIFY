@@ -510,3 +510,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **VendorCallback (CY-06-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/2396b1858f1c11d22526419b57bf7e011a8a7ee5/releases/CY-06-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/2396b1858f1c11d22526419b57bf7e011a8a7ee5/releases/CY-06-04/NULLIFY-CY-06-04-v0.1.0.zip) · 9/9 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.127.json)
+
+- **ResolverRoster (CY-03-09) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/983e3a7579d29cbc16658c0f028b767b6b1efc3f/releases/CY-03-09/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/983e3a7579d29cbc16658c0f028b767b6b1efc3f/releases/CY-03-09/NULLIFY-CY-03-09-v0.1.0.zip) · 9/9 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.128.json)

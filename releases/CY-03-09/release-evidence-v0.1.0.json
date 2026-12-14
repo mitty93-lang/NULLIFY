@@ -1,0 +1,22 @@
+{
+  "catalogue_id": "CY-03-09",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T05:45:34.293Z",
+  "scheduled_slot_utc": "2026-12-14T02:45:00Z",
+  "publication_mode": "verified catch-up",
+  "archive_bytes": 11886,
+  "build_tests": {
+    "passed": 9,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "89f77bc15291b213a39289b6630c2717ed63910757bee2a66f445de70857749b",
+  "archive_git_blob": "eb4f98691c27e039dd0fdc847fa60edb64612787",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/983e3a7579d29cbc16658c0f028b767b6b1efc3f/releases/CY-03-09/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/983e3a7579d29cbc16658c0f028b767b6b1efc3f/releases/CY-03-09/NULLIFY-CY-03-09-v0.1.0.zip",
+  "artifact_commit": "983e3a7579d29cbc16658c0f028b767b6b1efc3f",
+  "catalogue": "catalogue/manifest-v0.1.128.json",
+  "expected_base_commit": "9846214109b48060636236f9407fd56456c4261a",
+  "category": "DNS security and protective resolvers",
+  "purpose": "Offline endpoint protective resolver configuration comparison; initial functional coverage."
+}
