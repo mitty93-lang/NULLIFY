@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-17-06",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T22:16:20.486Z",
+  "build_tests": {
+    "passed": 3,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "af9115c1c838ccb014e3d883768ea5ea0a98a053ac19aa75e166efb6d615809f",
+  "archive_git_blob": "c137e413eac7623474d06e12134f22076e61f9aa",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/0c3a94ea01e45cb822904325be9765c5523d12c5/releases/OF-17-06/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/0c3a94ea01e45cb822904325be9765c5523d12c5/releases/OF-17-06/NULLIFY-OF-17-06-v0.1.0.zip",
+  "artifact_commit": "0c3a94ea01e45cb822904325be9765c5523d12c5",
+  "catalogue": "catalogue/manifest-v0.1.205.json",
+  "expected_base_commit": "2b0c1e56d67e1a6f68ad8b82cb2dff5fcbb69218",
+  "category": "Secure embedded fleet onboarding | Implementation and integration | Buyer: IoT engineering | Deliverable: Device identity enrollment, update controls and provisioning records",
+  "purpose": "Offline embedded fleet onboarding proof reconciliation with enrollment collision detection, required update policy receipts, and unregistered-device holds.",
+  "workflow": {
+    "slot": "2026-12-14T22:15:00Z",
+    "approved_device_fixture_count": 36,
+    "rejected_device_fixture_count": 4,
+    "isolated_cli": true
+  }
+}
