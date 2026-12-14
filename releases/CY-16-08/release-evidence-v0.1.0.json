@@ -1,0 +1,22 @@
+{
+  "catalogue_id": "CY-16-08",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T05:39:48.202Z",
+  "scheduled_slot_utc": "2026-12-14T01:56:39Z",
+  "publication_mode": "verified catch-up",
+  "archive_bytes": 12740,
+  "build_tests": {
+    "passed": 11,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "a4e3aa9086f27743fb7bf3aeb135d47146cd65a31f912c8cf23946888c6158bd",
+  "archive_git_blob": "7f70f5c9453ad62574e16c4eefffcc897c472a66",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/13c8793b43b0a1c2dbc71ba2def691aab4bb9989/releases/CY-16-08/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/13c8793b43b0a1c2dbc71ba2def691aab4bb9989/releases/CY-16-08/NULLIFY-CY-16-08-v0.1.0.zip",
+  "artifact_commit": "13c8793b43b0a1c2dbc71ba2def691aab4bb9989",
+  "catalogue": "catalogue/manifest-v0.1.124.json",
+  "expected_base_commit": "b79259e15c16141c63c0c87fbd429ebc1675eaad",
+  "category": "Certification and independent conformity assessment",
+  "purpose": "Offline seeded stratified evidence sample selection with population digest and shortfall records; initial functional coverage."
+}
