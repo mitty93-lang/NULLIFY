@@ -1,0 +1,34 @@
+{
+  "payments": {
+    "requests": {
+      "r": [
+        "destination_changed",
+        "reply_differs"
+      ],
+      "s": [
+        "unknown_vendor"
+      ],
+      "clean": []
+    },
+    "review_count": 2
+  },
+  "restorations": {
+    "cases": [
+      {
+        "case": "case-A",
+        "state": "access_restored",
+        "next_stage": "sessions_reviewed",
+        "open": true,
+        "access_restoration_seconds": 1800,
+        "unaccepted": []
+      }
+    ],
+    "open_cases": 1
+  },
+  "links": [
+    {
+      "request": "r",
+      "case": "case-A"
+    }
+  ]
+}
