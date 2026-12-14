@@ -1,0 +1,38 @@
+{
+  "as_of": "2026-12-14",
+  "volume": {
+    "as_of": "2026-12-14",
+    "volumes_checked": 1,
+    "volumes_to_review": 1,
+    "volumes": [
+      {
+        "account": "a",
+        "volume": "v",
+        "backup_age_days": 9,
+        "issues": [
+          "backup_stale",
+          "not_encrypted"
+        ]
+      }
+    ]
+  },
+  "feeds": {
+    "log": {
+      "observed": 1,
+      "missing": [
+        "2026-12-13T12:00:00Z",
+        "2026-12-13T13:00:00Z"
+      ]
+    }
+  },
+  "owners": {
+    "volume-backup": {
+      "owner": "recovery",
+      "due": "2026-12-13"
+    },
+    "hourly-telemetry": {
+      "owner": "siem",
+      "due": "2026-12-14"
+    }
+  }
+}
