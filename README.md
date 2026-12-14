@@ -1287,4 +1287,8 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **CertTurnover (OF-11-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/06fb0202203f97fb29bd7e9aff32b34dd15d1c3a/releases/OF-11-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/06fb0202203f97fb29bd7e9aff32b34dd15d1c3a/releases/OF-11-03/NULLIFY-OF-11-03-v0.1.0.zip) · 3/3 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.210.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.210.json)
+
+- **ClassAdmission (OF-03-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/f109b667f702558f8a42c12d23dd0f484b20b6de/releases/OF-03-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/f109b667f702558f8a42c12d23dd0f484b20b6de/releases/OF-03-06/NULLIFY-OF-03-06-v0.1.0.zip) · 3/3 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.211.json)

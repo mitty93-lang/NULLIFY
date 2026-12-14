@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-03-06",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T23:47:10.201Z",
+  "build_tests": {
+    "passed": 3,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "64a66be3060c2d4813ebf7175659913b14efa703a0c54c98f52a76dd2bb4c6f8",
+  "archive_git_blob": "1ad4c3676cb6b5d61d777c8bb308a3cd6bc84a48",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/f109b667f702558f8a42c12d23dd0f484b20b6de/releases/OF-03-06/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/f109b667f702558f8a42c12d23dd0f484b20b6de/releases/OF-03-06/NULLIFY-OF-03-06-v0.1.0.zip",
+  "artifact_commit": "f109b667f702558f8a42c12d23dd0f484b20b6de",
+  "catalogue": "catalogue/manifest-v0.1.211.json",
+  "expected_base_commit": "c43b6455d2ca3693b650b6bc6632ed3a6e69088a",
+  "category": "Network access control rollout | Implementation and integration | Buyer: Network operations | Deliverable: Device classification, access policy and quarantine process",
+  "purpose": "Offline evidence gate for NAC rollout readiness, approved classification, quarantine decision and policy version. No network activity.",
+  "workflow": {
+    "slot": "2026-12-14T23:45:00Z",
+    "positive": 36,
+    "negative": 3,
+    "isolated_cli": true
+  }
+}
