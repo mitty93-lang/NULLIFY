@@ -1,0 +1,57 @@
+{
+  "design": {
+    "flows": [
+      {
+        "flow": "f1",
+        "source": "ledger",
+        "target": "builder",
+        "crosses_boundary": true,
+        "class": "restricted",
+        "review": [
+          "boundary_approval_missing",
+          "restricted_transfer_to_external",
+          "service_owner_missing"
+        ]
+      },
+      {
+        "flow": "f2",
+        "source": "ledger",
+        "target": "helper",
+        "crosses_boundary": false,
+        "class": "internal",
+        "review": []
+      }
+    ],
+    "counts": {
+      "boundary_approval_missing": 1,
+      "restricted_transfer_to_external": 1,
+      "service_owner_missing": 1
+    }
+  },
+  "controls": [
+    {
+      "control": "control-a",
+      "owner": "ops",
+      "classes": [
+        "restricted"
+      ],
+      "boundary_only": true
+    },
+    {
+      "control": "control-b",
+      "owner": "assurance",
+      "classes": [
+        "restricted"
+      ],
+      "boundary_only": false
+    }
+  ],
+  "evidence": [
+    {
+      "flow": "f1",
+      "control": "control-a",
+      "status": "pass",
+      "receipt": "proof1"
+    }
+  ]
+}
