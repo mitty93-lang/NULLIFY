@@ -1,0 +1,32 @@
+{
+  "as_of": "2026-12-14T08:00:00Z",
+  "ack_hours": 2,
+  "triage_hours": 4,
+  "cases": [
+    {
+      "case": "d1",
+      "owner": "product-security",
+      "product": "registry"
+    }
+  ],
+  "events": [
+    {
+      "event": "in",
+      "case": "d1",
+      "time": "2026-12-14T01:00:00Z",
+      "phase": "received"
+    },
+    {
+      "event": "a",
+      "case": "d1",
+      "time": "2026-12-14T03:00:00Z",
+      "phase": "acknowledged"
+    },
+    {
+      "event": "wrong",
+      "case": "d1",
+      "time": "2026-12-14T03:01:00Z",
+      "phase": "resolved"
+    }
+  ]
+}
