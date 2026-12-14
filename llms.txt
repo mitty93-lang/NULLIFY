@@ -726,3 +726,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **EvidencePort (CY-26-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/2693b80e32c0d3873ac5bb6f80f6d4e14df52b85/releases/CY-26-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/2693b80e32c0d3873ac5bb6f80f6d4e14df52b85/releases/CY-26-02/NULLIFY-CY-26-02-v0.1.0.zip) · 10/10 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.181.json)
+
+- **RetireReceipt (OF-11-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/271cc775ea543ece52131c86114e03c1d19c64d7/releases/OF-11-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/271cc775ea543ece52131c86114e03c1d19c64d7/releases/OF-11-06/NULLIFY-OF-11-06-v0.1.0.zip) · 9/9 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.182.json)

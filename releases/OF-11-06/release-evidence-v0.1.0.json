@@ -1,0 +1,22 @@
+{
+  "catalogue_id": "OF-11-06",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T16:27:15.201Z",
+  "scheduled_slot_utc": "2026-12-14T16:26:39Z",
+  "publication_mode": "scheduled primary",
+  "archive_bytes": 19471,
+  "build_tests": {
+    "passed": 9,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "9af334eceae0737cfe28b8012b4be909fd1e301eb6b2407dd7448219e1fbd82b",
+  "archive_git_blob": "41c84dc95fc6e01685db8837b8caf87bbddccf7b",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/271cc775ea543ece52131c86114e03c1d19c64d7/releases/OF-11-06/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/271cc775ea543ece52131c86114e03c1d19c64d7/releases/OF-11-06/NULLIFY-OF-11-06-v0.1.0.zip",
+  "artifact_commit": "271cc775ea543ece52131c86114e03c1d19c64d7",
+  "catalogue": "catalogue/manifest-v0.1.182.json",
+  "expected_base_commit": "0521aa89361df458d6243d0e3fa7a534dae6a173",
+  "category": "Media sanitization and destruction | Physical lifecycle services | Buyer: IT asset disposal | Deliverable: Chain-of-custody record and destruction or sanitization certificate",
+  "purpose": "Reconciles approved asset inventory, ordered handoffs and independent verification and validation decisions from saved metadata. No device access, deletion or certificate issuance."
+}

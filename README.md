@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-14 16:16 UTC): EvidencePort (CY-26-02) v0.1.0.** Convert saved defensive tool reports into one aggregate metrics format. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/2693b80e32c0d3873ac5bb6f80f6d4e14df52b85/releases/CY-26-02/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/2693b80e32c0d3873ac5bb6f80f6d4e14df52b85/releases/CY-26-02/NULLIFY-CY-26-02-v0.1.0.zip) · 10/10 tests passed.
+**Latest verified release at this README update (2026-12-14 16:27 UTC): RetireReceipt (OF-11-06) v0.1.0.** Identify assets that need more custody or review evidence before closing a retirement batch. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/271cc775ea543ece52131c86114e03c1d19c64d7/releases/OF-11-06/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/271cc775ea543ece52131c86114e03c1d19c64d7/releases/OF-11-06/NULLIFY-OF-11-06-v0.1.0.zip) · 9/9 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -1153,4 +1153,10 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **EvidencePort (CY-26-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/2693b80e32c0d3873ac5bb6f80f6d4e14df52b85/releases/CY-26-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/2693b80e32c0d3873ac5bb6f80f6d4e14df52b85/releases/CY-26-02/NULLIFY-CY-26-02-v0.1.0.zip) · 10/10 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.181.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.181.json)
+
+**Previously featured release (2026-12-14 16:16 UTC): EvidencePort (CY-26-02) v0.1.0.** Convert saved defensive tool reports into one aggregate metrics format. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/2693b80e32c0d3873ac5bb6f80f6d4e14df52b85/releases/CY-26-02/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/2693b80e32c0d3873ac5bb6f80f6d4e14df52b85/releases/CY-26-02/NULLIFY-CY-26-02-v0.1.0.zip) · 10/10 tests passed.
+
+- **RetireReceipt (OF-11-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/271cc775ea543ece52131c86114e03c1d19c64d7/releases/OF-11-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/271cc775ea543ece52131c86114e03c1d19c64d7/releases/OF-11-06/NULLIFY-OF-11-06-v0.1.0.zip) · 9/9 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.182.json)
