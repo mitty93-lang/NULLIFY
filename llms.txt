@@ -606,3 +606,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **SampleVerdict (CY-16-07) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/e4d34c68b06ceb6c93c90036f1e5b58c16151f4e/releases/CY-16-07/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/e4d34c68b06ceb6c93c90036f1e5b58c16151f4e/releases/CY-16-07/NULLIFY-CY-16-07-v0.1.0.zip) · 9/9 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.151.json)
+
+- **PatchLink (CY-14-08) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/7896ed51d60ab38904d125d31f6d52399949b1c6/releases/CY-14-08/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/7896ed51d60ab38904d125d31f6d52399949b1c6/releases/CY-14-08/NULLIFY-CY-14-08-v0.1.0.zip) · 9/9 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.152.json)

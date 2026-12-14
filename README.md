@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-14 08:46 UTC): SampleVerdict (CY-16-07) v0.1.0.** Tie audit reviews to the frozen selection and separate full passes from shortfalls. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/e4d34c68b06ceb6c93c90036f1e5b58c16151f4e/releases/CY-16-07/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/e4d34c68b06ceb6c93c90036f1e5b58c16151f4e/releases/CY-16-07/NULLIFY-CY-16-07-v0.1.0.zip) · 9/9 tests passed.
+**Latest verified release at this README update (2026-12-14 08:58 UTC): PatchLink (CY-14-08) v0.1.0.** Connect defensive supplier notices to known deployed versions and responsible owners. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/7896ed51d60ab38904d125d31f6d52399949b1c6/releases/CY-14-08/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/7896ed51d60ab38904d125d31f6d52399949b1c6/releases/CY-14-08/NULLIFY-CY-14-08-v0.1.0.zip) · 9/9 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -973,4 +973,10 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **SampleVerdict (CY-16-07) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/e4d34c68b06ceb6c93c90036f1e5b58c16151f4e/releases/CY-16-07/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/e4d34c68b06ceb6c93c90036f1e5b58c16151f4e/releases/CY-16-07/NULLIFY-CY-16-07-v0.1.0.zip) · 9/9 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.151.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.151.json)
+
+**Previously featured release (2026-12-14 08:46 UTC): SampleVerdict (CY-16-07) v0.1.0.** Tie audit reviews to the frozen selection and separate full passes from shortfalls. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/e4d34c68b06ceb6c93c90036f1e5b58c16151f4e/releases/CY-16-07/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/e4d34c68b06ceb6c93c90036f1e5b58c16151f4e/releases/CY-16-07/NULLIFY-CY-16-07-v0.1.0.zip) · 9/9 tests passed.
+
+- **PatchLink (CY-14-08) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/7896ed51d60ab38904d125d31f6d52399949b1c6/releases/CY-14-08/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/7896ed51d60ab38904d125d31f6d52399949b1c6/releases/CY-14-08/NULLIFY-CY-14-08-v0.1.0.zip) · 9/9 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.152.json)

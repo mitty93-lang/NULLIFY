@@ -1,0 +1,30 @@
+{
+  "catalogue_id": "CY-14-08",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T08:58:53.041Z",
+  "scheduled_slot_utc": "2026-12-14T08:56:39Z",
+  "publication_mode": "scheduled primary",
+  "integration": {
+    "upstream": [
+      "CY-14-01 BulletinQueue"
+    ],
+    "exact_affected_match": 1,
+    "unknown_version": 1,
+    "withdrawn": 1
+  },
+  "archive_bytes": 15347,
+  "build_tests": {
+    "passed": 9,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "f0dac1f05bf9dc73e163d9f0ad7ea9d117cd6db30e8ecf55953778054b1c31f3",
+  "archive_git_blob": "6efab43eee2eec29f52d8f4d77e5f4c299b91b00",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/7896ed51d60ab38904d125d31f6d52399949b1c6/releases/CY-14-08/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/7896ed51d60ab38904d125d31f6d52399949b1c6/releases/CY-14-08/NULLIFY-CY-14-08-v0.1.0.zip",
+  "artifact_commit": "7896ed51d60ab38904d125d31f6d52399949b1c6",
+  "catalogue": "catalogue/manifest-v0.1.152.json",
+  "expected_base_commit": "89af0544aa73abe2a0981510416f389efaabcb1e",
+  "category": "Supply-chain threat intelligence",
+  "purpose": "Offline defensive supplier notice and internal deployment reconciliation with revision, withdrawal and unknown-inventory handling; initial functional coverage."
+}
