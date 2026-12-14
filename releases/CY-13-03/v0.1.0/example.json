@@ -1,0 +1,77 @@
+{
+  "baseline": {
+    "date": "2026-12-13",
+    "assets": [
+      {
+        "asset": "asset1",
+        "coverage": "complete"
+      },
+      {
+        "asset": "asset2",
+        "coverage": "complete"
+      }
+    ],
+    "findings": [
+      {
+        "asset": "asset1",
+        "finding": "record-a",
+        "severity": 4,
+        "owner": "defense"
+      },
+      {
+        "asset": "asset1",
+        "finding": "record-b",
+        "severity": 3,
+        "owner": "defense"
+      },
+      {
+        "asset": "asset1",
+        "finding": "record-c",
+        "severity": 2,
+        "owner": "defense"
+      },
+      {
+        "asset": "asset2",
+        "finding": "record-a",
+        "severity": 1,
+        "owner": "defense"
+      }
+    ]
+  },
+  "current": {
+    "date": "2026-12-14",
+    "assets": [
+      {
+        "asset": "asset1",
+        "coverage": "complete"
+      },
+      {
+        "asset": "asset2",
+        "coverage": "partial"
+      }
+    ],
+    "findings": [
+      {
+        "asset": "asset1",
+        "finding": "record-a",
+        "severity": 4,
+        "owner": "defense"
+      },
+      {
+        "asset": "asset1",
+        "finding": "record-d",
+        "severity": 1,
+        "owner": "defense"
+      }
+    ]
+  },
+  "verification": [
+    {
+      "asset": "asset1",
+      "finding": "record-b",
+      "receipt": "fix-b",
+      "verified": "2026-12-14",
+      "result": "confirmed_fixed"
+    }
+  ]
+}
