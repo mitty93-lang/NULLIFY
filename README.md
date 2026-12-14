@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-14 16:45 UTC): MergeRoad (OF-20-07) v0.1.0.** Build one staffing-aware security integration roadmap and flag milestones that will miss their deadlines. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/48c0b65bfc2218146d49d26051477ad713a70053/releases/OF-20-07/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/48c0b65bfc2218146d49d26051477ad713a70053/releases/OF-20-07/NULLIFY-OF-20-07-v0.1.0.zip) · 9/9 tests passed.
+**Latest verified release at this README update (2026-12-14 16:58 UTC): TenantBrief (OF-19-05) v0.1.0.** Build a monthly security service report for one customer or consolidated totals without carrying customer identifiers into the fleet report. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/8a58add1c0decef32e4fbe4d8a12f4117ac99b46/releases/OF-19-05/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/8a58add1c0decef32e4fbe4d8a12f4117ac99b46/releases/OF-19-05/NULLIFY-OF-19-05-v0.1.0.zip) · 9/9 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -1165,4 +1165,10 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **MergeRoad (OF-20-07) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/48c0b65bfc2218146d49d26051477ad713a70053/releases/OF-20-07/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/48c0b65bfc2218146d49d26051477ad713a70053/releases/OF-20-07/NULLIFY-OF-20-07-v0.1.0.zip) · 9/9 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.183.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.183.json)
+
+**Previously featured release (2026-12-14 16:45 UTC): MergeRoad (OF-20-07) v0.1.0.** Build one staffing-aware security integration roadmap and flag milestones that will miss their deadlines. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/48c0b65bfc2218146d49d26051477ad713a70053/releases/OF-20-07/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/48c0b65bfc2218146d49d26051477ad713a70053/releases/OF-20-07/NULLIFY-OF-20-07-v0.1.0.zip) · 9/9 tests passed.
+
+- **TenantBrief (OF-19-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/8a58add1c0decef32e4fbe4d8a12f4117ac99b46/releases/OF-19-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/8a58add1c0decef32e4fbe4d8a12f4117ac99b46/releases/OF-19-05/NULLIFY-OF-19-05-v0.1.0.zip) · 9/9 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.184.json)

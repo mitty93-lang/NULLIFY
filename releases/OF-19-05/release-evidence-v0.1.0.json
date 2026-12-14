@@ -1,0 +1,22 @@
+{
+  "catalogue_id": "OF-19-05",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T16:58:43.307Z",
+  "scheduled_slot_utc": "2026-12-14T16:56:39Z",
+  "publication_mode": "scheduled primary",
+  "archive_bytes": 16201,
+  "build_tests": {
+    "passed": 9,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "eac812f072cbe0e304c658327e1d84fc1205717b0603f3d3d37d50f49c9f8cb3",
+  "archive_git_blob": "296b7bac86874beab715bf74672695a41808a63f",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/8a58add1c0decef32e4fbe4d8a12f4117ac99b46/releases/OF-19-05/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/8a58add1c0decef32e4fbe4d8a12f4117ac99b46/releases/OF-19-05/NULLIFY-OF-19-05-v0.1.0.zip",
+  "artifact_commit": "8a58add1c0decef32e4fbe4d8a12f4117ac99b46",
+  "catalogue": "catalogue/manifest-v0.1.184.json",
+  "expected_base_commit": "53b052da7b5320e2275a517b94e1bac37393cc40",
+  "category": "Managed multi-tenant security operations | Managed operations | Buyer: MSP or channel partner | Deliverable: Tenant separation, consolidated reporting and escalation model",
+  "purpose": "Turns explicit offline tenant counts into an isolated recipient view or thresholded aggregate with no tenant IDs or underlying case details. No service access or changes."
+}

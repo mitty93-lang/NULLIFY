@@ -734,3 +734,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **MergeRoad (OF-20-07) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/48c0b65bfc2218146d49d26051477ad713a70053/releases/OF-20-07/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/48c0b65bfc2218146d49d26051477ad713a70053/releases/OF-20-07/NULLIFY-OF-20-07-v0.1.0.zip) · 9/9 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.183.json)
+
+- **TenantBrief (OF-19-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/8a58add1c0decef32e4fbe4d8a12f4117ac99b46/releases/OF-19-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/8a58add1c0decef32e4fbe4d8a12f4117ac99b46/releases/OF-19-05/NULLIFY-OF-19-05-v0.1.0.zip) · 9/9 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.184.json)
