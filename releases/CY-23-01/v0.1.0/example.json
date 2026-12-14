@@ -1,0 +1,45 @@
+{
+  "baseline": {
+    "phone": "buildA"
+  },
+  "releases": [
+    {
+      "from": "buildA",
+      "to": "buildB",
+      "from_order": 1,
+      "to_order": 2
+    },
+    {
+      "from": "buildB",
+      "to": "buildC",
+      "from_order": 2,
+      "to_order": 3
+    }
+  ],
+  "events": [
+    {
+      "attempt": "a",
+      "device": "phone",
+      "time": "2026-12-14T03:00:00Z",
+      "from": "buildA",
+      "to": "buildB",
+      "result": "installed"
+    },
+    {
+      "attempt": "b",
+      "device": "phone",
+      "time": "2026-12-14T03:01:00Z",
+      "from": "buildB",
+      "to": "buildC",
+      "result": "download_failed"
+    },
+    {
+      "attempt": "c",
+      "device": "phone",
+      "time": "2026-12-14T03:02:00Z",
+      "from": "buildB",
+      "to": "unexpected",
+      "result": "installed"
+    }
+  ]
+}
