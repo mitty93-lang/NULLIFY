@@ -1,0 +1,22 @@
+{
+  "catalogue_id": "CY-02-03",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T13:16:46.922Z",
+  "scheduled_slot_utc": "2026-12-14T13:15:00Z",
+  "publication_mode": "scheduled continuity",
+  "archive_bytes": 15122,
+  "build_tests": {
+    "passed": 9,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "526985760de96a0b0114b5f9fbd75ac1f438791ec4a1000aca3cc12c7fcddcbf",
+  "archive_git_blob": "395ca5bfd05988d638d2e64ccf802a10006274e3",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/2e6cba8f1301bdeede1f15e0ee0bae66ff588fa1/releases/CY-02-03/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/2e6cba8f1301bdeede1f15e0ee0bae66ff588fa1/releases/CY-02-03/NULLIFY-CY-02-03-v0.1.0.zip",
+  "artifact_commit": "2e6cba8f1301bdeede1f15e0ee0bae66ff588fa1",
+  "catalogue": "catalogue/manifest-v0.1.169.json",
+  "expected_base_commit": "e24fae5d7634777ca341a0a7a29a6c24d6f64c34",
+  "category": "Endpoint detection and response (EDR)",
+  "purpose": "Offline endpoint containment evidence reconciliation using recorded orders, bounded intervals, states and digest references; initial functional coverage."
+}

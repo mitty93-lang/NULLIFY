@@ -674,3 +674,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **BoundaryExport (CY-25-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/dad11cf33f334a3aed5bc3bb3aed3a17c07a0ecd/releases/CY-25-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/dad11cf33f334a3aed5bc3bb3aed3a17c07a0ecd/releases/CY-25-02/NULLIFY-CY-25-02-v0.1.0.zip) · 10/10 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.168.json)
+
+- **ContainReceipt (CY-02-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/2e6cba8f1301bdeede1f15e0ee0bae66ff588fa1/releases/CY-02-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/2e6cba8f1301bdeede1f15e0ee0bae66ff588fa1/releases/CY-02-03/NULLIFY-CY-02-03-v0.1.0.zip) · 9/9 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.169.json)

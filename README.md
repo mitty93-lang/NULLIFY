@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-14 12:57 UTC): BoundaryExport (CY-25-02) v0.1.0.** Generate a typed allowlist preview and digest before sharing structured records across boundaries. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/dad11cf33f334a3aed5bc3bb3aed3a17c07a0ecd/releases/CY-25-02/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/dad11cf33f334a3aed5bc3bb3aed3a17c07a0ecd/releases/CY-25-02/NULLIFY-CY-25-02-v0.1.0.zip) · 10/10 tests passed.
+**Latest verified release at this README update (2026-12-14 13:16 UTC): ContainReceipt (CY-02-03) v0.1.0.** Reconcile endpoint response orders with saved observations without taking action. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/2e6cba8f1301bdeede1f15e0ee0bae66ff588fa1/releases/CY-02-03/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/2e6cba8f1301bdeede1f15e0ee0bae66ff588fa1/releases/CY-02-03/NULLIFY-CY-02-03-v0.1.0.zip) · 9/9 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -1075,4 +1075,10 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **BoundaryExport (CY-25-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/dad11cf33f334a3aed5bc3bb3aed3a17c07a0ecd/releases/CY-25-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/dad11cf33f334a3aed5bc3bb3aed3a17c07a0ecd/releases/CY-25-02/NULLIFY-CY-25-02-v0.1.0.zip) · 10/10 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.168.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.168.json)
+
+**Previously featured release (2026-12-14 12:57 UTC): BoundaryExport (CY-25-02) v0.1.0.** Generate a typed allowlist preview and digest before sharing structured records across boundaries. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/dad11cf33f334a3aed5bc3bb3aed3a17c07a0ecd/releases/CY-25-02/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/dad11cf33f334a3aed5bc3bb3aed3a17c07a0ecd/releases/CY-25-02/NULLIFY-CY-25-02-v0.1.0.zip) · 10/10 tests passed.
+
+- **ContainReceipt (CY-02-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/2e6cba8f1301bdeede1f15e0ee0bae66ff588fa1/releases/CY-02-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/2e6cba8f1301bdeede1f15e0ee0bae66ff588fa1/releases/CY-02-03/NULLIFY-CY-02-03-v0.1.0.zip) · 9/9 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.169.json)
