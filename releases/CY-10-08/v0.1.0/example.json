@@ -1,0 +1,45 @@
+{
+  "as_of": "2026-12-14",
+  "posture": {
+    "as_of": "2026-12-14",
+    "tenants": [
+      {
+        "tenant": "tenant-a",
+        "owner": "cloud-ops",
+        "status": "stale"
+      }
+    ]
+  },
+  "policy": [
+    {
+      "tenant": "tenant-a",
+      "app": "reporting",
+      "scopes": [
+        "reports.read"
+      ],
+      "review_expires": "2026-12-13"
+    }
+  ],
+  "grants": [
+    {
+      "id": "g",
+      "tenant": "tenant-a",
+      "app": "reporting",
+      "scopes": [
+        "reports.read",
+        "files.write"
+      ],
+      "active": true
+    },
+    {
+      "id": "unknown",
+      "tenant": "tenant-b",
+      "app": "reporting",
+      "scopes": [
+        "reports.read",
+        "files.write"
+      ],
+      "active": true
+    }
+  ]
+}
