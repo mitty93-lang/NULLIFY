@@ -1,0 +1,45 @@
+{
+  "as_of": "2026-12-14",
+  "bulletins": [
+    {
+      "publisher": "vendorA",
+      "notice": "noticeA",
+      "revision": 1,
+      "issued": "2026-12-12",
+      "status": "active",
+      "action_ref": "internal/action1"
+    },
+    {
+      "publisher": "vendorA",
+      "notice": "noticeA",
+      "revision": 2,
+      "issued": "2026-12-13",
+      "status": "active",
+      "action_ref": "internal/action2"
+    },
+    {
+      "publisher": "vendorA",
+      "notice": "noticeB",
+      "revision": 1,
+      "issued": "2026-12-12",
+      "status": "withdrawn",
+      "action_ref": "internal/action1"
+    },
+    {
+      "publisher": "vendorB",
+      "notice": "noticeA",
+      "revision": 1,
+      "issued": "2026-12-12",
+      "status": "active",
+      "action_ref": "internal/action1"
+    }
+  ],
+  "acknowledgments": [
+    {
+      "publisher": "vendorA",
+      "notice": "noticeA",
+      "revision": 1,
+      "recorded": "2026-12-12"
+    }
+  ]
+}
