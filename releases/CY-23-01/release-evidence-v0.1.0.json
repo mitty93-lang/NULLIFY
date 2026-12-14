@@ -1,0 +1,22 @@
+{
+  "catalogue_id": "CY-23-01",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T06:27:45.967Z",
+  "scheduled_slot_utc": "2026-12-14T06:26:39Z",
+  "publication_mode": "scheduled primary",
+  "archive_bytes": 14564,
+  "build_tests": {
+    "passed": 10,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "a7fa405a1a934c8a256ef1f9113a3a8d77b9a6957b1577b6d7060b75d63fc9ed",
+  "archive_git_blob": "98501b1023e1baccd2d0ea7458dcbe1ca18d008a",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/37e815c90440e87c17525b8d97b5b4285a909830/releases/CY-23-01/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/37e815c90440e87c17525b8d97b5b4285a909830/releases/CY-23-01/NULLIFY-CY-23-01-v0.1.0.zip",
+  "artifact_commit": "37e815c90440e87c17525b8d97b5b4285a909830",
+  "catalogue": "catalogue/manifest-v0.1.135.json",
+  "expected_base_commit": "661b75654d0f6b94f26355207f8dec93ceba3e6c",
+  "category": "Consumer device protection",
+  "purpose": "Offline update outcome and transition reconciliation using declared device baselines and release maps; initial functional coverage."
+}

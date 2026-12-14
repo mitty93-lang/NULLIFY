@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-14 06:16 UTC): MergerRegistry (CY-20-08) v0.1.0.** Reconcile domain and service ownership before a merger cutover. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/c4cce7d5e38582524e980800e54792240323023d/releases/CY-20-08/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/c4cce7d5e38582524e980800e54792240323023d/releases/CY-20-08/NULLIFY-CY-20-08-v0.1.0.zip) · 9/9 tests passed.
+**Latest verified release at this README update (2026-12-14 06:27 UTC): UpdateTrail (CY-23-01) v0.1.0.** Turn saved device-update attempts into a support timeline against a trusted build list. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/37e815c90440e87c17525b8d97b5b4285a909830/releases/CY-23-01/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/37e815c90440e87c17525b8d97b5b4285a909830/releases/CY-23-01/NULLIFY-CY-23-01-v0.1.0.zip) · 10/10 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -871,4 +871,10 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **MergerRegistry (CY-20-08) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/c4cce7d5e38582524e980800e54792240323023d/releases/CY-20-08/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/c4cce7d5e38582524e980800e54792240323023d/releases/CY-20-08/NULLIFY-CY-20-08-v0.1.0.zip) · 9/9 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.134.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.134.json)
+
+**Previously featured release (2026-12-14 06:16 UTC): MergerRegistry (CY-20-08) v0.1.0.** Reconcile domain and service ownership before a merger cutover. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/c4cce7d5e38582524e980800e54792240323023d/releases/CY-20-08/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/c4cce7d5e38582524e980800e54792240323023d/releases/CY-20-08/NULLIFY-CY-20-08-v0.1.0.zip) · 9/9 tests passed.
+
+- **UpdateTrail (CY-23-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/37e815c90440e87c17525b8d97b5b4285a909830/releases/CY-23-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/37e815c90440e87c17525b8d97b5b4285a909830/releases/CY-23-01/NULLIFY-CY-23-01-v0.1.0.zip) · 10/10 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.135.json)
