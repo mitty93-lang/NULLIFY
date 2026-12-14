@@ -1,0 +1,29 @@
+{
+  "opening": [
+    {
+      "asset": "wallet-record",
+      "custodian": "team-a",
+      "time": "2026-12-14T00:00:00Z"
+    }
+  ],
+  "handoffs": [
+    {
+      "asset": "wallet-record",
+      "receipt": "r1",
+      "from": "team-a",
+      "to": "team-b",
+      "witness_a": "w1",
+      "witness_b": "w2",
+      "time": "2026-12-14T01:00:00Z"
+    },
+    {
+      "asset": "wallet-record",
+      "receipt": "r2",
+      "from": "team-b",
+      "to": "team-c",
+      "witness_a": "team-b",
+      "witness_b": "w2",
+      "time": "2026-12-14T02:00:00Z"
+    }
+  ]
+}
