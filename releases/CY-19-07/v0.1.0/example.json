@@ -1,0 +1,55 @@
+{
+  "as_of": "2026-12-14T03:00:00Z",
+  "owners": [
+    {
+      "app": "desk",
+      "owner": "iam",
+      "limit_minutes": 60
+    }
+  ],
+  "departures": [
+    {
+      "person": "exit-1",
+      "offboarding": "2026-12-14T00:00:00Z",
+      "record": "hr1"
+    }
+  ],
+  "assignments": [
+    {
+      "person": "exit-1",
+      "app": "desk",
+      "grant": "g1",
+      "effect": "privileged"
+    },
+    {
+      "person": "exit-1",
+      "app": "desk",
+      "grant": "g2",
+      "effect": "standard"
+    },
+    {
+      "person": "exit-1",
+      "app": "unmapped",
+      "grant": "g3",
+      "effect": "privileged"
+    }
+  ],
+  "receipts": [
+    {
+      "person": "exit-1",
+      "app": "desk",
+      "grant": "g1",
+      "receipt": "proof",
+      "observed": "2026-12-14T01:00:00Z",
+      "state": "removed"
+    },
+    {
+      "person": "exit-1",
+      "app": "desk",
+      "grant": "g2",
+      "receipt": "before",
+      "observed": "2026-12-13T23:59:00Z",
+      "state": "removed"
+    }
+  ]
+}
