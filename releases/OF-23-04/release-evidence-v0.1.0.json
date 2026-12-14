@@ -1,0 +1,27 @@
+{
+  "catalogue_id": "OF-23-04",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T19:46:37.910Z",
+  "build_tests": {
+    "passed": 4,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "8e9d4dae1e7a3e5744b729547eb666c926fc6318241beda4797ea971b5bdbf69",
+  "archive_git_blob": "36fc28b1bd8dc6e9aee2e261cc0fc5dc850e28f9",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/9942724129114cde481cb4cd20b8206037e55cfe/releases/OF-23-04/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/9942724129114cde481cb4cd20b8206037e55cfe/releases/OF-23-04/NULLIFY-OF-23-04-v0.1.0.zip",
+  "artifact_commit": "9942724129114cde481cb4cd20b8206037e55cfe",
+  "catalogue": "catalogue/manifest-v0.1.195.json",
+  "expected_base_commit": "c4f4f9c03b524819b4ee2510dcd366923a4c4d33",
+  "category": "Home and small-office security setup | Implementation and integration | Buyer: Households and SMB | Deliverable: Configured backups, account security and device inventory",
+  "purpose": "Read-only SQLite backup recovery verification: database integrity and owner-supplied business table counts. Clean isolated workflow accepted 240 expected records and rejected a 239-record backup with verification leaving file bytes unchanged.",
+  "workflow": {
+    "slot": "2026-12-14T19:45:00Z",
+    "sqlite": "3.55.0",
+    "expected": 240,
+    "positive": 240,
+    "negative": 239,
+    "both_verified_unmodified": true
+  }
+}

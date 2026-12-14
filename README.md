@@ -1223,4 +1223,8 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **BoardQuestion (OF-20-09) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/4a306c57e2833794a76f907e9f266d327f0ae67a/releases/OF-20-09/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/4a306c57e2833794a76f907e9f266d327f0ae67a/releases/OF-20-09/NULLIFY-OF-20-09-v0.1.0.zip) · 6/6 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.194.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.194.json)
+
+- **RestoreLedger (OF-23-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/9942724129114cde481cb4cd20b8206037e55cfe/releases/OF-23-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/9942724129114cde481cb4cd20b8206037e55cfe/releases/OF-23-04/NULLIFY-OF-23-04-v0.1.0.zip) · 4/4 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.195.json)
