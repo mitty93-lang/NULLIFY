@@ -1,0 +1,36 @@
+{
+  "window_minutes": 5,
+  "owners": {
+    "x": "soc"
+  },
+  "alerts": [
+    {
+      "id": "a",
+      "asset": "x",
+      "rule": "r",
+      "time": "2026-12-14T01:00:00Z",
+      "severity": 1
+    },
+    {
+      "id": "b",
+      "asset": "x",
+      "rule": "r",
+      "time": "2026-12-14T01:05:00Z",
+      "severity": 3
+    },
+    {
+      "id": "c",
+      "asset": "x",
+      "rule": "r",
+      "time": "2026-12-14T01:06:00Z",
+      "severity": 0
+    },
+    {
+      "id": "d",
+      "asset": "y",
+      "rule": "r",
+      "time": "2026-12-14T01:06:00Z",
+      "severity": 4
+    }
+  ]
+}
