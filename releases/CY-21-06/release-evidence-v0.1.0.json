@@ -1,0 +1,22 @@
+{
+  "catalogue_id": "CY-21-06",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T06:47:43.077Z",
+  "scheduled_slot_utc": "2026-12-14T04:26:39Z",
+  "publication_mode": "verified catch-up",
+  "archive_bytes": 13166,
+  "build_tests": {
+    "passed": 9,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "2a750c1bb1e56813cd05e0f3bf71637d5947b94f390c1d75fd4bd06d4b7be1e8",
+  "archive_git_blob": "0378e888df5241382266501da5bc76fdc050cde2",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/16f487360106a319d4e7eddacd2a641e7714e34a/releases/CY-21-06/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/16f487360106a319d4e7eddacd2a641e7714e34a/releases/CY-21-06/NULLIFY-CY-21-06-v0.1.0.zip",
+  "artifact_commit": "16f487360106a319d4e7eddacd2a641e7714e34a",
+  "catalogue": "catalogue/manifest-v0.1.139.json",
+  "expected_base_commit": "1de9f2a2c99ccb789485ec3a3b2d4087ba46e374",
+  "category": "Incident response tabletop exercises",
+  "purpose": "Offline incident-response tabletop handoff reconciliation and role/deadline scoring; initial functional coverage."
+}
