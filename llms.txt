@@ -486,3 +486,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **AccountSteps (CY-23-09) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/8afb50cf51c955eec029b6e8a400b32477737359/releases/CY-23-09/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/8afb50cf51c955eec029b6e8a400b32477737359/releases/CY-23-09/NULLIFY-CY-23-09-v0.1.0.zip) · 11/11 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.121.json)
+
+- **RestartWaves (CY-15-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/c17fe751b1394b8e20d345a3b511d73fbe74949d/releases/CY-15-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/c17fe751b1394b8e20d345a3b511d73fbe74949d/releases/CY-15-06/NULLIFY-CY-15-06-v0.1.0.zip) · 11/11 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.122.json)

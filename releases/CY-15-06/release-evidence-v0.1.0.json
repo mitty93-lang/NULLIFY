@@ -1,0 +1,22 @@
+{
+  "catalogue_id": "CY-15-06",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T05:36:10.132Z",
+  "scheduled_slot_utc": "2026-12-14T01:26:39Z",
+  "publication_mode": "verified catch-up",
+  "archive_bytes": 13814,
+  "build_tests": {
+    "passed": 11,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "395afa8bef4261c5343b9063eeda68f5cb13d54dceac218ca73a0eb82202d2d1",
+  "archive_git_blob": "b22fe50b1c53dbe010e8f775208308f5c7d65fec",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/c17fe751b1394b8e20d345a3b511d73fbe74949d/releases/CY-15-06/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/c17fe751b1394b8e20d345a3b511d73fbe74949d/releases/CY-15-06/NULLIFY-CY-15-06-v0.1.0.zip",
+  "artifact_commit": "c17fe751b1394b8e20d345a3b511d73fbe74949d",
+  "catalogue": "catalogue/manifest-v0.1.122.json",
+  "expected_base_commit": "24d67fdd2d70110fd9ac1adfb6475ab621746c47",
+  "category": "Ransomware response and recovery services",
+  "purpose": "Offline ransomware recovery sequencing with prerequisite validation, clearance propagation and capacity-limited waves; initial functional coverage."
+}
