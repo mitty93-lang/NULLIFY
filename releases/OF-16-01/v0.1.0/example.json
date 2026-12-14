@@ -1,0 +1,28 @@
+{
+  "as_of": "2026-12-14",
+  "calendar_id": "synthicsoft-demo",
+  "horizon_days": 10,
+  "controls": [
+    {
+      "control": "backup",
+      "owner": "ops",
+      "opening_due": "2026-12-01",
+      "cadence_days": 7,
+      "last_review": "2026-11-28"
+    },
+    {
+      "control": "review",
+      "owner": "ops",
+      "opening_due": "2026-12-01",
+      "cadence_days": 7,
+      "last_review": "2026-12-07"
+    },
+    {
+      "control": "pending",
+      "owner": "ops",
+      "opening_due": "2026-12-25",
+      "cadence_days": 7,
+      "last_review": null
+    }
+  ]
+}
