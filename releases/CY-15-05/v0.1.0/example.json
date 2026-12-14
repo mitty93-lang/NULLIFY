@@ -1,0 +1,43 @@
+{
+  "tolerance_seconds": 60,
+  "mail": [
+    {
+      "record": "mail-a",
+      "trace": "gateway-message-1",
+      "time": "2026-12-14T02:00:00Z",
+      "evidence_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "record": "mail-b",
+      "trace": "gateway-message-2",
+      "time": "2026-12-14T02:00:00Z",
+      "evidence_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "record": "mail-c",
+      "trace": "gateway-message-3",
+      "time": "2026-12-14T02:00:00Z",
+      "evidence_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    }
+  ],
+  "network": [
+    {
+      "record": "net-a",
+      "trace": "gateway-message-1",
+      "time": "2026-12-13T20:01:00-06:00",
+      "evidence_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "record": "net-b",
+      "trace": "gateway-message-2",
+      "time": "2026-12-14T02:00:15Z",
+      "evidence_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "record": "net-c",
+      "trace": "gateway-message-2",
+      "time": "2026-12-14T02:00:30Z",
+      "evidence_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    }
+  ]
+}
