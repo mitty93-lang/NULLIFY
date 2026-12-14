@@ -1,0 +1,53 @@
+{
+  "criteria": [
+    {
+      "id": "audit-logs",
+      "weight": 3,
+      "minimum": 60,
+      "required": true
+    },
+    {
+      "id": "export",
+      "weight": 2,
+      "minimum": 0,
+      "required": false
+    }
+  ],
+  "offers": [
+    {
+      "id": "alpha",
+      "evidence": [
+        {
+          "criterion": "audit-logs",
+          "score": 90,
+          "receipt": "audit-a"
+        }
+      ]
+    },
+    {
+      "id": "beta",
+      "evidence": [
+        {
+          "criterion": "audit-logs",
+          "score": 60,
+          "receipt": "audit-b"
+        },
+        {
+          "criterion": "export",
+          "score": 40,
+          "receipt": "export-b"
+        }
+      ]
+    },
+    {
+      "id": "blocked",
+      "evidence": [
+        {
+          "criterion": "export",
+          "score": 100,
+          "receipt": "exp-c"
+        }
+      ]
+    }
+  ]
+}
