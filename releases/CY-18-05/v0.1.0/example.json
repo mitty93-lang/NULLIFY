@@ -1,0 +1,45 @@
+{
+  "as_of": "2026-12-14",
+  "register": [
+    {
+      "agent": "assistant",
+      "tool": "casebook",
+      "operation": "draft",
+      "effect": "write",
+      "owner": "case-team",
+      "approval": "change1",
+      "expires": "2026-12-16",
+      "min_reviewers": 2
+    }
+  ],
+  "assignments": [
+    {
+      "id": "good",
+      "agent": "assistant",
+      "tool": "casebook",
+      "operation": "draft",
+      "effect": "write",
+      "owner": "case-team",
+      "approval": "change1",
+      "reviewers": [
+        "review1",
+        "review2"
+      ],
+      "effective_until": "2026-12-16"
+    },
+    {
+      "id": "review",
+      "agent": "assistant",
+      "tool": "casebook",
+      "operation": "draft",
+      "effect": "write",
+      "owner": "case-team",
+      "approval": "change1",
+      "reviewers": [
+        "case-team",
+        "review1"
+      ],
+      "effective_until": "2026-12-17"
+    }
+  ]
+}
