@@ -574,3 +574,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **CustodyHandoff (CY-24-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/9911658ca543a2e33b55a44ce3ca34eb2ac00260/releases/CY-24-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/9911658ca543a2e33b55a44ce3ca34eb2ac00260/releases/CY-24-03/NULLIFY-CY-24-03-v0.1.0.zip) · 9/9 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.143.json)
+
+- **DeskGuard (CY-23-08) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/dfa9b85004423e4802a461e37342b57badf8f5b9/releases/CY-23-08/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/dfa9b85004423e4802a461e37342b57badf8f5b9/releases/CY-23-08/NULLIFY-CY-23-08-v0.1.0.zip) · 9/9 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.144.json)

@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-14 06:59 UTC): CustodyHandoff (CY-24-03) v0.1.0.** Reconcile digital-asset custody records without handling funds or keys. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/9911658ca543a2e33b55a44ce3ca34eb2ac00260/releases/CY-24-03/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/9911658ca543a2e33b55a44ce3ca34eb2ac00260/releases/CY-24-03/NULLIFY-CY-24-03-v0.1.0.zip) · 9/9 tests passed.
+**Latest verified release at this README update (2026-12-14 07:19 UTC): DeskGuard (CY-23-08) v0.1.0.** Hand off documented payment questions and account recovery cases together. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/dfa9b85004423e4802a461e37342b57badf8f5b9/releases/CY-23-08/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/dfa9b85004423e4802a461e37342b57badf8f5b9/releases/CY-23-08/NULLIFY-CY-23-08-v0.1.0.zip) · 9/9 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -925,4 +925,10 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **CustodyHandoff (CY-24-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/9911658ca543a2e33b55a44ce3ca34eb2ac00260/releases/CY-24-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/9911658ca543a2e33b55a44ce3ca34eb2ac00260/releases/CY-24-03/NULLIFY-CY-24-03-v0.1.0.zip) · 9/9 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.143.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.143.json)
+
+**Previously featured release (2026-12-14 06:59 UTC): CustodyHandoff (CY-24-03) v0.1.0.** Reconcile digital-asset custody records without handling funds or keys. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/9911658ca543a2e33b55a44ce3ca34eb2ac00260/releases/CY-24-03/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/9911658ca543a2e33b55a44ce3ca34eb2ac00260/releases/CY-24-03/NULLIFY-CY-24-03-v0.1.0.zip) · 9/9 tests passed.
+
+- **DeskGuard (CY-23-08) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/dfa9b85004423e4802a461e37342b57badf8f5b9/releases/CY-23-08/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/dfa9b85004423e4802a461e37342b57badf8f5b9/releases/CY-23-08/NULLIFY-CY-23-08-v0.1.0.zip) · 9/9 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.144.json)

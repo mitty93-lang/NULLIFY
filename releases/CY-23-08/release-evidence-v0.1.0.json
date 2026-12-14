@@ -1,0 +1,29 @@
+{
+  "catalogue_id": "CY-23-08",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T07:19:01.411Z",
+  "scheduled_slot_utc": "2026-12-14T07:15:00Z",
+  "publication_mode": "scheduled continuity",
+  "integration": {
+    "upstream": [
+      "CY-06-04 VendorCallback",
+      "CY-23-09 AccountSteps"
+    ],
+    "actual_combined_cases": 1
+  },
+  "archive_bytes": 13436,
+  "build_tests": {
+    "passed": 9,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "0d5b85838d694e5c202881f1b33fea7b65954beb48e468f28a41f392a07e54aa",
+  "archive_git_blob": "d9f6c806250fe78e797976d4cf4eb59df25a71cc",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/dfa9b85004423e4802a461e37342b57badf8f5b9/releases/CY-23-08/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/dfa9b85004423e4802a461e37342b57badf8f5b9/releases/CY-23-08/NULLIFY-CY-23-08-v0.1.0.zip",
+  "artifact_commit": "dfa9b85004423e4802a461e37342b57badf8f5b9",
+  "catalogue": "catalogue/manifest-v0.1.144.json",
+  "expected_base_commit": "2993ad1b2caf9e2cce14fe76d8a335e57242644f",
+  "category": "Small-business security bundles",
+  "purpose": "Offline integration of defensive small-business finance and account-recovery workflows with explicit record linking; initial functional coverage."
+}
