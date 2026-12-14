@@ -1,0 +1,29 @@
+{
+  "catalogue_id": "CY-19-03",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T09:58:10.752Z",
+  "scheduled_slot_utc": "2026-12-14T09:56:39Z",
+  "publication_mode": "scheduled primary",
+  "integration": {
+    "upstream": [
+      "CY-12-08 CaseFold"
+    ],
+    "overdue": 2,
+    "uncovered": 1
+  },
+  "archive_bytes": 14550,
+  "build_tests": {
+    "passed": 9,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "31395ebe4c9626ec6954820d2c2338da1a70f5fbc0eec7ae006588ec73c9fb90",
+  "archive_git_blob": "8c6a7d0de8b2298cba6daac987bb143b11b6878f",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/e53ca7f43d4c6ee02835338b30e79908bc0a9b60/releases/CY-19-03/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/e53ca7f43d4c6ee02835338b30e79908bc0a9b60/releases/CY-19-03/NULLIFY-CY-19-03-v0.1.0.zip",
+  "artifact_commit": "e53ca7f43d4c6ee02835338b30e79908bc0a9b60",
+  "catalogue": "catalogue/manifest-v0.1.156.json",
+  "expected_base_commit": "594616022a0808586d354656ebb12ca7e2e0bc08",
+  "category": "Co-managed SOC and SOC-as-a-service",
+  "purpose": "Offline co-managed SOC handoff integration, shift coverage and receipt reconciliation; initial functional coverage."
+}

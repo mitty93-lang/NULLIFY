@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-14 09:44 UTC): DisclosureClock (CY-09-09) v0.1.0.** Track coordinated disclosure response targets without handling submitted technical content. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/446dc05fdbebea7b49631a5985c3bafaf3111ceb/releases/CY-09-09/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/446dc05fdbebea7b49631a5985c3bafaf3111ceb/releases/CY-09-09/NULLIFY-CY-09-09-v0.1.0.zip) · 9/9 tests passed.
+**Latest verified release at this README update (2026-12-14 09:58 UTC): DutyBridge (CY-19-03) v0.1.0.** Reconcile current SOC staffing with case acknowledgments before shift handoff. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/e53ca7f43d4c6ee02835338b30e79908bc0a9b60/releases/CY-19-03/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/e53ca7f43d4c6ee02835338b30e79908bc0a9b60/releases/CY-19-03/NULLIFY-CY-19-03-v0.1.0.zip) · 9/9 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -997,4 +997,10 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **DisclosureClock (CY-09-09) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/446dc05fdbebea7b49631a5985c3bafaf3111ceb/releases/CY-09-09/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/446dc05fdbebea7b49631a5985c3bafaf3111ceb/releases/CY-09-09/NULLIFY-CY-09-09-v0.1.0.zip) · 9/9 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.155.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.155.json)
+
+**Previously featured release (2026-12-14 09:44 UTC): DisclosureClock (CY-09-09) v0.1.0.** Track coordinated disclosure response targets without handling submitted technical content. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/446dc05fdbebea7b49631a5985c3bafaf3111ceb/releases/CY-09-09/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/446dc05fdbebea7b49631a5985c3bafaf3111ceb/releases/CY-09-09/NULLIFY-CY-09-09-v0.1.0.zip) · 9/9 tests passed.
+
+- **DutyBridge (CY-19-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/e53ca7f43d4c6ee02835338b30e79908bc0a9b60/releases/CY-19-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/e53ca7f43d4c6ee02835338b30e79908bc0a9b60/releases/CY-19-03/NULLIFY-CY-19-03-v0.1.0.zip) · 9/9 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.156.json)

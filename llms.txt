@@ -622,3 +622,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **DisclosureClock (CY-09-09) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/446dc05fdbebea7b49631a5985c3bafaf3111ceb/releases/CY-09-09/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/446dc05fdbebea7b49631a5985c3bafaf3111ceb/releases/CY-09-09/NULLIFY-CY-09-09-v0.1.0.zip) · 9/9 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.155.json)
+
+- **DutyBridge (CY-19-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/e53ca7f43d4c6ee02835338b30e79908bc0a9b60/releases/CY-19-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/e53ca7f43d4c6ee02835338b30e79908bc0a9b60/releases/CY-19-03/NULLIFY-CY-19-03-v0.1.0.zip) · 9/9 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.156.json)
