@@ -1,0 +1,8 @@
+{
+  "dependencies": [],
+  "id": "CY-11-01",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "name": "ColumnSignal",
+  "tests": 17,
+  "version": "0.1.0"
+}
