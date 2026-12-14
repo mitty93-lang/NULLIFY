@@ -1,0 +1,20 @@
+{
+  "registry": [
+    {
+      "vendor": "v",
+      "domains": [
+        "vendor.example"
+      ],
+      "destination": "tokenOriginal"
+    }
+  ],
+  "requests": [
+    {
+      "request": "r",
+      "vendor": "v",
+      "sender": "vendor.example",
+      "reply": "reply.example",
+      "destination": "tokenNew"
+    }
+  ]
+}
