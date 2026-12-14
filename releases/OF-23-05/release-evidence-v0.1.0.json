@@ -1,0 +1,19 @@
+{
+  "catalogue_id": "OF-23-05",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T19:17:34.123Z",
+  "build_tests": {
+    "passed": 6,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "30645f358c6983214d20923e45edef56673bd011c32368b48324a5b50d782216",
+  "archive_git_blob": "85e91852f5f3e000d8ac3f3b67db9b249163edbd",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/d1cbab08355c04c19c1cb593b220f0010a95ca9c/releases/OF-23-05/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/d1cbab08355c04c19c1cb593b220f0010a95ca9c/releases/OF-23-05/NULLIFY-OF-23-05-v0.1.0.zip",
+  "artifact_commit": "d1cbab08355c04c19c1cb593b220f0010a95ca9c",
+  "catalogue": "catalogue/manifest-v0.1.193.json",
+  "expected_base_commit": "fba6c0881286591439e2931251bf62f7a02e7ff2",
+  "category": "Small-business security training | Training and exercises | Buyer: Owner and staff | Deliverable: Staff sessions, role-specific guidance and completion tracking",
+  "purpose": "Offline role-based training assignment and renewal review, based on saved versions and completion records. No communications or live activity."
+}
