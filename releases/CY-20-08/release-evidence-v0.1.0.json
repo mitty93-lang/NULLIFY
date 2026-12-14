@@ -1,0 +1,22 @@
+{
+  "catalogue_id": "CY-20-08",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T06:16:45.694Z",
+  "scheduled_slot_utc": "2026-12-14T03:45:00Z",
+  "publication_mode": "verified catch-up",
+  "archive_bytes": 13438,
+  "build_tests": {
+    "passed": 9,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "fe9d606c616c10a93f90758bfa22d254e72a03f48b0366c69de1ba9bd51d8610",
+  "archive_git_blob": "ed489ea936713758e7f29636c366bf474da1f08b",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/c4cce7d5e38582524e980800e54792240323023d/releases/CY-20-08/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/c4cce7d5e38582524e980800e54792240323023d/releases/CY-20-08/NULLIFY-CY-20-08-v0.1.0.zip",
+  "artifact_commit": "c4cce7d5e38582524e980800e54792240323023d",
+  "catalogue": "catalogue/manifest-v0.1.134.json",
+  "expected_base_commit": "67e653e33557228813071d27269c3389e64080c7",
+  "category": "Due diligence and merger integration",
+  "purpose": "Offline two-party inventory reconciliation and written ownership decision matching; initial functional coverage."
+}

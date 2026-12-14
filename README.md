@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-14 06:16 UTC): CaseFold (CY-12-08) v0.1.0.** Turn repeated alerts into stable review cases with owners and preserved alert IDs. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/bd2c531b47a15f5cb723316ce4b824a4ffd33c5e/releases/CY-12-08/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/bd2c531b47a15f5cb723316ce4b824a4ffd33c5e/releases/CY-12-08/NULLIFY-CY-12-08-v0.1.0.zip) · 9/9 tests passed.
+**Latest verified release at this README update (2026-12-14 06:16 UTC): MergerRegistry (CY-20-08) v0.1.0.** Reconcile domain and service ownership before a merger cutover. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/c4cce7d5e38582524e980800e54792240323023d/releases/CY-20-08/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/c4cce7d5e38582524e980800e54792240323023d/releases/CY-20-08/NULLIFY-CY-20-08-v0.1.0.zip) · 9/9 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -865,4 +865,10 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **CaseFold (CY-12-08) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/bd2c531b47a15f5cb723316ce4b824a4ffd33c5e/releases/CY-12-08/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/bd2c531b47a15f5cb723316ce4b824a4ffd33c5e/releases/CY-12-08/NULLIFY-CY-12-08-v0.1.0.zip) · 9/9 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.133.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.133.json)
+
+**Previously featured release (2026-12-14 06:16 UTC): CaseFold (CY-12-08) v0.1.0.** Turn repeated alerts into stable review cases with owners and preserved alert IDs. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/bd2c531b47a15f5cb723316ce4b824a4ffd33c5e/releases/CY-12-08/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/bd2c531b47a15f5cb723316ce4b824a4ffd33c5e/releases/CY-12-08/NULLIFY-CY-12-08-v0.1.0.zip) · 9/9 tests passed.
+
+- **MergerRegistry (CY-20-08) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/c4cce7d5e38582524e980800e54792240323023d/releases/CY-20-08/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/c4cce7d5e38582524e980800e54792240323023d/releases/CY-20-08/NULLIFY-CY-20-08-v0.1.0.zip) · 9/9 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.134.json)

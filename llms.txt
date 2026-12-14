@@ -534,3 +534,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **CaseFold (CY-12-08) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/bd2c531b47a15f5cb723316ce4b824a4ffd33c5e/releases/CY-12-08/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/bd2c531b47a15f5cb723316ce4b824a4ffd33c5e/releases/CY-12-08/NULLIFY-CY-12-08-v0.1.0.zip) · 9/9 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.133.json)
+
+- **MergerRegistry (CY-20-08) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/c4cce7d5e38582524e980800e54792240323023d/releases/CY-20-08/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/c4cce7d5e38582524e980800e54792240323023d/releases/CY-20-08/NULLIFY-CY-20-08-v0.1.0.zip) · 9/9 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.134.json)
