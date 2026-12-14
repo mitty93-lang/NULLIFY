@@ -1,0 +1,38 @@
+{
+  "dispatch": {
+    "work": [
+      {
+        "control": "volume-backup",
+        "asset": "acct/volume",
+        "issue": "stale",
+        "owner": "infra",
+        "due": "2026-12-13",
+        "state": "overdue",
+        "observations": 1
+      }
+    ]
+  },
+  "renewal": {
+    "tasks": [
+      {
+        "reason": "expired",
+        "identity": "service",
+        "credential": "record",
+        "days_to_expiry": -3
+      },
+      {
+        "reason": "owner_missing",
+        "identity": "new-service",
+        "credential": null,
+        "days_to_expiry": null
+      }
+    ]
+  },
+  "known": [
+    {
+      "key": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "ticket": "prior-case",
+      "state": "open"
+    }
+  ]
+}
