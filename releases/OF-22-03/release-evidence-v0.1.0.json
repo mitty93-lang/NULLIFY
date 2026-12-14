@@ -1,0 +1,22 @@
+{
+  "catalogue_id": "OF-22-03",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T17:45:37.288Z",
+  "scheduled_slot_utc": "2026-12-14T17:45:00Z",
+  "publication_mode": "scheduled continuity",
+  "archive_bytes": 15151,
+  "build_tests": {
+    "passed": 8,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "41de8d0e1304b91bc6fc759b1d0f2f930c5a8df188013ddc07a7209d0b79466c",
+  "archive_git_blob": "de795fbf703f50bb7dd8f7bf582ca7def8231895",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/d480f8d1c4e48b59f5770e3af42420fab1ecc7db/releases/OF-22-03/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/d480f8d1c4e48b59f5770e3af42420fab1ecc7db/releases/OF-22-03/NULLIFY-OF-22-03-v0.1.0.zip",
+  "artifact_commit": "d480f8d1c4e48b59f5770e3af42420fab1ecc7db",
+  "catalogue": "catalogue/manifest-v0.1.187.json",
+  "expected_base_commit": "d307b2ebc874f49acf1d2e0ea2f63c91bd373583",
+  "category": "Cyber insurance brokerage and placement | Insurance, risk transfer and distribution | Buyer: Risk and finance | Deliverable: Carrier comparison, placement documentation and renewal timeline",
+  "purpose": "Offline calendar-day deadline reconciliation and completion-record tracking for approved renewal inputs. No interpretation, brokerage or communication."
+}

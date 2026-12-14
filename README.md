@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-14 17:26 UTC): BoundaryDocket (OF-25-01) v0.1.0.** See which cloud controls have evidence for the actual authorization boundary before review. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/d3e9eea63d1fc4e8f5efd33bba95fe6831fca9ca/releases/OF-25-01/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/d3e9eea63d1fc4e8f5efd33bba95fe6831fca9ca/releases/OF-25-01/NULLIFY-OF-25-01-v0.1.0.zip) · 9/9 tests passed.
+**Latest verified release at this README update (2026-12-14 17:45 UTC): RenewalDesk (OF-22-03) v0.1.0.** Track the paperwork and internal reviews due before a commercial cyber policy renewal. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/d480f8d1c4e48b59f5770e3af42420fab1ecc7db/releases/OF-22-03/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/d480f8d1c4e48b59f5770e3af42420fab1ecc7db/releases/OF-22-03/NULLIFY-OF-22-03-v0.1.0.zip) · 8/8 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -1183,4 +1183,10 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **BoundaryDocket (OF-25-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/d3e9eea63d1fc4e8f5efd33bba95fe6831fca9ca/releases/OF-25-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/d3e9eea63d1fc4e8f5efd33bba95fe6831fca9ca/releases/OF-25-01/NULLIFY-OF-25-01-v0.1.0.zip) · 9/9 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.186.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.186.json)
+
+**Previously featured release (2026-12-14 17:26 UTC): BoundaryDocket (OF-25-01) v0.1.0.** See which cloud controls have evidence for the actual authorization boundary before review. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/d3e9eea63d1fc4e8f5efd33bba95fe6831fca9ca/releases/OF-25-01/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/d3e9eea63d1fc4e8f5efd33bba95fe6831fca9ca/releases/OF-25-01/NULLIFY-OF-25-01-v0.1.0.zip) · 9/9 tests passed.
+
+- **RenewalDesk (OF-22-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/d480f8d1c4e48b59f5770e3af42420fab1ecc7db/releases/OF-22-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/d480f8d1c4e48b59f5770e3af42420fab1ecc7db/releases/OF-22-03/NULLIFY-OF-22-03-v0.1.0.zip) · 8/8 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.187.json)
