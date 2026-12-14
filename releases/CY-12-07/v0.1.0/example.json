@@ -1,0 +1,101 @@
+{
+  "as_of": "2026-12-14",
+  "policy": {
+    "min_days": 5,
+    "max_age_days": 14,
+    "minimum_delta": 3,
+    "deviation_factor": 3
+  },
+  "history": [
+    {
+      "principal": "workerA",
+      "metric": "job-start",
+      "count": 9,
+      "complete": true,
+      "date": "2026-12-01"
+    },
+    {
+      "principal": "workerA",
+      "metric": "job-start",
+      "count": 10,
+      "complete": true,
+      "date": "2026-12-02"
+    },
+    {
+      "principal": "workerA",
+      "metric": "job-start",
+      "count": 10,
+      "complete": true,
+      "date": "2026-12-03"
+    },
+    {
+      "principal": "workerA",
+      "metric": "job-start",
+      "count": 11,
+      "complete": true,
+      "date": "2026-12-04"
+    },
+    {
+      "principal": "workerA",
+      "metric": "job-start",
+      "count": 90,
+      "complete": true,
+      "date": "2026-12-05"
+    },
+    {
+      "principal": "workerB",
+      "metric": "job-start",
+      "count": 4,
+      "complete": true,
+      "date": "2026-12-01"
+    },
+    {
+      "principal": "workerB",
+      "metric": "job-start",
+      "count": 4,
+      "complete": true,
+      "date": "2026-12-02"
+    },
+    {
+      "principal": "workerB",
+      "metric": "job-start",
+      "count": 4,
+      "complete": true,
+      "date": "2026-12-03"
+    },
+    {
+      "principal": "workerB",
+      "metric": "job-start",
+      "count": 4,
+      "complete": true,
+      "date": "2026-12-04"
+    },
+    {
+      "principal": "workerB",
+      "metric": "job-start",
+      "count": 4,
+      "complete": true,
+      "date": "2026-12-05"
+    }
+  ],
+  "today": [
+    {
+      "principal": "workerA",
+      "metric": "job-start",
+      "count": 17,
+      "complete": true
+    },
+    {
+      "principal": "workerB",
+      "metric": "job-start",
+      "count": 0,
+      "complete": false
+    },
+    {
+      "principal": "workerC",
+      "metric": "job-start",
+      "count": 1,
+      "complete": true
+    }
+  ]
+}
