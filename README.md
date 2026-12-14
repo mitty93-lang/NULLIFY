@@ -1227,4 +1227,8 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **RestoreLedger (OF-23-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/9942724129114cde481cb4cd20b8206037e55cfe/releases/OF-23-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/9942724129114cde481cb4cd20b8206037e55cfe/releases/OF-23-04/NULLIFY-OF-23-04-v0.1.0.zip) · 4/4 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.195.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.195.json)
+
+- **PolicyDiffGate (CY-03-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/e8945d170fa3f7378cdf785b24c41852e913b51e/releases/CY-03-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/e8945d170fa3f7378cdf785b24c41852e913b51e/releases/CY-03-01/NULLIFY-CY-03-01-v0.1.0.zip) · 4/4 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.196.json)

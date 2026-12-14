@@ -1,0 +1,26 @@
+{
+  "catalogue_id": "CY-03-01",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T19:58:45.968Z",
+  "build_tests": {
+    "passed": 4,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "cdd202db1b9228187993661bb3dd51379085225bc4632df9ac09062e044b6c84",
+  "archive_git_blob": "edb6c6e3ea10dc9ddae8d46cbc5ff06035cc0b09",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/e8945d170fa3f7378cdf785b24c41852e913b51e/releases/CY-03-01/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/e8945d170fa3f7378cdf785b24c41852e913b51e/releases/CY-03-01/NULLIFY-CY-03-01-v0.1.0.zip",
+  "artifact_commit": "e8945d170fa3f7378cdf785b24c41852e913b51e",
+  "catalogue": "catalogue/manifest-v0.1.196.json",
+  "expected_base_commit": "a9b552e6c4db684360fe72687d8cd88cffb69788",
+  "category": "Firewall and next-generation firewall",
+  "purpose": "First-match abstract firewall policy review against a complete approved expectation matrix, no targets or execution. Clean CLI workflow approves nine valid decisions and rejects unexpected allow and deny changes.",
+  "workflow": {
+    "slot": "2026-12-14T19:56:39Z",
+    "cells": 9,
+    "positive_mismatches": 0,
+    "negative_mismatches": 2,
+    "inputs_unchanged": true
+  }
+}
