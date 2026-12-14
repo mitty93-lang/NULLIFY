@@ -1247,4 +1247,8 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **FeedAccept (OF-12-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/86423c01e34adaf0a6e22c726fc9d7999c41b197/releases/OF-12-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/86423c01e34adaf0a6e22c726fc9d7999c41b197/releases/OF-12-02/NULLIFY-OF-12-02-v0.1.0.zip) · 3/3 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.200.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.200.json)
+
+- **FilterDrift (OF-03-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/0634677727159b010e6e95b571a5185880a82a4e/releases/OF-03-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/0634677727159b010e6e95b571a5185880a82a4e/releases/OF-03-05/NULLIFY-OF-03-05-v0.1.0.zip) · 3/3 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.201.json)
