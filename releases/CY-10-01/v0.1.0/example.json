@@ -1,0 +1,24 @@
+{
+  "as_of": "2026-12-14",
+  "max_backup_age_days": 7,
+  "volumes": [
+    {
+      "account": "sandbox",
+      "volume": "a",
+      "encrypted": true,
+      "latest_backup": "2026-12-07"
+    },
+    {
+      "account": "sandbox",
+      "volume": "b",
+      "encrypted": false,
+      "latest_backup": "2026-12-01"
+    },
+    {
+      "account": "sandbox",
+      "volume": "c",
+      "encrypted": null,
+      "latest_backup": null
+    }
+  ]
+}
