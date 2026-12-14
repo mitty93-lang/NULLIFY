@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-04-06",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T22:58:16.541Z",
+  "build_tests": {
+    "passed": 3,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "ee64d60bf1208a23b1db1a98e50fbeba5aacf1bc67ccffcc70ac8a512dc9dd00",
+  "archive_git_blob": "45626913ae20ad6fb887bfcdb10a2ee8d916aed8",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/f58be10b5b7a5d0de79bd2b91fe9d52c93cd45b9/releases/OF-04-06/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/f58be10b5b7a5d0de79bd2b91fe9d52c93cd45b9/releases/OF-04-06/NULLIFY-OF-04-06-v0.1.0.zip",
+  "artifact_commit": "f58be10b5b7a5d0de79bd2b91fe9d52c93cd45b9",
+  "catalogue": "catalogue/manifest-v0.1.207.json",
+  "expected_base_commit": "33b8e194f8e998f4e055baea228f597d0e7518cc",
+  "category": "Managed access reviews | Managed operations | Buyer: Identity governance | Deliverable: Certification campaigns, reviewer decisions and audit evidence",
+  "purpose": "Offline access certification campaign readiness driven by exact approved reviewers, saved decisions, and expiry evidence. No system operations.",
+  "workflow": {
+    "slot": "2026-12-14T22:56:39Z",
+    "positive_closed": 20,
+    "negative_held": 3,
+    "isolated_cli": true
+  }
+}
