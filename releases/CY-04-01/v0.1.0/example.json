@@ -1,0 +1,59 @@
+{
+  "as_of": "2026-12-14",
+  "max_age_days": 2,
+  "plan": [
+    {
+      "app": "portal",
+      "owner": "apps",
+      "revision": "c2",
+      "cohorts": [
+        "staff",
+        "service-desk"
+      ],
+      "recovery_required": true
+    },
+    {
+      "app": "tracker",
+      "owner": "ops",
+      "revision": "c3",
+      "cohorts": [
+        "staff"
+      ],
+      "recovery_required": false
+    }
+  ],
+  "checks": [
+    {
+      "app": "portal",
+      "cohort": "staff",
+      "revision": "c2",
+      "observed": "2026-12-14",
+      "result": "passed",
+      "receipt": "r1"
+    },
+    {
+      "app": "portal",
+      "cohort": "service-desk",
+      "revision": "c1",
+      "observed": "2026-12-14",
+      "result": "passed",
+      "receipt": "old"
+    },
+    {
+      "app": "portal",
+      "cohort": "recovery",
+      "revision": "c2",
+      "observed": "2026-12-10",
+      "result": "passed",
+      "receipt": "recovery"
+    },
+    {
+      "app": "tracker",
+      "cohort": "staff",
+      "revision": "c3",
+      "observed": "2026-12-14",
+      "result": "passed",
+      "receipt": "r2"
+    }
+  ]
+}
