@@ -1,0 +1,48 @@
+{
+  "as_of": "2026-12-14",
+  "max_age_days": 1,
+  "locations": [
+    {
+      "dataset": "customers",
+      "provider": "alpha",
+      "account": "shared",
+      "snapshot": "week1"
+    },
+    {
+      "dataset": "unscanned",
+      "provider": "alpha",
+      "account": "shared",
+      "snapshot": "week1"
+    }
+  ],
+  "cloud": {
+    "accounts": [
+      {
+        "provider": "alpha",
+        "account": "shared",
+        "issues": [
+          "logging_disabled"
+        ]
+      }
+    ]
+  },
+  "scans": [
+    {
+      "dataset": "customers",
+      "snapshot": "week1",
+      "scanned": "2026-12-13",
+      "report": {
+        "rows": 1,
+        "columns": [
+          {
+            "column": 1,
+            "shapes": {
+              "email_like": 1
+            }
+          }
+        ],
+        "matched_cells": 1
+      }
+    }
+  ]
+}
