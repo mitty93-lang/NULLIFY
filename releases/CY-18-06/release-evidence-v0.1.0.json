@@ -1,0 +1,22 @@
+{
+  "catalogue_id": "CY-18-06",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T15:47:06.138Z",
+  "scheduled_slot_utc": "2026-12-14T15:45:00Z",
+  "publication_mode": "scheduled continuity",
+  "archive_bytes": 14675,
+  "build_tests": {
+    "passed": 9,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "314b3b2685f2a08cdc2354296f51b0937b513a3f2312375f61a8b1a864e8903e",
+  "archive_git_blob": "560b2e641f5bcf139979c740c5f71c84d0a10e2e",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/227706e9db18d7c5298d9014ca6f3cce6d5f1ad0/releases/CY-18-06/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/227706e9db18d7c5298d9014ca6f3cce6d5f1ad0/releases/CY-18-06/NULLIFY-CY-18-06-v0.1.0.zip",
+  "artifact_commit": "227706e9db18d7c5298d9014ca6f3cce6d5f1ad0",
+  "catalogue": "catalogue/manifest-v0.1.179.json",
+  "expected_base_commit": "6339f1dd344d377a246fbc1ddb17aa0968e16a06",
+  "category": "AI security evaluations and defensive assurance",
+  "purpose": "Offline aggregate metrics, Wilson intervals and defensive-assurance thresholds without model or trial content access; initial functional coverage."
+}
