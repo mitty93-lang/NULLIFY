@@ -1235,4 +1235,8 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **BaselineRollout (OF-02-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/dac98c620aeead593554e0a27d1b80d79a236d38/releases/OF-02-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/dac98c620aeead593554e0a27d1b80d79a236d38/releases/OF-02-02/NULLIFY-OF-02-02-v0.1.0.zip) · 4/4 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.197.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.197.json)
+
+- **TransitionLane (OF-11-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/ada735c86955b18c9de4a570144d2f6900cb73de/releases/OF-11-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/ada735c86955b18c9de4a570144d2f6900cb73de/releases/OF-11-04/NULLIFY-OF-11-04-v0.1.0.zip) · 3/3 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.198.json)

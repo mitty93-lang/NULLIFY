@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-11-04",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T20:26:05.314Z",
+  "build_tests": {
+    "passed": 3,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "c107b483de266884d103b56adfa0880cc356878ff98abe9817c8eda340266af2",
+  "archive_git_blob": "f9b98d32665d18ea3c83b95e08ec4493a64072dc",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/ada735c86955b18c9de4a570144d2f6900cb73de/releases/OF-11-04/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/ada735c86955b18c9de4a570144d2f6900cb73de/releases/OF-11-04/NULLIFY-OF-11-04-v0.1.0.zip",
+  "artifact_commit": "ada735c86955b18c9de4a570144d2f6900cb73de",
+  "catalogue": "catalogue/manifest-v0.1.198.json",
+  "expected_base_commit": "29e2af5372edab963c6528dea0335b933b49ed3c",
+  "category": "Post-quantum readiness assessment | Assessment and advisory | Buyer: Cryptography and architecture | Deliverable: Crypto inventory, affected systems and migration sequencing",
+  "purpose": "Offline cryptographic migration planning checks over approved component inventory and prerequisite waves. No key handling or live access.",
+  "workflow": {
+    "slot": "2026-12-14T20:26:39Z",
+    "components": 24,
+    "regressed_components_blocked": 3,
+    "launch_attribution_verified": true
+  }
+}
