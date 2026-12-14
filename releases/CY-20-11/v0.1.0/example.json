@@ -1,0 +1,27 @@
+{
+  "sessions": [
+    {
+      "id": "alpha",
+      "seats": 1
+    },
+    {
+      "id": "beta",
+      "seats": 1
+    }
+  ],
+  "people": [
+    {
+      "id": "general",
+      "available": [
+        "alpha",
+        "beta"
+      ]
+    },
+    {
+      "id": "specific",
+      "available": [
+        "alpha"
+      ]
+    }
+  ]
+}
