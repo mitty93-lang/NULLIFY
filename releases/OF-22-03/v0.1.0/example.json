@@ -1,0 +1,25 @@
+{
+  "as_of": "2026-12-14",
+  "near_days": 7,
+  "renewals": [
+    {
+      "id": "example-renewal",
+      "owner": "risk-desk",
+      "expiration": "2026-12-31",
+      "tasks": [
+        {
+          "id": "assemble-docs",
+          "lead_days": 30,
+          "completed_on": null,
+          "record": null
+        },
+        {
+          "id": "internal-review",
+          "lead_days": 12,
+          "completed_on": null,
+          "record": null
+        }
+      ]
+    }
+  ]
+}
