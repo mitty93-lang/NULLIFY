@@ -1,0 +1,36 @@
+{
+  "primary": [
+    {
+      "domain": "portal.example",
+      "owner": "old",
+      "service": "billing"
+    },
+    {
+      "domain": "core.example",
+      "owner": "core",
+      "service": "support"
+    }
+  ],
+  "incoming": [
+    {
+      "domain": "Portal.EXAMPLE",
+      "owner": "new",
+      "service": "accounts"
+    },
+    {
+      "domain": "help.example",
+      "owner": "support",
+      "service": "support"
+    }
+  ],
+  "decisions": [
+    {
+      "domain": "portal.example",
+      "primary_owner": "old",
+      "incoming_owner": "new",
+      "target_owner": "shared",
+      "approved_by": "ops",
+      "expires": "2027-01-03"
+    }
+  ]
+}
