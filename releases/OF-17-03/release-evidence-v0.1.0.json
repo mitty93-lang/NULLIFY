@@ -1,0 +1,30 @@
+{
+  "catalogue_id": "OF-17-03",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T14:16:00.744Z",
+  "scheduled_slot_utc": "2026-12-14T14:15:00Z",
+  "publication_mode": "scheduled continuity",
+  "integration": {
+    "upstream": [
+      "CY-17-04 SequenceLedger"
+    ],
+    "valid_pairs": 2,
+    "unpaired": 2,
+    "review_reasons": 3
+  },
+  "archive_bytes": 15692,
+  "build_tests": {
+    "passed": 9,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "ba6ee0a4aa03a7eba8faba78b719e62871d24947db591acf99b72b4d5ac2dcb4",
+  "archive_git_blob": "130cc382471c15f39f67b20321c2d70f6608d4f5",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/e7ee099efa776ec408d14e3783e96ab791a3416d/releases/OF-17-03/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/e7ee099efa776ec408d14e3783e96ab791a3416d/releases/OF-17-03/NULLIFY-OF-17-03-v0.1.0.zip",
+  "artifact_commit": "e7ee099efa776ec408d14e3783e96ab791a3416d",
+  "catalogue": "catalogue/manifest-v0.1.173.json",
+  "expected_base_commit": "9dc0ee5748afb9a25fab6119dde5f3446d2e82c5",
+  "category": "Managed industrial threat monitoring | Managed operations | Buyer: OT security | Deliverable: Industrial telemetry monitoring, triage and plant escalation",
+  "purpose": "Offline industrial telemetry summary validation, severity review and registered-owner handoff; initial functional coverage."
+}
