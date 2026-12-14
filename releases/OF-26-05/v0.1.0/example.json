@@ -1,0 +1,1 @@
+{"as_of":"2026-12-14","versions":[{"spec":"demo","version":1,"published":"2026-12-01","schema":"ref-schema","document":"ref-doc","supersedes":null,"comment_until":null},{"spec":"demo","version":2,"published":null,"schema":"ref-schema-v2","document":"ref-doc-v2","supersedes":1,"comment_until":"2026-12-30"}]}
