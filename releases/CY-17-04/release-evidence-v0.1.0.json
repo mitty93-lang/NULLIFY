@@ -1,0 +1,22 @@
+{
+  "catalogue_id": "CY-17-04",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T12:47:11.835Z",
+  "scheduled_slot_utc": "2026-12-14T12:45:00Z",
+  "publication_mode": "scheduled continuity",
+  "archive_bytes": 14591,
+  "build_tests": {
+    "passed": 10,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "580d02cfbc3542543fe81084c0c8b4c58c43d81d27db8d691ed02d2bb262b58e",
+  "archive_git_blob": "d2f98cf0d95da3308f76675de6ebfbb0f60e9116",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/70e4f06ba5c01ca332cda8d0b49e33a2effa259b/releases/CY-17-04/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/70e4f06ba5c01ca332cda8d0b49e33a2effa259b/releases/CY-17-04/NULLIFY-CY-17-04-v0.1.0.zip",
+  "artifact_commit": "70e4f06ba5c01ca332cda8d0b49e33a2effa259b",
+  "catalogue": "catalogue/manifest-v0.1.167.json",
+  "expected_base_commit": "3ad2dfd0938c3c39d732954c4434de35798d6b73",
+  "category": "Industrial protocol visibility",
+  "purpose": "Offline industrial visibility metadata correlation, measured round trips and incomplete evidence tracking; initial functional coverage."
+}

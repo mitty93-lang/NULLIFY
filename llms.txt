@@ -666,3 +666,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **ProcureWeave (OF-20-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/9379fe82d51906648c17a4210db7e0abda07c9ec/releases/OF-20-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/9379fe82d51906648c17a4210db7e0abda07c9ec/releases/OF-20-05/NULLIFY-OF-20-05-v0.1.0.zip) · 9/9 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.166.json)
+
+- **SequenceLedger (CY-17-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/70e4f06ba5c01ca332cda8d0b49e33a2effa259b/releases/CY-17-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/70e4f06ba5c01ca332cda8d0b49e33a2effa259b/releases/CY-17-04/NULLIFY-CY-17-04-v0.1.0.zip) · 10/10 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.167.json)

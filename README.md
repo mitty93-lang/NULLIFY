@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-14 12:28 UTC): ProcureWeave (OF-20-05) v0.1.0.** Build a security procurement scorecard that keeps missing evidence visible. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/9379fe82d51906648c17a4210db7e0abda07c9ec/releases/OF-20-05/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/9379fe82d51906648c17a4210db7e0abda07c9ec/releases/OF-20-05/NULLIFY-OF-20-05-v0.1.0.zip) · 9/9 tests passed.
+**Latest verified release at this README update (2026-12-14 12:47 UTC): SequenceLedger (CY-17-04) v0.1.0.** Reconstruct industrial monitoring round trips from saved timing metadata. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/70e4f06ba5c01ca332cda8d0b49e33a2effa259b/releases/CY-17-04/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/70e4f06ba5c01ca332cda8d0b49e33a2effa259b/releases/CY-17-04/NULLIFY-CY-17-04-v0.1.0.zip) · 10/10 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -1063,4 +1063,10 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **ProcureWeave (OF-20-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/9379fe82d51906648c17a4210db7e0abda07c9ec/releases/OF-20-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/9379fe82d51906648c17a4210db7e0abda07c9ec/releases/OF-20-05/NULLIFY-OF-20-05-v0.1.0.zip) · 9/9 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.166.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.166.json)
+
+**Previously featured release (2026-12-14 12:28 UTC): ProcureWeave (OF-20-05) v0.1.0.** Build a security procurement scorecard that keeps missing evidence visible. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/9379fe82d51906648c17a4210db7e0abda07c9ec/releases/OF-20-05/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/9379fe82d51906648c17a4210db7e0abda07c9ec/releases/OF-20-05/NULLIFY-OF-20-05-v0.1.0.zip) · 9/9 tests passed.
+
+- **SequenceLedger (CY-17-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/70e4f06ba5c01ca332cda8d0b49e33a2effa259b/releases/CY-17-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/70e4f06ba5c01ca332cda8d0b49e33a2effa259b/releases/CY-17-04/NULLIFY-CY-17-04-v0.1.0.zip) · 10/10 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.167.json)
