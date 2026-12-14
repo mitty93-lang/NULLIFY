@@ -614,3 +614,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **TrainingReceipt (CY-06-07) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/fe7bcf4275d7d419dc3a781a922a72aef68df993/releases/CY-06-07/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/fe7bcf4275d7d419dc3a781a922a72aef68df993/releases/CY-06-07/NULLIFY-CY-06-07-v0.1.0.zip) · 9/9 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.153.json)
+
+- **RightsTrim (CY-11-09) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/a0a3bb7646a5b556f90288fe1af10e06f859bd4c/releases/CY-11-09/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/a0a3bb7646a5b556f90288fe1af10e06f859bd4c/releases/CY-11-09/NULLIFY-CY-11-09-v0.1.0.zip) · 10/10 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.154.json)

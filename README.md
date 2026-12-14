@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest verified release at this README update (2026-12-14 09:16 UTC): TrainingReceipt (CY-06-07) v0.1.0.** Reconcile security awareness training results against assigned session rosters. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/fe7bcf4275d7d419dc3a781a922a72aef68df993/releases/CY-06-07/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/fe7bcf4275d7d419dc3a781a922a72aef68df993/releases/CY-06-07/NULLIFY-CY-06-07-v0.1.0.zip) · 9/9 tests passed.
+**Latest verified release at this README update (2026-12-14 09:28 UTC): RightsTrim (CY-11-09) v0.1.0.** Produce a file-sharing cleanup proposal that never broadens permissions. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/a0a3bb7646a5b556f90288fe1af10e06f859bd4c/releases/CY-11-09/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/a0a3bb7646a5b556f90288fe1af10e06f859bd4c/releases/CY-11-09/NULLIFY-CY-11-09-v0.1.0.zip) · 10/10 tests passed.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Find the current catalogue](#catalogue-current-pointer) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -985,4 +985,10 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 - **TrainingReceipt (CY-06-07) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/fe7bcf4275d7d419dc3a781a922a72aef68df993/releases/CY-06-07/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/fe7bcf4275d7d419dc3a781a922a72aef68df993/releases/CY-06-07/NULLIFY-CY-06-07-v0.1.0.zip) · 9/9 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.153.json)
+[Historical catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.153.json)
+
+**Previously featured release (2026-12-14 09:16 UTC): TrainingReceipt (CY-06-07) v0.1.0.** Reconcile security awareness training results against assigned session rosters. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/fe7bcf4275d7d419dc3a781a922a72aef68df993/releases/CY-06-07/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/fe7bcf4275d7d419dc3a781a922a72aef68df993/releases/CY-06-07/NULLIFY-CY-06-07-v0.1.0.zip) · 9/9 tests passed.
+
+- **RightsTrim (CY-11-09) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/a0a3bb7646a5b556f90288fe1af10e06f859bd4c/releases/CY-11-09/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/a0a3bb7646a5b556f90288fe1af10e06f859bd4c/releases/CY-11-09/NULLIFY-CY-11-09-v0.1.0.zip) · 10/10 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.154.json)
