@@ -642,3 +642,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **InteropCompare (CY-21-09) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/1ae8d76136394b3e01f2176315c2f8d560d155e5/releases/CY-21-09/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/1ae8d76136394b3e01f2176315c2f8d560d155e5/releases/CY-21-09/NULLIFY-CY-21-09-v0.1.0.zip) · 9/9 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.160.json)
+
+- **BoundaryCanvas (CY-20-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/a13c93b6de9c9862999480d7d4380a63721e9028/releases/CY-20-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/a13c93b6de9c9862999480d7d4380a63721e9028/releases/CY-20-02/NULLIFY-CY-20-02-v0.1.0.zip) · 9/9 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.161.json)

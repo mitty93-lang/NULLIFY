@@ -1,0 +1,28 @@
+{
+  "catalogue_id": "CY-20-02",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T11:16:44.114Z",
+  "scheduled_slot_utc": "2026-12-14T11:15:00Z",
+  "publication_mode": "scheduled continuity",
+  "integration": {
+    "optional_renderer": "Graphviz 2.42.4",
+    "rendered_nodes": 3,
+    "rendered_edges": 2,
+    "rendered_zones": 2
+  },
+  "archive_bytes": 14466,
+  "build_tests": {
+    "passed": 9,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "d25bf76a2dee9b55498bc832b74897a1e81a3ddee5bb013a3bdf88dc2cdec258",
+  "archive_git_blob": "ad444aacebaf6c1434b4a6cac4319b87d86f9a4f",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/a13c93b6de9c9862999480d7d4380a63721e9028/releases/CY-20-02/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/a13c93b6de9c9862999480d7d4380a63721e9028/releases/CY-20-02/NULLIFY-CY-20-02-v0.1.0.zip",
+  "artifact_commit": "a13c93b6de9c9862999480d7d4380a63721e9028",
+  "catalogue": "catalogue/manifest-v0.1.161.json",
+  "expected_base_commit": "59b941064d2cbbea52aeff46d75160955ac13f77",
+  "category": "Security architecture and engineering",
+  "purpose": "Offline architecture diagram generation and trust boundary review from abstract data-flow records; initial functional coverage."
+}
