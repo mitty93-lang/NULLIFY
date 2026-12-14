@@ -1,0 +1,26 @@
+{
+  "catalogue_id": "OF-10-05",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-14T20:45:31.752Z",
+  "build_tests": {
+    "passed": 3,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "653f2b388fd4d8a37eac541d116a29034e3c3be4ce0eff0258653c7599f21108",
+  "archive_git_blob": "bdcc058c935549d52f15f88030611c8c68eeff16",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/78dd9d91f1014636c7ef0aff25ff47289e1a61fc/releases/OF-10-05/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/78dd9d91f1014636c7ef0aff25ff47289e1a61fc/releases/OF-10-05/NULLIFY-OF-10-05-v0.1.0.zip",
+  "artifact_commit": "78dd9d91f1014636c7ef0aff25ff47289e1a61fc",
+  "catalogue": "catalogue/manifest-v0.1.199.json",
+  "expected_base_commit": "0d5f9420b206a27ddc0be4ebda208cf7ef603f49",
+  "category": "Managed SaaS security posture | Managed operations | Buyer: SaaS security | Deliverable: SaaS configuration drift findings and remediation queue",
+  "purpose": "Offline two-snapshot SaaS boolean control drift and owner remediation queue; no state changes or setting values in output.",
+  "workflow": {
+    "slot": "2026-12-14T20:45:00Z",
+    "controls_reviewed": 60,
+    "new_drift_queued": true,
+    "missing_queued": true,
+    "recovery_distinguished": true
+  }
+}

@@ -794,3 +794,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **TransitionLane (OF-11-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/ada735c86955b18c9de4a570144d2f6900cb73de/releases/OF-11-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/ada735c86955b18c9de4a570144d2f6900cb73de/releases/OF-11-04/NULLIFY-OF-11-04-v0.1.0.zip) · 3/3 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.198.json)
+
+- **PostureRollup (OF-10-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/78dd9d91f1014636c7ef0aff25ff47289e1a61fc/releases/OF-10-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/78dd9d91f1014636c7ef0aff25ff47289e1a61fc/releases/OF-10-05/NULLIFY-OF-10-05-v0.1.0.zip) · 3/3 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.199.json)
