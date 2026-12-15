@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-03-02",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T15:28:24.816Z",
+  "build_tests": {
+    "passed": 3,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "1b6b7d482bcdde51c7f51612b47e23b129d3feb6ba86a0055874b6a19d5bdc7d",
+  "archive_git_blob": "9925eb160ea5f52e06512f325088ad4d885ff249",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/2dedbe7a948d127f7529b1c169b7133906c2cafa/releases/OF-03-02/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/2dedbe7a948d127f7529b1c169b7133906c2cafa/releases/OF-03-02/NULLIFY-OF-03-02-v0.1.0.zip",
+  "artifact_commit": "2dedbe7a948d127f7529b1c169b7133906c2cafa",
+  "catalogue": "catalogue/manifest-v0.1.255.json",
+  "expected_base_commit": "c333db277129a8258bac954bb165276987bf6e99",
+  "category": "Managed DDoS protection | Managed operations | Buyer: Network operations | Deliverable: Mitigation reports and escalation contacts",
+  "purpose": "Offline review of already recorded defensive mitigation service delivery, acknowledgment, escalation team and exact milestone timing.",
+  "workflow": {
+    "slot": "2026-12-15T15:26:39Z",
+    "positive": "timely first case and pending current case exit 0",
+    "negative": "late, misrouted and overdue milestones exit 1; inverted chronology exits 2",
+    "isolated_cli": true
+  }
+}

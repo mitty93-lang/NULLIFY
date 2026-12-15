@@ -1018,3 +1018,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **LossEvidence (OF-22-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/8f0093a11568fea2eabe464ff8925c56cb846eb1/releases/OF-22-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/8f0093a11568fea2eabe464ff8925c56cb846eb1/releases/OF-22-05/NULLIFY-OF-22-05-v0.1.0.zip) · 3/3 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.254.json)
+
+- **MitigationReceipt (OF-03-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/2dedbe7a948d127f7529b1c169b7133906c2cafa/releases/OF-03-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/2dedbe7a948d127f7529b1c169b7133906c2cafa/releases/OF-03-02/NULLIFY-OF-03-02-v0.1.0.zip) · 3/3 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.255.json)
