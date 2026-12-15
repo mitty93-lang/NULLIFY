@@ -1,0 +1,6 @@
+# ConfigRecheck v0.1.0
+
+Review saved platform policy exports for exact baseline values, required controls and time-limited approved deviations. A new same-device/profile/revision capture can close prior findings after the owner corrects configuration. It never reads or edits live settings. Critical findings sort first; missing and stale evidence are not matches.
+
+Python 3.10+. Run python workflow.py for a synthetic reproducible workflow. Use python config_recheck.py policy.json snapshot.json --policy-sha256 EXPECTED --as-of YYYY-MM-DD [--recheck corrected.json]. The fixture defines JSON fields. Normalize only required policy values from authorized effective state exports to Boolean or opaque enumeration IDs. Keep raw host identifiers and account data separate. Independently obtain baseline pin, verify evidence origins, and have a different approver authorize specific exception values. The expiry day is excluded. A valid exception is reported as such, never as a corrected setting. Exit 0 all controls match or explicitly excepted, 1 open findings, 2 invalid evidence. This is a qualified OF-13-05 assessment component, not formal certification or a device scanner.
+Creator: Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. See LICENSE and NOTICE.
