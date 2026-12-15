@@ -12,7 +12,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 **[Custom solutions](custom-solutions/):** Original author-contributed solutions are maintained separately from the qualified release catalogue. The Edge AI SUARL contribution is preserved as submitted; qualification is not recorded.
 
-[Find software and downloads](#how-to-obtain-and-use-the-software) · [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.252.json) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
+[Find software and downloads](#how-to-obtain-and-use-the-software) · [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.253.json) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
 ## About this project
 
@@ -1467,3 +1467,7 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 - **CloseoutQueue (OF-13-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/eb12186c882942a0cccd87e3e78aeb8b0e3a4e75/releases/OF-13-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/eb12186c882942a0cccd87e3e78aeb8b0e3a4e75/releases/OF-13-06/NULLIFY-OF-13-06-v0.1.0.zip) · 3/3 tests passed.
 
 [Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.252.json)
+
+- **DrillScorecard (OF-21-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/6101aa8f24509295aa359cfbb891948d99d25c5e/releases/OF-21-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/6101aa8f24509295aa359cfbb891948d99d25c5e/releases/OF-21-04/NULLIFY-OF-21-04-v0.1.0.zip) · 3/3 tests passed.
+
+[Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.253.json)

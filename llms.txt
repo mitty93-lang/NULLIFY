@@ -1010,3 +1010,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **CloseoutQueue (OF-13-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/eb12186c882942a0cccd87e3e78aeb8b0e3a4e75/releases/OF-13-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/eb12186c882942a0cccd87e3e78aeb8b0e3a4e75/releases/OF-13-06/NULLIFY-OF-13-06-v0.1.0.zip) · 3/3 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.252.json)
+
+- **DrillScorecard (OF-21-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/6101aa8f24509295aa359cfbb891948d99d25c5e/releases/OF-21-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/6101aa8f24509295aa359cfbb891948d99d25c5e/releases/OF-21-04/NULLIFY-OF-21-04-v0.1.0.zip) · 3/3 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.253.json)

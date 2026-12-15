@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-21-04",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T14:57:16.100Z",
+  "build_tests": {
+    "passed": 3,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "105469530de7864c36515d53c8f177c20ba280d50deafc0307197a43438d987d",
+  "archive_git_blob": "72f5ef0ebf51e133e55546c95e72268d033e9301",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/6101aa8f24509295aa359cfbb891948d99d25c5e/releases/OF-21-04/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/6101aa8f24509295aa359cfbb891948d99d25c5e/releases/OF-21-04/NULLIFY-OF-21-04-v0.1.0.zip",
+  "artifact_commit": "6101aa8f24509295aa359cfbb891948d99d25c5e",
+  "catalogue": "catalogue/manifest-v0.1.253.json",
+  "expected_base_commit": "b1d84ef8d3c7954cc8e893144d4f559aa1f14a7f",
+  "category": "Cyber range and workforce training | Training and exercises | Buyer: Security training | Deliverable: Role-based practice, participant feedback and training records",
+  "purpose": "Offline weighted scoring and training follow-up reports from saved defensive tabletop response observations.",
+  "workflow": {
+    "slot": "2026-12-15T14:56:39Z",
+    "positive": "two skills observed and passed with full weight exit 0",
+    "negative": "mandatory skill failed even above threshold and participant unobserved exit 1; duplicate observation exit 2",
+    "isolated_cli": true
+  }
+}
