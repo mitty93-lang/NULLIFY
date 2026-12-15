@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-13-06",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T14:44:34.793Z",
+  "build_tests": {
+    "passed": 3,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "8aa9a00841e673657466364643f67091cb0720ee180a508bcd1b58ec4ae3c902",
+  "archive_git_blob": "6fb5ec2e6082ad9d6d87c0576605f56517107797",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/eb12186c882942a0cccd87e3e78aeb8b0e3a4e75/releases/OF-13-06/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/eb12186c882942a0cccd87e3e78aeb8b0e3a4e75/releases/OF-13-06/NULLIFY-OF-13-06-v0.1.0.zip",
+  "artifact_commit": "eb12186c882942a0cccd87e3e78aeb8b0e3a4e75",
+  "catalogue": "catalogue/manifest-v0.1.252.json",
+  "expected_base_commit": "49a552338a14dfae07d946f80a2db8aecc960206",
+  "category": "Remediation workflow integration | Implementation and integration | Buyer: IT and vulnerability management | Deliverable: Work queues, ownership rules and closure evidence",
+  "purpose": "Offline remediation closure evidence check reconciles exact revision, independent verification and overdue open work without accessing tickets or targets.",
+  "workflow": {
+    "slot": "2026-12-15T14:45:00Z",
+    "positive": "verified independent remediation closure and current open ticket exit 0",
+    "negative": "legacy wrong self-review and overdue exit 1; duplicate exit 2",
+    "isolated_cli": true
+  }
+}
