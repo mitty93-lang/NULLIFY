@@ -1,0 +1,35 @@
+{
+  "as_of": "2026-12-15T12:00Z",
+  "windows": [
+    {
+      "window": "w-1",
+      "audience": "internal-ops",
+      "owner": "lead-review",
+      "start": "2026-12-15T09:00Z",
+      "deadline": "2026-12-15T10:00Z"
+    },
+    {
+      "window": "w-2",
+      "audience": "internal-ops",
+      "owner": "lead-review",
+      "start": "2026-12-15T12:00Z",
+      "deadline": "2026-12-15T13:00Z"
+    }
+  ],
+  "approvals": [
+    {
+      "window": "w-1",
+      "revision": "r4",
+      "approver": "lead-review",
+      "at": "2026-12-15T09:05Z"
+    }
+  ],
+  "updates": [
+    {
+      "window": "w-1",
+      "revision": "r4",
+      "at": "2026-12-15T09:20Z",
+      "receipt": "log-348"
+    }
+  ]
+}
