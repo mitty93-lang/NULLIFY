@@ -934,3 +934,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **ReleaseSequence (OF-09-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/e6868f633befb220b113c7287452a2f65f486724/releases/OF-09-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/e6868f633befb220b113c7287452a2f65f486724/releases/OF-09-06/NULLIFY-OF-09-06-v0.1.0.zip) · 3/3 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.233.json)
+
+- **ControlTrace (OF-08-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/2b7bbadbd5a9505451d72b307e494fa768675194/releases/OF-08-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/2b7bbadbd5a9505451d72b307e494fa768675194/releases/OF-08-01/NULLIFY-OF-08-01-v0.1.0.zip) · 3/3 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.234.json)
