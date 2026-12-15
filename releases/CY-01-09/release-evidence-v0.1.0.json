@@ -1,0 +1,26 @@
+{
+  "catalogue_id": "CY-01-09",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T07:26:33.395Z",
+  "build_tests": {
+    "passed": 3,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "1df5c9c79027ab6d65471e302662a2e3ab1f19070d28f89e8e6da58ebfadbbdf",
+  "archive_git_blob": "be5b8a03e7dee9d15781f8ba8e15e23a8d5940d6",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/5dd2980ce9c7f436a06a7237ab0d7b2a209e64c1/releases/CY-01-09/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/5dd2980ce9c7f436a06a7237ab0d7b2a209e64c1/releases/CY-01-09/NULLIFY-CY-01-09-v0.1.0.zip",
+  "artifact_commit": "5dd2980ce9c7f436a06a7237ab0d7b2a209e64c1",
+  "catalogue": "catalogue/manifest-v0.1.223.json",
+  "expected_base_commit": "de2f308618aee24aa4b803abbb85ed0df61d7c47",
+  "category": "Semiconductor and silicon assurance",
+  "purpose": "Offline friendly receiving assurance for semiconductor material lot genealogy and quantity splits. No device interaction.",
+  "workflow": {
+    "slot": "2026-12-15T07:26:39Z",
+    "accepted_units": 100,
+    "accepted_split_receipts": 10,
+    "oversplit_and_part_mismatch_held": true,
+    "isolated_cli": true
+  }
+}

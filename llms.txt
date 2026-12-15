@@ -890,3 +890,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **GuardrailTree (OF-10-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/8fa3091669fb2d2f680d096393f4595b3f8055f5/releases/OF-10-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/8fa3091669fb2d2f680d096393f4595b3f8055f5/releases/OF-10-03/NULLIFY-OF-10-03-v0.1.0.zip) · 3/3 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.222.json)
+
+- **LotHandoff (CY-01-09) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/5dd2980ce9c7f436a06a7237ab0d7b2a209e64c1/releases/CY-01-09/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/5dd2980ce9c7f436a06a7237ab0d7b2a209e64c1/releases/CY-01-09/NULLIFY-CY-01-09-v0.1.0.zip) · 3/3 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.223.json)
