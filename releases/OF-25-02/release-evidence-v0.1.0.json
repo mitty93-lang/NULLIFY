@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-25-02",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T14:16:03.760Z",
+  "build_tests": {
+    "passed": 3,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "f32581d76f15811b132684ae2d35e0c04200600d1bba0463508e7f6560ac1c18",
+  "archive_git_blob": "ebf13a9505a5f5089ada0abb7dd6331940c9e170",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/0f44d650f61c928040370c19c84161cc66a0b287/releases/OF-25-02/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/0f44d650f61c928040370c19c84161cc66a0b287/releases/OF-25-02/NULLIFY-OF-25-02-v0.1.0.zip",
+  "artifact_commit": "0f44d650f61c928040370c19c84161cc66a0b287",
+  "catalogue": "catalogue/manifest-v0.1.250.json",
+  "expected_base_commit": "5989e62b6575df3700ccdde9b6b73855ca17dacc",
+  "category": "Public sector supply-chain cyber review | Assessment and advisory | Buyer: Government acquisition | Deliverable: Supplier control findings and acceptance recommendations",
+  "purpose": "Offline public-sector supplier control review reconciles exact bid revisions, evidence freshness and buyer dispositions.",
+  "workflow": {
+    "slot": "2026-12-15T14:15:00Z",
+    "positive": "exact mandatory evidence accepted and advisory gap surfaced exit 0",
+    "negative": "wrong bid revision and submission reference exit 1, duplicate review exit 2",
+    "isolated_cli": true
+  }
+}

@@ -998,3 +998,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **OwnerConcord (OF-13-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/962154e3e9bbd06060e6ebb2deb033793d57df02/releases/OF-13-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/962154e3e9bbd06060e6ebb2deb033793d57df02/releases/OF-13-03/NULLIFY-OF-13-03-v0.1.0.zip) · 3/3 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.249.json)
+
+- **ProcurementGate (OF-25-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/0f44d650f61c928040370c19c84161cc66a0b287/releases/OF-25-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/0f44d650f61c928040370c19c84161cc66a0b287/releases/OF-25-02/NULLIFY-OF-25-02-v0.1.0.zip) · 3/3 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.250.json)
