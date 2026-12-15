@@ -1,0 +1,27 @@
+{
+  "schema": "nullify.firmware.observation/v1",
+  "device": "lab-device-01",
+  "observed_on": "2026-12-15",
+  "controls": {
+    "secure_boot": {
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "recorded_on": "2026-12-15",
+      "source": "desk-acquisition"
+    },
+    "tpm_pcr": {
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "recorded_on": "2026-12-15",
+      "source": "desk-acquisition"
+    },
+    "firmware_inventory": {
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "recorded_on": "2026-12-15",
+      "source": "desk-acquisition"
+    },
+    "firmware_image": {
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "recorded_on": "2026-12-15",
+      "source": "desk-acquisition"
+    }
+  }
+}

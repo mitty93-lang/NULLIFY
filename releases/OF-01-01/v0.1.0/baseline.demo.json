@@ -1,0 +1,29 @@
+{
+  "schema": "nullify.firmware.baseline/v1",
+  "device": "lab-device-01",
+  "authority": "platform-assurance",
+  "approved_on": "2026-12-10",
+  "expires_on": "2027-01-01",
+  "controls": {
+    "secure_boot": {
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "owner": "platform",
+      "max_age_days": 7
+    },
+    "tpm_pcr": {
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "owner": "platform",
+      "max_age_days": 7
+    },
+    "firmware_inventory": {
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "owner": "inventory-desk",
+      "max_age_days": 7
+    },
+    "firmware_image": {
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "owner": "firmware-desk",
+      "max_age_days": 7
+    }
+  }
+}
