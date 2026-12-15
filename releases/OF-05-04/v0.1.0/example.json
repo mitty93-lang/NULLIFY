@@ -1,0 +1,24 @@
+{
+  "as_of": "2026-12-15",
+  "appeal_days": 7,
+  "cases": [
+    {
+      "case": "A1",
+      "first_actor": "agent-1",
+      "decided": "2026-12-01",
+      "appealed": "2026-12-05",
+      "review": {
+        "actor": "agent-2",
+        "date": "2026-12-08",
+        "result": "reversed"
+      }
+    },
+    {
+      "case": "A2",
+      "first_actor": "agent-3",
+      "decided": "2026-12-10",
+      "appealed": "2026-12-14",
+      "review": null
+    }
+  ]
+}
