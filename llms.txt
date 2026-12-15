@@ -910,3 +910,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **PatchQueue (OF-09-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/221b8790ca915d6d52a30384c9759d9b99d002ab/releases/OF-09-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/221b8790ca915d6d52a30384c9759d9b99d002ab/releases/OF-09-04/NULLIFY-OF-09-04-v0.1.0.zip) · 3/3 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.227.json)
+
+- **IdentityCutover (OF-04-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/6116a3bda9da961470422d4828cdcc3f12812246/releases/OF-04-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/6116a3bda9da961470422d4828cdcc3f12812246/releases/OF-04-05/NULLIFY-OF-04-05-v0.1.0.zip) · 3/3 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.228.json)

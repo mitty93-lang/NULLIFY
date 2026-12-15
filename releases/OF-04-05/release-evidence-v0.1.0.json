@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-04-05",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T08:46:07.419Z",
+  "build_tests": {
+    "passed": 3,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "10defe7c8d994c9b5b4a634c7f50033fcadcea8e8a97fa7e35fefab51a1c4fad",
+  "archive_git_blob": "72deb586a03cdc340362145f888172ac5da2f1ae",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/6116a3bda9da961470422d4828cdcc3f12812246/releases/OF-04-05/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/6116a3bda9da961470422d4828cdcc3f12812246/releases/OF-04-05/NULLIFY-OF-04-05-v0.1.0.zip",
+  "artifact_commit": "6116a3bda9da961470422d4828cdcc3f12812246",
+  "catalogue": "catalogue/manifest-v0.1.228.json",
+  "expected_base_commit": "5b1cd0cfdb8ff7c6f60442f2eb73ed4eee84384c",
+  "category": "Workload identity modernization | Implementation and integration | Buyer: Platform engineering | Deliverable: Workload identities, short-lived credentials and rotation procedures",
+  "purpose": "Offline dual-identity cutover evidence, approved identity, short-lived lifetime and legacy retirement receipt review. No account or credential handling.",
+  "workflow": {
+    "slot": "2026-12-15T08:45:00Z",
+    "positive": 20,
+    "negative": 3,
+    "isolated_cli": true
+  }
+}
