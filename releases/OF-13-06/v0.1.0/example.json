@@ -1,0 +1,31 @@
+{
+  "as_of": "2026-12-15",
+  "tickets": [
+    {
+      "id": "F001",
+      "owner": "team-a",
+      "due": "2026-12-12",
+      "state": "closed",
+      "revision": "R7",
+      "changed": "2026-12-11"
+    },
+    {
+      "id": "F002",
+      "owner": "team-b",
+      "due": "2026-12-20",
+      "state": "open",
+      "revision": "R4",
+      "changed": "2026-12-12"
+    }
+  ],
+  "checks": [
+    {
+      "id": "F001",
+      "reviewer": "quality",
+      "revision": "R7",
+      "checked": "2026-12-12",
+      "passed": true,
+      "receipt": "X1"
+    }
+  ]
+}
