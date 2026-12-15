@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "CY-26-08",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T20:56:34.476Z",
+  "build_tests": {
+    "passed": 1,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "29a7c21a2ff886c24d91c5f57027114222ee32a28433622b4d91e018283f15af",
+  "archive_git_blob": "b0a70f10d2fb84f4a71591c4947e6c5bed29f551",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/a598b83fc154e564530b1db7db12d0f935bed9ec/releases/CY-26-08/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/a598b83fc154e564530b1db7db12d0f935bed9ec/releases/CY-26-08/NULLIFY-CY-26-08-v0.1.0.zip",
+  "artifact_commit": "a598b83fc154e564530b1db7db12d0f935bed9ec",
+  "catalogue": "catalogue/manifest-v0.1.270.json",
+  "expected_base_commit": "7a8a3a430cefa6f63effbbd01bf3bc2ee2ccd0df",
+  "category": "Security data exchanges and industry consortia",
+  "purpose": "Offline privacy-reduced sharing candidate with fixed weekly categories, unique contributor threshold and suppression; no external publication or raw content.",
+  "workflow": {
+    "slot": "2026-12-15T20:56:39Z",
+    "positive": "fixed approved weekly aggregate released eligible count, suppressed repeated small group",
+    "negative": "foreign, invalid window, extraneous payload and bad pin rejected; no participant IDs in output",
+    "isolated_cli": true
+  }
+}
