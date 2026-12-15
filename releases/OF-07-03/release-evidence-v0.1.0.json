@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-07-03",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T15:46:52.352Z",
+  "build_tests": {
+    "passed": 3,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "68ff0e3247444b1fb81cf762b9bf999cf62c5cb70906d5110738ddc08958ded1",
+  "archive_git_blob": "8f3491bf23ed86500c148a2f3db7fe8a92777ccb",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/5e2b4b3ff468a3c405968c1935a91d109c690e6f/releases/OF-07-03/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/5e2b4b3ff468a3c405968c1935a91d109c690e6f/releases/OF-07-03/NULLIFY-OF-07-03-v0.1.0.zip",
+  "artifact_commit": "5e2b4b3ff468a3c405968c1935a91d109c690e6f",
+  "catalogue": "catalogue/manifest-v0.1.256.json",
+  "expected_base_commit": "71d5a61c25417ed7a11092190dbe01826dc3bc21",
+  "category": "Enterprise browser rollout | Implementation and integration | Buyer: End-user computing | Deliverable: Browser policies, installed footprint and exception process",
+  "purpose": "Offline enterprise browser rollout inventory reconciliation using policy revision, wave deadlines and exact temporary exceptions.",
+  "workflow": {
+    "slot": "2026-12-15T15:45:00Z",
+    "positive": "current policy, valid temporary exception, and pending wave exit 0",
+    "negative": "expired waiver and overdue missing install exit 1; duplicate exit 2",
+    "isolated_cli": true
+  }
+}
