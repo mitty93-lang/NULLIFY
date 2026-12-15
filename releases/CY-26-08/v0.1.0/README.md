@@ -1,0 +1,6 @@
+# ExchangeSummary v0.1.0
+
+Prepare a privacy-reduced weekly consortium report from authorized local defensive observations. Each contributing organization counts at most once per fixed category. Small categories return an unnumbered suppression marker. No raw observations, identities, suppressed counts or grand totals are printed.
+
+Python 3.10+. Run python workflow.py for the synthetic reproducible demonstration. User workflow: python exchange_summary.py policy.json snapshot.json --policy-sha256 EXPECTED > candidate.json. Read the demo for exact schema and use opaque organization IDs authorized for the fixed week. Categories are recovery, unavailable, data_integrity, policy and configuration. Obtain the exact policy pin independently; evidence must contain only participant, category and date. Output is a local candidate, not a publication or confidentiality guarantee. Repeated or overlapping exports can reveal information by differencing; use one centrally approved fixed snapshot per reporting week and review audience and linkage before sharing. No third-party account, network access, messaging or upload. Exit 0 candidate generated, 2 evidence rejected. Partial CY-26-08 consortium reporting.
+Creator: Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. See LICENSE and NOTICE.
