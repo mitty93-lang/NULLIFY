@@ -97,7 +97,7 @@ function Test-Model {
         @{name='four failures below threshold';ok=(@(Find-Alerts @($auth | Select-Object -First 4) $r $now | Where-Object rule -eq 'AUTH-001').Count -eq 0)}
         @{name='five failures trigger';ok=(@(Find-Alerts $auth $r $now | Where-Object rule -eq 'AUTH-001').Count -eq 1)}
         @{name='duplicate records do not inflate count';ok=(@(Find-Alerts @($auth[0],$auth[0],$auth[0],$auth[0],$auth[0]) $r $now | Where-Object rule -eq 'AUTH-001').Count -eq 0)}
-        @{name='dashboard escapes markup';ok=((H '<script>') -eq '&lt;script&gt;')}
+        @{name='dashboard escapes markup';ok=((ConvertTo-SuarlHtmlText '<script>') -eq '&lt;script&gt;')}
     )
     $tests | ForEach-Object {Write-Host ('{0}: {1}' -f $_.name,$_.ok)}
     if(@($tests | Where-Object {-not $_.ok}).Count){throw 'Model self-test failed'}
@@ -267,14 +267,14 @@ function Invoke-Portfolio([string]$StatePath,[string]$Root){
     finally{if($null -ne $child){$child.Dispose()}}
 }
 
-function H($x){if($null -eq $x){return 'Unknown'};return [Net.WebUtility]::HtmlEncode([string]$x)}
-function TableRow($cells){return '<tr>'+((@($cells | ForEach-Object {'<td>'+(H $_)+'</td>'})) -join '')+'</tr>'}
+function ConvertTo-SuarlHtmlText($x){if($null -eq $x){return 'Unknown'};return [Net.WebUtility]::HtmlEncode([string]$x)}
+function TableRow($cells){return '<tr>'+((@($cells | ForEach-Object {'<td>'+(ConvertTo-SuarlHtmlText $_)+'</td>'})) -join '')+'</tr>'}
 function Render-Dashboard($state,$rules,[string]$path){
     $p=$state.protection
     $checks=(@($p.checks | ForEach-Object {TableRow @($_.label,$_.status)}) -join '')
     $health=(@($state.sources | ForEach-Object {TableRow @($_.source,$_.status,$_.detail)}) -join '')
     $alerts=(@($state.alerts | Sort-Object utc -Descending | Select-Object -First 40 | ForEach-Object {
-        '<article class="alert '+(H $_.severity)+'"><h3>'+(H $_.title)+'</h3><small>'+(H $_.severity)+' | '+(H $_.utc)+' | '+(H $_.count)+' event(s)</small><p>'+(H $_.playbook)+'</p></article>'
+        '<article class="alert '+(ConvertTo-SuarlHtmlText $_.severity)+'"><h3>'+(ConvertTo-SuarlHtmlText $_.title)+'</h3><small>'+(ConvertTo-SuarlHtmlText $_.severity)+' | '+(ConvertTo-SuarlHtmlText $_.utc)+' | '+(ConvertTo-SuarlHtmlText $_.count)+' event(s)</small><p>'+(ConvertTo-SuarlHtmlText $_.playbook)+'</p></article>'
     }) -join '')
     if(-not $alerts){$alerts='<p>No matching alerts in retained evidence. This is not a guarantee of safety.</p>'}
     $events=(@($state.events | Sort-Object utc -Descending | Select-Object -First 300 | ForEach-Object {TableRow @($_.utc,$_.source,$_.id,$_.record,$_.detail)}) -join '')
@@ -306,7 +306,7 @@ function Render-Dashboard($state,$rules,[string]$path){
 <footer>Monitoring only covers observed sources. Native Defender and Firewall enforce their own protections independently. The optional Suricata adapter reads an existing local sensor log; it does not install a packet sensor. No external data transmission.</footer>
 </main><script>const h=document.getElementById('home'),a=document.getElementById('advanced'),hb=document.getElementById('homeBtn'),ab=document.getElementById('advBtn');function show(adv){h.hidden=adv;a.hidden=!adv;hb.setAttribute('aria-selected',String(!adv));ab.setAttribute('aria-selected',String(adv));location.hash=adv?'advanced':'home'}hb.onclick=()=>show(false);ab.onclick=()=>show(true);document.getElementById('refreshBtn').onclick=()=>location.reload();show(location.hash==='#advanced');const stamp=Date.parse('{{UTC}}');function fresh(){const age=Math.max(0,Math.floor((Date.now()-stamp)/1000));document.getElementById('fresh').textContent=Number.isFinite(age)?'Evidence age: '+age+' seconds'+(age>{{STALE}}?' - STALE: check that the monitor is running.':' - recent observation.'):'Freshness unknown'}fresh();setInterval(fresh,1000);setTimeout(()=>location.reload(),30000);</script></body></html>
 '@
-    $values=@{PORTFOLIO=(H $state.portfolio);UTC=(H $state.utc);VERSION=$Version;MODE=(H $state.mode);HEADLINE=(H $headline);ON=$on;OFF=$off;UNKNOWN=$unknown;HIGH=$hi;CHECKS=$checks;HEALTH=$health;ALERTS=$alerts;EVENTS=$events;RULES=$rulesHtml;ACTIONS=$actions;NETWORK=$network;AGENTS=$agents;EVENTCOUNT=@($state.events).Count;ALERTCOUNT=@($state.alerts).Count;ASR=(H $p.asr_block_rules);SIGAGE=(H $p.signature_age_days);GAP=(H $state.gap);NETSTATE=(H $p.network_inventory_available);STALE=([math]::Max(90,$IntervalSeconds*3))}
+    $values=@{PORTFOLIO=(ConvertTo-SuarlHtmlText $state.portfolio);UTC=(ConvertTo-SuarlHtmlText $state.utc);VERSION=$Version;MODE=(ConvertTo-SuarlHtmlText $state.mode);HEADLINE=(ConvertTo-SuarlHtmlText $headline);ON=$on;OFF=$off;UNKNOWN=$unknown;HIGH=$hi;CHECKS=$checks;HEALTH=$health;ALERTS=$alerts;EVENTS=$events;RULES=$rulesHtml;ACTIONS=$actions;NETWORK=$network;AGENTS=$agents;EVENTCOUNT=@($state.events).Count;ALERTCOUNT=@($state.alerts).Count;ASR=(ConvertTo-SuarlHtmlText $p.asr_block_rules);SIGAGE=(ConvertTo-SuarlHtmlText $p.signature_age_days);GAP=(ConvertTo-SuarlHtmlText $state.gap);NETSTATE=(ConvertTo-SuarlHtmlText $p.network_inventory_available);STALE=([math]::Max(90,$IntervalSeconds*3))}
     $html=[regex]::Replace($template,'\{\{([A-Z]+)\}\}',[System.Text.RegularExpressions.MatchEvaluator]{param($m) [string]$values[$m.Groups[1].Value]})
     Write-Atomic $path $html
 }
