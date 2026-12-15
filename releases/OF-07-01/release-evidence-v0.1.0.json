@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-07-01",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T23:16:23.401Z",
+  "build_tests": {
+    "passed": 1,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "d54009a21e1c5b73a00f7ab395feb64d319c39c705583202b883e1f0b333bd00",
+  "archive_git_blob": "35d3919634614408a7ec23f8e21cd00e80e9d9be",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/70b1a8a553c665a4b7ee1ddd1fe8196dbc37dc1c/releases/OF-07-01/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/70b1a8a553c665a4b7ee1ddd1fe8196dbc37dc1c/releases/OF-07-01/NULLIFY-OF-07-01-v0.1.0.zip",
+  "artifact_commit": "70b1a8a553c665a4b7ee1ddd1fe8196dbc37dc1c",
+  "catalogue": "catalogue/manifest-v0.1.279.json",
+  "expected_base_commit": "6f49591da12c9bc6fc1f84338edff1453345394e",
+  "category": "Managed web application firewall | Managed operations | Buyer: Web operations | Deliverable: Policy updates, exception review and blocked traffic reporting",
+  "purpose": "Offline saved WAF rollout and mode handoff checks against exact approved revision, recorded control results and provisional exceptions; no target requests.",
+  "workflow": {
+    "slot": "2026-12-15T23:15:00Z",
+    "positive": "approved saved enforcement and two outcomes passed, fresh corrected capture passed",
+    "negative": "expired and active monitoring exceptions not credited; foreign scope and identical recapture rejected",
+    "isolated_cli": true
+  }
+}
