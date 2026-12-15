@@ -994,3 +994,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **ModelDecision (OF-18-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/db4adf07c489c2413e3728549b2bbb28700a43f0/releases/OF-18-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/db4adf07c489c2413e3728549b2bbb28700a43f0/releases/OF-18-05/NULLIFY-OF-18-05-v0.1.0.zip) · 3/3 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.248.json)
+
+- **OwnerConcord (OF-13-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/962154e3e9bbd06060e6ebb2deb033793d57df02/releases/OF-13-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/962154e3e9bbd06060e6ebb2deb033793d57df02/releases/OF-13-03/NULLIFY-OF-13-03-v0.1.0.zip) · 3/3 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.249.json)

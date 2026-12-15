@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-13-03",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T13:57:18.870Z",
+  "build_tests": {
+    "passed": 3,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "c41d2682fa0ddbf4abed81f39cb59b76346344fef32a1e66e321c4c7de3551d7",
+  "archive_git_blob": "b69c03b1f9555e5bdaca1f16a7a5ccc5b4469d23",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/962154e3e9bbd06060e6ebb2deb033793d57df02/releases/OF-13-03/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/962154e3e9bbd06060e6ebb2deb033793d57df02/releases/OF-13-03/NULLIFY-OF-13-03-v0.1.0.zip",
+  "artifact_commit": "962154e3e9bbd06060e6ebb2deb033793d57df02",
+  "catalogue": "catalogue/manifest-v0.1.249.json",
+  "expected_base_commit": "081cf91b663bda6e18d18dc1cd351e86000ccd78",
+  "category": "Asset inventory and ownership reconciliation | Assessment and advisory | Buyer: IT and asset management | Deliverable: Reconciled asset list, duplicates and ownership gaps",
+  "purpose": "Offline asset ownership reconciliation detects gaps, duplicates, blank ownership and conflicting owner claims from saved same-scope inventories.",
+  "workflow": {
+    "slot": "2026-12-15T13:56:39Z",
+    "positive": "two asset IDs agreed across both inventories exit 0",
+    "negative": "conflicting, duplicate, missing and blank evidence exit 1; duplicate source exit 2",
+    "isolated_cli": true
+  }
+}
