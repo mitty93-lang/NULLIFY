@@ -950,3 +950,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **SenderRoster (OF-06-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/eaa9c049dd03d50b86ec356c1ee8dbaa6aea1014/releases/OF-06-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/eaa9c049dd03d50b86ec356c1ee8dbaa6aea1014/releases/OF-06-01/NULLIFY-OF-06-01-v0.1.0.zip) · 3/3 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.237.json)
+
+- **MaturitySteps (OF-20-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/188c8e352de3c04c7416a0581f67bd0d00c78c6d/releases/OF-20-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/188c8e352de3c04c7416a0581f67bd0d00c78c6d/releases/OF-20-03/NULLIFY-OF-20-03-v0.1.0.zip) · 3/3 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.238.json)

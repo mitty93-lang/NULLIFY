@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-20-03",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T11:16:01.004Z",
+  "build_tests": {
+    "passed": 3,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "2660020ddfaf6ddbb206fdc2913c0e2a19932ab9a1374061a7c6807be68480ad",
+  "archive_git_blob": "80cf8f146894a5fbd3d1e9f764ece1a00325e9bb",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/188c8e352de3c04c7416a0581f67bd0d00c78c6d/releases/OF-20-03/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/188c8e352de3c04c7416a0581f67bd0d00c78c6d/releases/OF-20-03/NULLIFY-OF-20-03-v0.1.0.zip",
+  "artifact_commit": "188c8e352de3c04c7416a0581f67bd0d00c78c6d",
+  "catalogue": "catalogue/manifest-v0.1.238.json",
+  "expected_base_commit": "5ae8f2db8f8d9d0aa69455c452d1e42d5255e367",
+  "category": "Cybersecurity maturity assessment and roadmap | Assessment and advisory | Buyer: CISO and CIO | Deliverable: Current-state findings, target outcomes and sequenced investment plan",
+  "purpose": "Offline maturity gaps, prerequisite sequencing, and bounded control-improvement roadmap. No system contact.",
+  "workflow": {
+    "slot": "2026-12-15T11:15:00Z",
+    "positive_waves": 3,
+    "negative_cycle": true,
+    "isolated_cli": true
+  }
+}
