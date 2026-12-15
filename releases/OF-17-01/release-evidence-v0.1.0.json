@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-17-01",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T08:57:35.970Z",
+  "build_tests": {
+    "passed": 3,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "5d210f76b1fd565e436d5319c773325597408884460382fed2d54dae3dcc7e46",
+  "archive_git_blob": "589c3caf8835f830762005c461335384def94cf2",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/76ea9480274885011efd4179f94f260dd525cf73/releases/OF-17-01/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/76ea9480274885011efd4179f94f260dd525cf73/releases/OF-17-01/NULLIFY-OF-17-01-v0.1.0.zip",
+  "artifact_commit": "76ea9480274885011efd4179f94f260dd525cf73",
+  "catalogue": "catalogue/manifest-v0.1.229.json",
+  "expected_base_commit": "12c7dc6e2c9ff303f80b7ae70fe9cc32989932fb",
+  "category": "OT asset discovery and network review | Assessment and advisory | Buyer: Plant engineering | Deliverable: Asset inventory, network zones and operational constraints",
+  "purpose": "Offline OT inventory zone and approved operational restriction reconciliation. No probes, live devices or commands.",
+  "workflow": {
+    "slot": "2026-12-15T08:56:39Z",
+    "positive": 20,
+    "negative": 3,
+    "isolated_cli": true
+  }
+}

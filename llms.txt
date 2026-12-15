@@ -914,3 +914,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **IdentityCutover (OF-04-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/6116a3bda9da961470422d4828cdcc3f12812246/releases/OF-04-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/6116a3bda9da961470422d4828cdcc3f12812246/releases/OF-04-05/NULLIFY-OF-04-05-v0.1.0.zip) · 3/3 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.228.json)
+
+- **ZoneRegister (OF-17-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/76ea9480274885011efd4179f94f260dd525cf73/releases/OF-17-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/76ea9480274885011efd4179f94f260dd525cf73/releases/OF-17-01/NULLIFY-OF-17-01-v0.1.0.zip) · 3/3 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.229.json)
