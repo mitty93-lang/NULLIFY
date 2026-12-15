@@ -4,8 +4,8 @@
 
 ## Start here
 
-- [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.258.json)
-- **Latest indexed release: EndpointEvidence (CY-02-02) v0.1.0.** Offline Defender and Windows Firewall saved-export assessment with approved baseline, effective versus advisory profile evidence and bounded same-host retest; native collection excluded. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/7e52fcb56cb2e948eabc16a709e3711e0c988f46/releases/CY-02-02/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/7e52fcb56cb2e948eabc16a709e3711e0c988f46/releases/CY-02-02/NULLIFY-CY-02-02-v0.1.0.zip).
+- [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.259.json)
+- **Latest indexed release: RolloutTrust (OF-01-03) v0.1.0.** Offline signed firmware rollout manifest approval and saved staged inventory reconciliation with explicit version, hash, expiry and retest; no flashing, firmware acquisition or full lifecycle coverage. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/c255227cf3f97b0bf90bc71fe8186f5d9cbcc4cb/releases/OF-01-03/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/c255227cf3f97b0bf90bc71fe8186f5d9cbcc4cb/releases/OF-01-03/NULLIFY-OF-01-03-v0.1.0.zip).
 - [Core firmware assurance milestone (planned)](https://github.com/mitty93-lang/NULLIFY/blob/main/README.md#core-firmware-assurance-milestone)
 - [Coverage definitions](https://github.com/mitty93-lang/NULLIFY/blob/main/README.md#scope-of-the-programme): tested pilots and service aids are not full implementations or independent examinations.
 
@@ -1041,3 +1041,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **EndpointEvidence (CY-02-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/7e52fcb56cb2e948eabc16a709e3711e0c988f46/releases/CY-02-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/7e52fcb56cb2e948eabc16a709e3711e0c988f46/releases/CY-02-02/NULLIFY-CY-02-02-v0.1.0.zip) · 3/3 tests passed.
 
 [Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.258.json)
+
+- **RolloutTrust (OF-01-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/c255227cf3f97b0bf90bc71fe8186f5d9cbcc4cb/releases/OF-01-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/c255227cf3f97b0bf90bc71fe8186f5d9cbcc4cb/releases/OF-01-03/NULLIFY-OF-01-03-v0.1.0.zip) · 1/1 tests passed.
+
+[Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.259.json)

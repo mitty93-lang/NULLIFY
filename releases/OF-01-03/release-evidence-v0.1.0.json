@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-01-03",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T18:14:50.581Z",
+  "build_tests": {
+    "passed": 1,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "c793875a8dcfc0fdbd97717847b7aca518c9261326af1c28aba8e84017fccbb0",
+  "archive_git_blob": "641f2baa22d81153a6a9bae2cfdad1b168fd1e35",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/c255227cf3f97b0bf90bc71fe8186f5d9cbcc4cb/releases/OF-01-03/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/c255227cf3f97b0bf90bc71fe8186f5d9cbcc4cb/releases/OF-01-03/NULLIFY-OF-01-03-v0.1.0.zip",
+  "artifact_commit": "c255227cf3f97b0bf90bc71fe8186f5d9cbcc4cb",
+  "catalogue": "catalogue/manifest-v0.1.259.json",
+  "expected_base_commit": "1cec1c136999b6881ff0d56cd10223f53383dab5",
+  "category": "Firmware lifecycle management | Managed operations | Buyer: Fleet operations | Deliverable: Approved firmware baselines, update records and exception queue",
+  "purpose": "Offline signed firmware rollout manifest approval and saved staged inventory reconciliation with explicit version, hash, expiry and retest; no flashing, firmware acquisition or full lifecycle coverage.",
+  "workflow": {
+    "slot": "2026-12-15T18:15:00Z",
+    "positive": "real OpenSSL signature verification using ephemeral synthetic test key and fresh same-scope staged retest",
+    "negative": "stale and incorrect digest/version/unexpected inventory held; unsigned or modified approvals rejected",
+    "isolated_cli": true
+  }
+}
