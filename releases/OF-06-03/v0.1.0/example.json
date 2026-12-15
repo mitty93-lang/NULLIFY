@@ -1,0 +1,38 @@
+{
+  "as_of": "2026-12-15",
+  "cohorts": {
+    "staff": {
+      "baseline": {
+        "rev": "r3",
+        "due": "2026-12-12",
+        "coaching": true
+      }
+    },
+    "temps": {
+      "baseline": {
+        "rev": "r3",
+        "due": "2026-12-20",
+        "coaching": false
+      }
+    }
+  },
+  "roster": [
+    {
+      "person": "p-01",
+      "cohort": "staff"
+    },
+    {
+      "person": "p-02",
+      "cohort": "temps"
+    }
+  ],
+  "receipts": [
+    {
+      "person": "p-01",
+      "module": "baseline",
+      "rev": "r3",
+      "completed": "2026-12-08",
+      "coached": "2026-12-09"
+    }
+  ]
+}
