@@ -1,0 +1,26 @@
+{
+  "catalogue_id": "OF-06-01",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T10:57:21.992Z",
+  "build_tests": {
+    "passed": 3,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "4b41da6147d287a0aba64afba1d039af6721cfd3201815f870c936d486f947a0",
+  "archive_git_blob": "ba1d6047015ada0b05cddf3c19a38535019bc0a5",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/eaa9c049dd03d50b86ec356c1ee8dbaa6aea1014/releases/OF-06-01/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/eaa9c049dd03d50b86ec356c1ee8dbaa6aea1014/releases/OF-06-01/NULLIFY-OF-06-01-v0.1.0.zip",
+  "artifact_commit": "eaa9c049dd03d50b86ec356c1ee8dbaa6aea1014",
+  "catalogue": "catalogue/manifest-v0.1.237.json",
+  "expected_base_commit": "89ebe01e6a61c8935a1a6c314f54f604ae1fe636",
+  "category": "Email authentication deployment | Implementation and integration | Buyer: Messaging operations | Deliverable: Published domain policies, authorized sender inventory and validation",
+  "purpose": "Offline authorized sender roster and exact revision saved email authentication rollout acceptance. No DNS or mail.",
+  "workflow": {
+    "slot": "2026-12-15T10:56:39Z",
+    "positive_senders": 12,
+    "positive_tests": 36,
+    "negative_holds": 3,
+    "isolated_cli": true
+  }
+}
