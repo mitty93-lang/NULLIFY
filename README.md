@@ -8,7 +8,9 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Previously featured verified release (2026-12-14 18:26 UTC): WitnessMatrix (OF-21-07) v0.1.0.** Check whether saved interoperability results have enough distinct vendors and independent witnesses. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/ded32f2c43f6f681a1fd8d11b42401856fea46f8/releases/OF-21-07/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/ded32f2c43f6f681a1fd8d11b42401856fea46f8/releases/OF-21-07/NULLIFY-OF-21-07-v0.1.0.zip) · 8/8 tests passed.
+**Latest indexed release: AuditShape (OF-11-05) v0.1.0.** Normalize saved database audit metadata and reconcile approved audit coverage. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/37f315a952a4799a3b133053898eb38565410854/releases/OF-11-05/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/37f315a952a4799a3b133053898eb38565410854/releases/OF-11-05/NULLIFY-OF-11-05-v0.1.0.zip) · 3/3 tests passed.
+
+**[Custom solutions](custom-solutions/):** Original author-contributed solutions are maintained separately from the qualified release catalogue. The Edge AI SUARL contribution is preserved as submitted; qualification is not recorded.
 
 [Find software and downloads](#how-to-obtain-and-use-the-software) · [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.213.json) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
@@ -20,11 +22,11 @@ The project began with platform security: firmware integrity, UEFI, boot securit
 
 This repository is the project's continuously expanding public software distribution and research archive. The intent is to provide working software, full source code, open methodologies and the supporting engineering evidence free of charge, without requiring a subscription or paid license from NULLIFY.
 
-## Why new software appears here every hour
+## Continuous research and development
 
-NULLIFY uses a recurring autonomous research and development workflow directed by Adam Joseph Rivers. The workflow is scheduled to run hourly, with each cycle targeting the publication of a new working defensive cybersecurity tool, usable module or functional software improvement.
+NULLIFY uses a recurring autonomous research and development workflow directed by Adam Joseph Rivers. Recurring development cycles target the publication of a new working defensive cybersecurity tool, usable module or functional software improvement.
 
-The hourly schedule is an engineering cadence, not a claim that every scheduled execution will necessarily finish or publish. A release is recorded as published only after the software has been built, tested, uploaded and verified. Failed or incomplete work remains tracked until it can be resolved. Larger systems are developed through incremental, independently useful releases.
+The recurring schedule is an engineering cadence, not a claim that every scheduled execution will necessarily finish or publish. A release is recorded as published only after the software has been built, tested, uploaded and verified. Failed or incomplete work remains tracked until it can be resolved. Larger systems are developed through incremental, independently useful releases.
 
 Each cycle follows the same development lifecycle:
 
@@ -87,7 +89,7 @@ Software-oriented entries receive functional tools and components. Service-orien
 
 ## How to obtain and use the software
 
-Browse the public development release index below or the versioned directories under [releases/](releases/). Select the tool and version relevant to your requirements, read its README, check its runtime and platform requirements, and download the associated ZIP where available. You can also obtain the public source directly using Git:
+Browse the expandable public development release index below or the versioned directories under [releases/](releases/). Select the tool and version relevant to your requirements, read its README, check its runtime and platform requirements, and download the associated ZIP where available. You can also obtain the public source directly using Git:
 
 ```sh
 git clone https://github.com/mitty93-lang/NULLIFY.git
@@ -129,6 +131,13 @@ Public source repository: https://github.com/mitty93-lang/NULLIFY
 ---
 
 ## Public development releases
+
+Browse the [current machine-readable catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.213.json), or expand the full historical release index below. Each original release row, version, test result, historical catalogue pointer and link is preserved.
+
+<details>
+<summary>Full release history — expand to browse all releases</summary>
+
+**Previously featured verified release (2026-12-14 18:26 UTC): WitnessMatrix (OF-21-07) v0.1.0.** Check whether saved interoperability results have enough distinct vendors and independent witnesses. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/ded32f2c43f6f681a1fd8d11b42401856fea46f8/releases/OF-21-07/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/ded32f2c43f6f681a1fd8d11b42401856fea46f8/releases/OF-21-07/NULLIFY-OF-21-07-v0.1.0.zip) · 8/8 tests passed.
 
 - [CY-01-01 firmware evidence check v0.1.0](releases/CY-01-01/v0.1.0/README.md) — offline SHA-256 evidence comparison; MIT licensed. Supports OF-01-01. Synthetic qualification: 12 unit tests and 3 CLI exit-path tests passed. This is a pilot, not complete platform assurance.
 
@@ -1300,3 +1309,5 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 - **AuditShape (OF-11-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/37f315a952a4799a3b133053898eb38565410854/releases/OF-11-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/37f315a952a4799a3b133053898eb38565410854/releases/OF-11-05/NULLIFY-OF-11-05-v0.1.0.zip) · 3/3 tests passed.
 
 [Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.213.json)
+
+</details>
