@@ -1,0 +1,9 @@
+{
+  "id": "OF-02-05",
+  "title": "FleetEvidence",
+  "version": "0.1.0",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "entrypoint": "fleet_evidence.py",
+  "slot": "2026-12-15T11:45:00Z",
+  "runtime": "Python 3.10 standard library"
+}

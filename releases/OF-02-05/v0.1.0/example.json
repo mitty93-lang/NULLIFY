@@ -1,0 +1,39 @@
+{
+  "as_of": "2026-12-15",
+  "groups": {
+    "standard": {
+      "edr": 7,
+      "backup": 30
+    }
+  },
+  "assets": [
+    {
+      "asset": "desk-01",
+      "group": "standard"
+    }
+  ],
+  "evidence": [
+    {
+      "asset": "desk-01",
+      "control": "edr",
+      "checked_on": "2026-12-08",
+      "status": "pass",
+      "evidence_id": "check-31"
+    },
+    {
+      "asset": "desk-01",
+      "control": "backup",
+      "checked_on": "2026-12-14",
+      "status": "fail",
+      "evidence_id": "check-32"
+    }
+  ],
+  "exceptions": [
+    {
+      "asset": "desk-01",
+      "control": "backup",
+      "approval_id": "change-08",
+      "expires_on": "2026-12-20"
+    }
+  ]
+}
