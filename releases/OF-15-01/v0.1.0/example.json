@@ -1,0 +1,42 @@
+{
+  "as_of": "2026-12-15",
+  "max_age_days": 14,
+  "promises": [
+    {
+      "lane": "primary",
+      "weekday": 0,
+      "start": 480,
+      "end": 1080
+    }
+  ],
+  "staffing": [
+    {
+      "lane": "primary",
+      "weekday": 0,
+      "start": 480,
+      "end": 720,
+      "team": "team-a"
+    },
+    {
+      "lane": "primary",
+      "weekday": 0,
+      "start": 720,
+      "end": 1080,
+      "team": "team-b"
+    }
+  ],
+  "drills": [
+    {
+      "team": "team-a",
+      "date": "2026-12-07",
+      "result": "pass",
+      "receipt": "act-001"
+    },
+    {
+      "team": "team-b",
+      "date": "2026-12-14",
+      "result": "pass",
+      "receipt": "act-002"
+    }
+  ]
+}
