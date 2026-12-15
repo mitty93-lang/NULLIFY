@@ -4,8 +4,8 @@
 
 ## Start here
 
-- [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.280.json)
-- **Latest indexed release: SharingReview (OF-06-05) v0.1.0.** Offline collaboration configuration review: pinned sharing defaults, claimed inheritance consistency, time-bound exact exceptions and corrected capture. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/e2a063dbf81f5549e9112cd0fd162802b1046d70/releases/OF-06-05/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/e2a063dbf81f5549e9112cd0fd162802b1046d70/releases/OF-06-05/NULLIFY-OF-06-05-v0.1.0.zip).
+- [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.281.json)
+- **Latest indexed release: NoticeGate (CY-26-03) v0.1.0.** Offline OEM release attribution byte checks against pinned approved component/version/license receipt and exact notice map; no licensing decision. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/417b0b26c5406031bb58b11d3900e1b69e627196/releases/CY-26-03/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/417b0b26c5406031bb58b11d3900e1b69e627196/releases/CY-26-03/NULLIFY-CY-26-03-v0.1.0.zip).
 - [Core firmware assurance milestone (planned)](https://github.com/mitty93-lang/NULLIFY/blob/main/README.md#core-firmware-assurance-milestone)
 - [Coverage definitions](https://github.com/mitty93-lang/NULLIFY/blob/main/README.md#scope-of-the-programme): tested pilots and service aids are not full implementations or independent examinations.
 
@@ -1129,3 +1129,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **SharingReview (OF-06-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/e2a063dbf81f5549e9112cd0fd162802b1046d70/releases/OF-06-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/e2a063dbf81f5549e9112cd0fd162802b1046d70/releases/OF-06-05/NULLIFY-OF-06-05-v0.1.0.zip) · 1/1 tests passed.
 
 [Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.280.json)
+
+- **NoticeGate (CY-26-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/417b0b26c5406031bb58b11d3900e1b69e627196/releases/CY-26-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/417b0b26c5406031bb58b11d3900e1b69e627196/releases/CY-26-03/NULLIFY-CY-26-03-v0.1.0.zip) · 1/1 tests passed.
+
+[Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.281.json)

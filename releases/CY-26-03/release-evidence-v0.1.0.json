@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "CY-26-03",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T23:44:57.494Z",
+  "build_tests": {
+    "passed": 1,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "d4a272e5ff3b32352d5187090a618a3eefb6c8ad5bccaa3e3490d30b330a6349",
+  "archive_git_blob": "32bfebb1004aaf132b60e8ba3cad1fd007fc572d",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/417b0b26c5406031bb58b11d3900e1b69e627196/releases/CY-26-03/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/417b0b26c5406031bb58b11d3900e1b69e627196/releases/CY-26-03/NULLIFY-CY-26-03-v0.1.0.zip",
+  "artifact_commit": "417b0b26c5406031bb58b11d3900e1b69e627196",
+  "catalogue": "catalogue/manifest-v0.1.281.json",
+  "expected_base_commit": "cecb12cf04d0208462a31ddc15fc2fedb947f10b",
+  "category": "OEM and embedded security licensing",
+  "purpose": "Offline OEM release attribution byte checks against pinned approved component/version/license receipt and exact notice map; no licensing decision.",
+  "workflow": {
+    "slot": "2026-12-15T23:45:00Z",
+    "positive": "actual local notice bytes and declared component set verified from pinned plan",
+    "negative": "missing/altered notices/version drift held; unsafe symlinks and foreign scope rejected",
+    "isolated_cli": true
+  }
+}
