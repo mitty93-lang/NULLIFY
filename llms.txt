@@ -954,3 +954,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **MaturitySteps (OF-20-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/188c8e352de3c04c7416a0581f67bd0d00c78c6d/releases/OF-20-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/188c8e352de3c04c7416a0581f67bd0d00c78c6d/releases/OF-20-03/NULLIFY-OF-20-03-v0.1.0.zip) · 3/3 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.238.json)
+
+- **ParserContinuity (OF-12-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/fa73e5fe0c3ccc360aab4481c9bc90ec92b0136b/releases/OF-12-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/fa73e5fe0c3ccc360aab4481c9bc90ec92b0136b/releases/OF-12-01/NULLIFY-OF-12-01-v0.1.0.zip) · 3/3 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.239.json)

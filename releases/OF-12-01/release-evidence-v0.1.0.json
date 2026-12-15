@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-12-01",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T11:28:55.824Z",
+  "build_tests": {
+    "passed": 3,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "c5ed490267997c5091ffded29a500385a008a28713d7d7813e4bf2a8aea0b981",
+  "archive_git_blob": "46cf8e33a0389769ba2607ffec25995eaf3059b3",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/fa73e5fe0c3ccc360aab4481c9bc90ec92b0136b/releases/OF-12-01/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/fa73e5fe0c3ccc360aab4481c9bc90ec92b0136b/releases/OF-12-01/NULLIFY-OF-12-01-v0.1.0.zip",
+  "artifact_commit": "fa73e5fe0c3ccc360aab4481c9bc90ec92b0136b",
+  "catalogue": "catalogue/manifest-v0.1.239.json",
+  "expected_base_commit": "3590dc81972c18bb46710a1f1d336d957439327a",
+  "category": "Managed SIEM operations | Managed operations | Buyer: SOC | Deliverable: Log coverage, parser maintenance and detection service reports",
+  "purpose": "Offline reconciliation of configured log-source coverage with exact parser revision, observation freshness, and aggregate parser receipt counts.",
+  "workflow": {
+    "slot": "2026-12-15T11:26:39Z",
+    "positive": "two expected sources had exact parser versions and fresh fully parsed receipts",
+    "negative": "wrong-version and partial parsing plus missing receipt exited 1, future timestamp exited 2",
+    "isolated_cli": true
+  }
+}
