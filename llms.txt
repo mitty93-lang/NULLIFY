@@ -962,3 +962,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **FleetEvidence (OF-02-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/aef2f5f28b467c04a93aa4f4e1c567417cb4239f/releases/OF-02-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/aef2f5f28b467c04a93aa4f4e1c567417cb4239f/releases/OF-02-05/NULLIFY-OF-02-05-v0.1.0.zip) · 3/3 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.240.json)
+
+- **ServiceTerms (OF-19-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/d85dec7a78c40c836b2289b1c219024c340faf75/releases/OF-19-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/d85dec7a78c40c836b2289b1c219024c340faf75/releases/OF-19-03/NULLIFY-OF-19-03-v0.1.0.zip) · 3/3 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.241.json)

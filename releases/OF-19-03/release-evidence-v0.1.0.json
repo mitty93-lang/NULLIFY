@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-19-03",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T11:58:47.871Z",
+  "build_tests": {
+    "passed": 3,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "0e26d664074c12e495aceab38bd053b5bafb2b4fde95c7f39d05880c446f2d81",
+  "archive_git_blob": "c6c86ee8821ffcfdebb1232b513f160464d818ed",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/d85dec7a78c40c836b2289b1c219024c340faf75/releases/OF-19-03/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/d85dec7a78c40c836b2289b1c219024c340faf75/releases/OF-19-03/NULLIFY-OF-19-03-v0.1.0.zip",
+  "artifact_commit": "d85dec7a78c40c836b2289b1c219024c340faf75",
+  "catalogue": "catalogue/manifest-v0.1.241.json",
+  "expected_base_commit": "1f2857cb239a16ecb29deae01afb9abf5f2b54b6",
+  "category": "Full-service managed security provider | Managed operations | Buyer: CISO and IT | Deliverable: Contracted controls operation, service metrics and exception reporting",
+  "purpose": "Offline managed-security monthly service assurance: reconciles observation and outage intervals against stated contracts, without concealing evidence gaps.",
+  "workflow": {
+    "slot": "2026-12-15T11:56:39Z",
+    "positive": "75 unique overlapping outage minutes and fully observed no-outage service",
+    "negative": "budget breach and observation gap exit 1; unknown service exit 2",
+    "isolated_cli": true
+  }
+}
