@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-26-01",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T06:27:07.772Z",
+  "build_tests": {
+    "passed": 3,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "2b8efdb5f66d8339e5a722d422f8f77fe3599dd24d9f064e48d3ba9056ccf7ab",
+  "archive_git_blob": "67d73108dd4ea93ed29b0fc3aec54348527a130f",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/749eb56937cb6b9c260d1140c10c3202a43059ad/releases/OF-26-01/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/749eb56937cb6b9c260d1140c10c3202a43059ad/releases/OF-26-01/NULLIFY-OF-26-01-v0.1.0.zip",
+  "artifact_commit": "749eb56937cb6b9c260d1140c10c3202a43059ad",
+  "catalogue": "catalogue/manifest-v0.1.219.json",
+  "expected_base_commit": "a128c672273f33234bb488137c86486f58c2df4e",
+  "category": "Cross-vendor security integration | Implementation and integration | Buyer: Security architecture | Deliverable: Connected data sources, schema mapping and ownership",
+  "purpose": "Offline explicit cross-source schema mapping for saved security status exports. Canonical enum fields only, no arbitrary data forwarding.",
+  "workflow": {
+    "slot": "2026-12-15T06:26:39Z",
+    "two_sources_normalized": 24,
+    "negative_holds": 2,
+    "isolated_cli": true
+  }
+}

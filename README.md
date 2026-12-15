@@ -12,7 +12,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 **[Custom solutions](custom-solutions/):** Original author-contributed solutions are maintained separately from the qualified release catalogue. The Edge AI SUARL contribution is preserved as submitted; qualification is not recorded.
 
-[Find software and downloads](#how-to-obtain-and-use-the-software) · [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.218.json) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
+[Find software and downloads](#how-to-obtain-and-use-the-software) · [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.219.json) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
 ## About this project
 
@@ -1331,3 +1331,7 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 - **WindowLedger (OF-17-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/9482a7a2463d3a6bb1c027403382e9d318607aac/releases/OF-17-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/9482a7a2463d3a6bb1c027403382e9d318607aac/releases/OF-17-02/NULLIFY-OF-17-02-v0.1.0.zip) · 3/3 tests passed.
 
 [Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.218.json)
+
+- **EventBridgeMap (OF-26-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/749eb56937cb6b9c260d1140c10c3202a43059ad/releases/OF-26-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/749eb56937cb6b9c260d1140c10c3202a43059ad/releases/OF-26-01/NULLIFY-OF-26-01-v0.1.0.zip) · 3/3 tests passed.
+
+[Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.219.json)
