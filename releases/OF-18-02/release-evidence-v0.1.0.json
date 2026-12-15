@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-18-02",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T22:27:57.912Z",
+  "build_tests": {
+    "passed": 1,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "abc0973eb52854c22b6f0a9f1126de6687a03da28e4f7fce373bd33e3cadb0fb",
+  "archive_git_blob": "e5acf75bb174c2176cf721e809ee203ca3d61591",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/6d78e8e2015eab0aa3c58d55cf122d74ef6fe330/releases/OF-18-02/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/6d78e8e2015eab0aa3c58d55cf122d74ef6fe330/releases/OF-18-02/NULLIFY-OF-18-02-v0.1.0.zip",
+  "artifact_commit": "6d78e8e2015eab0aa3c58d55cf122d74ef6fe330",
+  "catalogue": "catalogue/manifest-v0.1.276.json",
+  "expected_base_commit": "3f113fc4131488f3aa7a6bcde9829c1657f19c73",
+  "category": "AI gateway and policy deployment | Implementation and integration | Buyer: AI platform | Deliverable: Approved model access, data policies and event logging",
+  "purpose": "Offline AI gateway predeployment authorization, data class and logging configuration review against an independently pinned approval.",
+  "workflow": {
+    "slot": "2026-12-15T22:26:39Z",
+    "positive": "exact deny-by-default data control with metadata-only evidence",
+    "negative": "default allow/unsafe content logging or unapproved data class held; foreign and reused draft rejected; corrected plan accepted",
+    "isolated_cli": true
+  }
+}

@@ -4,8 +4,8 @@
 
 ## Start here
 
-- [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.275.json)
-- **Latest indexed release: IntegrationWaves (OF-20-06) v0.1.0.** Offline M&A cyber integration sequencing from versioned approved prerequisites and independent review evidence; holds dependent work when its prerequisite cannot pass. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/d2428a452a2358df75ec2d4bd4c57c7fb980dfd0/releases/OF-20-06/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/d2428a452a2358df75ec2d4bd4c57c7fb980dfd0/releases/OF-20-06/NULLIFY-OF-20-06-v0.1.0.zip).
+- [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.276.json)
+- **Latest indexed release: GatewayPolicy (OF-18-02) v0.1.0.** Offline AI gateway predeployment authorization, data class and logging configuration review against an independently pinned approval. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/6d78e8e2015eab0aa3c58d55cf122d74ef6fe330/releases/OF-18-02/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/6d78e8e2015eab0aa3c58d55cf122d74ef6fe330/releases/OF-18-02/NULLIFY-OF-18-02-v0.1.0.zip).
 - [Core firmware assurance milestone (planned)](https://github.com/mitty93-lang/NULLIFY/blob/main/README.md#core-firmware-assurance-milestone)
 - [Coverage definitions](https://github.com/mitty93-lang/NULLIFY/blob/main/README.md#scope-of-the-programme): tested pilots and service aids are not full implementations or independent examinations.
 
@@ -1109,3 +1109,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **IntegrationWaves (OF-20-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/d2428a452a2358df75ec2d4bd4c57c7fb980dfd0/releases/OF-20-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/d2428a452a2358df75ec2d4bd4c57c7fb980dfd0/releases/OF-20-06/NULLIFY-OF-20-06-v0.1.0.zip) · 1/1 tests passed.
 
 [Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.275.json)
+
+- **GatewayPolicy (OF-18-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/6d78e8e2015eab0aa3c58d55cf122d74ef6fe330/releases/OF-18-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/6d78e8e2015eab0aa3c58d55cf122d74ef6fe330/releases/OF-18-02/NULLIFY-OF-18-02-v0.1.0.zip) · 1/1 tests passed.
+
+[Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.276.json)
