@@ -10,7 +10,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 **Previously featured verified release (2026-12-14 18:26 UTC): WitnessMatrix (OF-21-07) v0.1.0.** Check whether saved interoperability results have enough distinct vendors and independent witnesses. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/ded32f2c43f6f681a1fd8d11b42401856fea46f8/releases/OF-21-07/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/ded32f2c43f6f681a1fd8d11b42401856fea46f8/releases/OF-21-07/NULLIFY-OF-21-07-v0.1.0.zip) · 8/8 tests passed.
 
-[Find software and downloads](#how-to-obtain-and-use-the-software) · [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.212.json) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
+[Find software and downloads](#how-to-obtain-and-use-the-software) · [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.213.json) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
 ## About this project
 
@@ -1296,3 +1296,7 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 - **MailCaseReplay (OF-15-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/dc6f029f69e9acdcd35f82e411f66c42c8723108/releases/OF-15-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/dc6f029f69e9acdcd35f82e411f66c42c8723108/releases/OF-15-03/NULLIFY-OF-15-03-v0.1.0.zip) · 3/3 tests passed.
 
 [Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.212.json)
+
+- **AuditShape (OF-11-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/37f315a952a4799a3b133053898eb38565410854/releases/OF-11-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/37f315a952a4799a3b133053898eb38565410854/releases/OF-11-05/NULLIFY-OF-11-05-v0.1.0.zip) · 3/3 tests passed.
+
+[Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.213.json)
