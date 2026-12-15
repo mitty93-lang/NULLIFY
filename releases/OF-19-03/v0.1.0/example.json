@@ -1,0 +1,40 @@
+{
+  "start": "2026-11-01T00:00Z",
+  "end": "2026-12-01T00:00Z",
+  "plans": [
+    {
+      "service": "audit",
+      "monthly_budget_minutes": 90,
+      "owner": "operations"
+    },
+    {
+      "service": "support",
+      "monthly_budget_minutes": 60,
+      "owner": "helpdesk"
+    }
+  ],
+  "coverage": [
+    {
+      "service": "audit",
+      "start": "2026-11-01T00:00Z",
+      "end": "2026-12-01T00:00Z"
+    },
+    {
+      "service": "support",
+      "start": "2026-11-01T00:00Z",
+      "end": "2026-12-01T00:00Z"
+    }
+  ],
+  "outages": [
+    {
+      "service": "audit",
+      "start": "2026-11-10T10:00Z",
+      "end": "2026-11-10T11:00Z"
+    },
+    {
+      "service": "audit",
+      "start": "2026-11-10T10:30Z",
+      "end": "2026-11-10T11:15Z"
+    }
+  ]
+}
