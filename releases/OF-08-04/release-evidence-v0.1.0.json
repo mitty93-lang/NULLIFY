@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-08-04",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T12:47:26.488Z",
+  "build_tests": {
+    "passed": 3,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "086093497c7cc68a48fb81b689e2ff2aba5c44b9d8820e257f4a43ca4566e393",
+  "archive_git_blob": "971298cd75eaa4a809161da99ab485f61b0d7e7e",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/de702a42a622385df9b922ca84b0ec8c78ae8cfd/releases/OF-08-04/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/de702a42a622385df9b922ca84b0ec8c78ae8cfd/releases/OF-08-04/NULLIFY-OF-08-04-v0.1.0.zip",
+  "artifact_commit": "de702a42a622385df9b922ca84b0ec8c78ae8cfd",
+  "catalogue": "catalogue/manifest-v0.1.244.json",
+  "expected_base_commit": "3661b7c1ec19777d541914ab8d86e95eaf6a5325",
+  "category": "DevSecOps integration | Implementation and integration | Buyer: Engineering enablement | Deliverable: Pipeline checks, exception workflow and release sign-off rules",
+  "purpose": "Offline DevSecOps release sign-off checks bind fresh evidence or independent effective waivers to the intended release digest.",
+  "workflow": {
+    "slot": "2026-12-15T12:45:00Z",
+    "positive": "artifact-bound pass and valid waiver exit 0",
+    "negative": "future waiver and wrong build exit 1; duplicate gate exit 2",
+    "isolated_cli": true
+  }
+}

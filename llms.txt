@@ -974,3 +974,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **AppealDocket (OF-05-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/4e969354a8f01b0ddcf463d61c668d1ae128db20/releases/OF-05-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/4e969354a8f01b0ddcf463d61c668d1ae128db20/releases/OF-05-04/NULLIFY-OF-05-04-v0.1.0.zip) · 3/3 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.243.json)
+
+- **SignoffMatrix (OF-08-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/de702a42a622385df9b922ca84b0ec8c78ae8cfd/releases/OF-08-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/de702a42a622385df9b922ca84b0ec8c78ae8cfd/releases/OF-08-04/NULLIFY-OF-08-04-v0.1.0.zip) · 3/3 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.244.json)
