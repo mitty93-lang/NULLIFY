@@ -4,8 +4,8 @@
 
 ## Start here
 
-- [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.271.json)
-- **Latest indexed release: ApiPolicy (OF-07-02) v0.1.0.** Offline OpenAPI authorization declaration and remediation review: inheritance, anonymous and weaker alternatives, approved public operation inventory; no endpoint actions. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/171baacc64bde1521ed6230e1ff9bceb9c1173de/releases/OF-07-02/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/171baacc64bde1521ed6230e1ff9bceb9c1173de/releases/OF-07-02/NULLIFY-OF-07-02-v0.1.0.zip).
+- [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.272.json)
+- **Latest indexed release: ScheduleGuard (CY-23-04) v0.1.0.** Offline household safety schedule reconciliation with exact weekly interval arithmetic, missing or excessive windows and corrected recheck; no device monitoring or enforcement. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/7175668fe30333954b1c5dacbfb8137ba5a16adb/releases/CY-23-04/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/7175668fe30333954b1c5dacbfb8137ba5a16adb/releases/CY-23-04/NULLIFY-CY-23-04-v0.1.0.zip).
 - [Core firmware assurance milestone (planned)](https://github.com/mitty93-lang/NULLIFY/blob/main/README.md#core-firmware-assurance-milestone)
 - [Coverage definitions](https://github.com/mitty93-lang/NULLIFY/blob/main/README.md#scope-of-the-programme): tested pilots and service aids are not full implementations or independent examinations.
 
@@ -1093,3 +1093,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **ApiPolicy (OF-07-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/171baacc64bde1521ed6230e1ff9bceb9c1173de/releases/OF-07-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/171baacc64bde1521ed6230e1ff9bceb9c1173de/releases/OF-07-02/NULLIFY-OF-07-02-v0.1.0.zip) · 1/1 tests passed.
 
 [Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.271.json)
+
+- **ScheduleGuard (CY-23-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/7175668fe30333954b1c5dacbfb8137ba5a16adb/releases/CY-23-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/7175668fe30333954b1c5dacbfb8137ba5a16adb/releases/CY-23-04/NULLIFY-CY-23-04-v0.1.0.zip) · 1/1 tests passed.
+
+[Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.272.json)

@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "CY-23-04",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T21:26:40.318Z",
+  "build_tests": {
+    "passed": 1,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "f737a0ac4ab862b6ee98e3b9923e1f01a5f7e7f3fd71744705a15c90e70c3866",
+  "archive_git_blob": "d98116e24456113ac55dadcd64ca9181c3aa82df",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/7175668fe30333954b1c5dacbfb8137ba5a16adb/releases/CY-23-04/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/7175668fe30333954b1c5dacbfb8137ba5a16adb/releases/CY-23-04/NULLIFY-CY-23-04-v0.1.0.zip",
+  "artifact_commit": "7175668fe30333954b1c5dacbfb8137ba5a16adb",
+  "catalogue": "catalogue/manifest-v0.1.272.json",
+  "expected_base_commit": "3eaf1e1048367e69d2cc4e92e478f40ed4b82773",
+  "category": "Family safety and parental controls",
+  "purpose": "Offline household safety schedule reconciliation with exact weekly interval arithmetic, missing or excessive windows and corrected recheck; no device monitoring or enforcement.",
+  "workflow": {
+    "slot": "2026-12-15T21:26:39Z",
+    "positive": "midnight/week-wrap equivalence and corrected household schedule verified",
+    "negative": "over/under minutes and missing scope held; incompatible clock and identical recheck rejected",
+    "isolated_cli": true
+  }
+}
