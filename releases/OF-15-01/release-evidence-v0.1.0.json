@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-15-01",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T12:58:12.100Z",
+  "build_tests": {
+    "passed": 3,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "3b2e47c274d427ea48aeb56645975d7c567e8fc495773ed299256dbdc5c4fbbd",
+  "archive_git_blob": "d63ea2e19181dc10420d93d1746d0460f2b31bd3",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/6aa0536dd8e0c0dd7e1e7a1ced55eccee5e19b20/releases/OF-15-01/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/6aa0536dd8e0c0dd7e1e7a1ced55eccee5e19b20/releases/OF-15-01/NULLIFY-OF-15-01-v0.1.0.zip",
+  "artifact_commit": "6aa0536dd8e0c0dd7e1e7a1ced55eccee5e19b20",
+  "catalogue": "catalogue/manifest-v0.1.245.json",
+  "expected_base_commit": "0fb305b5ded450b6d96861be8155dacd9937ffab",
+  "category": "Incident response retainer | Retained specialists and leadership | Buyer: CISO and legal | Deliverable: Activation terms, response coverage and readiness review",
+  "purpose": "Offline weekly retainer activation coverage validation against staffing intervals and recent passed activation drills.",
+  "workflow": {
+    "slot": "2026-12-15T12:56:39Z",
+    "positive": "600 staffed and tested minutes exit 0",
+    "negative": "failed activation drill exposes exact 360-minute gap exit 1; duplicate drill exit 2",
+    "isolated_cli": true
+  }
+}
