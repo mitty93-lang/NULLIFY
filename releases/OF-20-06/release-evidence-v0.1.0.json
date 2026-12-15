@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-20-06",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T22:16:07.041Z",
+  "build_tests": {
+    "passed": 1,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "601a76647a0471f331f8f1a755e9d22e56a35c5774a4bbf6899939e2ec8c0d75",
+  "archive_git_blob": "10df90810997407a2ee7405ec3667e22c4dbdc43",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/d2428a452a2358df75ec2d4bd4c57c7fb980dfd0/releases/OF-20-06/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/d2428a452a2358df75ec2d4bd4c57c7fb980dfd0/releases/OF-20-06/NULLIFY-OF-20-06-v0.1.0.zip",
+  "artifact_commit": "d2428a452a2358df75ec2d4bd4c57c7fb980dfd0",
+  "catalogue": "catalogue/manifest-v0.1.275.json",
+  "expected_base_commit": "4f35d2a39fcb106cccc881cc3ecde5c7b5d4e30e",
+  "category": "M&A cyber due diligence | Assessment and advisory | Buyer: Deal team and legal | Deliverable: Material security risks, deal considerations and integration priorities",
+  "purpose": "Offline M&A cyber integration sequencing from versioned approved prerequisites and independent review evidence; holds dependent work when its prerequisite cannot pass.",
+  "workflow": {
+    "slot": "2026-12-15T22:15:00Z",
+    "positive": "three sequenced diligence integration waves and corrected rerun accepted",
+    "negative": "non-independent prerequisite held dependent integration; cyclic and wrong revision rejected",
+    "isolated_cli": true
+  }
+}

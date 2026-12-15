@@ -4,8 +4,8 @@
 
 ## Start here
 
-- [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.274.json)
-- **Latest indexed release: CloudRecovery (OF-15-08) v0.1.0.** Offline cloud incident recovery timeline reconciliation with pinned impacted-resource scope, restoration objectives and missing/out-of-order evidence. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/8102647f7bf07186f859bea2c3039d98597900ee/releases/OF-15-08/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/8102647f7bf07186f859bea2c3039d98597900ee/releases/OF-15-08/NULLIFY-OF-15-08-v0.1.0.zip).
+- [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.275.json)
+- **Latest indexed release: IntegrationWaves (OF-20-06) v0.1.0.** Offline M&A cyber integration sequencing from versioned approved prerequisites and independent review evidence; holds dependent work when its prerequisite cannot pass. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/d2428a452a2358df75ec2d4bd4c57c7fb980dfd0/releases/OF-20-06/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/d2428a452a2358df75ec2d4bd4c57c7fb980dfd0/releases/OF-20-06/NULLIFY-OF-20-06-v0.1.0.zip).
 - [Core firmware assurance milestone (planned)](https://github.com/mitty93-lang/NULLIFY/blob/main/README.md#core-firmware-assurance-milestone)
 - [Coverage definitions](https://github.com/mitty93-lang/NULLIFY/blob/main/README.md#scope-of-the-programme): tested pilots and service aids are not full implementations or independent examinations.
 
@@ -1105,3 +1105,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **CloudRecovery (OF-15-08) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/8102647f7bf07186f859bea2c3039d98597900ee/releases/OF-15-08/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/8102647f7bf07186f859bea2c3039d98597900ee/releases/OF-15-08/NULLIFY-OF-15-08-v0.1.0.zip) · 1/1 tests passed.
 
 [Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.274.json)
+
+- **IntegrationWaves (OF-20-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/d2428a452a2358df75ec2d4bd4c57c7fb980dfd0/releases/OF-20-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/d2428a452a2358df75ec2d4bd4c57c7fb980dfd0/releases/OF-20-06/NULLIFY-OF-20-06-v0.1.0.zip) · 1/1 tests passed.
+
+[Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.275.json)
