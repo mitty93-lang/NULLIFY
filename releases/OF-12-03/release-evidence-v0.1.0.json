@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-12-03",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T05:57:32.081Z",
+  "build_tests": {
+    "passed": 3,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "ca1256fbfe0cd1e66cc7f29f08ccfbf3b942491764a84022bcfa3f910042aa90",
+  "archive_git_blob": "eb3fc511b082d1d04fc1aced38a5434cfac2d052",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/7df19c412480dd2854b700c01e26383be0936c53/releases/OF-12-03/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/7df19c412480dd2854b700c01e26383be0936c53/releases/OF-12-03/NULLIFY-OF-12-03-v0.1.0.zip",
+  "artifact_commit": "7df19c412480dd2854b700c01e26383be0936c53",
+  "catalogue": "catalogue/manifest-v0.1.217.json",
+  "expected_base_commit": "2b7c0862857f701940cacf407c2ef1194b8fa755",
+  "category": "Detection engineering service | Managed operations | Buyer: SOC | Deliverable: Versioned rules, tuning outcomes and validation results",
+  "purpose": "Offline detection quality release gate for paired labeled saved outcomes. No network, event payload, or executing detection rules.",
+  "workflow": {
+    "slot": "2026-12-15T05:56:39Z",
+    "paired_cases": 40,
+    "lost_positives_blocked": 3,
+    "isolated_cli": true
+  }
+}
