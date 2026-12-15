@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-11-07",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T05:48:09.991Z",
+  "build_tests": {
+    "passed": 3,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "9315397bd53a8b8308789c96a2dc7f2057e939f5bcfcf7452d9f93bb43030f1d",
+  "archive_git_blob": "bba32ea2f299257886f32aafca81da69e02724c1",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/4ebce45e66f3096855ae4c5d45e1dcfc49eff269/releases/OF-11-07/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/4ebce45e66f3096855ae4c5d45e1dcfc49eff269/releases/OF-11-07/NULLIFY-OF-11-07-v0.1.0.zip",
+  "artifact_commit": "4ebce45e66f3096855ae4c5d45e1dcfc49eff269",
+  "catalogue": "catalogue/manifest-v0.1.215.json",
+  "expected_base_commit": "740fc248d8525b59f7a7d6a73be9d0c3beb39132",
+  "category": "Privacy engineering assessment | Assessment and advisory | Buyer: Privacy office | Deliverable: Data flows, retention findings and control recommendations",
+  "purpose": "Offline privacy engineering: longest cumulative declared retention through data-store flows. Delayed 00:26:39 slot.",
+  "workflow": {
+    "slot": "2026-12-15T00:26:39Z",
+    "mode": "delayed",
+    "positive_days": 30,
+    "negative_days": 35
+  }
+}
