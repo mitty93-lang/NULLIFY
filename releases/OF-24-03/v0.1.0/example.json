@@ -1,0 +1,31 @@
+{
+  "policy": "p3",
+  "required_roles": [
+    "supervision",
+    "observer"
+  ],
+  "roster": {
+    "lead": "coordinator",
+    "shift": "supervision",
+    "quality": "observer"
+  },
+  "drills": [
+    {
+      "drill": "d1",
+      "policy": "p3",
+      "coordinator": "lead",
+      "votes": [
+        {
+          "role": "supervision",
+          "actor": "shift",
+          "approved": true
+        },
+        {
+          "role": "observer",
+          "actor": "quality",
+          "approved": true
+        }
+      ]
+    }
+  ]
+}
