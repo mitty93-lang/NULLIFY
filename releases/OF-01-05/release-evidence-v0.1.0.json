@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-01-05",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T09:27:37.480Z",
+  "build_tests": {
+    "passed": 3,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "bb27f1d9e29e91c0a6e6f36e255aec9291b53f0891d30b00b4ed186b0dfdfab3",
+  "archive_git_blob": "1f440957ad55e2f1c7b8eb4bd6e6ed8632649d5f",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/d60bb1b267884605fff7cbc62c1714b8a09509c9/releases/OF-01-05/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/d60bb1b267884605fff7cbc62c1714b8a09509c9/releases/OF-01-05/NULLIFY-OF-01-05-v0.1.0.zip",
+  "artifact_commit": "d60bb1b267884605fff7cbc62c1714b8a09509c9",
+  "catalogue": "catalogue/manifest-v0.1.231.json",
+  "expected_base_commit": "30053d847612b3769aa2684f56b5dfbe010882cd",
+  "category": "BMC and hypervisor security review | Assessment and advisory | Buyer: Data center operations | Deliverable: Management-plane exposure report, isolation findings and fixes",
+  "purpose": "Offline abstract management-plane desired separation check. No devices, endpoints, probes or changes.",
+  "workflow": {
+    "slot": "2026-12-15T09:26:39Z",
+    "positive_invariants": 2,
+    "negative_types": 2,
+    "isolated_cli": true
+  }
+}

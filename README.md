@@ -12,7 +12,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 **[Custom solutions](custom-solutions/):** Original author-contributed solutions are maintained separately from the qualified release catalogue. The Edge AI SUARL contribution is preserved as submitted; qualification is not recorded.
 
-[Find software and downloads](#how-to-obtain-and-use-the-software) · [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.230.json) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
+[Find software and downloads](#how-to-obtain-and-use-the-software) · [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.231.json) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
 ## About this project
 
@@ -1379,3 +1379,7 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 - **DutyCoverage (OF-12-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/af0d4bbfae2cd9aad301443dc75737ac83450640/releases/OF-12-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/af0d4bbfae2cd9aad301443dc75737ac83450640/releases/OF-12-06/NULLIFY-OF-12-06-v0.1.0.zip) · 3/3 tests passed.
 
 [Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.230.json)
+
+- **PlaneSeparation (OF-01-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/d60bb1b267884605fff7cbc62c1714b8a09509c9/releases/OF-01-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/d60bb1b267884605fff7cbc62c1714b8a09509c9/releases/OF-01-05/NULLIFY-OF-01-05-v0.1.0.zip) · 3/3 tests passed.
+
+[Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.231.json)

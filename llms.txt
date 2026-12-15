@@ -922,3 +922,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **DutyCoverage (OF-12-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/af0d4bbfae2cd9aad301443dc75737ac83450640/releases/OF-12-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/af0d4bbfae2cd9aad301443dc75737ac83450640/releases/OF-12-06/NULLIFY-OF-12-06-v0.1.0.zip) · 3/3 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.230.json)
+
+- **PlaneSeparation (OF-01-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/d60bb1b267884605fff7cbc62c1714b8a09509c9/releases/OF-01-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/d60bb1b267884605fff7cbc62c1714b8a09509c9/releases/OF-01-05/NULLIFY-OF-01-05-v0.1.0.zip) · 3/3 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.231.json)
