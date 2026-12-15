@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-22-05",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T15:17:19.197Z",
+  "build_tests": {
+    "passed": 3,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "cafecb3331aae56f6433009a6df036dad1e05ba32eaaac1e0c659a365539a836",
+  "archive_git_blob": "3aed97b6e4080c03e8064b559a68e7c9479c597c",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/8f0093a11568fea2eabe464ff8925c56cb846eb1/releases/OF-22-05/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/8f0093a11568fea2eabe464ff8925c56cb846eb1/releases/OF-22-05/NULLIFY-OF-22-05-v0.1.0.zip",
+  "artifact_commit": "8f0093a11568fea2eabe464ff8925c56cb846eb1",
+  "catalogue": "catalogue/manifest-v0.1.254.json",
+  "expected_base_commit": "0bce9cb347392d825ad159acf3f5aca95a4dd02d",
+  "category": "Cyber claims adjustment | Professional or incident services | Buyer: Claims and finance | Deliverable: Loss documentation, coverage analysis and claim determination",
+  "purpose": "Offline claims expense documentation reconciliation, with exact minor-unit sums and detection of reused or orphan receipts.",
+  "workflow": {
+    "slot": "2026-12-15T15:15:00Z",
+    "positive": "256000 minor units reconciled exit 0",
+    "negative": "shared receipt IDs and under-documentation withheld exit 1; orphan receipt exit 2",
+    "isolated_cli": true
+  }
+}
