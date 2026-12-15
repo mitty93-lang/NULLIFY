@@ -1,0 +1,40 @@
+{
+  "version": "0.3.0",
+  "portable_rule_model": {
+    "passed": 10,
+    "checks": {
+      "empty": true,
+      "defender": true,
+      "expired": true,
+      "cross_source_requires_both": true,
+      "cross_source_pair": true,
+      "four_failures": true,
+      "five_failures": true,
+      "duplicates": true,
+      "future_excluded": true,
+      "unrelated_source": true
+    },
+    "note": "Executed JavaScript mirror of rule match semantics; not execution of PowerShell."
+  },
+  "static": {
+    "passed": 12,
+    "checks": {
+      "rules_unique": true,
+      "rules_data_only": true,
+      "two_dashboard_views": true,
+      "local_dashboard_no_server": true,
+      "limited_scheduler": true,
+      "bounded_collection": true,
+      "rule_fixture_count": true,
+      "three_built_in_repairs": true,
+      "no_attack_actions": true,
+      "html_encoding": true,
+      "freshness_warning": true,
+      "prior_release_preserved": true
+    }
+  },
+  "windows_runtime": "not executed",
+  "powershell_fixtures": "nine included, not executed",
+  "dashboard_render": "not executed",
+  "qualification": "prototype, local Windows qualification pending"
+}

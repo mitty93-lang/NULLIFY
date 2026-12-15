@@ -1,0 +1,205 @@
+{
+  "schema": "nullify.suarlhome.rules.v1",
+  "note": "Each match group must independently reach threshold within window seconds. Severity is review priority, not attribution. Rules are data only.",
+  "rules": [
+    {
+      "id": "DEF-001",
+      "title": "Defender detected a threat",
+      "severity": "high",
+      "window": 300,
+      "threshold": 1,
+      "match": [
+        {
+          "source": "Defender",
+          "ids": [
+            1116
+          ]
+        }
+      ],
+      "playbook": "Open Windows Security > Protection history. Review the detection and Defender's action. Do not open the detected file."
+    },
+    {
+      "id": "DEF-002",
+      "title": "Defender reported a remediation action",
+      "severity": "info",
+      "window": 300,
+      "threshold": 1,
+      "match": [
+        {
+          "source": "Defender",
+          "ids": [
+            1117
+          ]
+        }
+      ],
+      "playbook": "Review the action and its result in Protection history; the event alone does not establish successful containment."
+    },
+    {
+      "id": "DEF-003",
+      "title": "Real-time protection was disabled",
+      "severity": "high",
+      "window": 300,
+      "threshold": 1,
+      "match": [
+        {
+          "source": "Defender",
+          "ids": [
+            5001
+          ]
+        }
+      ],
+      "playbook": "Check current real-time protection in Windows Security. Investigate legitimate policy changes; enable protection if authorized."
+    },
+    {
+      "id": "DEF-004",
+      "title": "Defender configuration changed",
+      "severity": "review",
+      "window": 300,
+      "threshold": 1,
+      "match": [
+        {
+          "source": "Defender",
+          "ids": [
+            5007
+          ]
+        }
+      ],
+      "playbook": "Review Windows Security settings and recent updates. A configuration change alone is not evidence of tampering."
+    },
+    {
+      "id": "ASR-001",
+      "title": "Attack surface reduction blocked an operation",
+      "severity": "review",
+      "window": 300,
+      "threshold": 1,
+      "match": [
+        {
+          "source": "Defender",
+          "ids": [
+            1121
+          ]
+        }
+      ],
+      "playbook": "Review the ASR event in Event Viewer and identify the affected application before changing any policy."
+    },
+    {
+      "id": "NET-001",
+      "title": "Network protection blocked access",
+      "severity": "review",
+      "window": 300,
+      "threshold": 1,
+      "match": [
+        {
+          "source": "Defender",
+          "ids": [
+            1126
+          ]
+        }
+      ],
+      "playbook": "Review the network protection event; keep the protection enabled and avoid the flagged destination."
+    },
+    {
+      "id": "AUTH-001",
+      "title": "Repeated failed sign-ins",
+      "severity": "review",
+      "window": 300,
+      "threshold": 5,
+      "match": [
+        {
+          "source": "Security",
+          "ids": [
+            4625
+          ]
+        }
+      ],
+      "playbook": "Review sign-in events and account activity. Repeated failures can be caused by ordinary password mistakes or background services."
+    },
+    {
+      "id": "AUD-001",
+      "title": "Security log cleared",
+      "severity": "high",
+      "window": 900,
+      "threshold": 1,
+      "match": [
+        {
+          "source": "Security",
+          "ids": [
+            1102
+          ]
+        }
+      ],
+      "playbook": "Review authorized administrative activity. Preserve remaining logs and check Windows Security; do not assume the cause."
+    },
+    {
+      "id": "SYS-001",
+      "title": "A Windows service was installed",
+      "severity": "review",
+      "window": 300,
+      "threshold": 1,
+      "match": [
+        {
+          "source": "System",
+          "ids": [
+            7045
+          ]
+        }
+      ],
+      "playbook": "Check whether the service corresponds to a software installation or Windows update. Review its publisher before taking action."
+    },
+    {
+      "id": "NET-002",
+      "title": "Repeated Windows filtering blocks",
+      "severity": "info",
+      "window": 300,
+      "threshold": 10,
+      "match": [
+        {
+          "source": "Security",
+          "ids": [
+            5152,
+            5157
+          ]
+        }
+      ],
+      "playbook": "Windows is reporting blocked traffic. Inspect the firewall log if unexpected; a block does not establish an intrusion."
+    },
+    {
+      "id": "NIDS-001",
+      "title": "External network sensor alert",
+      "severity": "review",
+      "window": 300,
+      "threshold": 1,
+      "match": [
+        {
+          "source": "Suricata",
+          "ids": [
+            1
+          ]
+        }
+      ],
+      "playbook": "Review the original local Suricata alert and signature context. Do not contact or attack the reported source."
+    },
+    {
+      "id": "XDR-001",
+      "title": "Endpoint detection and network alert occurred close together",
+      "severity": "high",
+      "window": 300,
+      "threshold": 1,
+      "match": [
+        {
+          "source": "Defender",
+          "ids": [
+            1116
+          ]
+        },
+        {
+          "source": "Suricata",
+          "ids": [
+            1
+          ]
+        }
+      ],
+      "playbook": "Review both independent sensor records. This is temporal co-occurrence, not proof of a shared attacker or incident."
+    }
+  ]
+}
