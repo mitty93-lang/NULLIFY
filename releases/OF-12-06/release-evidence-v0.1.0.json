@@ -1,0 +1,28 @@
+{
+  "catalogue_id": "OF-12-06",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T09:14:58.137Z",
+  "build_tests": {
+    "passed": 3,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "30d9eb8ccae9d11a0861e33e10867b8d011db042c4f8816dc139f18971c4863b",
+  "archive_git_blob": "da8d9be83114afd8c28f36f8965f62f7d129b7ca",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/af0d4bbfae2cd9aad301443dc75737ac83450640/releases/OF-12-06/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/af0d4bbfae2cd9aad301443dc75737ac83450640/releases/OF-12-06/NULLIFY-OF-12-06-v0.1.0.zip",
+  "artifact_commit": "af0d4bbfae2cd9aad301443dc75737ac83450640",
+  "catalogue": "catalogue/manifest-v0.1.230.json",
+  "expected_base_commit": "2b57062cca289fcc95348b31a606df5467091428",
+  "category": "SOC maturity and coverage assessment | Assessment and advisory | Buyer: Security leadership | Deliverable: Control coverage map, staffing gaps and operating plan",
+  "purpose": "Offline SOC control-role staffing coverage, deterministic merged intervals and exact unattended minutes. No contacts or systems.",
+  "workflow": {
+    "slot": "2026-12-15T09:15:00Z",
+    "positive_minutes": 280,
+    "negative_gap_minutes": [
+      80,
+      16
+    ],
+    "isolated_cli": true
+  }
+}

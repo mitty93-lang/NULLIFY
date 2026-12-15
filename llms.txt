@@ -918,3 +918,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **ZoneRegister (OF-17-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/76ea9480274885011efd4179f94f260dd525cf73/releases/OF-17-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/76ea9480274885011efd4179f94f260dd525cf73/releases/OF-17-01/NULLIFY-OF-17-01-v0.1.0.zip) · 3/3 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.229.json)
+
+- **DutyCoverage (OF-12-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/af0d4bbfae2cd9aad301443dc75737ac83450640/releases/OF-12-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/af0d4bbfae2cd9aad301443dc75737ac83450640/releases/OF-12-06/NULLIFY-OF-12-06-v0.1.0.zip) · 3/3 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.230.json)
