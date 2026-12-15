@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-25-04",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T22:57:39.134Z",
+  "build_tests": {
+    "passed": 1,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "5ad5bd18fb4e0669a0b664a2d84b9a5e51285e3c7c22d39989d9d7b07faa2e99",
+  "archive_git_blob": "12a9c8bd6d14bd777a4d0cba21a5973a39e61a51",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/7ad0fd9c4c6e36dd1b93b93bb98ea9d1d09a7dde/releases/OF-25-04/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/7ad0fd9c4c6e36dd1b93b93bb98ea9d1d09a7dde/releases/OF-25-04/NULLIFY-OF-25-04-v0.1.0.zip",
+  "artifact_commit": "7ad0fd9c4c6e36dd1b93b93bb98ea9d1d09a7dde",
+  "catalogue": "catalogue/manifest-v0.1.278.json",
+  "expected_base_commit": "0300afc744f3a3ec9010bb50ebc37c37adbf3539",
+  "category": "National or sector incident coordination | Public and ecosystem services | Buyer: Public sector and infrastructure | Deliverable: Reporting channel, coordinated advisories and response liaison",
+  "purpose": "Offline sector advisory approval reconciliation with independent liaison scope, exact revision, embargo and privacy-reduced candidate; never sends.",
+  "workflow": {
+    "slot": "2026-12-15T22:56:39Z",
+    "positive": "two approved sectors and passed embargo produced minimized local candidate",
+    "negative": "unapproved/withdrawn/wrong revision/duplicate evidence and embargo blocked",
+    "isolated_cli": true
+  }
+}
