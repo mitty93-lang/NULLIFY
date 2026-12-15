@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "CY-10-02",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T18:45:22.248Z",
+  "build_tests": {
+    "passed": 1,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "1133d834a42492146b5a06b30e88fca7cb1c8b71f921c5ade263f3b752e25999",
+  "archive_git_blob": "aa2684f240230d536f879e4b10fab656962df7ba",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/80d4353b51826f03cc7813319e69f91f83a6e457/releases/CY-10-02/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/80d4353b51826f03cc7813319e69f91f83a6e457/releases/CY-10-02/NULLIFY-CY-10-02-v0.1.0.zip",
+  "artifact_commit": "80d4353b51826f03cc7813319e69f91f83a6e457",
+  "catalogue": "catalogue/manifest-v0.1.261.json",
+  "expected_base_commit": "3c47feb29ea83eecd3f90b24479eb3b8ae58d8ad",
+  "category": "Cloud workload protection (CWPP)",
+  "purpose": "Offline cloud workload staging evidence checks exact approved image and dependency inventory, freshness and rollback floor; no runtime enforcement.",
+  "workflow": {
+    "slot": "2026-12-15T18:45:00Z",
+    "positive": "current staged image and full dependencies passed pinned scoped approvals",
+    "negative": "stale rollback and incorrect/incomplete inventory held; foreign scope and wrong policy pin rejected",
+    "isolated_cli": true
+  }
+}
