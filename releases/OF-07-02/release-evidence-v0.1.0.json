@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-07-02",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T21:15:50.214Z",
+  "build_tests": {
+    "passed": 1,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "ebad6c86d85c11bce6857d6f972dad96274b6375a84e5634ee8b658670b317a0",
+  "archive_git_blob": "31d7e04d409bace1d77b828242eb8373995920e6",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/171baacc64bde1521ed6230e1ff9bceb9c1173de/releases/OF-07-02/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/171baacc64bde1521ed6230e1ff9bceb9c1173de/releases/OF-07-02/NULLIFY-OF-07-02-v0.1.0.zip",
+  "artifact_commit": "171baacc64bde1521ed6230e1ff9bceb9c1173de",
+  "catalogue": "catalogue/manifest-v0.1.271.json",
+  "expected_base_commit": "ccf89252f240a2710d8a217a71019e30e7129431",
+  "category": "API security assessment | Assessment and advisory | Buyer: Application security | Deliverable: API inventory, authorization findings and remediation backlog",
+  "purpose": "Offline OpenAPI authorization declaration and remediation review: inheritance, anonymous and weaker alternatives, approved public operation inventory; no endpoint actions.",
+  "workflow": {
+    "slot": "2026-12-15T21:15:00Z",
+    "positive": "inherited authorization and explicit approved public route passed, corrected contract passed",
+    "negative": "anonymous/weaker alternatives held; undefined scheme and identical recheck rejected",
+    "isolated_cli": true
+  }
+}
