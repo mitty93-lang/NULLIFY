@@ -8,7 +8,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest indexed release: AuditShape (OF-11-05) v0.1.0.** Normalize saved database audit metadata and reconcile approved audit coverage. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/37f315a952a4799a3b133053898eb38565410854/releases/OF-11-05/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/37f315a952a4799a3b133053898eb38565410854/releases/OF-11-05/NULLIFY-OF-11-05-v0.1.0.zip) · 3/3 tests passed.
+**Latest indexed release: CustodyApproval (OF-24-03) v0.1.0.** Verify saved custody recovery-drill sign-offs by exact policy and independent role. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/1489b2a35fb4da01a8d8797fbd4d3ec53151ca4a/releases/OF-24-03/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/1489b2a35fb4da01a8d8797fbd4d3ec53151ca4a/releases/OF-24-03/NULLIFY-OF-24-03-v0.1.0.zip) · [Hosted verification](https://github.com/mitty93-lang/NULLIFY/actions/runs/49582804372).
 
 **[Custom solutions](custom-solutions/):** Original author-contributed solutions are maintained separately from the qualified release catalogue. The Edge AI SUARL contribution is preserved as submitted; qualification is not recorded.
 
@@ -56,6 +56,8 @@ ChatGPT provides automated research, implementation and publication assistance t
 
 The master development catalogue contains **26 cybersecurity domains, 277 product and capability categories, 160 service and offering categories, and 12 dedicated vCISO workstreams**. These represent development objectives, not a claim that all capabilities are already implemented.
 
+**How to read coverage:** A tested pilot is a working component with published test evidence; it does not complete its broader product or service objective. A tested supporting template or service aid helps deliver part of an offering; it is not the operating service or an independent assessment. This catalogue records 258 tested pilots, one tested supporting template and 178 unassessed entries. The 12 dedicated vCISO workstreams are tracked separately and none is yet assessed in the catalogue.
+
 The 26 domains are:
 
 1. Hardware, firmware and platform trust
@@ -86,6 +88,10 @@ The 26 domains are:
 26. Security platforms, distribution and ecosystems
 
 Software-oriented entries receive functional tools and components. Service-oriented entries receive open methodologies, templates and supporting software, including governance, evidence collection, audit, inventory and reporting tools. Regulated or independently certified services are represented through educational resources and supporting software rather than claims of professional licensing or independent certification.
+
+### Core firmware assurance milestone
+
+**Planned, not released: integrated firmware evidence and assessment (CY-01-01 / OF-01-01).** The [current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.257.json) calls for expanded read-only acquisition, independent baseline assurance and a complete assessment workflow. The milestone will combine supported-platform firmware inventory, Secure Boot and TPM evidence with a separately sourced baseline pinned to the system under review, and produce an actionable report. Its acceptance checks include genuine read-only acquisition on a supported environment, an end-to-end import/export replay, and explicit failures for absent evidence or an outdated or wrong-system baseline. Existing component releases remain available below.
 
 ## How to obtain and use the software
 
@@ -132,10 +138,12 @@ Public source repository: https://github.com/mitty93-lang/NULLIFY
 
 ## Public development releases
 
-Browse the [current machine-readable catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.213.json), or expand the full historical release index below. Each original release row, version, test result, historical catalogue pointer and link is preserved.
+Browse the [current machine-readable catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.257.json), or expand the full historical release index below. Each original release row, version, test result, historical catalogue pointer and link is preserved.
 
 <details>
 <summary>Full release history — expand to browse all releases</summary>
+
+**Previously featured verified release: AuditShape (OF-11-05) v0.1.0.** Normalize saved database audit metadata and reconcile approved audit coverage. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/37f315a952a4799a3b133053898eb38565410854/releases/OF-11-05/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/37f315a952a4799a3b133053898eb38565410854/releases/OF-11-05/NULLIFY-OF-11-05-v0.1.0.zip) · 3/3 tests passed.
 
 **Previously featured verified release (2026-12-14 18:26 UTC): WitnessMatrix (OF-21-07) v0.1.0.** Check whether saved interoperability results have enough distinct vendors and independent witnesses. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/ded32f2c43f6f681a1fd8d11b42401856fea46f8/releases/OF-21-07/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/ded32f2c43f6f681a1fd8d11b42401856fea46f8/releases/OF-21-07/NULLIFY-OF-21-07-v0.1.0.zip) · 8/8 tests passed.
 
