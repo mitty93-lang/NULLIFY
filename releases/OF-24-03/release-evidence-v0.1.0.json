@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-24-03",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T15:57:35.454Z",
+  "build_tests": {
+    "passed": 3,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "accb3e7151d6efc116a9066d9338e3c54894d084397835df8196032779570766",
+  "archive_git_blob": "9c64d39c70fda63f38a06f6e989771466e4bfca4",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/1489b2a35fb4da01a8d8797fbd4d3ec53151ca4a/releases/OF-24-03/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/1489b2a35fb4da01a8d8797fbd4d3ec53151ca4a/releases/OF-24-03/NULLIFY-OF-24-03-v0.1.0.zip",
+  "artifact_commit": "1489b2a35fb4da01a8d8797fbd4d3ec53151ca4a",
+  "catalogue": "catalogue/manifest-v0.1.257.json",
+  "expected_base_commit": "fd8b0d4c0dfe653d147b94859a990699c22e0714",
+  "category": "Custody key governance and access setup | Implementation and integration | Buyer: Custody operations | Deliverable: Key-control policies, approval roles and recovery procedures",
+  "purpose": "Offline custody recovery drill governance checks exact policy and independent role ownership on saved sign-offs.",
+  "workflow": {
+    "slot": "2026-12-15T15:56:39Z",
+    "positive": "exact drill policy with two independent approval roles exit 0",
+    "negative": "obsolete policy and coordinator self-approval/decline exit 1; duplicate role exit 2",
+    "isolated_cli": true
+  }
+}

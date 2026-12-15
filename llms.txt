@@ -1026,3 +1026,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **BrowserWave (OF-07-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/5e2b4b3ff468a3c405968c1935a91d109c690e6f/releases/OF-07-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/5e2b4b3ff468a3c405968c1935a91d109c690e6f/releases/OF-07-03/NULLIFY-OF-07-03-v0.1.0.zip) · 3/3 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.256.json)
+
+- **CustodyApproval (OF-24-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/1489b2a35fb4da01a8d8797fbd4d3ec53151ca4a/releases/OF-24-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/1489b2a35fb4da01a8d8797fbd4d3ec53151ca4a/releases/OF-24-03/NULLIFY-OF-24-03-v0.1.0.zip) · 3/3 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.257.json)
