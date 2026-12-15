@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-26-03",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T21:45:07.427Z",
+  "build_tests": {
+    "passed": 1,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "792fe43d40b6683cc1f6cf6865b1655e4f7051730db45a8a5f5542ea9e6dff5b",
+  "archive_git_blob": "e80e143988fbecc64207f3a94a31e7821b941e99",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/606603992cafa695102959159dee7e7357910824/releases/OF-26-03/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/606603992cafa695102959159dee7e7357910824/releases/OF-26-03/NULLIFY-OF-26-03-v0.1.0.zip",
+  "artifact_commit": "606603992cafa695102959159dee7e7357910824",
+  "catalogue": "catalogue/manifest-v0.1.273.json",
+  "expected_base_commit": "f583bbe9a0ed78c0f8a679af957044f9a83a1660",
+  "category": "Defensive benchmark or assurance data subscription | Data, verification and membership | Buyer: Security assurance | Deliverable: Versioned benchmark evidence and reference datasets",
+  "purpose": "Offline defensive benchmark evidence comparison with versioned populations, completeness and exact paired regression gate; no test payloads or execution.",
+  "workflow": {
+    "slot": "2026-12-15T21:45:00Z",
+    "positive": "exact approved paired benchmark set passed",
+    "negative": "six discordant regressions found at p=1/64; incomplete set and wrong build held/rejected",
+    "isolated_cli": true
+  }
+}
