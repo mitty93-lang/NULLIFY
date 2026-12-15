@@ -1,0 +1,35 @@
+{
+  "pass_percent": 75,
+  "roles": {
+    "coordinator": {
+      "handoff": {
+        "weight": 1,
+        "mandatory": true
+      },
+      "records": {
+        "weight": 3,
+        "mandatory": false
+      }
+    }
+  },
+  "participants": [
+    {
+      "id": "p01",
+      "role": "coordinator"
+    }
+  ],
+  "assessments": [
+    {
+      "id": "p01",
+      "skill": "handoff",
+      "passed": true,
+      "receipt": "obs-1"
+    },
+    {
+      "id": "p01",
+      "skill": "records",
+      "passed": true,
+      "receipt": "obs-2"
+    }
+  ]
+}
