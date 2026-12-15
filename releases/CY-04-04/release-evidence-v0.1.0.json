@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "CY-04-04",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T19:46:24.615Z",
+  "build_tests": {
+    "passed": 1,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "e9fc5c5cea718f54c2f8c2c2724c9804929630b6d40dd490503ee3a129d59674",
+  "archive_git_blob": "20e1d5fecc317ea682da4d97df590c04838c3c96",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/38f2917bd06d2a362c502cbd55f3483a927f4f82/releases/CY-04-04/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/38f2917bd06d2a362c502cbd55f3483a927f4f82/releases/CY-04-04/NULLIFY-CY-04-04-v0.1.0.zip",
+  "artifact_commit": "38f2917bd06d2a362c502cbd55f3483a927f4f82",
+  "catalogue": "catalogue/manifest-v0.1.265.json",
+  "expected_base_commit": "4450932f055cde64728fefcced03cba182c763cd",
+  "category": "Privileged access management",
+  "purpose": "Offline privileged grant reconciliation against independently pinned approval windows and revocations, with fresh recheck; no privilege-changing functionality.",
+  "workflow": {
+    "slot": "2026-12-15T19:45:00Z",
+    "positive": "expected time-bound grant and fresh verification of removal",
+    "negative": "revoked standing grant held, stale replay and wrong scope rejected",
+    "isolated_cli": true
+  }
+}
