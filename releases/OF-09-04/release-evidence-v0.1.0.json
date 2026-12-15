@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-09-04",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T08:27:11.909Z",
+  "build_tests": {
+    "passed": 3,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "350ebadb7646d92412a15dcd0b9018c48baa9240e2c827a2842f2bc946f6f471",
+  "archive_git_blob": "25b699f07d71dbba218fd31e236da371b1e27f1c",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/221b8790ca915d6d52a30384c9759d9b99d002ab/releases/OF-09-04/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/221b8790ca915d6d52a30384c9759d9b99d002ab/releases/OF-09-04/NULLIFY-OF-09-04-v0.1.0.zip",
+  "artifact_commit": "221b8790ca915d6d52a30384c9759d9b99d002ab",
+  "catalogue": "catalogue/manifest-v0.1.227.json",
+  "expected_base_commit": "47d62c351e8e8d546baf342e1e67f1a851a8714a",
+  "category": "Dependency monitoring and maintenance | Managed operations | Buyer: Engineering operations | Deliverable: Advisories, upgrade queue and exception tracking",
+  "purpose": "Offline dependency maintenance owner queue, exact version against approved obligations and active independent exceptions. No network or execution.",
+  "workflow": {
+    "slot": "2026-12-15T08:26:39Z",
+    "positive": 18,
+    "negative": 3,
+    "isolated_cli": true
+  }
+}

@@ -906,3 +906,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **RunnerBoundary (OF-09-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/c68904ed34f46ea56eeb33f9b4d1d4a14cfbf0be/releases/OF-09-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/c68904ed34f46ea56eeb33f9b4d1d4a14cfbf0be/releases/OF-09-05/NULLIFY-OF-09-05-v0.1.0.zip) · 3/3 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.226.json)
+
+- **PatchQueue (OF-09-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/221b8790ca915d6d52a30384c9759d9b99d002ab/releases/OF-09-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/221b8790ca915d6d52a30384c9759d9b99d002ab/releases/OF-09-04/NULLIFY-OF-09-04-v0.1.0.zip) · 3/3 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.227.json)
