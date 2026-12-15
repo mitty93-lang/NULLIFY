@@ -854,3 +854,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **AuditShape (OF-11-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/37f315a952a4799a3b133053898eb38565410854/releases/OF-11-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/37f315a952a4799a3b133053898eb38565410854/releases/OF-11-05/NULLIFY-OF-11-05-v0.1.0.zip) · 3/3 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.213.json)
+
+- **NamespaceBaseline (OF-10-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/08134d37f0612c068706604b2a39f3377a922337/releases/OF-10-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/08134d37f0612c068706604b2a39f3377a922337/releases/OF-10-04/NULLIFY-OF-10-04-v0.1.0.zip) · 3/3 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.214.json)

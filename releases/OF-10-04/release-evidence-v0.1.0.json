@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-10-04",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T05:47:16.731Z",
+  "build_tests": {
+    "passed": 3,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "0373ab49b297ef805724f21fefd8d10d5a83162d124d656f6fa114cc3490b54a",
+  "archive_git_blob": "2fc89086095bdfd409f346eb02fb4a14e564c1ba",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/08134d37f0612c068706604b2a39f3377a922337/releases/OF-10-04/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/08134d37f0612c068706604b2a39f3377a922337/releases/OF-10-04/NULLIFY-OF-10-04-v0.1.0.zip",
+  "artifact_commit": "08134d37f0612c068706604b2a39f3377a922337",
+  "catalogue": "catalogue/manifest-v0.1.214.json",
+  "expected_base_commit": "83911841d71ee130bd20e35799cbf1800ae67a45",
+  "category": "Kubernetes security review | Assessment and advisory | Buyer: Platform security | Deliverable: Cluster control findings, workload exceptions and fixes",
+  "purpose": "Offline declared Namespace enforcement label reconciliation against approved pinned levels and versions. No cluster access or changes.",
+  "workflow": {
+    "slot": "2026-12-15T05:45:00Z",
+    "positive": 20,
+    "negative": 3,
+    "isolated_cli": true
+  }
+}
