@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-18-05",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T13:46:03.306Z",
+  "build_tests": {
+    "passed": 3,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "e42c52f93226c1cebc2639d00db8be931701883b8dfd6fa11c50375b666e72f2",
+  "archive_git_blob": "4ca75de20b71eeba216acea49ba90724cbf68f71",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/db4adf07c489c2413e3728549b2bbb28700a43f0/releases/OF-18-05/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/db4adf07c489c2413e3728549b2bbb28700a43f0/releases/OF-18-05/NULLIFY-OF-18-05-v0.1.0.zip",
+  "artifact_commit": "db4adf07c489c2413e3728549b2bbb28700a43f0",
+  "catalogue": "catalogue/manifest-v0.1.248.json",
+  "expected_base_commit": "e6aec5ea09000088c1f96f99eaed38c3f1beaf6e",
+  "category": "AI governance and third-party model review | Assessment and advisory | Buyer: Risk and AI governance | Deliverable: Risk register, review evidence and model approval criteria",
+  "purpose": "Offline third-party model approval readiness reconciles exact version and independent review expiry against required governance checks.",
+  "workflow": {
+    "slot": "2026-12-15T13:45:00Z",
+    "positive": "exact revision with both independent valid approvals exit 0",
+    "negative": "expired self-review and missing evidence exit 1; duplicate receipt exit 2",
+    "isolated_cli": true
+  }
+}

@@ -990,3 +990,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **LearningRoster (OF-06-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/cd5049f2ce45e8ae8ba7331d67658134632e554e/releases/OF-06-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/cd5049f2ce45e8ae8ba7331d67658134632e554e/releases/OF-06-03/NULLIFY-OF-06-03-v0.1.0.zip) · 3/3 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.247.json)
+
+- **ModelDecision (OF-18-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/db4adf07c489c2413e3728549b2bbb28700a43f0/releases/OF-18-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/db4adf07c489c2413e3728549b2bbb28700a43f0/releases/OF-18-05/NULLIFY-OF-18-05-v0.1.0.zip) · 3/3 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.248.json)
