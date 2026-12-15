@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-16-06",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T07:46:37.436Z",
+  "build_tests": {
+    "passed": 3,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "11488207a9f6745b3b2b8518cb9b6840397992b4fa047dd7fc1c8a80c58848e8",
+  "archive_git_blob": "c5117f17ab114e10045d3981ca71dd59f4976147",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/23fa9f5b22bee59c445db7bb8385bd9066acb6d1/releases/OF-16-06/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/23fa9f5b22bee59c445db7bb8385bd9066acb6d1/releases/OF-16-06/NULLIFY-OF-16-06-v0.1.0.zip",
+  "artifact_commit": "23fa9f5b22bee59c445db7bb8385bd9066acb6d1",
+  "catalogue": "catalogue/manifest-v0.1.224.json",
+  "expected_base_commit": "1d022b4b1a02ee0a8c63f11a60b5d78277e2c68b",
+  "category": "Third-party cyber due diligence | Assessment and advisory | Buyer: Procurement and risk | Deliverable: Vendor assessment, material exposures and contract control recommendations",
+  "purpose": "Offline third-party cyber due-diligence evidence controls and exception review. No contracts signed or external systems accessed.",
+  "workflow": {
+    "slot": "2026-12-15T07:45:00Z",
+    "positive": 16,
+    "negative": 3,
+    "isolated_cli": true
+  }
+}
