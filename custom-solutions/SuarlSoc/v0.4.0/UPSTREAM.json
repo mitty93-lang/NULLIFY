@@ -1,0 +1,65 @@
+{
+  "schema": "nullify.portfolio.upstream.v1",
+  "components": [
+    {
+      "id": "fim",
+      "repository": "mitty93-lang/NULLIFY",
+      "commit": "f242cc58857384774373cedabc4f2aad71f75fc7",
+      "source": "releases/CY-02-04/v0.1.0/integrity.py",
+      "module": "vendor/fim/integrity.py",
+      "files": {
+        "vendor/fim/integrity.py": "74749058fa9d0bd392e8f7e1e853bc30bb4234d3",
+        "vendor/fim/LICENSE": "2b2c1c749a61af4c4f1219643cddf56acdf93850",
+        "vendor/fim/NOTICE": "85d4defb0ae7e9205881533f49be6aefffe2ef15"
+      }
+    },
+    {
+      "id": "assessment",
+      "repository": "mitty93-lang/SENTINEL",
+      "commit": "654749f5086ca11c3af120e0a02379982895a590",
+      "source": "releases/SEN-AUDIT-001/v0.1.0/tool.py",
+      "module": "vendor/assessment/tool.py",
+      "files": {
+        "vendor/assessment/tool.py": "5ff77d0d24fa5d20e0c7753de2d733eaad6dab77",
+        "vendor/assessment/LICENSE": "2b2c1c749a61af4c4f1219643cddf56acdf93850",
+        "vendor/assessment/NOTICE": "9d9a953ffb6293169f05c834a997df122f1ce2de"
+      }
+    },
+    {
+      "id": "sarif",
+      "repository": "mitty93-lang/SENTINEL",
+      "commit": "8074a871dd7098d0a672d811518f3280392016c8",
+      "source": "releases/SEN-IMPORT-001/v0.1.0/tool.py",
+      "module": "vendor/sarif/tool.py",
+      "files": {
+        "vendor/sarif/tool.py": "bf7f4e42aa59fe24d54fefcca8122a955f915919",
+        "vendor/sarif/LICENSE": "2b2c1c749a61af4c4f1219643cddf56acdf93850",
+        "vendor/sarif/NOTICE": "9d9a953ffb6293169f05c834a997df122f1ce2de"
+      }
+    },
+    {
+      "id": "contracts",
+      "repository": "mitty93-lang/DeepThan0sSnap",
+      "commit": "548442537405db9e2276de80cbf7e2c3fb8137d1",
+      "source": "releases/contractdiff/v0.1.0/contractdiff.py",
+      "module": "vendor/contracts/contractdiff.py",
+      "files": {
+        "vendor/contracts/contractdiff.py": "4dfdb5eac9981b238b543c5f49131b3d0214c704",
+        "vendor/contracts/LICENSE": "d7957e796b2d14a254aad7bc302babebe6be8646",
+        "vendor/contracts/NOTICE": "b657745d30d13177ab56b5e872ce4bd26f02fdb4"
+      }
+    },
+    {
+      "id": "clock",
+      "repository": "mitty93-lang/TheRiversEra",
+      "commit": "7ed0442dfb51ac374c5c2dfbc1ac89ec9776f206",
+      "source": "releases/RE-TIME-001/v0.1.0/driftgate.py",
+      "module": "vendor/clock/driftgate.py",
+      "files": {
+        "vendor/clock/driftgate.py": "90e5cc169c680a7fe7f7176955b091e490f020d5",
+        "vendor/clock/LICENSE": "d7957e796b2d14a254aad7bc302babebe6be8646",
+        "vendor/clock/NOTICE": "474b9b287205fefb20f3435fc3796be378c08605"
+      }
+    }
+  ]
+}

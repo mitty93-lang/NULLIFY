@@ -1,0 +1,33 @@
+name: SUARL Home Defense qualification
+on:
+  push:
+    paths:
+      - 'custom-solutions/SuarlSoc/v0.4.0/**'
+      - '.github/workflows/suarl-home-v040.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  portable-evidence:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        working-directory: custom-solutions/SuarlSoc/v0.4.0
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -B -m unittest -v test_portfolio
+      - name: PowerShell syntax and model fixtures
+        if: runner.os == 'Windows'
+        shell: powershell
+        run: |
+          $tokens=$null; $errors=$null
+          [void][System.Management.Automation.Language.Parser]::ParseFile((Resolve-Path .\Start-SuarlHome.ps1).Path,[ref]$tokens,[ref]$errors)
+          if ($errors.Count) { $errors | Out-String | Write-Error; exit 1 }
+          & .\Start-SuarlHome.ps1 -SelfTest
