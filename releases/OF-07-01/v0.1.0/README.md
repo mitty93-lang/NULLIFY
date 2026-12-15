@@ -1,0 +1,6 @@
+# FilterHandoff v0.1.0
+
+Review a saved web application firewall rollout against a pinned approved deployment list. Match policy revisions and recorded enforcement modes, confirm that the already-observed benign allow and block controls behaved as expected, and check that evidence is newer than the installation. Monitoring exceptions are shown as provisional, never credited as enforcement. No traffic generation, test input design, URL, probing, policy deployment or configuration changes.
+
+Python 3.10+. Run python workflow.py for a reproducible synthetic example. For approved saved evidence run python filter_handoff.py approval.json snapshot.json --approval-sha256 EXPECTED --as-of YYYY-MM-DDTHH:MMZ [--recheck corrected.json]. The fixture defines the fields. Use opaque service, policy and exception identifiers and preserve independently approved times and hash. Only aggregate recorded outcomes are supported; do not include traffic, payloads, account details or target information. Unavailable/stale inputs are not a pass. Exit 0 ready on supplied evidence, 1 review, 2 malformed or wrong scope. Partial OF-07-01; not a WAF or protection effectiveness claim.
+Creator: Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. See LICENSE and NOTICE.
