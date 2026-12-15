@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-07-04",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T05:48:20.837Z",
+  "build_tests": {
+    "passed": 3,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "a1b7e11235efcca7a6723133738782c405a925deaa3d6f3ee8497dfab46b7826",
+  "archive_git_blob": "df962347b4126fd45f6163119e42d6831ca6126e",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/1fa009ae100bf3a7f47a16f81850e69e4d8a71d1/releases/OF-07-04/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/1fa009ae100bf3a7f47a16f81850e69e4d8a71d1/releases/OF-07-04/NULLIFY-OF-07-04-v0.1.0.zip",
+  "artifact_commit": "1fa009ae100bf3a7f47a16f81850e69e4d8a71d1",
+  "catalogue": "catalogue/manifest-v0.1.216.json",
+  "expected_base_commit": "6a0bb39944001e40facb9972678b04cdfafc133a",
+  "category": "Managed web filtering and isolation | Managed operations | Buyer: IT operations | Deliverable: Enforced browsing policy, investigation logs and user support",
+  "purpose": "Offline aggregate browser policy and isolation receipt validation. Delayed 00:56:39 slot.",
+  "workflow": {
+    "slot": "2026-12-15T00:56:39Z",
+    "mode": "delayed",
+    "positive_receipts": 120,
+    "negative_holds": 3
+  }
+}
