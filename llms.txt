@@ -4,8 +4,8 @@
 
 ## Start here
 
-- [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.262.json)
-- **Latest indexed release: ChainHorizon (CY-11-07) v0.2.0.** Offline OpenSSL validation of saved TLS leaf/chain against an independently pinned anchor, expected DNS name and renewal horizon; no live sessions. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/73d739c3210b3055d96d125474a50ee1b068f4c1/releases/CY-11-07/v0.2.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/73d739c3210b3055d96d125474a50ee1b068f4c1/releases/CY-11-07/NULLIFY-CY-11-07-v0.2.0.zip).
+- [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.263.json)
+- **Latest indexed release: DirectoryRestore (CY-04-07) v0.1.0.** Offline post-restore directory configuration reconciliation with a pinned recovery checkpoint, missing/dangling records and verified newer recheck. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/657e36bf1939c63947d09e1b869882c7528e3bda/releases/CY-04-07/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/657e36bf1939c63947d09e1b869882c7528e3bda/releases/CY-04-07/NULLIFY-CY-04-07-v0.1.0.zip).
 - [Core firmware assurance milestone (planned)](https://github.com/mitty93-lang/NULLIFY/blob/main/README.md#core-firmware-assurance-milestone)
 - [Coverage definitions](https://github.com/mitty93-lang/NULLIFY/blob/main/README.md#scope-of-the-programme): tested pilots and service aids are not full implementations or independent examinations.
 
@@ -1057,3 +1057,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **ChainHorizon (CY-11-07) v0.2.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/73d739c3210b3055d96d125474a50ee1b068f4c1/releases/CY-11-07/v0.2.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/73d739c3210b3055d96d125474a50ee1b068f4c1/releases/CY-11-07/NULLIFY-CY-11-07-v0.2.0.zip) · 1/1 tests passed.
 
 [Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.262.json)
+
+- **DirectoryRestore (CY-04-07) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/657e36bf1939c63947d09e1b869882c7528e3bda/releases/CY-04-07/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/657e36bf1939c63947d09e1b869882c7528e3bda/releases/CY-04-07/NULLIFY-CY-04-07-v0.1.0.zip) · 1/1 tests passed.
+
+[Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.263.json)

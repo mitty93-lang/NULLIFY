@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "CY-04-07",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T19:16:25.950Z",
+  "build_tests": {
+    "passed": 1,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "e84da7db7b2f49655e148b03005fd0afcc087873c8c9dbd233f99d333fa6199b",
+  "archive_git_blob": "ca1d4f9e39d2ad84c6bbcb973a05bce0ccdbb6fa",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/657e36bf1939c63947d09e1b869882c7528e3bda/releases/CY-04-07/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/657e36bf1939c63947d09e1b869882c7528e3bda/releases/CY-04-07/NULLIFY-CY-04-07-v0.1.0.zip",
+  "artifact_commit": "657e36bf1939c63947d09e1b869882c7528e3bda",
+  "catalogue": "catalogue/manifest-v0.1.263.json",
+  "expected_base_commit": "461dcefedbdbe0a47b8a39b1f597f7629473d115",
+  "category": "Directory and identity-provider security",
+  "purpose": "Offline post-restore directory configuration reconciliation with a pinned recovery checkpoint, missing/dangling records and verified newer recheck.",
+  "workflow": {
+    "slot": "2026-12-15T19:15:00Z",
+    "positive": "known directory checkpoint, clean newer recheck",
+    "negative": "disabled/missing/dangling findings; wrong scope or replay rejected",
+    "isolated_cli": true
+  }
+}
