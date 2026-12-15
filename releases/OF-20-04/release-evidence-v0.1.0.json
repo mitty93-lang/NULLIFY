@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-20-04",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T10:46:59.281Z",
+  "build_tests": {
+    "passed": 3,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "bcb276443c85c6426c11f1bbf38460b9fcb19ba6613d764196d2156f254c53cd",
+  "archive_git_blob": "03df72904defa342862177c6dacbfcc9376edce4",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/da67f8c49d6b337b9cb86e1e0d5d7fee9d65595a/releases/OF-20-04/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/da67f8c49d6b337b9cb86e1e0d5d7fee9d65595a/releases/OF-20-04/NULLIFY-OF-20-04-v0.1.0.zip",
+  "artifact_commit": "da67f8c49d6b337b9cb86e1e0d5d7fee9d65595a",
+  "catalogue": "catalogue/manifest-v0.1.236.json",
+  "expected_base_commit": "d37acc61a99fbed363ef2ebd23cbebdd9027e9fb",
+  "category": "Security program buildout | Professional or incident services | Buyer: Executive sponsor | Deliverable: Policies, governance cadence, operating model and owner assignments",
+  "purpose": "Offline program governance review cadence, month-end calendar dates, and independent exact policy-revision approvals. No external work.",
+  "workflow": {
+    "slot": "2026-12-15T10:45:00Z",
+    "positive": 12,
+    "negative": 3,
+    "isolated_cli": true
+  }
+}

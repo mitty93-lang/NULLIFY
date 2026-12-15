@@ -942,3 +942,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **VersionRetest (OF-08-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/7b7e00c026fed987d3bcf0bc12289d221c982bf5/releases/OF-08-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/7b7e00c026fed987d3bcf0bc12289d221c982bf5/releases/OF-08-05/NULLIFY-OF-08-05-v0.1.0.zip) · 3/3 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.235.json)
+
+- **PolicyCadence (OF-20-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/da67f8c49d6b337b9cb86e1e0d5d7fee9d65595a/releases/OF-20-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/da67f8c49d6b337b9cb86e1e0d5d7fee9d65595a/releases/OF-20-04/NULLIFY-OF-20-04-v0.1.0.zip) · 3/3 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.236.json)
