@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-14-06",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T09:45:02.873Z",
+  "build_tests": {
+    "passed": 3,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "9c0283a5beefcb85f1c91b401c092dcdf692949f35600fdedce113455f57a741",
+  "archive_git_blob": "92cce9fe72fe416a5b83fe069c7f13b3ec6daf85",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/3bf1d601c4a6e3027e6fa900f016e751dbd74481/releases/OF-14-06/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/3bf1d601c4a6e3027e6fa900f016e751dbd74481/releases/OF-14-06/NULLIFY-OF-14-06-v0.1.0.zip",
+  "artifact_commit": "3bf1d601c4a6e3027e6fa900f016e751dbd74481",
+  "catalogue": "catalogue/manifest-v0.1.232.json",
+  "expected_base_commit": "d3160bdc2140c1da8206e883a8735b9ca31c8dd8",
+  "category": "Supplier threat intelligence subscription | Data, verification and membership | Buyer: Third-party risk | Deliverable: Supplier exposure alerts and incident summaries",
+  "purpose": "Offline saved supplier incident bulletin revision integrity and local owner follow-up. No external data retrieval or contact.",
+  "workflow": {
+    "slot": "2026-12-15T09:45:00Z",
+    "positive_histories": 10,
+    "negative_holds": 3,
+    "isolated_cli": true
+  }
+}
