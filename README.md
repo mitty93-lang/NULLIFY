@@ -12,7 +12,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 **[Custom solutions](custom-solutions/):** Original author-contributed solutions are maintained separately from the qualified release catalogue. The Edge AI SUARL contribution is preserved as submitted; qualification is not recorded.
 
-[Find software and downloads](#how-to-obtain-and-use-the-software) · [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.220.json) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
+[Find software and downloads](#how-to-obtain-and-use-the-software) · [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.221.json) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
 ## About this project
 
@@ -1339,3 +1339,7 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 - **SealMatch (OF-09-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/539cdb20bdb14193e04eb843e0957318d85202bb/releases/OF-09-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/539cdb20bdb14193e04eb843e0957318d85202bb/releases/OF-09-02/NULLIFY-OF-09-02-v0.1.0.zip) · 3/3 tests passed.
 
 [Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.220.json)
+
+- **ReceiptJoin (CY-12-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/ccda37b833ab6b1fc5c582acecf1f00c40ab6631/releases/CY-12-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/ccda37b833ab6b1fc5c582acecf1f00c40ab6631/releases/CY-12-01/NULLIFY-CY-12-01-v0.1.0.zip) · 3/3 tests passed.
+
+[Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.221.json)

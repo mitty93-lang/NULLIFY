@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "CY-12-01",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T06:56:59.776Z",
+  "build_tests": {
+    "passed": 3,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "63348f51850eccb3ef796b8c85a83cdcd49c162e64c9349a3be7b92845b15106",
+  "archive_git_blob": "3a06c94c9182480c83f93b93e778a29772589e27",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/ccda37b833ab6b1fc5c582acecf1f00c40ab6631/releases/CY-12-01/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/ccda37b833ab6b1fc5c582acecf1f00c40ab6631/releases/CY-12-01/NULLIFY-CY-12-01-v0.1.0.zip",
+  "artifact_commit": "ccda37b833ab6b1fc5c582acecf1f00c40ab6631",
+  "catalogue": "catalogue/manifest-v0.1.221.json",
+  "expected_base_commit": "ae84ee87731fb3840873ce28b54eca92c8b30a75",
+  "category": "Security information and event management (SIEM)",
+  "purpose": "Offline SIEM correlation of two approved receipt exports; coverage gaps, timestamp skew, classification conflicts. No source access.",
+  "workflow": {
+    "slot": "2026-12-15T06:56:39Z",
+    "matched_receipts": 48,
+    "negative_holds": 3,
+    "isolated_cli": true
+  }
+}

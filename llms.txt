@@ -882,3 +882,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **SealMatch (OF-09-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/539cdb20bdb14193e04eb843e0957318d85202bb/releases/OF-09-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/539cdb20bdb14193e04eb843e0957318d85202bb/releases/OF-09-02/NULLIFY-OF-09-02-v0.1.0.zip) · 3/3 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.220.json)
+
+- **ReceiptJoin (CY-12-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/ccda37b833ab6b1fc5c582acecf1f00c40ab6631/releases/CY-12-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/ccda37b833ab6b1fc5c582acecf1f00c40ab6631/releases/CY-12-01/NULLIFY-CY-12-01-v0.1.0.zip) · 3/3 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.221.json)
