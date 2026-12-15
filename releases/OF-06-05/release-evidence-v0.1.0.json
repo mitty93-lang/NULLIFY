@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-06-05",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T23:26:24.584Z",
+  "build_tests": {
+    "passed": 1,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "75f63401c0ac550e5c83a7bc9e5c64eb890a73c9789c4267d9f89c428142c402",
+  "archive_git_blob": "07cad692d61dfe9a5a2cf37dd7fba2da25cae7df",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/e2a063dbf81f5549e9112cd0fd162802b1046d70/releases/OF-06-05/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/e2a063dbf81f5549e9112cd0fd162802b1046d70/releases/OF-06-05/NULLIFY-OF-06-05-v0.1.0.zip",
+  "artifact_commit": "e2a063dbf81f5549e9112cd0fd162802b1046d70",
+  "catalogue": "catalogue/manifest-v0.1.280.json",
+  "expected_base_commit": "8e6b333cf49648e5bd5f5b56e38968e92cbaa95b",
+  "category": "Email and collaboration security review | Assessment and advisory | Buyer: Messaging security | Deliverable: Tenant configuration findings and remediation plan",
+  "purpose": "Offline collaboration configuration review: pinned sharing defaults, claimed inheritance consistency, time-bound exact exceptions and corrected capture.",
+  "workflow": {
+    "slot": "2026-12-15T23:26:39Z",
+    "positive": "approved exact sharing exception and fresh corrective capture passed",
+    "negative": "public defaults, inconsistent inheritance, expired exception held; foreign tenant and replay rejected",
+    "isolated_cli": true
+  }
+}
