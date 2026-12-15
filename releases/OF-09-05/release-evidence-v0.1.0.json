@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-09-05",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T08:16:17.868Z",
+  "build_tests": {
+    "passed": 3,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "f7e53a233f594a35678fc61f8b83373d07c65d51b0fdbdc0b7f864e0a43564c1",
+  "archive_git_blob": "4259f5b71f772b0b65e9fb811874c10ad0be0f16",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/c68904ed34f46ea56eeb33f9b4d1d4a14cfbf0be/releases/OF-09-05/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/c68904ed34f46ea56eeb33f9b4d1d4a14cfbf0be/releases/OF-09-05/NULLIFY-OF-09-05-v0.1.0.zip",
+  "artifact_commit": "c68904ed34f46ea56eeb33f9b4d1d4a14cfbf0be",
+  "catalogue": "catalogue/manifest-v0.1.226.json",
+  "expected_base_commit": "78cd2caa929e9898606f3091cb40bcfd77362aaa",
+  "category": "CI runner and registry hardening | Implementation and integration | Buyer: Platform engineering | Deliverable: Build environment baseline, permissions and integrity checks",
+  "purpose": "Offline saved CI runner/registry hardening evidence and control ownership review. No CI execution or registry interaction.",
+  "workflow": {
+    "slot": "2026-12-15T08:15:00Z",
+    "positive": 14,
+    "negative": 3,
+    "isolated_cli": true
+  }
+}

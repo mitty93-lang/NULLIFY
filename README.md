@@ -12,7 +12,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 **[Custom solutions](custom-solutions/):** Original author-contributed solutions are maintained separately from the qualified release catalogue. The Edge AI SUARL contribution is preserved as submitted; qualification is not recorded.
 
-[Find software and downloads](#how-to-obtain-and-use-the-software) · [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.225.json) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
+[Find software and downloads](#how-to-obtain-and-use-the-software) · [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.226.json) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
 ## About this project
 
@@ -1359,3 +1359,7 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 - **EnrollmentProof (OF-04-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/68520ffda4f45802ee639622f72fa53f62a486ea/releases/OF-04-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/68520ffda4f45802ee639622f72fa53f62a486ea/releases/OF-04-01/NULLIFY-OF-04-01-v0.1.0.zip) · 3/3 tests passed.
 
 [Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.225.json)
+
+- **RunnerBoundary (OF-09-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/c68904ed34f46ea56eeb33f9b4d1d4a14cfbf0be/releases/OF-09-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/c68904ed34f46ea56eeb33f9b4d1d4a14cfbf0be/releases/OF-09-05/NULLIFY-OF-09-05-v0.1.0.zip) · 3/3 tests passed.
+
+[Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.226.json)
