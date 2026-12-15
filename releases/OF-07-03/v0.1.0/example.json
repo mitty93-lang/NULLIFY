@@ -1,0 +1,44 @@
+{
+  "as_of": "2026-12-15",
+  "waves": [
+    {
+      "wave": "early",
+      "revision": "rev2",
+      "due": "2026-12-12"
+    },
+    {
+      "wave": "next",
+      "revision": "rev3",
+      "due": "2026-12-22"
+    }
+  ],
+  "inventory": [
+    {
+      "device": "id01",
+      "wave": "early",
+      "installed": true,
+      "revision": "rev2"
+    },
+    {
+      "device": "id02",
+      "wave": "early",
+      "installed": true,
+      "revision": "rev1"
+    },
+    {
+      "device": "id03",
+      "wave": "next",
+      "installed": false,
+      "revision": null
+    }
+  ],
+  "exceptions": [
+    {
+      "device": "id02",
+      "from_revision": "rev1",
+      "to_revision": "rev2",
+      "expires": "2026-12-16",
+      "receipt": "W192"
+    }
+  ]
+}
