@@ -1,0 +1,26 @@
+{
+  "catalogue_id": "OF-01-01",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T19:26:22.624Z",
+  "build_tests": {
+    "passed": 6,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "30e7b222c0bc97a78d9da4dd37ab1f978c6822a64f03d2a07ccedc9e3420d824",
+  "archive_git_blob": "5ae0768399517787f24a9bbba9cbfb4b032b0d81",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/c6e0afc93d989b517f16250727e0ebed0e22e853/releases/OF-01-01/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/c6e0afc93d989b517f16250727e0ebed0e22e853/releases/OF-01-01/NULLIFY-OF-01-01-v0.1.0.zip",
+  "artifact_commit": "c6e0afc93d989b517f16250727e0ebed0e22e853",
+  "catalogue": "catalogue/manifest-v0.1.264.json",
+  "expected_base_commit": "746b681afcb7eb57fea20ac267012b43cf6b60b0",
+  "category": "Firmware integrity assessment | Assessment and advisory | Buyer: Platform security | Deliverable: Verified inventory, firmware trust exceptions and remediation plan",
+  "purpose": "Offline four-control firmware evidence assessment with independent baseline approval, expiry/revocation and fresh retest; no native acquisition.",
+  "workflow": {
+    "slot": "2026-12-15T19:26:39Z",
+    "positive": "four saved controls across independent pinned baseline and explicit approval lifecycle",
+    "negative": "missing, stale, changed, wrong-device and rejected pin; revoked and superseded baseline and stale retest held",
+    "isolated_cli": true,
+    "native_acquisition": false
+  }
+}
