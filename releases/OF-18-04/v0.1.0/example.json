@@ -1,0 +1,32 @@
+{
+  "days": 7,
+  "end": "2026-12-15",
+  "policies": [
+    {
+      "policy": "data-retention",
+      "owner": "privacy",
+      "budget": 1
+    },
+    {
+      "policy": "access",
+      "owner": "platform",
+      "budget": 0
+    }
+  ],
+  "events": [
+    {
+      "event": "e1",
+      "policy": "data-retention",
+      "date": "2026-12-09",
+      "result": "exception",
+      "handoff": "privacy"
+    },
+    {
+      "event": "e2",
+      "policy": "access",
+      "date": "2026-12-15",
+      "result": "blocked",
+      "handoff": "platform"
+    }
+  ]
+}
