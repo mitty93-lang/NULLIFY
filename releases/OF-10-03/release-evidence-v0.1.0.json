@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-10-03",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T07:14:57.208Z",
+  "build_tests": {
+    "passed": 3,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "033a5178f12b103c58f9a99f134687848a2565acfaebe1e07825b880c5e31808",
+  "archive_git_blob": "7b50ea6d99771f8782ebc9563057ff66fa1d1d99",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/8fa3091669fb2d2f680d096393f4595b3f8055f5/releases/OF-10-03/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/8fa3091669fb2d2f680d096393f4595b3f8055f5/releases/OF-10-03/NULLIFY-OF-10-03-v0.1.0.zip",
+  "artifact_commit": "8fa3091669fb2d2f680d096393f4595b3f8055f5",
+  "catalogue": "catalogue/manifest-v0.1.222.json",
+  "expected_base_commit": "d87acecc19fd7408b5d7e27c3c0f83bd81b71a50",
+  "category": "Cloud landing-zone security setup | Implementation and integration | Buyer: Cloud platform | Deliverable: Security policies, logging configuration and approved guardrails",
+  "purpose": "Offline cloud landing-zone effective-control inheritance with origin tracking and missing/override holds. No deployment.",
+  "workflow": {
+    "slot": "2026-12-15T07:15:00Z",
+    "positive_effective_controls": 4,
+    "negative_effective_controls": 4,
+    "isolated_cli": true
+  }
+}

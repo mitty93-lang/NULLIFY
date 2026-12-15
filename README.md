@@ -12,7 +12,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 **[Custom solutions](custom-solutions/):** Original author-contributed solutions are maintained separately from the qualified release catalogue. The Edge AI SUARL contribution is preserved as submitted; qualification is not recorded.
 
-[Find software and downloads](#how-to-obtain-and-use-the-software) · [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.221.json) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
+[Find software and downloads](#how-to-obtain-and-use-the-software) · [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.222.json) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
 ## About this project
 
@@ -1343,3 +1343,7 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 - **ReceiptJoin (CY-12-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/ccda37b833ab6b1fc5c582acecf1f00c40ab6631/releases/CY-12-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/ccda37b833ab6b1fc5c582acecf1f00c40ab6631/releases/CY-12-01/NULLIFY-CY-12-01-v0.1.0.zip) · 3/3 tests passed.
 
 [Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.221.json)
+
+- **GuardrailTree (OF-10-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/8fa3091669fb2d2f680d096393f4595b3f8055f5/releases/OF-10-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/8fa3091669fb2d2f680d096393f4595b3f8055f5/releases/OF-10-03/NULLIFY-OF-10-03-v0.1.0.zip) · 3/3 tests passed.
+
+[Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.222.json)
