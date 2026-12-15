@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-04-01",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T07:57:56.986Z",
+  "build_tests": {
+    "passed": 3,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "8c878ac107b7f23e8ea5116ca1c9b590367ba7042dfd3f78d3b5a2539ce46218",
+  "archive_git_blob": "eecf7f9a2a3529f215c3339b827a9fa176c16b8c",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/68520ffda4f45802ee639622f72fa53f62a486ea/releases/OF-04-01/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/68520ffda4f45802ee639622f72fa53f62a486ea/releases/OF-04-01/NULLIFY-OF-04-01-v0.1.0.zip",
+  "artifact_commit": "68520ffda4f45802ee639622f72fa53f62a486ea",
+  "catalogue": "catalogue/manifest-v0.1.225.json",
+  "expected_base_commit": "5d78ebf028349e72944a040eec23ea0478919dac",
+  "category": "Workforce identity and MFA rollout | Implementation and integration | Buyer: Identity team | Deliverable: Federated applications, enrollment evidence and recovery procedures",
+  "purpose": "Offline workforce MFA rollout receipt and recovery drill assurance by application. No account or identity provider operations.",
+  "workflow": {
+    "slot": "2026-12-15T07:56:39Z",
+    "positive": 24,
+    "negative": 4,
+    "isolated_cli": true
+  }
+}
