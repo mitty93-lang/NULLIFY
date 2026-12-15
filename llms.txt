@@ -966,3 +966,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **ServiceTerms (OF-19-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/d85dec7a78c40c836b2289b1c219024c340faf75/releases/OF-19-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/d85dec7a78c40c836b2289b1c219024c340faf75/releases/OF-19-03/NULLIFY-OF-19-03-v0.1.0.zip) · 3/3 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.241.json)
+
+- **CheckoutScriptLedger (OF-07-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/ad367ecb8bad4f22d8154c77c513097fe0700fde/releases/OF-07-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/ad367ecb8bad4f22d8154c77c513097fe0700fde/releases/OF-07-05/NULLIFY-OF-07-05-v0.1.0.zip) · 3/3 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.242.json)

@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-07-05",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T12:15:13.654Z",
+  "build_tests": {
+    "passed": 3,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "dd6be6fa5fd94c092d2fdf7b0b894c8c0ee74624925819c1ad9160f37cb1c325",
+  "archive_git_blob": "431ef964ca281f036fc3b67fb3348f1e92da1a16",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/ad367ecb8bad4f22d8154c77c513097fe0700fde/releases/OF-07-05/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/ad367ecb8bad4f22d8154c77c513097fe0700fde/releases/OF-07-05/NULLIFY-OF-07-05-v0.1.0.zip",
+  "artifact_commit": "ad367ecb8bad4f22d8154c77c513097fe0700fde",
+  "catalogue": "catalogue/manifest-v0.1.242.json",
+  "expected_base_commit": "a135ce90dc70031a5b0cb23246479583bbf8299b",
+  "category": "Payment-page integrity review | Assessment and advisory | Buyer: Commerce security | Deliverable: Script inventory, change detection evidence and corrections",
+  "purpose": "Offline comparison of approved checkout script digests with saved observations and time-limited change approvals.",
+  "workflow": {
+    "slot": "2026-12-15T12:15:00Z",
+    "positive": "unchanged and exact approved digest transition exit 0",
+    "negative": "expired approval, unexpected and missing scripts exit 1; duplicate slot exits 2",
+    "isolated_cli": true
+  }
+}
