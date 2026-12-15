@@ -878,3 +878,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **EventBridgeMap (OF-26-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/749eb56937cb6b9c260d1140c10c3202a43059ad/releases/OF-26-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/749eb56937cb6b9c260d1140c10c3202a43059ad/releases/OF-26-01/NULLIFY-OF-26-01-v0.1.0.zip) · 3/3 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.219.json)
+
+- **SealMatch (OF-09-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/539cdb20bdb14193e04eb843e0957318d85202bb/releases/OF-09-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/539cdb20bdb14193e04eb843e0957318d85202bb/releases/OF-09-02/NULLIFY-OF-09-02-v0.1.0.zip) · 3/3 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.220.json)
