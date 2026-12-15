@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-17-02",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T06:16:43.363Z",
+  "build_tests": {
+    "passed": 3,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "3fdf2e3cd0a869da9a0c5c475975de5c0212bd71877eeb417398c507b4376a98",
+  "archive_git_blob": "0388ec614c9a169297d89f27ec83f6e50a8d3d14",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/9482a7a2463d3a6bb1c027403382e9d318607aac/releases/OF-17-02/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/9482a7a2463d3a6bb1c027403382e9d318607aac/releases/OF-17-02/NULLIFY-OF-17-02-v0.1.0.zip",
+  "artifact_commit": "9482a7a2463d3a6bb1c027403382e9d318607aac",
+  "catalogue": "catalogue/manifest-v0.1.218.json",
+  "expected_base_commit": "ddccbdc132449fda6bbf95a27ce8112304263066",
+  "category": "OT secure remote access deployment | Implementation and integration | Buyer: OT and infrastructure | Deliverable: Access controls, approved workflows and operator handover",
+  "purpose": "Offline OT maintenance-window evidence review and operator handover records. No access changes.",
+  "workflow": {
+    "slot": "2026-12-15T06:15:00Z",
+    "positive_sessions": 16,
+    "negative_holds": 3,
+    "isolated_cli": true
+  }
+}

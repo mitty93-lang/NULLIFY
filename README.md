@@ -12,7 +12,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 **[Custom solutions](custom-solutions/):** Original author-contributed solutions are maintained separately from the qualified release catalogue. The Edge AI SUARL contribution is preserved as submitted; qualification is not recorded.
 
-[Find software and downloads](#how-to-obtain-and-use-the-software) · [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.217.json) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
+[Find software and downloads](#how-to-obtain-and-use-the-software) · [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.218.json) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
 ## About this project
 
@@ -1327,3 +1327,7 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 - **ScoreGuard (OF-12-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/7df19c412480dd2854b700c01e26383be0936c53/releases/OF-12-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/7df19c412480dd2854b700c01e26383be0936c53/releases/OF-12-03/NULLIFY-OF-12-03-v0.1.0.zip) · 3/3 tests passed.
 
 [Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.217.json)
+
+- **WindowLedger (OF-17-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/9482a7a2463d3a6bb1c027403382e9d318607aac/releases/OF-17-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/9482a7a2463d3a6bb1c027403382e9d318607aac/releases/OF-17-02/NULLIFY-OF-17-02-v0.1.0.zip) · 3/3 tests passed.
+
+[Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.218.json)
