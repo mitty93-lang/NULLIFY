@@ -1,0 +1,1 @@
+{"id":"OF-07-05","title":"CheckoutScriptLedger","version":"0.1.0","slot":"2026-12-15T12:15:00Z","license":"LicenseRef-NULLIFY-Attribution-1.0","entrypoint":"checkout_scripts.py","runtime":"Python 3.10+ standard library"}

@@ -1,0 +1,37 @@
+{
+  "as_of": "2026-12-15",
+  "baseline": [
+    {
+      "page": "checkout",
+      "slot": "payments",
+      "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "page": "checkout",
+      "slot": "receipt",
+      "digest": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    }
+  ],
+  "observed": [
+    {
+      "page": "checkout",
+      "slot": "payments",
+      "digest": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+    },
+    {
+      "page": "checkout",
+      "slot": "receipt",
+      "digest": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    }
+  ],
+  "approvals": [
+    {
+      "page": "checkout",
+      "slot": "payments",
+      "previous": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "new": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "approval_id": "CH-43",
+      "expires_on": "2026-12-16"
+    }
+  ]
+}
