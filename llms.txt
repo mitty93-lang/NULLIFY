@@ -4,8 +4,8 @@
 
 ## Start here
 
-- [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.268.json)
-- **Latest indexed release: EnclaveReview (CY-11-14) v0.1.0.** Offline confidential workload deployment review from independently pinned verifier receipts with exact reference, freshness and security-version floor; no quote verification. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/bd428c560f55e73c031475dc900cd2dbed87e12a/releases/CY-11-14/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/bd428c560f55e73c031475dc900cd2dbed87e12a/releases/CY-11-14/NULLIFY-CY-11-14-v0.1.0.zip).
+- [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.269.json)
+- **Latest indexed release: ConfigRecheck (OF-13-05) v0.1.0.** Offline platform configuration assessment with exact baseline, priority, independent expiring exceptions and verified newer restoration evidence. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/8ff6f041cc0adfec388579eaced4fd8ad3887ec2/releases/OF-13-05/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/8ff6f041cc0adfec388579eaced4fd8ad3887ec2/releases/OF-13-05/NULLIFY-OF-13-05-v0.1.0.zip).
 - [Core firmware assurance milestone (planned)](https://github.com/mitty93-lang/NULLIFY/blob/main/README.md#core-firmware-assurance-milestone)
 - [Coverage definitions](https://github.com/mitty93-lang/NULLIFY/blob/main/README.md#scope-of-the-programme): tested pilots and service aids are not full implementations or independent examinations.
 
@@ -1081,3 +1081,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **EnclaveReview (CY-11-14) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/bd428c560f55e73c031475dc900cd2dbed87e12a/releases/CY-11-14/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/bd428c560f55e73c031475dc900cd2dbed87e12a/releases/CY-11-14/NULLIFY-CY-11-14-v0.1.0.zip) · 1/1 tests passed.
 
 [Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.268.json)
+
+- **ConfigRecheck (OF-13-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/8ff6f041cc0adfec388579eaced4fd8ad3887ec2/releases/OF-13-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/8ff6f041cc0adfec388579eaced4fd8ad3887ec2/releases/OF-13-05/NULLIFY-OF-13-05-v0.1.0.zip) · 1/1 tests passed.
+
+[Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.269.json)

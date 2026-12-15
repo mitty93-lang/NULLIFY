@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-13-05",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T20:46:22.816Z",
+  "build_tests": {
+    "passed": 1,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "36d3339e9e64722ce82f9bf85a819029606b5e3c75f238a575530233db5535da",
+  "archive_git_blob": "ff44acb674c0d7d1cf261bd2313588435d0ed3b4",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/8ff6f041cc0adfec388579eaced4fd8ad3887ec2/releases/OF-13-05/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/8ff6f041cc0adfec388579eaced4fd8ad3887ec2/releases/OF-13-05/NULLIFY-OF-13-05-v0.1.0.zip",
+  "artifact_commit": "8ff6f041cc0adfec388579eaced4fd8ad3887ec2",
+  "catalogue": "catalogue/manifest-v0.1.269.json",
+  "expected_base_commit": "70c627098aa61f285084f58d448738defc8032a8",
+  "category": "Configuration compliance assessment | Assessment and advisory | Buyer: Security assurance | Deliverable: Baseline deviations, exceptions and remediation priorities",
+  "purpose": "Offline platform configuration assessment with exact baseline, priority, independent expiring exceptions and verified newer restoration evidence.",
+  "workflow": {
+    "slot": "2026-12-15T20:45:00Z",
+    "positive": "platform controls within pinned policy and contemporaneous exception accepted; newer corrected capture verified",
+    "negative": "missing or expired evidence held; another device and replay rejected",
+    "isolated_cli": true
+  }
+}
