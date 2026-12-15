@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-04-03",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T23:57:04.851Z",
+  "build_tests": {
+    "passed": 1,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "424c5732a3810d9287f3109957260564f49a5c24705f729ae62551c934cbcca6",
+  "archive_git_blob": "1e5d803537dbd08ba1423097bd3523fa48bced3c",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/d89e237761eafae6cdd8b8391b38bf6063625e07/releases/OF-04-03/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/d89e237761eafae6cdd8b8391b38bf6063625e07/releases/OF-04-03/NULLIFY-OF-04-03-v0.1.0.zip",
+  "artifact_commit": "d89e237761eafae6cdd8b8391b38bf6063625e07",
+  "catalogue": "catalogue/manifest-v0.1.282.json",
+  "expected_base_commit": "5e586b43a4df62973a52796b2771c845c83e9feb",
+  "category": "Managed identity lifecycle | Managed operations | Buyer: Identity operations | Deliverable: Joiner, mover and leaver records and access exceptions",
+  "purpose": "Offline identity lifecycle transition review from pinned joiner, mover and leaver requirements and newer corrected capture; no provider access or credential operations.",
+  "workflow": {
+    "slot": "2026-12-15T23:56:39Z",
+    "positive": "complete joiner/mover/leaver held neither prior role nor active departure",
+    "negative": "prior access and enabled departure held, foreign/replay rejected, newer correction verified",
+    "isolated_cli": true
+  }
+}

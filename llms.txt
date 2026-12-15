@@ -4,8 +4,8 @@
 
 ## Start here
 
-- [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.281.json)
-- **Latest indexed release: NoticeGate (CY-26-03) v0.1.0.** Offline OEM release attribution byte checks against pinned approved component/version/license receipt and exact notice map; no licensing decision. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/417b0b26c5406031bb58b11d3900e1b69e627196/releases/CY-26-03/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/417b0b26c5406031bb58b11d3900e1b69e627196/releases/CY-26-03/NULLIFY-CY-26-03-v0.1.0.zip).
+- [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.282.json)
+- **Latest indexed release: IdentityTransitions (OF-04-03) v0.1.0.** Offline identity lifecycle transition review from pinned joiner, mover and leaver requirements and newer corrected capture; no provider access or credential operations. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/d89e237761eafae6cdd8b8391b38bf6063625e07/releases/OF-04-03/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/d89e237761eafae6cdd8b8391b38bf6063625e07/releases/OF-04-03/NULLIFY-OF-04-03-v0.1.0.zip).
 - [Core firmware assurance milestone (planned)](https://github.com/mitty93-lang/NULLIFY/blob/main/README.md#core-firmware-assurance-milestone)
 - [Coverage definitions](https://github.com/mitty93-lang/NULLIFY/blob/main/README.md#scope-of-the-programme): tested pilots and service aids are not full implementations or independent examinations.
 
@@ -1133,3 +1133,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **NoticeGate (CY-26-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/417b0b26c5406031bb58b11d3900e1b69e627196/releases/CY-26-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/417b0b26c5406031bb58b11d3900e1b69e627196/releases/CY-26-03/NULLIFY-CY-26-03-v0.1.0.zip) · 1/1 tests passed.
 
 [Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.281.json)
+
+- **IdentityTransitions (OF-04-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/d89e237761eafae6cdd8b8391b38bf6063625e07/releases/OF-04-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/d89e237761eafae6cdd8b8391b38bf6063625e07/releases/OF-04-03/NULLIFY-OF-04-03-v0.1.0.zip) · 1/1 tests passed.
+
+[Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.282.json)
