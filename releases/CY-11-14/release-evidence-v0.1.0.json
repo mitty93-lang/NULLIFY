@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "CY-11-14",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T20:27:37.429Z",
+  "build_tests": {
+    "passed": 1,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "912b9711d9dab478b0d8ae25955904392847cf7bb4113b436ccc4c4ff9809b87",
+  "archive_git_blob": "25146a8dd76b746aa22552dd375e9483e81df2a4",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/bd428c560f55e73c031475dc900cd2dbed87e12a/releases/CY-11-14/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/bd428c560f55e73c031475dc900cd2dbed87e12a/releases/CY-11-14/NULLIFY-CY-11-14-v0.1.0.zip",
+  "artifact_commit": "bd428c560f55e73c031475dc900cd2dbed87e12a",
+  "catalogue": "catalogue/manifest-v0.1.268.json",
+  "expected_base_commit": "60aa1c2f865c64b8c09a275b692d3c66a859b586",
+  "category": "Confidential computing",
+  "purpose": "Offline confidential workload deployment review from independently pinned verifier receipts with exact reference, freshness and security-version floor; no quote verification.",
+  "workflow": {
+    "slot": "2026-12-15T20:26:39Z",
+    "positive": "exact pinned verification batch matched workload reference and security floor",
+    "negative": "unapproved verifier, missing/stale/failed evidence, wrong reference and TCB held; wrong scope/bad pin rejected",
+    "isolated_cli": true
+  }
+}
