@@ -1,0 +1,31 @@
+{
+  "as_of": "2026-12-15T12:00Z",
+  "services": [
+    {
+      "service": "public-gateway",
+      "team": "defender-oncall",
+      "ack_minutes": 10,
+      "mitigated_minutes": 30
+    }
+  ],
+  "cases": [
+    {
+      "case": "IR-1",
+      "service": "public-gateway",
+      "opened": "2026-12-15T11:00Z",
+      "acknowledged": "2026-12-15T11:10Z",
+      "mitigated": "2026-12-15T11:26Z",
+      "team": "defender-oncall",
+      "receipt": "summary-010"
+    },
+    {
+      "case": "IR-2",
+      "service": "public-gateway",
+      "opened": "2026-12-15T11:55Z",
+      "acknowledged": null,
+      "mitigated": null,
+      "team": null,
+      "receipt": "summary-011"
+    }
+  ]
+}
