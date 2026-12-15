@@ -8,11 +8,11 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest indexed release: WorkloadSeal (CY-10-02) v0.1.0.** Offline cloud workload staging evidence checks exact approved image and dependency inventory, freshness and rollback floor; no runtime enforcement. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/80d4353b51826f03cc7813319e69f91f83a6e457/releases/CY-10-02/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/80d4353b51826f03cc7813319e69f91f83a6e457/releases/CY-10-02/NULLIFY-CY-10-02-v0.1.0.zip).
+**Latest indexed release: ChainHorizon (CY-11-07) v0.2.0.** Offline OpenSSL validation of saved TLS leaf/chain against an independently pinned anchor, expected DNS name and renewal horizon; no live sessions. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/73d739c3210b3055d96d125474a50ee1b068f4c1/releases/CY-11-07/v0.2.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/73d739c3210b3055d96d125474a50ee1b068f4c1/releases/CY-11-07/NULLIFY-CY-11-07-v0.2.0.zip).
 
 **[Custom solutions](custom-solutions/):** Original author-contributed solutions are maintained separately from the qualified release catalogue. The Edge AI SUARL contribution is preserved as submitted; qualification is not recorded.
 
-[Find software and downloads](#how-to-obtain-and-use-the-software) · [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.261.json) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
+[Find software and downloads](#how-to-obtain-and-use-the-software) · [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.262.json) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
 ## About this project
 
@@ -91,7 +91,7 @@ Software-oriented entries receive functional tools and components. Service-orien
 
 ### Core firmware assurance milestone
 
-**Planned, not released: integrated firmware evidence and assessment (CY-01-01 / OF-01-01).** The [current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.261.json) calls for expanded read-only acquisition, independent baseline assurance and a complete assessment workflow. The milestone will combine supported-platform firmware inventory, Secure Boot and TPM evidence with a separately sourced baseline pinned to the system under review, and produce an actionable report. Its acceptance checks include genuine read-only acquisition on a supported environment, an end-to-end import/export replay, and explicit failures for absent evidence or an outdated or wrong-system baseline. Existing component releases remain available below.
+**Planned, not released: integrated firmware evidence and assessment (CY-01-01 / OF-01-01).** The [current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.262.json) calls for expanded read-only acquisition, independent baseline assurance and a complete assessment workflow. The milestone will combine supported-platform firmware inventory, Secure Boot and TPM evidence with a separately sourced baseline pinned to the system under review, and produce an actionable report. Its acceptance checks include genuine read-only acquisition on a supported environment, an end-to-end import/export replay, and explicit failures for absent evidence or an outdated or wrong-system baseline. Existing component releases remain available below.
 
 ## How to obtain and use the software
 
@@ -138,7 +138,7 @@ Public source repository: https://github.com/mitty93-lang/NULLIFY
 
 ## Public development releases
 
-Browse the [current machine-readable catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.261.json), or expand the full historical release index below. Each original release row, version, test result, historical catalogue pointer and link is preserved.
+Browse the [current machine-readable catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.262.json), or expand the full historical release index below. Each original release row, version, test result, historical catalogue pointer and link is preserved.
 
 <details>
 <summary>Full release history — expand to browse all releases</summary>
@@ -1511,3 +1511,7 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 - **WorkloadSeal (CY-10-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/80d4353b51826f03cc7813319e69f91f83a6e457/releases/CY-10-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/80d4353b51826f03cc7813319e69f91f83a6e457/releases/CY-10-02/NULLIFY-CY-10-02-v0.1.0.zip) · 1/1 tests passed.
 
 [Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.261.json)
+
+- **ChainHorizon (CY-11-07) v0.2.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/73d739c3210b3055d96d125474a50ee1b068f4c1/releases/CY-11-07/v0.2.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/73d739c3210b3055d96d125474a50ee1b068f4c1/releases/CY-11-07/NULLIFY-CY-11-07-v0.2.0.zip) · 1/1 tests passed.
+
+[Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.262.json)

@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "CY-11-07",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T18:57:13.608Z",
+  "build_tests": {
+    "passed": 1,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "9589e15191e040dccffad4d5d123bed8139d15782069b5787546dca6605bab68",
+  "archive_git_blob": "55cbbbdb4bd3f41e94229ff8780276c93f8629e6",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/73d739c3210b3055d96d125474a50ee1b068f4c1/releases/CY-11-07/v0.2.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/73d739c3210b3055d96d125474a50ee1b068f4c1/releases/CY-11-07/NULLIFY-CY-11-07-v0.2.0.zip",
+  "artifact_commit": "73d739c3210b3055d96d125474a50ee1b068f4c1",
+  "catalogue": "catalogue/manifest-v0.1.262.json",
+  "expected_base_commit": "d9564697a65e32b7bd6de3a1c1c869d5eada6116",
+  "category": "Public key infrastructure and certificate lifecycle",
+  "purpose": "Offline OpenSSL validation of saved TLS leaf/chain against an independently pinned anchor, expected DNS name and renewal horizon; no live sessions.",
+  "workflow": {
+    "slot": "2026-12-15T18:56:39Z",
+    "positive": "real OpenSSL verified staged TLS leaf against separately pinned local CA and DNS identity",
+    "negative": "wrong CA, name, deadline, or pin rejected",
+    "isolated_cli": true
+  }
+}
