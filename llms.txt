@@ -958,3 +958,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **ParserContinuity (OF-12-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/fa73e5fe0c3ccc360aab4481c9bc90ec92b0136b/releases/OF-12-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/fa73e5fe0c3ccc360aab4481c9bc90ec92b0136b/releases/OF-12-01/NULLIFY-OF-12-01-v0.1.0.zip) · 3/3 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.239.json)
+
+- **FleetEvidence (OF-02-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/aef2f5f28b467c04a93aa4f4e1c567417cb4239f/releases/OF-02-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/aef2f5f28b467c04a93aa4f4e1c567417cb4239f/releases/OF-02-05/NULLIFY-OF-02-05-v0.1.0.zip) · 3/3 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.240.json)

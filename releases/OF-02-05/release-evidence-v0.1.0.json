@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-02-05",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T11:45:54.580Z",
+  "build_tests": {
+    "passed": 3,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "f785d3a08bdbb69473ab67abb15b7ecfcc7bb6de1223fe6b3a904478cb2b08dc",
+  "archive_git_blob": "5e8d679c752c10b206dadbc97d00e62ec788564c",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/aef2f5f28b467c04a93aa4f4e1c567417cb4239f/releases/OF-02-05/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/aef2f5f28b467c04a93aa4f4e1c567417cb4239f/releases/OF-02-05/NULLIFY-OF-02-05-v0.1.0.zip",
+  "artifact_commit": "aef2f5f28b467c04a93aa4f4e1c567417cb4239f",
+  "catalogue": "catalogue/manifest-v0.1.240.json",
+  "expected_base_commit": "adbe0a1e3499290ac99105f2891a49b503f804c8",
+  "category": "Endpoint control validation | Assessment and advisory | Buyer: Endpoint security | Deliverable: Visibility gaps, policy exceptions and remediation evidence",
+  "purpose": "Reconciles saved endpoint evidence to control requirements and exposes stale checks, expired exceptions and visibility gaps.",
+  "workflow": {
+    "slot": "2026-12-15T11:45:00Z",
+    "positive": "fresh evidence plus documented time-limited approval exit 0",
+    "negative": "expired and stale evidence exit 1, duplicate evidence exit 2",
+    "isolated_cli": true
+  }
+}
