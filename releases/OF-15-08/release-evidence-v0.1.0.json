@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-15-08",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T21:58:32.942Z",
+  "build_tests": {
+    "passed": 1,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "736efd860240ffa553a32e7eafaa047d3082290efe229aee1a2b0c0a5a0d2efa",
+  "archive_git_blob": "715a37e8c936eb34f3b7be5bd1e6f782f95a30c7",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/8102647f7bf07186f859bea2c3039d98597900ee/releases/OF-15-08/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/8102647f7bf07186f859bea2c3039d98597900ee/releases/OF-15-08/NULLIFY-OF-15-08-v0.1.0.zip",
+  "artifact_commit": "8102647f7bf07186f859bea2c3039d98597900ee",
+  "catalogue": "catalogue/manifest-v0.1.274.json",
+  "expected_base_commit": "7c49c5a0c619a0ec47230454a19eb55932123eec",
+  "category": "Cloud incident investigation | Professional or incident services | Buyer: Cloud security | Deliverable: Affected resources, event chronology and remediation record",
+  "purpose": "Offline cloud incident recovery timeline reconciliation with pinned impacted-resource scope, restoration objectives and missing/out-of-order evidence.",
+  "workflow": {
+    "slot": "2026-12-15T21:56:39Z",
+    "positive": "complete scope chronology met exact recovery objective despite unordered input",
+    "negative": "overdue/incomplete and misordered validation held; duplicate and foreign-case evidence rejected",
+    "isolated_cli": true
+  }
+}

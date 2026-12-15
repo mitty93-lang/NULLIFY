@@ -8,11 +8,11 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest indexed release: PairedBenchmark (OF-26-03) v0.1.0.** Offline defensive benchmark evidence comparison with versioned populations, completeness and exact paired regression gate; no test payloads or execution. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/606603992cafa695102959159dee7e7357910824/releases/OF-26-03/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/606603992cafa695102959159dee7e7357910824/releases/OF-26-03/NULLIFY-OF-26-03-v0.1.0.zip).
+**Latest indexed release: CloudRecovery (OF-15-08) v0.1.0.** Offline cloud incident recovery timeline reconciliation with pinned impacted-resource scope, restoration objectives and missing/out-of-order evidence. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/8102647f7bf07186f859bea2c3039d98597900ee/releases/OF-15-08/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/8102647f7bf07186f859bea2c3039d98597900ee/releases/OF-15-08/NULLIFY-OF-15-08-v0.1.0.zip).
 
 **[Custom solutions](custom-solutions/):** Original author-contributed solutions are maintained separately from the qualified release catalogue. The Edge AI SUARL contribution is preserved as submitted; qualification is not recorded.
 
-[Find software and downloads](#how-to-obtain-and-use-the-software) · [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.273.json) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
+[Find software and downloads](#how-to-obtain-and-use-the-software) · [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.274.json) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
 ## About this project
 
@@ -56,7 +56,7 @@ ChatGPT provides automated research, implementation and publication assistance t
 
 The master development catalogue contains **26 cybersecurity domains, 277 product and capability categories, 160 service and offering categories, and 12 dedicated vCISO workstreams**. These represent development objectives, not a claim that all capabilities are already implemented.
 
-**How to read coverage:** A tested pilot is a working component with published test evidence; it does not complete its broader product or service objective. A tested supporting template or service aid helps deliver part of an offering; it is not the operating service or an independent assessment. This catalogue records 271 tested pilots and 166 unassessed entries. The 12 dedicated vCISO workstreams are tracked separately and none is yet assessed in the catalogue.
+**How to read coverage:** A tested pilot is a working component with published test evidence; it does not complete its broader product or service objective. A tested supporting template or service aid helps deliver part of an offering; it is not the operating service or an independent assessment. This catalogue records 272 tested pilots and 165 unassessed entries. The 12 dedicated vCISO workstreams are tracked separately and none is yet assessed in the catalogue.
 
 The 26 domains are:
 
@@ -91,7 +91,7 @@ Software-oriented entries receive functional tools and components. Service-orien
 
 ### Core firmware assurance milestone
 
-**Planned, not released: integrated firmware evidence and assessment (CY-01-01 / OF-01-01).** The [current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.273.json) calls for expanded read-only acquisition, independent baseline assurance and a complete assessment workflow. The milestone will combine supported-platform firmware inventory, Secure Boot and TPM evidence with a separately sourced baseline pinned to the system under review, and produce an actionable report. Its acceptance checks include genuine read-only acquisition on a supported environment, an end-to-end import/export replay, and explicit failures for absent evidence or an outdated or wrong-system baseline. Existing component releases remain available below.
+**Planned, not released: integrated firmware evidence and assessment (CY-01-01 / OF-01-01).** The [current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.274.json) calls for expanded read-only acquisition, independent baseline assurance and a complete assessment workflow. The milestone will combine supported-platform firmware inventory, Secure Boot and TPM evidence with a separately sourced baseline pinned to the system under review, and produce an actionable report. Its acceptance checks include genuine read-only acquisition on a supported environment, an end-to-end import/export replay, and explicit failures for absent evidence or an outdated or wrong-system baseline. Existing component releases remain available below.
 
 ## How to obtain and use the software
 
@@ -138,7 +138,7 @@ Public source repository: https://github.com/mitty93-lang/NULLIFY
 
 ## Public development releases
 
-Browse the [current machine-readable catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.273.json), or expand the full historical release index below. Each original release row, version, test result, historical catalogue pointer and link is preserved.
+Browse the [current machine-readable catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.274.json), or expand the full historical release index below. Each original release row, version, test result, historical catalogue pointer and link is preserved.
 
 <details>
 <summary>Full release history — expand to browse all releases</summary>
@@ -1559,3 +1559,7 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 - **PairedBenchmark (OF-26-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/606603992cafa695102959159dee7e7357910824/releases/OF-26-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/606603992cafa695102959159dee7e7357910824/releases/OF-26-03/NULLIFY-OF-26-03-v0.1.0.zip) · 1/1 tests passed.
 
 [Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.273.json)
+
+- **CloudRecovery (OF-15-08) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/8102647f7bf07186f859bea2c3039d98597900ee/releases/OF-15-08/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/8102647f7bf07186f859bea2c3039d98597900ee/releases/OF-15-08/NULLIFY-OF-15-08-v0.1.0.zip) · 1/1 tests passed.
+
+[Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.274.json)
