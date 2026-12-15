@@ -1,0 +1,22 @@
+{
+  "schema": "nullify.custom-solutions.static-validation.v1",
+  "version": "0.2.0",
+  "original_author": "Adam Joseph Rivers",
+  "checks": {
+    "exact_50_stage_order": true,
+    "original_catalogue_preserved": true,
+    "three_explicit_mutators": true,
+    "no_scheduled_task_registration": true,
+    "no_execution_policy_bypass": true,
+    "complete_final_record_after_repeat": true,
+    "explicit_unknown_status": true,
+    "pre_and_post_observations": true,
+    "approval_guard": true,
+    "fixture_count": true
+  },
+  "passed": 10,
+  "failed": 0,
+  "windows_runtime": "not executed; Windows PowerShell 5.1 runtime unavailable",
+  "fixture_checks": "included, not executed in this environment",
+  "qualification": "static review only"
+}

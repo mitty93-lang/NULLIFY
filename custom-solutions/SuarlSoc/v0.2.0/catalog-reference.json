@@ -1,0 +1,263 @@
+{
+  "schema": "nullify.suarlsoc.original-policy-reference.v1",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "purpose": "Original registry catalogue retained as advisory evidence only; names, paths and values are not independently validated policy prescriptions. Never applied by this revision.",
+  "controls": [
+    {
+      "name": "DisableAntiSpyware",
+      "value": 0,
+      "path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows Defender",
+      "category": "antivirus",
+      "source": "s1",
+      "maturity": "stable"
+    },
+    {
+      "name": "DisableAntiVirus",
+      "value": 0,
+      "path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows Defender",
+      "category": "antivirus",
+      "source": "s1",
+      "maturity": "stable"
+    },
+    {
+      "name": "PUAProtection",
+      "value": 1,
+      "path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows Defender",
+      "category": "antivirus",
+      "source": "s1",
+      "maturity": "stable"
+    },
+    {
+      "name": "MAPSReporting",
+      "value": 2,
+      "path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows Defender",
+      "category": "antivirus",
+      "source": "s1",
+      "maturity": "stable"
+    },
+    {
+      "name": "SubmitSamplesConsent",
+      "value": 1,
+      "path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows Defender",
+      "category": "antivirus",
+      "source": "s1",
+      "maturity": "stable"
+    },
+    {
+      "name": "SpynetReporting",
+      "value": 2,
+      "path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows Defender",
+      "category": "antivirus",
+      "source": "s1",
+      "maturity": "stable"
+    },
+    {
+      "name": "EnableNetworkProtection",
+      "value": 1,
+      "path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows Defender",
+      "category": "antivirus",
+      "source": "s1",
+      "maturity": "stable"
+    },
+    {
+      "name": "EnableSmartScreen",
+      "value": 1,
+      "path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\System",
+      "category": "reputation",
+      "source": "s1",
+      "maturity": "stable"
+    },
+    {
+      "name": "EnableLUA",
+      "value": 1,
+      "path": "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+      "category": "privilege",
+      "source": "s1",
+      "maturity": "stable"
+    },
+    {
+      "name": "ConsentPromptBehaviorAdmin",
+      "value": 2,
+      "path": "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+      "category": "privilege",
+      "source": "s1",
+      "maturity": "stable"
+    },
+    {
+      "name": "ConsentPromptBehaviorUser",
+      "value": 0,
+      "path": "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+      "category": "privilege",
+      "source": "s1",
+      "maturity": "stable"
+    },
+    {
+      "name": "RunAsPPL",
+      "value": 2,
+      "path": "HKLM:\\SYSTEM\\CurrentControlSet\\Control\\Lsa",
+      "category": "lsa-protection",
+      "source": "s1",
+      "maturity": "stable"
+    },
+    {
+      "name": "LmCompatibilityLevel",
+      "value": 5,
+      "path": "HKLM:\\SYSTEM\\CurrentControlSet\\Control\\Lsa",
+      "category": "auth",
+      "source": "s1",
+      "maturity": "stable"
+    },
+    {
+      "name": "RestrictAnonymous",
+      "value": 1,
+      "path": "HKLM:\\SYSTEM\\CurrentControlSet\\Control\\Lsa",
+      "category": "auth",
+      "source": "s1",
+      "maturity": "stable"
+    },
+    {
+      "name": "DisableDomainCreds",
+      "value": 1,
+      "path": "HKLM:\\SYSTEM\\CurrentControlSet\\Control\\Lsa",
+      "category": "credential",
+      "source": "s1",
+      "maturity": "stable"
+    },
+    {
+      "name": "NoLMHash",
+      "value": 1,
+      "path": "HKLM:\\SYSTEM\\CurrentControlSet\\Control\\Lsa",
+      "category": "credential",
+      "source": "s1",
+      "maturity": "stable"
+    },
+    {
+      "name": "LsaCfgFlags",
+      "value": 1,
+      "path": "HKLM:\\SYSTEM\\CurrentControlSet\\Control\\Lsa",
+      "category": "credential-guard",
+      "source": "s1",
+      "maturity": "stable"
+    },
+    {
+      "name": "DisableWDigest",
+      "value": 1,
+      "path": "HKLM:\\SYSTEM\\CurrentControlSet\\Control\\SecurityProviders\\WDigest",
+      "category": "credential",
+      "source": "s1",
+      "maturity": "stable"
+    },
+    {
+      "name": "EnableSMB1Protocol",
+      "value": 0,
+      "path": "HKLM:\\SYSTEM\\CurrentControlSet\\Services\\LanmanServer\\Parameters",
+      "category": "network",
+      "source": "s1",
+      "maturity": "stable"
+    },
+    {
+      "name": "SMB1",
+      "value": 0,
+      "path": "HKLM:\\SYSTEM\\CurrentControlSet\\Services\\LanmanWorkstation\\Parameters",
+      "category": "network",
+      "source": "s1",
+      "maturity": "stable"
+    },
+    {
+      "name": "HypervisorEnforcedCodeIntegrity",
+      "value": 1,
+      "path": "HKLM:\\SYSTEM\\CurrentControlSet\\Control\\DeviceGuard\\Scenarios\\HypervisorEnforcedCodeIntegrity",
+      "category": "code-integrity",
+      "source": "s1",
+      "maturity": "stable"
+    },
+    {
+      "name": "fDenyTSConnections",
+      "value": 1,
+      "path": "HKLM:\\SYSTEM\\CurrentControlSet\\Control\\Terminal Server",
+      "category": "rdp",
+      "source": "s1",
+      "maturity": "stable"
+    },
+    {
+      "name": "UserAuthentication",
+      "value": 1,
+      "path": "HKLM:\\SYSTEM\\CurrentControlSet\\Control\\Terminal Server\\WinStations\\RDP-Tcp",
+      "category": "rdp",
+      "source": "s1",
+      "maturity": "stable"
+    },
+    {
+      "name": "MinEncryptionLevel",
+      "value": 3,
+      "path": "HKLM:\\SYSTEM\\CurrentControlSet\\Control\\Terminal Server\\WinStations\\RDP-Tcp",
+      "category": "rdp",
+      "source": "s1",
+      "maturity": "stable"
+    },
+    {
+      "name": "SecurityLayer",
+      "value": 2,
+      "path": "HKLM:\\SYSTEM\\CurrentControlSet\\Control\\Terminal Server\\WinStations\\RDP-Tcp",
+      "category": "rdp",
+      "source": "s1",
+      "maturity": "stable"
+    },
+    {
+      "name": "fPromptForPassword",
+      "value": 1,
+      "path": "HKLM:\\SYSTEM\\CurrentControlSet\\Control\\Terminal Server\\WinStations\\RDP-Tcp",
+      "category": "rdp",
+      "source": "s1",
+      "maturity": "stable"
+    },
+    {
+      "name": "EnableScriptBlockLogging",
+      "value": 1,
+      "path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\PowerShell\\ScriptBlockLogging",
+      "category": "telemetry",
+      "source": "s1",
+      "maturity": "stable"
+    },
+    {
+      "name": "EnableTranscription",
+      "value": 1,
+      "path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\PowerShell\\Transcription",
+      "category": "telemetry",
+      "source": "s1",
+      "maturity": "stable"
+    },
+    {
+      "name": "ProcessCreationIncludeCmdLine_Enabled",
+      "value": 1,
+      "path": "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System\\Audit",
+      "category": "telemetry",
+      "source": "s1",
+      "maturity": "stable"
+    },
+    {
+      "name": "SCENoApplyLegacyAuditPolicy",
+      "value": 0,
+      "path": "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System\\Audit",
+      "category": "telemetry",
+      "source": "s1",
+      "maturity": "stable"
+    },
+    {
+      "name": "BlockNetBIOS",
+      "value": 1,
+      "path": "HKLM:\\SYSTEM\\CurrentControlSet\\Services\\NetBT\\Parameters\\Interfaces\\Tcpip*",
+      "category": "network",
+      "source": "s2",
+      "maturity": "candidate"
+    },
+    {
+      "name": "DisableIPv6",
+      "value": 1,
+      "path": "HKLM:\\SYSTEM\\CurrentControlSet\\Services\\Tcpip6\\Parameters",
+      "category": "network",
+      "source": "s2",
+      "maturity": "candidate"
+    }
+  ]
+}
