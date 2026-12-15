@@ -1,0 +1,6 @@
+# PairedBenchmark v0.1.0
+
+Compare an older and newer defensive control on exactly the same approved test cases. An independently pinned plan defines required cohorts, pass floors, minimum case counts and a one-sided exact paired regression threshold. This is for teams already running their own defensive benchmarks. No test vectors, source, payloads, devices or network targets enter or execute in this tool.
+
+Python 3.10+. Run python workflow.py for the reproducible synthetic comparison. Actual use: python paired_benchmark.py policy.json outcomes.json --sha256 APPROVED_POLICY_PIN. The demo provides the schema. Use opaque case IDs and Boolean outcomes. Complete cohorts require one result for each predeclared case. A below-threshold paired signal uses a conditional binomial test on discordant pairs; missing results block readiness without running the signal. Use frozen independent pairs and predeclare thresholds; correlated cases or looking across many cohorts can distort interpretation. No proof of no regression, population generalization or external certification. Exit 0 matches supplied gates, 1 hold, 2 rejected.
+Creator: Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. See LICENSE and NOTICE.
