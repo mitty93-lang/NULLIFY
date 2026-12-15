@@ -1002,3 +1002,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **ProcurementGate (OF-25-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/0f44d650f61c928040370c19c84161cc66a0b287/releases/OF-25-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/0f44d650f61c928040370c19c84161cc66a0b287/releases/OF-25-02/NULLIFY-OF-25-02-v0.1.0.zip) · 3/3 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.250.json)
+
+- **PolicyPulse (OF-18-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/d91d1884d1a69940a4aef74280ade273a3ad4c23/releases/OF-18-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/d91d1884d1a69940a4aef74280ade273a3ad4c23/releases/OF-18-04/NULLIFY-OF-18-04-v0.1.0.zip) · 3/3 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.251.json)

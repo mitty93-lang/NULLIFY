@@ -12,7 +12,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 **[Custom solutions](custom-solutions/):** Original author-contributed solutions are maintained separately from the qualified release catalogue. The Edge AI SUARL contribution is preserved as submitted; qualification is not recorded.
 
-[Find software and downloads](#how-to-obtain-and-use-the-software) · [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.250.json) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
+[Find software and downloads](#how-to-obtain-and-use-the-software) · [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.251.json) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
 ## About this project
 
@@ -1459,3 +1459,7 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 - **ProcurementGate (OF-25-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/0f44d650f61c928040370c19c84161cc66a0b287/releases/OF-25-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/0f44d650f61c928040370c19c84161cc66a0b287/releases/OF-25-02/NULLIFY-OF-25-02-v0.1.0.zip) · 3/3 tests passed.
 
 [Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.250.json)
+
+- **PolicyPulse (OF-18-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/d91d1884d1a69940a4aef74280ade273a3ad4c23/releases/OF-18-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/d91d1884d1a69940a4aef74280ade273a3ad4c23/releases/OF-18-04/NULLIFY-OF-18-04-v0.1.0.zip) · 3/3 tests passed.
+
+[Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.251.json)

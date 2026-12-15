@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-18-04",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T14:27:54.697Z",
+  "build_tests": {
+    "passed": 3,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "5672918f4474970d2bf11453e07a08b0a491587d8353919f97b2eff32e599a65",
+  "archive_git_blob": "aa8bd1e78b10605828f52096ef1c25ff046f4112",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/d91d1884d1a69940a4aef74280ade273a3ad4c23/releases/OF-18-04/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/d91d1884d1a69940a4aef74280ade273a3ad4c23/releases/OF-18-04/NULLIFY-OF-18-04-v0.1.0.zip",
+  "artifact_commit": "d91d1884d1a69940a4aef74280ade273a3ad4c23",
+  "catalogue": "catalogue/manifest-v0.1.251.json",
+  "expected_base_commit": "0a723f49b44588d1841e101a05394d127e3b5cc6",
+  "category": "AI runtime monitoring | Managed operations | Buyer: AI operations | Deliverable: Policy event triage, exception trends and incident handoff",
+  "purpose": "Offline AI runtime policy-event review counts observed exceptions and flags missing or incorrect handoffs without accessing models or prompts.",
+  "workflow": {
+    "slot": "2026-12-15T14:26:39Z",
+    "positive": "within-budget queue and matching handoffs exit 0",
+    "negative": "exception above budget and missing handoff exit 1; duplicate event exit 2",
+    "isolated_cli": true
+  }
+}
