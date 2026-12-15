@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-26-04",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T22:45:33.261Z",
+  "build_tests": {
+    "passed": 1,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "587d079a23d5481c9b516c1001762607f40c99f67e18255687c306cbd76ece56",
+  "archive_git_blob": "758ef0707d8c117a6754fe6b96e691cbf1ca57fb",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/5d5607179feb9f3797e1a8790dd2c593b034f971/releases/OF-26-04/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/5d5607179feb9f3797e1a8790dd2c593b034f971/releases/OF-26-04/NULLIFY-OF-26-04-v0.1.0.zip",
+  "artifact_commit": "5d5607179feb9f3797e1a8790dd2c593b034f971",
+  "catalogue": "catalogue/manifest-v0.1.277.json",
+  "expected_base_commit": "9b7857d1715d2225b5f9fcac237e917254fbfbe7",
+  "category": "OEM security integration and maintenance | Professional or incident services | Buyer: Product engineering | Deliverable: Embedded control integration, lifecycle plan and support handoff",
+  "purpose": "Offline OEM handoff acceptance across approved product variant and support channel, remaining support and independent recovery evidence scope.",
+  "workflow": {
+    "slot": "2026-12-15T22:45:00Z",
+    "positive": "supported product/channel with known owner, revision and valid recovery evidence passed at exact support boundary",
+    "negative": "missing or wrong handoff held; stale/failed recovery flagged; foreign and replay rejected",
+    "isolated_cli": true
+  }
+}
