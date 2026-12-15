@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "CY-02-01",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T19:57:18.712Z",
+  "build_tests": {
+    "passed": 1,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "24d7bcb6a314d20844f617ec797a185b702303ca06f9e45de57ae2afff6863bc",
+  "archive_git_blob": "25c6a42f642c1fd752e01b3f0070fadf40fc564a",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/c3d396e979f38af87ed709a3722a910c2c101673/releases/CY-02-01/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/c3d396e979f38af87ed709a3722a910c2c101673/releases/CY-02-01/NULLIFY-CY-02-01-v0.1.0.zip",
+  "artifact_commit": "c3d396e979f38af87ed709a3722a910c2c101673",
+  "catalogue": "catalogue/manifest-v0.1.266.json",
+  "expected_base_commit": "ec57ada103773a46e8f06b3b8457ea39fc020eef",
+  "category": "Antivirus and malware prevention",
+  "purpose": "Offline antimalware readiness review from saved Defender engine, signature and quick scan evidence; no collection or scans.",
+  "workflow": {
+    "slot": "2026-12-15T19:56:39Z",
+    "positive": "fresh same-host engine definitions and quick-scan evidence passed",
+    "negative": "old engine, stale signature, missing scan held; foreign and replay rejected",
+    "isolated_cli": true
+  }
+}
