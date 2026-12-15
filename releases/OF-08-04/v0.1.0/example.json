@@ -1,0 +1,44 @@
+{
+  "as_of": "2026-12-15",
+  "artifact": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "requirements": [
+    {
+      "gate": "package",
+      "owner": "team-build",
+      "max_age_days": 2,
+      "waivable": false
+    },
+    {
+      "gate": "manual-review",
+      "owner": "team-review",
+      "max_age_days": 3,
+      "waivable": true
+    }
+  ],
+  "receipts": [
+    {
+      "gate": "package",
+      "artifact": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "date": "2026-12-14",
+      "outcome": "pass",
+      "receipt": "CI-11"
+    },
+    {
+      "gate": "manual-review",
+      "artifact": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "date": "2026-12-13",
+      "outcome": "fail",
+      "receipt": "CI-12"
+    }
+  ],
+  "waivers": [
+    {
+      "gate": "manual-review",
+      "artifact": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "dates_from": "2026-12-14",
+      "expires": "2026-12-17",
+      "approver": "quality-desk",
+      "receipt": "W-13"
+    }
+  ]
+}
