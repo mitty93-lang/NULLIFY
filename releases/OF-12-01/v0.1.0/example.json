@@ -1,0 +1,31 @@
+{
+  "as_of": "2026-12-15T11:00:00Z",
+  "expected": [
+    {
+      "source": "archive-gateway",
+      "revision": "rules.7",
+      "max_age_minutes": 15
+    },
+    {
+      "source": "office-audit",
+      "revision": "rules.2",
+      "max_age_minutes": 60
+    }
+  ],
+  "receipt": [
+    {
+      "source": "archive-gateway",
+      "revision": "rules.7",
+      "observed_at": "2026-12-15T10:45:00Z",
+      "seen": 410,
+      "parsed": 410
+    },
+    {
+      "source": "office-audit",
+      "revision": "rules.2",
+      "observed_at": "2026-12-15T10:40:00Z",
+      "seen": 324,
+      "parsed": 324
+    }
+  ]
+}

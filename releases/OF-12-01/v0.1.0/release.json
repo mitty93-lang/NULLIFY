@@ -1,0 +1,9 @@
+{
+  "id": "OF-12-01",
+  "title": "ParserContinuity",
+  "version": "0.1.0",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "entrypoint": "parser_continuity.py",
+  "runtime": "Python 3.10+ standard library",
+  "slot": "2026-12-15T11:26:39Z"
+}
