@@ -1,0 +1,37 @@
+{
+  "as_of": "2026-12-15",
+  "bid": "B-4",
+  "revision": "r2",
+  "requirements": [
+    {
+      "control": "change-control",
+      "critical": true,
+      "max_age_days": 30
+    },
+    {
+      "control": "notice-plan",
+      "critical": false,
+      "max_age_days": 90
+    }
+  ],
+  "supplier": [
+    {
+      "control": "change-control",
+      "bid": "B-4",
+      "revision": "r2",
+      "submission": "S-90",
+      "date": "2026-12-10"
+    }
+  ],
+  "acceptance": [
+    {
+      "control": "change-control",
+      "bid": "B-4",
+      "revision": "r2",
+      "submission": "S-90",
+      "reviewer": "buyer-review",
+      "decision": "accepted",
+      "date": "2026-12-14"
+    }
+  ]
+}
