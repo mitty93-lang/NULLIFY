@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-09-06",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T09:57:19.908Z",
+  "build_tests": {
+    "passed": 3,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "e28776586e947c378dc09db5b3ba6f0c1b424c86d37c07661b0460f3ff7896b8",
+  "archive_git_blob": "d964b185e90c2188ba9123dc2f2164c748a064cf",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/e6868f633befb220b113c7287452a2f65f486724/releases/OF-09-06/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/e6868f633befb220b113c7287452a2f65f486724/releases/OF-09-06/NULLIFY-OF-09-06-v0.1.0.zip",
+  "artifact_commit": "e6868f633befb220b113c7287452a2f65f486724",
+  "catalogue": "catalogue/manifest-v0.1.233.json",
+  "expected_base_commit": "62ae583e118655d2018189f2742c10fce408a2ff",
+  "category": "Secure release process assessment | Assessment and advisory | Buyer: Product security | Deliverable: Build and release control findings and remediation priorities",
+  "purpose": "Offline saved release handover order, digest continuity, and reviewer/build separation assessment. No release or network operations.",
+  "workflow": {
+    "slot": "2026-12-15T09:56:39Z",
+    "positive": 12,
+    "negative": 3,
+    "isolated_cli": true
+  }
+}
