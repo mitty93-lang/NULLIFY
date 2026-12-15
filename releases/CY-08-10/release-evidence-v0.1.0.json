@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "CY-08-10",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T20:16:12.355Z",
+  "build_tests": {
+    "passed": 1,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "11db1fa8dc3066e71c476883e41deae57c2642af91613f16fb75760726a9e0e2",
+  "archive_git_blob": "4fee432beaa4b96e4fdb5f2c8c95b65013607db6",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/9c27ccaf4d896ac5cc0ff72377dd16057035b778/releases/CY-08-10/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/9c27ccaf4d896ac5cc0ff72377dd16057035b778/releases/CY-08-10/NULLIFY-CY-08-10-v0.1.0.zip",
+  "artifact_commit": "9c27ccaf4d896ac5cc0ff72377dd16057035b778",
+  "catalogue": "catalogue/manifest-v0.1.267.json",
+  "expected_base_commit": "b3da40d22d21e1580b0a5f9806091539ec475ff8",
+  "category": "Application security posture management (ASPM)",
+  "purpose": "Offline application release posture using pinned exact-build saved SARIF evidence, analyzer coverage and blocking outcomes; no scanners or code executed.",
+  "workflow": {
+    "slot": "2026-12-15T20:15:00Z",
+    "positive": "healthy exact-build pinned SARIF analyzer evidence and refreshed recheck",
+    "negative": "failed and absent coverage held, duplicate findings consolidated, foreign build/bad pin rejected",
+    "isolated_cli": true
+  }
+}

@@ -4,8 +4,8 @@
 
 ## Start here
 
-- [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.266.json)
-- **Latest indexed release: SignatureReadiness (CY-02-01) v0.1.0.** Offline antimalware readiness review from saved Defender engine, signature and quick scan evidence; no collection or scans. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/c3d396e979f38af87ed709a3722a910c2c101673/releases/CY-02-01/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/c3d396e979f38af87ed709a3722a910c2c101673/releases/CY-02-01/NULLIFY-CY-02-01-v0.1.0.zip).
+- [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.267.json)
+- **Latest indexed release: SarifPosture (CY-08-10) v0.1.0.** Offline application release posture using pinned exact-build saved SARIF evidence, analyzer coverage and blocking outcomes; no scanners or code executed. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/9c27ccaf4d896ac5cc0ff72377dd16057035b778/releases/CY-08-10/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/9c27ccaf4d896ac5cc0ff72377dd16057035b778/releases/CY-08-10/NULLIFY-CY-08-10-v0.1.0.zip).
 - [Core firmware assurance milestone (planned)](https://github.com/mitty93-lang/NULLIFY/blob/main/README.md#core-firmware-assurance-milestone)
 - [Coverage definitions](https://github.com/mitty93-lang/NULLIFY/blob/main/README.md#scope-of-the-programme): tested pilots and service aids are not full implementations or independent examinations.
 
@@ -1073,3 +1073,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **SignatureReadiness (CY-02-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/c3d396e979f38af87ed709a3722a910c2c101673/releases/CY-02-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/c3d396e979f38af87ed709a3722a910c2c101673/releases/CY-02-01/NULLIFY-CY-02-01-v0.1.0.zip) · 1/1 tests passed.
 
 [Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.266.json)
+
+- **SarifPosture (CY-08-10) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/9c27ccaf4d896ac5cc0ff72377dd16057035b778/releases/CY-08-10/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/9c27ccaf4d896ac5cc0ff72377dd16057035b778/releases/CY-08-10/NULLIFY-CY-08-10-v0.1.0.zip) · 1/1 tests passed.
+
+[Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.267.json)
