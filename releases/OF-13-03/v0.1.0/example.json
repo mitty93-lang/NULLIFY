@@ -1,0 +1,30 @@
+{
+  "sources": [
+    {
+      "source": "inventory",
+      "assets": [
+        {
+          "id": "unit-1",
+          "owner": "team-a"
+        },
+        {
+          "id": "unit-2",
+          "owner": "team-b"
+        }
+      ]
+    },
+    {
+      "source": "custody",
+      "assets": [
+        {
+          "id": "unit-1",
+          "owner": "team-a"
+        },
+        {
+          "id": "unit-2",
+          "owner": "team-b"
+        }
+      ]
+    }
+  ]
+}
