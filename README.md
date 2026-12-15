@@ -12,7 +12,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 **[Custom solutions](custom-solutions/):** Original author-contributed solutions are maintained separately from the qualified release catalogue. The Edge AI SUARL contribution is preserved as submitted; qualification is not recorded.
 
-[Find software and downloads](#how-to-obtain-and-use-the-software) · [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.234.json) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
+[Find software and downloads](#how-to-obtain-and-use-the-software) · [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.235.json) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
 ## About this project
 
@@ -1395,3 +1395,7 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 - **ControlTrace (OF-08-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/2b7bbadbd5a9505451d72b307e494fa768675194/releases/OF-08-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/2b7bbadbd5a9505451d72b307e494fa768675194/releases/OF-08-01/NULLIFY-OF-08-01-v0.1.0.zip) · 3/3 tests passed.
 
 [Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.234.json)
+
+- **VersionRetest (OF-08-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/7b7e00c026fed987d3bcf0bc12289d221c982bf5/releases/OF-08-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/7b7e00c026fed987d3bcf0bc12289d221c982bf5/releases/OF-08-05/NULLIFY-OF-08-05-v0.1.0.zip) · 3/3 tests passed.
+
+[Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.235.json)

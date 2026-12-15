@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-08-05",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T10:28:48.351Z",
+  "build_tests": {
+    "passed": 3,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "6c55f9d9f9a4405d56ccaaf31f0d317cede2dccb266a1496a338c72da5f96562",
+  "archive_git_blob": "c21a95bbe97a9a7ca9fda75506f4b38f208edc60",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/7b7e00c026fed987d3bcf0bc12289d221c982bf5/releases/OF-08-05/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/7b7e00c026fed987d3bcf0bc12289d221c982bf5/releases/OF-08-05/NULLIFY-OF-08-05-v0.1.0.zip",
+  "artifact_commit": "7b7e00c026fed987d3bcf0bc12289d221c982bf5",
+  "catalogue": "catalogue/manifest-v0.1.235.json",
+  "expected_base_commit": "578d7b2f3d8ab5d0d42429817c4828bfb6f21bb3",
+  "category": "Mobile application security assessment | Assessment and advisory | Buyer: Mobile product security | Deliverable: Control findings, affected versions and retest report",
+  "purpose": "Offline exact mobile-build retest evidence gate over declared assessment outcomes. No device/app/test execution, scans or network.",
+  "workflow": {
+    "slot": "2026-12-15T10:26:39Z",
+    "positive": 12,
+    "negative": 3,
+    "isolated_cli": true
+  }
+}
