@@ -1,0 +1,27 @@
+{
+  "currency": "USD",
+  "lines": [
+    {
+      "line": "a",
+      "category": "recovery",
+      "minor": 184000
+    },
+    {
+      "line": "b",
+      "category": "review",
+      "minor": 72000
+    }
+  ],
+  "receipts": [
+    {
+      "line": "a",
+      "receipt": "I-101",
+      "minor": 184000
+    },
+    {
+      "line": "b",
+      "receipt": "I-102",
+      "minor": 72000
+    }
+  ]
+}
