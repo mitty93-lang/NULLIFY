@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-22-06",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T13:16:11.194Z",
+  "build_tests": {
+    "passed": 3,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "399a1c67364b63211c3bdd1ddbb4b9192f903eeead4d729d733da1dbde4edd1c",
+  "archive_git_blob": "7598c9e426f87f6602f5479a20618dd07d706334",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/23d432ba98fd34fdfc5c0a7de845da445e4363dc/releases/OF-22-06/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/23d432ba98fd34fdfc5c0a7de845da445e4363dc/releases/OF-22-06/NULLIFY-OF-22-06-v0.1.0.zip",
+  "artifact_commit": "23d432ba98fd34fdfc5c0a7de845da445e4363dc",
+  "catalogue": "catalogue/manifest-v0.1.246.json",
+  "expected_base_commit": "e5371ef39d6fc89f32be7a172541c00f70301c72",
+  "category": "Incident communications support | Professional or incident services | Buyer: Communications and legal | Deliverable: Stakeholder messaging plan, drafts and update cadence",
+  "purpose": "Orchestrates local review of saved incident update cadence and approver, revision and timing receipts; sends no communications.",
+  "workflow": {
+    "slot": "2026-12-15T13:15:00Z",
+    "positive": "approved exact revision and open window exit 0",
+    "negative": "wrong revision, late and missed update exit 1; duplicate exit 2",
+    "isolated_cli": true
+  }
+}
