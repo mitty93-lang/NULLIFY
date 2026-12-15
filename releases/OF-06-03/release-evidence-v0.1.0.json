@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-06-03",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T13:28:14.970Z",
+  "build_tests": {
+    "passed": 3,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "6b1e669b37cbb3d369052f31e598b3314f0c555400f810893e48b3508c2fffb4",
+  "archive_git_blob": "d75036ce9bfe789b84549e4b4e606942064a748d",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/cd5049f2ce45e8ae8ba7331d67658134632e554e/releases/OF-06-03/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/cd5049f2ce45e8ae8ba7331d67658134632e554e/releases/OF-06-03/NULLIFY-OF-06-03-v0.1.0.zip",
+  "artifact_commit": "cd5049f2ce45e8ae8ba7331d67658134632e554e",
+  "catalogue": "catalogue/manifest-v0.1.247.json",
+  "expected_base_commit": "db3b6793df24353581552c13f623f1a1ecf888a1",
+  "category": "Security awareness program delivery | Training and exercises | Buyer: Security awareness and HR | Deliverable: Training materials, completion reports and coaching records",
+  "purpose": "Offline security awareness follow-up workflow for training assignment versions, deadlines, and required coaching receipts.",
+  "workflow": {
+    "slot": "2026-12-15T13:26:39Z",
+    "positive": "valid completed and open assignments exit 0",
+    "negative": "obsolete version and missing overdue receipt exit 1; duplicate exit 2",
+    "isolated_cli": true
+  }
+}
