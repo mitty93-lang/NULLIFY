@@ -4,8 +4,8 @@
 
 ## Start here
 
-- [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.257.json)
-- **Latest indexed release: CustodyApproval (OF-24-03) v0.1.0.** Verify saved custody recovery-drill sign-offs by exact policy and independent role. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/1489b2a35fb4da01a8d8797fbd4d3ec53151ca4a/releases/OF-24-03/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/1489b2a35fb4da01a8d8797fbd4d3ec53151ca4a/releases/OF-24-03/NULLIFY-OF-24-03-v0.1.0.zip) · [Hosted verification](https://github.com/mitty93-lang/NULLIFY/actions/runs/49582804372).
+- [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.258.json)
+- **Latest indexed release: EndpointEvidence (CY-02-02) v0.1.0.** Offline Defender and Windows Firewall saved-export assessment with approved baseline, effective versus advisory profile evidence and bounded same-host retest; native collection excluded. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/7e52fcb56cb2e948eabc16a709e3711e0c988f46/releases/CY-02-02/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/7e52fcb56cb2e948eabc16a709e3711e0c988f46/releases/CY-02-02/NULLIFY-CY-02-02-v0.1.0.zip).
 - [Core firmware assurance milestone (planned)](https://github.com/mitty93-lang/NULLIFY/blob/main/README.md#core-firmware-assurance-milestone)
 - [Coverage definitions](https://github.com/mitty93-lang/NULLIFY/blob/main/README.md#scope-of-the-programme): tested pilots and service aids are not full implementations or independent examinations.
 
@@ -1037,3 +1037,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **CustodyApproval (OF-24-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/1489b2a35fb4da01a8d8797fbd4d3ec53151ca4a/releases/OF-24-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/1489b2a35fb4da01a8d8797fbd4d3ec53151ca4a/releases/OF-24-03/NULLIFY-OF-24-03-v0.1.0.zip) · 3/3 tests passed.
 
 [Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.257.json)
+
+- **EndpointEvidence (CY-02-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/7e52fcb56cb2e948eabc16a709e3711e0c988f46/releases/CY-02-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/7e52fcb56cb2e948eabc16a709e3711e0c988f46/releases/CY-02-02/NULLIFY-CY-02-02-v0.1.0.zip) · 3/3 tests passed.
+
+[Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.258.json)

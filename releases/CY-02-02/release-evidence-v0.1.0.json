@@ -1,0 +1,26 @@
+{
+  "catalogue_id": "CY-02-02",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T17:57:30.492Z",
+  "build_tests": {
+    "passed": 3,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "bdd233fb4d5bfc6640721817aba4318da318f87bfa45e754ae5fdbb3fd590c15",
+  "archive_git_blob": "ebf453a59c512788cbbdfd3080d8b5d45df1295c",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/7e52fcb56cb2e948eabc16a709e3711e0c988f46/releases/CY-02-02/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/7e52fcb56cb2e948eabc16a709e3711e0c988f46/releases/CY-02-02/NULLIFY-CY-02-02-v0.1.0.zip",
+  "artifact_commit": "7e52fcb56cb2e948eabc16a709e3711e0c988f46",
+  "catalogue": "catalogue/manifest-v0.1.258.json",
+  "expected_base_commit": "980bb3ae8ba0c375f212daee02a9c01438488204",
+  "category": "Endpoint protection platforms",
+  "purpose": "Offline Defender and Windows Firewall saved-export assessment with approved baseline, effective versus advisory profile evidence and bounded same-host retest; native collection excluded.",
+  "workflow": {
+    "slot": "2026-12-15T17:56:39Z",
+    "positive": "saved export assessment, exact recheck and layer distinction on actual packaged CLIs",
+    "negative": "missing/conflicting/foreign/stale/non-effective settings held; duplicate and malformed rejected",
+    "isolated_cli": true,
+    "native_windows_collection": false
+  }
+}
