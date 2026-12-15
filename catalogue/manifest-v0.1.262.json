@@ -2255,7 +2255,7 @@
       "status": "partial_pilot_tested",
       "publication": "public_pilot_source",
       "artifact": "chain_horizon.py; complete ZIP",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "public_url": "https://github.com/mitty93-lang/NULLIFY/tree/73d739c3210b3055d96d125474a50ee1b068f4c1/releases/CY-11-07/v0.2.0",
       "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/73d739c3210b3055d96d125474a50ee1b068f4c1/releases/CY-11-07/NULLIFY-CY-11-07-v0.2.0.zip",
       "package_sha256": "9589e15191e040dccffad4d5d123bed8139d15782069b5787546dca6605bab68",

@@ -1,6 +1,6 @@
 {
   "catalogue_id": "CY-11-07",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "built_at_utc": "2026-12-15T18:57:13.608Z",
   "build_tests": {
     "passed": 1,
