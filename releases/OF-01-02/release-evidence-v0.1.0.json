@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-01-02",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-15T18:26:55.970Z",
+  "build_tests": {
+    "passed": 1,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "56855211e5e876191787ca71bd3cd00781e78c4177fd4cd7593eb3fdcc1e49dc",
+  "archive_git_blob": "b0f24ca308deb29d606a4b0692a0aa0bd09bdc29",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/b7fa5717527979f7000f3d00a0b939e8032c80b9/releases/OF-01-02/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/b7fa5717527979f7000f3d00a0b939e8032c80b9/releases/OF-01-02/NULLIFY-OF-01-02-v0.1.0.zip",
+  "artifact_commit": "b7fa5717527979f7000f3d00a0b939e8032c80b9",
+  "catalogue": "catalogue/manifest-v0.1.260.json",
+  "expected_base_commit": "4e69d071b97489887ae959b804ba1b1b88104fdb",
+  "category": "Measured boot and attestation rollout | Implementation and integration | Buyer: Infrastructure engineering | Deliverable: Baseline measurements, enrolled devices and evidence export",
+  "purpose": "Offline integration of pinned cohort baseline, Secure Boot flags and PCR drift evidence; no native acquisition or attestation.",
+  "workflow": {
+    "slot": "2026-12-15T18:26:39Z",
+    "positive": "sealed saved boot cohort approved",
+    "negative": "wrong device, bad pin and tampered bytes held; authentic fixture runtime detected changed PCR and SecureBoot deviation",
+    "isolated_cli": true
+  }
+}

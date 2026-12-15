@@ -8,11 +8,11 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest indexed release: RolloutTrust (OF-01-03) v0.1.0.** Offline signed firmware rollout manifest approval and saved staged inventory reconciliation with explicit version, hash, expiry and retest; no flashing, firmware acquisition or full lifecycle coverage. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/c255227cf3f97b0bf90bc71fe8186f5d9cbcc4cb/releases/OF-01-03/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/c255227cf3f97b0bf90bc71fe8186f5d9cbcc4cb/releases/OF-01-03/NULLIFY-OF-01-03-v0.1.0.zip).
+**Latest indexed release: BootCohort (OF-01-02) v0.1.0.** Offline integration of pinned cohort baseline, Secure Boot flags and PCR drift evidence; no native acquisition or attestation. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/b7fa5717527979f7000f3d00a0b939e8032c80b9/releases/OF-01-02/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/b7fa5717527979f7000f3d00a0b939e8032c80b9/releases/OF-01-02/NULLIFY-OF-01-02-v0.1.0.zip).
 
 **[Custom solutions](custom-solutions/):** Original author-contributed solutions are maintained separately from the qualified release catalogue. The Edge AI SUARL contribution is preserved as submitted; qualification is not recorded.
 
-[Find software and downloads](#how-to-obtain-and-use-the-software) · [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.259.json) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
+[Find software and downloads](#how-to-obtain-and-use-the-software) · [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.260.json) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
 ## About this project
 
@@ -91,7 +91,7 @@ Software-oriented entries receive functional tools and components. Service-orien
 
 ### Core firmware assurance milestone
 
-**Planned, not released: integrated firmware evidence and assessment (CY-01-01 / OF-01-01).** The [current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.259.json) calls for expanded read-only acquisition, independent baseline assurance and a complete assessment workflow. The milestone will combine supported-platform firmware inventory, Secure Boot and TPM evidence with a separately sourced baseline pinned to the system under review, and produce an actionable report. Its acceptance checks include genuine read-only acquisition on a supported environment, an end-to-end import/export replay, and explicit failures for absent evidence or an outdated or wrong-system baseline. Existing component releases remain available below.
+**Planned, not released: integrated firmware evidence and assessment (CY-01-01 / OF-01-01).** The [current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.260.json) calls for expanded read-only acquisition, independent baseline assurance and a complete assessment workflow. The milestone will combine supported-platform firmware inventory, Secure Boot and TPM evidence with a separately sourced baseline pinned to the system under review, and produce an actionable report. Its acceptance checks include genuine read-only acquisition on a supported environment, an end-to-end import/export replay, and explicit failures for absent evidence or an outdated or wrong-system baseline. Existing component releases remain available below.
 
 ## How to obtain and use the software
 
@@ -138,7 +138,7 @@ Public source repository: https://github.com/mitty93-lang/NULLIFY
 
 ## Public development releases
 
-Browse the [current machine-readable catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.259.json), or expand the full historical release index below. Each original release row, version, test result, historical catalogue pointer and link is preserved.
+Browse the [current machine-readable catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.260.json), or expand the full historical release index below. Each original release row, version, test result, historical catalogue pointer and link is preserved.
 
 <details>
 <summary>Full release history — expand to browse all releases</summary>
@@ -1503,3 +1503,7 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 - **RolloutTrust (OF-01-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/c255227cf3f97b0bf90bc71fe8186f5d9cbcc4cb/releases/OF-01-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/c255227cf3f97b0bf90bc71fe8186f5d9cbcc4cb/releases/OF-01-03/NULLIFY-OF-01-03-v0.1.0.zip) · 1/1 tests passed.
 
 [Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.259.json)
+
+- **BootCohort (OF-01-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/b7fa5717527979f7000f3d00a0b939e8032c80b9/releases/OF-01-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/b7fa5717527979f7000f3d00a0b939e8032c80b9/releases/OF-01-02/NULLIFY-OF-01-02-v0.1.0.zip) · 1/1 tests passed.
+
+[Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.260.json)

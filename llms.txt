@@ -4,8 +4,8 @@
 
 ## Start here
 
-- [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.259.json)
-- **Latest indexed release: RolloutTrust (OF-01-03) v0.1.0.** Offline signed firmware rollout manifest approval and saved staged inventory reconciliation with explicit version, hash, expiry and retest; no flashing, firmware acquisition or full lifecycle coverage. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/c255227cf3f97b0bf90bc71fe8186f5d9cbcc4cb/releases/OF-01-03/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/c255227cf3f97b0bf90bc71fe8186f5d9cbcc4cb/releases/OF-01-03/NULLIFY-OF-01-03-v0.1.0.zip).
+- [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.260.json)
+- **Latest indexed release: BootCohort (OF-01-02) v0.1.0.** Offline integration of pinned cohort baseline, Secure Boot flags and PCR drift evidence; no native acquisition or attestation. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/b7fa5717527979f7000f3d00a0b939e8032c80b9/releases/OF-01-02/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/b7fa5717527979f7000f3d00a0b939e8032c80b9/releases/OF-01-02/NULLIFY-OF-01-02-v0.1.0.zip).
 - [Core firmware assurance milestone (planned)](https://github.com/mitty93-lang/NULLIFY/blob/main/README.md#core-firmware-assurance-milestone)
 - [Coverage definitions](https://github.com/mitty93-lang/NULLIFY/blob/main/README.md#scope-of-the-programme): tested pilots and service aids are not full implementations or independent examinations.
 
@@ -1045,3 +1045,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **RolloutTrust (OF-01-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/c255227cf3f97b0bf90bc71fe8186f5d9cbcc4cb/releases/OF-01-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/c255227cf3f97b0bf90bc71fe8186f5d9cbcc4cb/releases/OF-01-03/NULLIFY-OF-01-03-v0.1.0.zip) · 1/1 tests passed.
 
 [Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.259.json)
+
+- **BootCohort (OF-01-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/b7fa5717527979f7000f3d00a0b939e8032c80b9/releases/OF-01-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/b7fa5717527979f7000f3d00a0b939e8032c80b9/releases/OF-01-02/NULLIFY-OF-01-02-v0.1.0.zip) · 1/1 tests passed.
+
+[Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.260.json)
