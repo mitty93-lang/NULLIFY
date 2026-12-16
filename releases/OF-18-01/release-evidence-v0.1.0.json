@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-18-01",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-16T02:44:59.152Z",
+  "build_tests": {
+    "passed": 1,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "a3cb4c05351f07202bdca8c641063e684aea209391cd23434cc4794aebde3bb4",
+  "archive_git_blob": "328eb44547490eedbec6942ed94730bc44abada4",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/1ac98cf2357ecfa524f823f8e8b57c7373414db6/releases/OF-18-01/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/1ac98cf2357ecfa524f823f8e8b57c7373414db6/releases/OF-18-01/NULLIFY-OF-18-01-v0.1.0.zip",
+  "artifact_commit": "1ac98cf2357ecfa524f823f8e8b57c7373414db6",
+  "catalogue": "catalogue/manifest-v0.1.293.json",
+  "expected_base_commit": "29ee6b00c2956f28144c1269e2fba11e2a53288a",
+  "category": "AI and agent security review | Assessment and advisory | Buyer: AI platform and security | Deliverable: Asset inventory, permission gaps and control findings",
+  "purpose": "Review saved AI-agent tool permission and approval inventory against an independently approved deployment baseline.",
+  "workflow": {
+    "slot": "2026-12-16T02:45:00Z",
+    "positive": "Approved saved agent inventory matched exact tool action resource and approval.",
+    "negative": "Held unapproved route and weakened approval; rejects duplicate agents and wildcards.",
+    "isolated_cli": true
+  }
+}

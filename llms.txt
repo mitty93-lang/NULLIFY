@@ -4,8 +4,8 @@
 
 ## Start here
 
-- [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.292.json)
-- **Latest indexed release: GrantOrigins (OF-04-04) v0.1.0.** Reconcile saved effective access, show direct and group grant origins, and route excess or stale accounts to owners. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/ce91704ddf1f93260ea62e6b2c7f299e334e0787/releases/OF-04-04/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/ce91704ddf1f93260ea62e6b2c7f299e334e0787/releases/OF-04-04/NULLIFY-OF-04-04-v0.1.0.zip).
+- [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.293.json)
+- **Latest indexed release: AgentEnvelope (OF-18-01) v0.1.0.** Review saved AI-agent tool permission and approval inventory against an independently approved deployment baseline. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/1ac98cf2357ecfa524f823f8e8b57c7373414db6/releases/OF-18-01/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/1ac98cf2357ecfa524f823f8e8b57c7373414db6/releases/OF-18-01/NULLIFY-OF-18-01-v0.1.0.zip).
 - [Core firmware assurance milestone (planned)](https://github.com/mitty93-lang/NULLIFY/blob/main/README.md#core-firmware-assurance-milestone)
 - [Coverage definitions](https://github.com/mitty93-lang/NULLIFY/blob/main/README.md#scope-of-the-programme): tested pilots and service aids are not full implementations or independent examinations.
 
@@ -1177,3 +1177,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **GrantOrigins (OF-04-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/ce91704ddf1f93260ea62e6b2c7f299e334e0787/releases/OF-04-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/ce91704ddf1f93260ea62e6b2c7f299e334e0787/releases/OF-04-04/NULLIFY-OF-04-04-v0.1.0.zip) · 1/1 tests passed.
 
 [Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.292.json)
+
+- **AgentEnvelope (OF-18-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/1ac98cf2357ecfa524f823f8e8b57c7373414db6/releases/OF-18-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/1ac98cf2357ecfa524f823f8e8b57c7373414db6/releases/OF-18-01/NULLIFY-OF-18-01-v0.1.0.zip) · 1/1 tests passed.
+
+[Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.293.json)
