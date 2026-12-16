@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-21-05",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-16T05:45:58.354Z",
+  "build_tests": {
+    "passed": 1,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "e5d13e1ce292fa87526adb2f6f13be6e1cc7e17e7a97390196c0f477cf915bf8",
+  "archive_git_blob": "b585f592a259e6911e032db66c81a6f03577e43e",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/0a440d58ae557a3dda5c369566e64e8d0a4f8e3f/releases/OF-21-05/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/0a440d58ae557a3dda5c369566e64e8d0a4f8e3f/releases/OF-21-05/NULLIFY-OF-21-05-v0.1.0.zip",
+  "artifact_commit": "0a440d58ae557a3dda5c369566e64e8d0a4f8e3f",
+  "catalogue": "catalogue/manifest-v0.1.299.json",
+  "expected_base_commit": "37a1584f3a89cf94950742d6fd8502b49c4d318b",
+  "category": "Managed vulnerability disclosure program | Managed operations | Buyer: Product security | Deliverable: Reporting channel, triage and disclosure coordination",
+  "purpose": "Reconcile saved disclosure coordination milestones, acknowledgment and triage deadlines without collecting findings or contacting parties.",
+  "workflow": {
+    "slot": "2026-12-16T05:45:00Z",
+    "positive": "Reconciled offline disclosure coordination and closure with owner and deadlines.",
+    "negative": "Held overdue triage; preserved historical lateness and rejected skipped approval.",
+    "isolated_cli": true
+  }
+}
