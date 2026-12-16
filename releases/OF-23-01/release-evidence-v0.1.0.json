@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-23-01",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-16T03:59:00.994Z",
+  "build_tests": {
+    "passed": 1,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "62c6c49d4cef6effe3067141e76be352d56dcdbce20b4b97a3b7d8078039a9c7",
+  "archive_git_blob": "c1779064b1f2b653f92ea832faed1498d78f0b8e",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/8c967902d0505c7f87128697e1e8a9f576a2fea7/releases/OF-23-01/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/8c967902d0505c7f87128697e1e8a9f576a2fea7/releases/OF-23-01/NULLIFY-OF-23-01-v0.1.0.zip",
+  "artifact_commit": "8c967902d0505c7f87128697e1e8a9f576a2fea7",
+  "catalogue": "catalogue/manifest-v0.1.298.json",
+  "expected_base_commit": "a71851e220066b23dd03418624380cfce6191961",
+  "category": "Consumer identity and account recovery support | Managed operations | Buyer: Households | Deliverable: Case support, recovery handoffs and account restoration steps",
+  "purpose": "Track saved account-recovery handoffs and require separate owner confirmation after provider action.",
+  "workflow": {
+    "slot": "2026-12-16T03:56:39Z",
+    "positive": "Restoration verified by owner after provider confirmation; fresh prior-failure ticket rerun passes.",
+    "negative": "Provider-only case holds, wrong route and wrong ticket rejected.",
+    "isolated_cli": true
+  }
+}
