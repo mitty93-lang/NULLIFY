@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-14-03",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-16T01:47:00.047Z",
+  "build_tests": {
+    "passed": 1,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "5a2dd6984ecd5f84dd944e493efa30cc2d2ac8bb8868163f059b3d6f9324626f",
+  "archive_git_blob": "60bcd6b18eafed0ace127a1d5b4d6a4d5de23d76",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/7f2054a45e99896f2746508e53468ff13f8e001c/releases/OF-14-03/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/7f2054a45e99896f2746508e53468ff13f8e001c/releases/OF-14-03/NULLIFY-OF-14-03-v0.1.0.zip",
+  "artifact_commit": "7f2054a45e99896f2746508e53468ff13f8e001c",
+  "catalogue": "catalogue/manifest-v0.1.289.json",
+  "expected_base_commit": "ef227ce13edfec2b8152f1a0d7c2c829186ce6d9",
+  "category": "Brand abuse monitoring and takedown | Managed operations | Buyer: Brand protection and legal | Deliverable: Impersonation cases, takedown requests and resolution status",
+  "purpose": "Reconcile saved brand-impersonation case lifecycles and distinguish open, pending, verified resolution, and reopened cases.",
+  "workflow": {
+    "slot": "2026-12-16T01:45:00Z",
+    "positive": "Closed case only after a reviewed, recorded request and resolution evidence.",
+    "negative": "Held overdue pending cases and reopening; rejected bypassed review and submission stages.",
+    "isolated_cli": true
+  }
+}
