@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "program": "DEMO",
+  "cases": [
+    {
+      "id": "CASE-1",
+      "channel": "intake",
+      "received": "2026-12-01",
+      "events": [
+        {
+          "event": "receipt_acknowledged",
+          "date": "2026-12-02",
+          "reference": "REF-0"
+        },
+        {
+          "event": "triage_recorded",
+          "date": "2026-12-03",
+          "reference": "REF-1"
+        },
+        {
+          "event": "coordination_approved",
+          "date": "2026-12-04",
+          "reference": "REF-2"
+        },
+        {
+          "event": "coordinated_close",
+          "date": "2026-12-05",
+          "reference": "REF-3"
+        }
+      ]
+    }
+  ]
+}

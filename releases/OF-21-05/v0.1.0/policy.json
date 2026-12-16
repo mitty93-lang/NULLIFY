@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "program": "DEMO",
+  "channels": [
+    {
+      "id": "intake",
+      "owner": "ProductReview",
+      "ack_days": 2,
+      "triage_days": 5
+    }
+  ]
+}

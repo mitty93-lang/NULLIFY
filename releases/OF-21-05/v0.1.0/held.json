@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "program": "DEMO",
+  "cases": [
+    {
+      "id": "CASE-1",
+      "channel": "intake",
+      "received": "2026-12-01",
+      "events": [
+        {
+          "event": "receipt_acknowledged",
+          "date": "2026-12-02",
+          "reference": "REF-0"
+        }
+      ]
+    }
+  ]
+}
