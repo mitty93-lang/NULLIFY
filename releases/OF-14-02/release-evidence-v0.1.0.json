@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-14-02",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-16T02:16:52.334Z",
+  "build_tests": {
+    "passed": 1,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "56604ce554395ef9930f0b722bf26c7fe6a97e9ed7def3e754e368e230c47979",
+  "archive_git_blob": "ab8610726970282cf1c93d66c37cb0bcf45cc621",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/51704de85556495a26f84120f57c97d80c224c89/releases/OF-14-02/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/51704de85556495a26f84120f57c97d80c224c89/releases/OF-14-02/NULLIFY-OF-14-02-v0.1.0.zip",
+  "artifact_commit": "51704de85556495a26f84120f57c97d80c224c89",
+  "catalogue": "catalogue/manifest-v0.1.291.json",
+  "expected_base_commit": "03d36ec7227b3c4d087879fca5e9f4e09f5f004e",
+  "category": "Managed threat intelligence analysis | Managed operations | Buyer: Threat intelligence team | Deliverable: Relevant briefs, monitored topics and analyst escalations",
+  "purpose": "Route saved security briefs by monitored topic, freshness and independently declared source families.",
+  "workflow": {
+    "slot": "2026-12-16T02:15:00Z",
+    "positive": "Monitored fresh corroborated brief routed and unwatched brief excluded.",
+    "negative": "Alias duplication, staleness and unmapped source held; future evidence rejected.",
+    "isolated_cli": true
+  }
+}
