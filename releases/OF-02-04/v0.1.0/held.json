@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "fleet": "DEMO",
+  "observations": [
+    {
+      "id": "DEVICE-A",
+      "profile": "other",
+      "observed": "2026-12-01",
+      "enrolled": false,
+      "managed_apps": []
+    },
+    {
+      "id": "DEVICE-C",
+      "profile": "work",
+      "observed": "2026-12-15",
+      "enrolled": true,
+      "managed_apps": [
+        "work-client"
+      ]
+    }
+  ]
+}

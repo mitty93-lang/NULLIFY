@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "fleet": "DEMO",
+  "as_of": "2026-12-16",
+  "fresh_days": 7,
+  "profiles": {
+    "work": [
+      "work-client"
+    ]
+  },
+  "inventory": [
+    {
+      "id": "DEVICE-A",
+      "profile": "work",
+      "owner": "Mobility"
+    },
+    {
+      "id": "DEVICE-B",
+      "profile": "work",
+      "owner": "Mobility"
+    }
+  ]
+}
