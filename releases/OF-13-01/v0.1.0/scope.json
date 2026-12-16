@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "scope": "DEMO",
+  "asset_owners": {
+    "A": "IT",
+    "B": "Platform",
+    "C": "Operations"
+  }
+}

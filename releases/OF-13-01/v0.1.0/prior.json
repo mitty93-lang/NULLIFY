@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "scope": "DEMO",
+  "date": "2026-12-01",
+  "assets": [
+    {
+      "asset": "A",
+      "coverage": "complete",
+      "findings": [
+        {
+          "id": "F1",
+          "severity": "high"
+        },
+        {
+          "id": "F2",
+          "severity": "high"
+        }
+      ]
+    },
+    {
+      "asset": "B",
+      "coverage": "complete",
+      "findings": [
+        {
+          "id": "F3",
+          "severity": "high"
+        }
+      ]
+    }
+  ]
+}
