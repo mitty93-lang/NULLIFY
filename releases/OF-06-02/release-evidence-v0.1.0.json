@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-06-02",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-16T03:15:59.231Z",
+  "build_tests": {
+    "passed": 1,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "c83b892a512a6fffd5d94e301bfe99e218c8686c5769eedcc3ec154d47e7b191",
+  "archive_git_blob": "fcf7456427063623a23ff592c9c50657a549aa64",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/03627f25498d0e6365e3d87e97ed4be18ccc9642/releases/OF-06-02/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/03627f25498d0e6365e3d87e97ed4be18ccc9642/releases/OF-06-02/NULLIFY-OF-06-02-v0.1.0.zip",
+  "artifact_commit": "03627f25498d0e6365e3d87e97ed4be18ccc9642",
+  "catalogue": "catalogue/manifest-v0.1.295.json",
+  "expected_base_commit": "1ab2c6440076742b6b1e84e16f6d42e10023d444",
+  "category": "Managed email security | Managed operations | Buyer: Messaging operations | Deliverable: Filtering operations, phishing triage and mailbox cleanup records",
+  "purpose": "Reconcile saved phishing cleanup actions and verification against independently approved message scope.",
+  "workflow": {
+    "slot": "2026-12-16T03:15:00Z",
+    "positive": "Approved saved mailbox/message action followed by verification; checked exact routes and timestamps.",
+    "negative": "Held restore, unapproved target and verification without applied operation; rejected ambiguous timestamps.",
+    "isolated_cli": true
+  }
+}

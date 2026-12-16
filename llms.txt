@@ -4,8 +4,8 @@
 
 ## Start here
 
-- [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.294.json)
-- **Latest indexed release: QueueBlueprint (OF-12-04) v0.1.0.** Replay saved SOC routing-policy changes against independent case expectations and hold uncovered changes. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/956844dcb2846942eded0db2a0984c3ef4a95555/releases/OF-12-04/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/956844dcb2846942eded0db2a0984c3ef4a95555/releases/OF-12-04/NULLIFY-OF-12-04-v0.1.0.zip).
+- [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.295.json)
+- **Latest indexed release: MailCleanup (OF-06-02) v0.1.0.** Reconcile saved phishing cleanup actions and verification against independently approved message scope. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/03627f25498d0e6365e3d87e97ed4be18ccc9642/releases/OF-06-02/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/03627f25498d0e6365e3d87e97ed4be18ccc9642/releases/OF-06-02/NULLIFY-OF-06-02-v0.1.0.zip).
 - [Core firmware assurance milestone (planned)](https://github.com/mitty93-lang/NULLIFY/blob/main/README.md#core-firmware-assurance-milestone)
 - [Coverage definitions](https://github.com/mitty93-lang/NULLIFY/blob/main/README.md#scope-of-the-programme): tested pilots and service aids are not full implementations or independent examinations.
 
@@ -1185,3 +1185,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **QueueBlueprint (OF-12-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/956844dcb2846942eded0db2a0984c3ef4a95555/releases/OF-12-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/956844dcb2846942eded0db2a0984c3ef4a95555/releases/OF-12-04/NULLIFY-OF-12-04-v0.1.0.zip) · 1/1 tests passed.
 
 [Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.294.json)
+
+- **MailCleanup (OF-06-02) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/03627f25498d0e6365e3d87e97ed4be18ccc9642/releases/OF-06-02/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/03627f25498d0e6365e3d87e97ed4be18ccc9642/releases/OF-06-02/NULLIFY-OF-06-02-v0.1.0.zip) · 1/1 tests passed.
+
+[Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.295.json)
