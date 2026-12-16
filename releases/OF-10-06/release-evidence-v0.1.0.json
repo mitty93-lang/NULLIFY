@@ -17,7 +17,7 @@
   "category": "Cloud identity and access remediation | Implementation and integration | Buyer: Cloud IAM | Deliverable: Entitlement cleanup, access policies and validation records",
   "purpose": "Reconcile saved cloud permissions before and after remediation, requiring exact authorized access changes and revision-matched independent retest.",
   "workflow": {
-    "slot": "2026-12-16T06:26:39Z",
+    "slot": "2026-12-16T06:45:00Z",
     "positive": "Verified authorized downgrade, retained unrelated grant.",
     "negative": "Held residual, unapproved new and lost grants; incomplete coverage, same reviewer and stale evidence tested.",
     "isolated_cli": true
