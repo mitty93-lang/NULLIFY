@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "cases": [
+    {
+      "id": "DEMO-1",
+      "category": "account-support",
+      "severity": "urgent",
+      "opened": "2026-12-15T23:55:00Z",
+      "expected_queue": "OnCall",
+      "expected_escalation": "DutyLead",
+      "max_response_minutes": 15
+    }
+  ]
+}

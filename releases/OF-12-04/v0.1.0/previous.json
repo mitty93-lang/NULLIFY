@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "version": "one",
+  "rules": [
+    {
+      "category": "account-support",
+      "severity": "urgent",
+      "queue": "OnCall",
+      "escalation": "DutyLead",
+      "response_minutes": 30
+    }
+  ]
+}

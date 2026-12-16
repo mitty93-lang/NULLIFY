@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "version": "two",
+  "previous_version": "one",
+  "change_approval": "EXAMPLE-APPROVAL",
+  "rules": [
+    {
+      "category": "account-support",
+      "severity": "urgent",
+      "queue": "Backlog",
+      "escalation": "DutyLead",
+      "response_minutes": 45
+    },
+    {
+      "category": "unexercised",
+      "severity": "urgent",
+      "queue": "OnCall",
+      "escalation": "DutyLead",
+      "response_minutes": 30
+    }
+  ]
+}
