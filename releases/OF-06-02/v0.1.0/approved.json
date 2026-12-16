@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "case": "DEMO-14",
+  "cutoff": "2026-12-16T14:00:00Z",
+  "targets": [
+    {
+      "mailbox_id": "MBX-1",
+      "message_id": "MSG-1",
+      "action": "quarantine",
+      "owner": "MessagingOps"
+    }
+  ]
+}

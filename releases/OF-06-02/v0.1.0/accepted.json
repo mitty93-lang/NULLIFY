@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "case": "DEMO-14",
+  "events": [
+    {
+      "mailbox_id": "MBX-1",
+      "message_id": "MSG-1",
+      "action": "quarantine",
+      "owner": "MessagingOps",
+      "receipt_id": "EV-0",
+      "time": "2026-12-16T12:00:00Z",
+      "state": "queued"
+    },
+    {
+      "mailbox_id": "MBX-1",
+      "message_id": "MSG-1",
+      "action": "quarantine",
+      "owner": "MessagingOps",
+      "receipt_id": "EV-1",
+      "time": "2026-12-16T12:01:00Z",
+      "state": "applied"
+    },
+    {
+      "mailbox_id": "MBX-1",
+      "message_id": "MSG-1",
+      "action": "quarantine",
+      "owner": "MessagingOps",
+      "receipt_id": "EV-2",
+      "time": "2026-12-16T12:02:00Z",
+      "state": "verified_absent"
+    }
+  ]
+}
