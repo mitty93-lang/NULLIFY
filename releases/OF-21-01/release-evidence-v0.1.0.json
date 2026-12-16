@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-21-01",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-16T03:45:46.735Z",
+  "build_tests": {
+    "passed": 1,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "fba992695a25a6fb39be0186244878496b1fc3af4cfbdbb70ae94069cd19dbb7",
+  "archive_git_blob": "59a23bbd674e55775421bd41f62d320b805a006d",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/4d868ee80668d767c1e4119ef9c64506da4697c8/releases/OF-21-01/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/4d868ee80668d767c1e4119ef9c64506da4697c8/releases/OF-21-01/NULLIFY-OF-21-01-v0.1.0.zip",
+  "artifact_commit": "4d868ee80668d767c1e4119ef9c64506da4697c8",
+  "catalogue": "catalogue/manifest-v0.1.297.json",
+  "expected_base_commit": "680c85a036ab31256f21ddce3bfd43a8fb055e5f",
+  "category": "Independent security product evaluation | Independent assurance | Buyer: Product assurance and buyers | Deliverable: Test methodology, control results and published or private findings",
+  "purpose": "Reconcile saved product-assurance results against independently declared test methods and review quorum.",
+  "workflow": {
+    "slot": "2026-12-16T03:45:00Z",
+    "positive": "Declared distinct reviewer requirements met.",
+    "negative": "Disagreement and producer self-review held; duplicate and release mismatch rejected.",
+    "isolated_cli": true
+  }
+}

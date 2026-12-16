@@ -4,8 +4,8 @@
 
 ## Start here
 
-- [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.296.json)
-- **Latest indexed release: ExposureRollup (OF-13-01) v0.1.0.** Separate changes in saved vulnerability inventory from missing or failed asset coverage in recurring owner reports. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/0071af2777a2d8af7891286f2f992ed7d434f83b/releases/OF-13-01/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/0071af2777a2d8af7891286f2f992ed7d434f83b/releases/OF-13-01/NULLIFY-OF-13-01-v0.1.0.zip).
+- [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.297.json)
+- **Latest indexed release: AssurancePanel (OF-21-01) v0.1.0.** Reconcile saved product-assurance results against independently declared test methods and review quorum. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/4d868ee80668d767c1e4119ef9c64506da4697c8/releases/OF-21-01/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/4d868ee80668d767c1e4119ef9c64506da4697c8/releases/OF-21-01/NULLIFY-OF-21-01-v0.1.0.zip).
 - [Core firmware assurance milestone (planned)](https://github.com/mitty93-lang/NULLIFY/blob/main/README.md#core-firmware-assurance-milestone)
 - [Coverage definitions](https://github.com/mitty93-lang/NULLIFY/blob/main/README.md#scope-of-the-programme): tested pilots and service aids are not full implementations or independent examinations.
 
@@ -1193,3 +1193,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **ExposureRollup (OF-13-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/0071af2777a2d8af7891286f2f992ed7d434f83b/releases/OF-13-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/0071af2777a2d8af7891286f2f992ed7d434f83b/releases/OF-13-01/NULLIFY-OF-13-01-v0.1.0.zip) · 1/1 tests passed.
 
 [Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.296.json)
+
+- **AssurancePanel (OF-21-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/4d868ee80668d767c1e4119ef9c64506da4697c8/releases/OF-21-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/4d868ee80668d767c1e4119ef9c64506da4697c8/releases/OF-21-01/NULLIFY-OF-21-01-v0.1.0.zip) · 1/1 tests passed.
+
+[Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.297.json)
