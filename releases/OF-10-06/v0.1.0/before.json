@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "scope": "DEMO",
+  "revision": "before",
+  "observed": "2026-12-16T09:55:00Z",
+  "complete": true,
+  "grants": [
+    {
+      "principal": "service-a",
+      "resource": "artifact-store",
+      "role": "edit"
+    },
+    {
+      "principal": "service-a",
+      "resource": "audit-store",
+      "role": "read"
+    }
+  ]
+}
