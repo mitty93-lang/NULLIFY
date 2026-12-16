@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-09-01",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-16T01:16:03.996Z",
+  "build_tests": {
+    "passed": 1,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "eea05a84885c5e6fc8f5981d41f305c6952713d59760a6580428d3a480924816",
+  "archive_git_blob": "eca22b885e034bae1689365bcdda396b49ec6a7e",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/3921fa5d58421c22b5bb57206bd987067485ed4e/releases/OF-09-01/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/3921fa5d58421c22b5bb57206bd987067485ed4e/releases/OF-09-01/NULLIFY-OF-09-01-v0.1.0.zip",
+  "artifact_commit": "3921fa5d58421c22b5bb57206bd987067485ed4e",
+  "catalogue": "catalogue/manifest-v0.1.287.json",
+  "expected_base_commit": "879ea0c5004aafa52a8d42bf5164d11bfcbdf017",
+  "category": "SBOM program implementation | Implementation and integration | Buyer: Software supply chain | Deliverable: Exportable inventories, release links and ownership rules",
+  "purpose": "Compare release component inventories, route changes to owners, and flag unapproved removals.",
+  "workflow": {
+    "slot": "2026-12-16T01:15:00Z",
+    "positive": "Matched two pinned release labels, produced ownership and deterministic CSV.",
+    "negative": "Held unassigned and unapproved removal, wrong label, duplicate JSON and empty current inventory.",
+    "isolated_cli": true
+  }
+}

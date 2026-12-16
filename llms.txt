@@ -4,8 +4,8 @@
 
 ## Start here
 
-- [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.286.json)
-- **Latest indexed release: OpsHandoff (OF-19-04) v0.1.0.** Review saved small-business managed-security handoff evidence against owner-approved control, support and escalation requirements. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/eacd2ce882c1dde1e6ce4a17d9d3783f2f170819/releases/OF-19-04/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/eacd2ce882c1dde1e6ce4a17d9d3783f2f170819/releases/OF-19-04/NULLIFY-OF-19-04-v0.1.0.zip).
+- [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.287.json)
+- **Latest indexed release: InventoryLink (OF-09-01) v0.1.0.** Compare release component inventories, route changes to owners, and flag unapproved removals. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/3921fa5d58421c22b5bb57206bd987067485ed4e/releases/OF-09-01/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/3921fa5d58421c22b5bb57206bd987067485ed4e/releases/OF-09-01/NULLIFY-OF-09-01-v0.1.0.zip).
 - [Core firmware assurance milestone (planned)](https://github.com/mitty93-lang/NULLIFY/blob/main/README.md#core-firmware-assurance-milestone)
 - [Coverage definitions](https://github.com/mitty93-lang/NULLIFY/blob/main/README.md#scope-of-the-programme): tested pilots and service aids are not full implementations or independent examinations.
 
@@ -1153,3 +1153,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **OpsHandoff (OF-19-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/eacd2ce882c1dde1e6ce4a17d9d3783f2f170819/releases/OF-19-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/eacd2ce882c1dde1e6ce4a17d9d3783f2f170819/releases/OF-19-04/NULLIFY-OF-19-04-v0.1.0.zip) · 1/1 tests passed.
 
 [Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.286.json)
+
+- **InventoryLink (OF-09-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/3921fa5d58421c22b5bb57206bd987067485ed4e/releases/OF-09-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/3921fa5d58421c22b5bb57206bd987067485ed4e/releases/OF-09-01/NULLIFY-OF-09-01-v0.1.0.zip) · 1/1 tests passed.
+
+[Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.287.json)
