@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-13-01",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-16T03:28:02.046Z",
+  "build_tests": {
+    "passed": 1,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "787034438deaa9bf8db8340588639593c198a2e324f44078dc4f4ddf8f2143b7",
+  "archive_git_blob": "5115a7d7dad8bfa07ee8ed53cc5f0ad9f14a008c",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/0071af2777a2d8af7891286f2f992ed7d434f83b/releases/OF-13-01/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/0071af2777a2d8af7891286f2f992ed7d434f83b/releases/OF-13-01/NULLIFY-OF-13-01-v0.1.0.zip",
+  "artifact_commit": "0071af2777a2d8af7891286f2f992ed7d434f83b",
+  "catalogue": "catalogue/manifest-v0.1.296.json",
+  "expected_base_commit": "63f547c3ac6f0af620461d9af7588d65b2eaaede",
+  "category": "Managed vulnerability management | Managed operations | Buyer: Exposure management | Deliverable: Recurring asset and vulnerability reports, ownership and fix tracking",
+  "purpose": "Separate changes in saved vulnerability inventory from missing or failed asset coverage in recurring owner reports.",
+  "workflow": {
+    "slot": "2026-12-16T03:26:39Z",
+    "positive": "Separated new, first-observed, persisting and not-observed findings with complete coverage.",
+    "negative": "Failed or omitted asset preserves open coverage gap; scope mismatch and duplicate rejected.",
+    "isolated_cli": true
+  }
+}
