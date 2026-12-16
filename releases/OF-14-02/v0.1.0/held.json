@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "briefs": [
+    {
+      "id": "B-01",
+      "topic": "Support notice",
+      "date": "2026-12-01",
+      "summary": "Check applicability of a support lifecycle notice.",
+      "sources": [
+        "vendor",
+        "mirror",
+        "unknown"
+      ]
+    }
+  ]
+}
