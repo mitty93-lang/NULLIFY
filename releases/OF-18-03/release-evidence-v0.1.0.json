@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-18-03",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-16T05:58:24.578Z",
+  "build_tests": {
+    "passed": 1,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "354ba3632a01ff00a968a71925a930accf008f63029b348296593d2c49b599b8",
+  "archive_git_blob": "55eea735482ffede74b232eda3cc36396e3c01cb",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/7b6214effd4a0a6bad55207f903ae63c4111b243/releases/OF-18-03/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/7b6214effd4a0a6bad55207f903ae63c4111b243/releases/OF-18-03/NULLIFY-OF-18-03-v0.1.0.zip",
+  "artifact_commit": "7b6214effd4a0a6bad55207f903ae63c4111b243",
+  "catalogue": "catalogue/manifest-v0.1.300.json",
+  "expected_base_commit": "ab5d953278b51d80837ad53028e4ea3844f5e6f9",
+  "category": "Defensive AI evaluation service | Assessment and advisory | Buyer: AI product assurance | Deliverable: Control evaluation results, known failure modes and remediation queue",
+  "purpose": "Compare saved pairwise model policy decisions with an independent labeled oracle and owner-routed failure queue.",
+  "workflow": {
+    "slot": "2026-12-16T05:56:39Z",
+    "positive": "Paired improvements matched independent access-policy oracle.",
+    "negative": "Regression and missing pair hold; wrong versions and duplicate case rejected.",
+    "isolated_cli": true
+  }
+}

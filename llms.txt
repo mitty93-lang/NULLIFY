@@ -4,8 +4,8 @@
 
 ## Start here
 
-- [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.299.json)
-- **Latest indexed release: DisclosureClock (OF-21-05) v0.1.0.** Reconcile saved disclosure coordination milestones, acknowledgment and triage deadlines without collecting findings or contacting parties. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/0a440d58ae557a3dda5c369566e64e8d0a4f8e3f/releases/OF-21-05/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/0a440d58ae557a3dda5c369566e64e8d0a4f8e3f/releases/OF-21-05/NULLIFY-OF-21-05-v0.1.0.zip).
+- [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.300.json)
+- **Latest indexed release: PolicyRegression (OF-18-03) v0.1.0.** Compare saved pairwise model policy decisions with an independent labeled oracle and owner-routed failure queue. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/7b6214effd4a0a6bad55207f903ae63c4111b243/releases/OF-18-03/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/7b6214effd4a0a6bad55207f903ae63c4111b243/releases/OF-18-03/NULLIFY-OF-18-03-v0.1.0.zip).
 - [Core firmware assurance milestone (planned)](https://github.com/mitty93-lang/NULLIFY/blob/main/README.md#core-firmware-assurance-milestone)
 - [Coverage definitions](https://github.com/mitty93-lang/NULLIFY/blob/main/README.md#scope-of-the-programme): tested pilots and service aids are not full implementations or independent examinations.
 
@@ -1205,3 +1205,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **DisclosureClock (OF-21-05) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/0a440d58ae557a3dda5c369566e64e8d0a4f8e3f/releases/OF-21-05/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/0a440d58ae557a3dda5c369566e64e8d0a4f8e3f/releases/OF-21-05/NULLIFY-OF-21-05-v0.1.0.zip) · 1/1 tests passed.
 
 [Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.299.json)
+
+- **PolicyRegression (OF-18-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/7b6214effd4a0a6bad55207f903ae63c4111b243/releases/OF-18-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/7b6214effd4a0a6bad55207f903ae63c4111b243/releases/OF-18-03/NULLIFY-OF-18-03-v0.1.0.zip) · 1/1 tests passed.
+
+[Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.300.json)
