@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-03-01",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-16T06:16:48.287Z",
+  "build_tests": {
+    "passed": 1,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "52541b160d019bc35b37165c4b0163a5875063d4944c68b6e893dc3a5769e754",
+  "archive_git_blob": "6d6dfb9662872dde92603842d35ffe91e2708c53",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/cc4795422fd8ed191e5eb18c6eca64179578d201/releases/OF-03-01/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/cc4795422fd8ed191e5eb18c6eca64179578d201/releases/OF-03-01/NULLIFY-OF-03-01-v0.1.0.zip",
+  "artifact_commit": "cc4795422fd8ed191e5eb18c6eca64179578d201",
+  "catalogue": "catalogue/manifest-v0.1.301.json",
+  "expected_base_commit": "1b9747539eec0f0ea1a2ca8cc00b5b1ecc5634ab",
+  "category": "Managed firewall and segmentation | Managed operations | Buyer: Network operations | Deliverable: Rule change records, policy review and availability reporting",
+  "purpose": "Check saved firewall change-window, rollback, and revision-specific availability and isolation evidence.",
+  "workflow": {
+    "slot": "2026-12-16T06:15:00Z",
+    "positive": "Verified revision-matched service availability and isolation observations.",
+    "negative": "Held rollback, degradation, missing controls and excluded operator self-review; wrong revision rejected.",
+    "isolated_cli": true
+  }
+}
