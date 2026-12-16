@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "case": "CASE-DEMO",
+  "as_of": "2026-12-16T12:00:00Z",
+  "items": [
+    {
+      "id": "E1",
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "origin": "Custody",
+      "destination": "CaseReview",
+      "due": "2026-12-16T11:00:00Z"
+    }
+  ]
+}

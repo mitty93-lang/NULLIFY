@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "case": "CASE-DEMO",
+  "events": [
+    {
+      "item": "E1",
+      "event_id": "step-0",
+      "time": "2026-12-16T10:00:00Z",
+      "actor": "Custody",
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "kind": "sealed"
+    },
+    {
+      "item": "E1",
+      "event_id": "step-1",
+      "time": "2026-12-16T10:01:00Z",
+      "actor": "Custody",
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "kind": "offered"
+    },
+    {
+      "item": "E1",
+      "event_id": "step-2",
+      "time": "2026-12-16T10:02:00Z",
+      "actor": "CaseReview",
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "kind": "acknowledged"
+    }
+  ]
+}
