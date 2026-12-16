@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "retainer": "DEMO",
+  "start": "2026-12-01T00:00:00Z",
+  "end": "2027-01-01T00:00:00Z",
+  "minutes": 600,
+  "minimum_remaining": 180,
+  "routes": [
+    {
+      "scenario": "general-incident",
+      "owner": "Duty-Manager",
+      "channel": "Contract-Hotline",
+      "max_ack_minutes": 15
+    }
+  ]
+}
