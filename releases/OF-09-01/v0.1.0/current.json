@@ -1,0 +1,14 @@
+{
+  "format": "inventory-link/1",
+  "release": "new",
+  "components": [
+    {
+      "id": "a",
+      "version": "2"
+    },
+    {
+      "id": "=example",
+      "version": "1"
+    }
+  ]
+}

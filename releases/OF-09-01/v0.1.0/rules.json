@@ -1,0 +1,13 @@
+{
+  "format": "inventory-link-policy/1",
+  "prior_release": "old",
+  "current_release": "new",
+  "owners": {
+    "a": "Maintainer",
+    "b": "Archive",
+    "=example": "Support"
+  },
+  "planned_removals": [
+    "b"
+  ]
+}
