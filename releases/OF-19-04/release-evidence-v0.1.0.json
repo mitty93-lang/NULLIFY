@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-19-04",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-16T00:58:17.819Z",
+  "build_tests": {
+    "passed": 1,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "4560aad3918cc0c036f68ce6699df312b289f52e725e60ea334420d264090919",
+  "archive_git_blob": "b2a8d7827b50815cdda66f888b80ce64b911f0b0",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/eacd2ce882c1dde1e6ce4a17d9d3783f2f170819/releases/OF-19-04/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/eacd2ce882c1dde1e6ce4a17d9d3783f2f170819/releases/OF-19-04/NULLIFY-OF-19-04-v0.1.0.zip",
+  "artifact_commit": "eacd2ce882c1dde1e6ce4a17d9d3783f2f170819",
+  "catalogue": "catalogue/manifest-v0.1.286.json",
+  "expected_base_commit": "98ddf3684d1124171e53624ae7c88bbf8c3617db",
+  "category": "Managed security operations for small business | Managed operations | Buyer: SMB IT owner | Deliverable: Bundled controls, support channels and incident escalation",
+  "purpose": "Review saved small-business managed-security handoff evidence against owner-approved control, support and escalation requirements.",
+  "workflow": {
+    "slot": "2026-12-16T00:56:39Z",
+    "positive": "Ready from independently specified controls, support and escalation exercise records; deterministic recovery.",
+    "negative": "Missing evidence, wrong support channel, late incident acknowledgment, stale/future and duplicate-key holds/errors.",
+    "isolated_cli": true
+  }
+}
