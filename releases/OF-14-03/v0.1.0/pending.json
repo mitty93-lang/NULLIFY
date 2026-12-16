@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "cases": [
+    {
+      "id": "DEMO-104",
+      "route": "brand",
+      "opened": "2026-12-07",
+      "review_due": "2026-12-12",
+      "events": [
+        {
+          "kind": "reviewed",
+          "date": "2026-12-08",
+          "ref": "REF0"
+        },
+        {
+          "kind": "request_recorded",
+          "date": "2026-12-09",
+          "ref": "REF1"
+        }
+      ]
+    }
+  ]
+}
