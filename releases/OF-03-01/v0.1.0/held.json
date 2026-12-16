@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "change": "DEMO",
+  "as_of": "2026-12-16T14:00:00Z",
+  "changes": [
+    {
+      "time": "2026-12-16T12:05:00Z",
+      "event": "applied",
+      "revision": "new"
+    },
+    {
+      "time": "2026-12-16T12:07:00Z",
+      "event": "rolled_back",
+      "revision": "old"
+    }
+  ],
+  "observations": [
+    {
+      "time": "2026-12-16T12:06:00Z",
+      "check": "service",
+      "revision": "new",
+      "reviewer": "R",
+      "result": "healthy"
+    },
+    {
+      "time": "2026-12-16T12:06:00Z",
+      "check": "boundary",
+      "revision": "new",
+      "reviewer": "R",
+      "result": "isolated"
+    },
+    {
+      "time": "2026-12-16T12:08:00Z",
+      "check": "service",
+      "revision": "old",
+      "reviewer": "R",
+      "result": "failed"
+    }
+  ]
+}

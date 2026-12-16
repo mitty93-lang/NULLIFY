@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "change": "DEMO",
+  "as_of": "2026-12-16T14:00:00Z",
+  "changes": [
+    {
+      "time": "2026-12-16T12:05:00Z",
+      "event": "applied",
+      "revision": "new"
+    }
+  ],
+  "observations": [
+    {
+      "time": "2026-12-16T12:06:00Z",
+      "check": "service",
+      "revision": "new",
+      "reviewer": "R",
+      "result": "healthy"
+    },
+    {
+      "time": "2026-12-16T12:06:00Z",
+      "check": "boundary",
+      "revision": "new",
+      "reviewer": "R",
+      "result": "isolated"
+    }
+  ]
+}

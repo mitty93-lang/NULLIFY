@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "change": "DEMO",
+  "window_start": "2026-12-16T12:00:00Z",
+  "window_end": "2026-12-16T13:00:00Z",
+  "owner": "O",
+  "reviewer": "R",
+  "baseline": "old",
+  "candidate": "new",
+  "checks": [
+    {
+      "id": "service",
+      "expect": "healthy"
+    },
+    {
+      "id": "boundary",
+      "expect": "isolated"
+    }
+  ]
+}
