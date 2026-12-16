@@ -4,8 +4,8 @@
 
 ## Start here
 
-- [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.303.json)
-- **Latest indexed release: CloudGrantRetest (OF-10-06) v0.1.0.** Reconcile saved cloud permissions before and after remediation, requiring exact authorized access changes and revision-matched independent retest. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/7c54c3a0b7ba7edf3f1d3ac98af2177ef0efd570/releases/OF-10-06/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/7c54c3a0b7ba7edf3f1d3ac98af2177ef0efd570/releases/OF-10-06/NULLIFY-OF-10-06-v0.1.0.zip).
+- [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.304.json)
+- **Latest indexed release: RetainerReadiness (CY-20-07) v0.1.0.** Reconcile saved incident response retainer terms, approved capacity and exercised acknowledgment deadlines. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/2e8c8cbe88810c1e54ee614f414a63f805b64ac4/releases/CY-20-07/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/2e8c8cbe88810c1e54ee614f414a63f805b64ac4/releases/CY-20-07/NULLIFY-CY-20-07-v0.1.0.zip).
 - [Core firmware assurance milestone (planned)](https://github.com/mitty93-lang/NULLIFY/blob/main/README.md#core-firmware-assurance-milestone)
 - [Coverage definitions](https://github.com/mitty93-lang/NULLIFY/blob/main/README.md#scope-of-the-programme): tested pilots and service aids are not full implementations or independent examinations.
 
@@ -1221,3 +1221,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **CloudGrantRetest (OF-10-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/7c54c3a0b7ba7edf3f1d3ac98af2177ef0efd570/releases/OF-10-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/7c54c3a0b7ba7edf3f1d3ac98af2177ef0efd570/releases/OF-10-06/NULLIFY-OF-10-06-v0.1.0.zip) · 1/1 tests passed.
 
 [Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.303.json)
+
+- **RetainerReadiness (CY-20-07) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/2e8c8cbe88810c1e54ee614f414a63f805b64ac4/releases/CY-20-07/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/2e8c8cbe88810c1e54ee614f414a63f805b64ac4/releases/CY-20-07/NULLIFY-CY-20-07-v0.1.0.zip) · 1/1 tests passed.
+
+[Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.304.json)

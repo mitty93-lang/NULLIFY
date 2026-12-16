@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "CY-20-07",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-16T06:58:37.966Z",
+  "build_tests": {
+    "passed": 1,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "059e56a097513d132aa043d9ee969305547378f4353761d117752f7f201417b1",
+  "archive_git_blob": "3a66e270b994cba3fc984d01ea9a88ac2607eb7e",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/2e8c8cbe88810c1e54ee614f414a63f805b64ac4/releases/CY-20-07/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/2e8c8cbe88810c1e54ee614f414a63f805b64ac4/releases/CY-20-07/NULLIFY-CY-20-07-v0.1.0.zip",
+  "artifact_commit": "2e8c8cbe88810c1e54ee614f414a63f805b64ac4",
+  "catalogue": "catalogue/manifest-v0.1.304.json",
+  "expected_base_commit": "8bda6306adfdbdd0cbe80b5d142ab4551f57bbe6",
+  "category": "Incident response retainers",
+  "purpose": "Reconcile saved incident response retainer terms, approved capacity and exercised acknowledgment deadlines.",
+  "workflow": {
+    "slot": "2026-12-16T06:56:39Z",
+    "positive": "Validated active contract, recorded remaining capacity and acknowledgment exactly on time.",
+    "negative": "Held late acknowledgment, low reserve and term expiration; rejected duplicate receipt.",
+    "isolated_cli": true
+  }
+}
