@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-04-04",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-16T02:26:23.124Z",
+  "build_tests": {
+    "passed": 1,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "b75b850c37f6fa93616ac95d4332c3e2ef4cc0d8482f76cf3ac9c0b9964d3aa8",
+  "archive_git_blob": "2d956a47f795b991dbdf87096c3c2b46a69ab7ce",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/ce91704ddf1f93260ea62e6b2c7f299e334e0787/releases/OF-04-04/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/ce91704ddf1f93260ea62e6b2c7f299e334e0787/releases/OF-04-04/NULLIFY-OF-04-04-v0.1.0.zip",
+  "artifact_commit": "ce91704ddf1f93260ea62e6b2c7f299e334e0787",
+  "catalogue": "catalogue/manifest-v0.1.292.json",
+  "expected_base_commit": "4671522442ad5add6a3f3ed849f9edf22b45b083",
+  "category": "Entitlement and identity exposure review | Assessment and advisory | Buyer: Identity and audit | Deliverable: Excess permissions, stale accounts and remediation list",
+  "purpose": "Reconcile saved effective access, show direct and group grant origins, and route excess or stale accounts to owners.",
+  "workflow": {
+    "slot": "2026-12-16T02:26:39Z",
+    "positive": "Deduplicated effective grants with explicit direct and group origins.",
+    "negative": "Excess, stale and missing-baseline holds; wrong export and unresolved group rejected.",
+    "isolated_cli": true
+  }
+}
