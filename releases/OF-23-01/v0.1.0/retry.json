@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "case": "DEMO",
+  "events": [
+    {
+      "account": "ACCOUNT-1",
+      "reference": "REF-0",
+      "ticket": "TICKET-ONE",
+      "time": "2026-12-16T10:00:00Z",
+      "event": "request_logged",
+      "route": "AccountOwner"
+    },
+    {
+      "account": "ACCOUNT-1",
+      "reference": "REF-1",
+      "ticket": "TICKET-ONE",
+      "time": "2026-12-16T10:01:00Z",
+      "event": "provider_confirmed",
+      "route": "ProviderSupport"
+    },
+    {
+      "account": "ACCOUNT-1",
+      "reference": "REF-2",
+      "ticket": "TICKET-ONE",
+      "time": "2026-12-16T10:02:00Z",
+      "event": "owner_failed",
+      "route": "AccountOwner"
+    },
+    {
+      "account": "ACCOUNT-1",
+      "reference": "REF-3",
+      "ticket": "TICKET-TWO",
+      "time": "2026-12-16T10:03:00Z",
+      "event": "request_logged",
+      "route": "AccountOwner"
+    },
+    {
+      "account": "ACCOUNT-1",
+      "reference": "REF-4",
+      "ticket": "TICKET-TWO",
+      "time": "2026-12-16T10:04:00Z",
+      "event": "provider_confirmed",
+      "route": "ProviderSupport"
+    },
+    {
+      "account": "ACCOUNT-1",
+      "reference": "REF-5",
+      "ticket": "TICKET-TWO",
+      "time": "2026-12-16T10:05:00Z",
+      "event": "owner_verified",
+      "route": "AccountOwner"
+    }
+  ]
+}

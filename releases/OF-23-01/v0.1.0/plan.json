@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "case": "DEMO",
+  "as_of": "2026-12-16T12:00:00Z",
+  "accounts": [
+    {
+      "id": "ACCOUNT-1",
+      "provider_route": "ProviderSupport",
+      "owner_route": "AccountOwner",
+      "due": "2026-12-16T11:00:00Z"
+    }
+  ]
+}
