@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "CY-04-06",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-16T00:28:29.486Z",
+  "build_tests": {
+    "passed": 1,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "6f97e9467e67e8692ad245e2108a9731b245ca94b1b877a566dd015b7b7c2c1c",
+  "archive_git_blob": "669361b92e149f589509bd5405f5b744a0da4a46",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/f5b6f68628bad163b7c99faa73af22bc45e3b780/releases/CY-04-06/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/f5b6f68628bad163b7c99faa73af22bc45e3b780/releases/CY-04-06/NULLIFY-CY-04-06-v0.1.0.zip",
+  "artifact_commit": "f5b6f68628bad163b7c99faa73af22bc45e3b780",
+  "catalogue": "catalogue/manifest-v0.1.284.json",
+  "expected_base_commit": "90c4fd88574f2daa5e10841b7652246b688d0159",
+  "category": "Identity threat detection and response",
+  "purpose": "Offline independently pinned identity containment evidence cutoff, source coverage and aggregate residual check with a fresh retest; no access or enforcement.",
+  "workflow": {
+    "slot": "2026-12-16T00:26:39Z",
+    "positive": "approved identity containment evidence checked exact cutoff and full zero-residual coverage",
+    "negative": "missing coverage or residual held, foreign/replay rejected; newer corrected evidence passed",
+    "isolated_cli": true
+  }
+}
