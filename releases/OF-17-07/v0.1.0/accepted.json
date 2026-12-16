@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "exercise": "DRILL-DEMO",
+  "events": [
+    {
+      "id": "notify",
+      "event": "sent",
+      "role": "Shift lead",
+      "minute": 3
+    },
+    {
+      "id": "notify",
+      "event": "accepted",
+      "role": "Safety desk",
+      "minute": 8
+    },
+    {
+      "id": "handover",
+      "event": "sent",
+      "role": "Safety desk",
+      "minute": 8
+    },
+    {
+      "id": "handover",
+      "event": "accepted",
+      "role": "Recovery lead",
+      "minute": 15
+    }
+  ]
+}

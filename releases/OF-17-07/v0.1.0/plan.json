@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "exercise": "DRILL-DEMO",
+  "handoffs": [
+    {
+      "id": "notify",
+      "from": "Shift lead",
+      "to": "Safety desk",
+      "owner": "Operations manager",
+      "max_minutes": 5,
+      "after": null
+    },
+    {
+      "id": "handover",
+      "from": "Safety desk",
+      "to": "Recovery lead",
+      "owner": "Safety manager",
+      "max_minutes": 7,
+      "after": "notify"
+    }
+  ]
+}
