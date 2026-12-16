@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "requirements": [
+    {
+      "id": "handoff-0",
+      "category": "control",
+      "owner": "IT lead",
+      "channel": "Daily review",
+      "max_age_hours": 24,
+      "ack_minutes": 15
+    },
+    {
+      "id": "handoff-1",
+      "category": "support",
+      "owner": "Service desk",
+      "channel": "Support queue",
+      "max_age_hours": 24,
+      "ack_minutes": 15
+    },
+    {
+      "id": "handoff-2",
+      "category": "escalation",
+      "owner": "Incident duty lead",
+      "channel": "Emergency bridge",
+      "max_age_hours": 24,
+      "ack_minutes": 15
+    }
+  ]
+}
