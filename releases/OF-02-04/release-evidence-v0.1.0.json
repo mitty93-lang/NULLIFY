@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-02-04",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-16T06:26:43.887Z",
+  "build_tests": {
+    "passed": 1,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "e1332c7f6822db2a19630ece2fd41eb8e84abb04618e4ba4f8f30647678ceaac",
+  "archive_git_blob": "f0a15649e0ae00efbde37ec860b33d69a05d9b1e",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/8a66a767aefd8d57b2592dd460f1d5ee5b4edcef/releases/OF-02-04/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/8a66a767aefd8d57b2592dd460f1d5ee5b4edcef/releases/OF-02-04/NULLIFY-OF-02-04-v0.1.0.zip",
+  "artifact_commit": "8a66a767aefd8d57b2592dd460f1d5ee5b4edcef",
+  "catalogue": "catalogue/manifest-v0.1.302.json",
+  "expected_base_commit": "d5262521a26c8b0e4bedb5eceaf478c1e384dffb",
+  "category": "Mobile device and application security enrollment | Implementation and integration | Buyer: Mobility team | Deliverable: Enrollment policy, managed device inventory and noncompliance workflow",
+  "purpose": "Reconcile saved mobile enrollment inventory, profile drift, and required managed applications against independent requirements.",
+  "workflow": {
+    "slot": "2026-12-16T06:26:39Z",
+    "positive": "Saved fleet matched independent enrollment/profile and managed application policy.",
+    "negative": "Held missing, stale and unapproved inventory and wrong profile; duplicate and future records rejected.",
+    "isolated_cli": true
+  }
+}
