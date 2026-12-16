@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "export": "demo",
+  "groups": {
+    "staff": [
+      "inventory.read"
+    ],
+    "obsolete": [
+      "inventory.edit"
+    ]
+  },
+  "accounts": [
+    {
+      "id": "DEMO-1",
+      "owner": "IT-Owner",
+      "last_use": "2026-10-05",
+      "groups": [
+        "staff",
+        "obsolete"
+      ],
+      "direct": [
+        "inventory.read"
+      ]
+    },
+    {
+      "id": "DEMO-2",
+      "owner": "IT-Owner",
+      "last_use": null,
+      "groups": [
+        "staff"
+      ],
+      "direct": [
+        "inventory.read"
+      ]
+    }
+  ]
+}

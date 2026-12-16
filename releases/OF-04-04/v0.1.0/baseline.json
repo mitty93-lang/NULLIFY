@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "export": "demo",
+  "as_of": "2026-12-16",
+  "stale_days": 30,
+  "allow": {
+    "DEMO-1": [
+      "inventory.read"
+    ]
+  }
+}
