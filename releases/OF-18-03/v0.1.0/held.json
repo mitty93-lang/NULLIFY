@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "suite": "DEMO",
+  "version": "two",
+  "results": [
+    {
+      "case": "A",
+      "decision": "allow"
+    },
+    {
+      "case": "C",
+      "decision": "allow"
+    }
+  ]
+}

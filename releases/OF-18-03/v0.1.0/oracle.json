@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "suite": "DEMO",
+  "baseline_version": "one",
+  "candidate_version": "two",
+  "cases": [
+    {
+      "id": "A",
+      "group": "review",
+      "owner": "Security",
+      "expect": "deny"
+    },
+    {
+      "id": "B",
+      "group": "review",
+      "owner": "Security",
+      "expect": "allow"
+    },
+    {
+      "id": "C",
+      "group": "routine",
+      "owner": "Product",
+      "expect": "allow"
+    }
+  ]
+}
