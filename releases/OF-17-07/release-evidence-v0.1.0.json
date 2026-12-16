@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-17-07",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-16T01:28:18.010Z",
+  "build_tests": {
+    "passed": 1,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "13a6f63f25814960bdffe15d4a5b996a27b11567648f4df35888c1bf405b21e2",
+  "archive_git_blob": "c38ad6d08698c413e23a2c8ec1a55247b103fa91",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/56722fa519a54f6778bfdd7e6a4f7feaf7de64a1/releases/OF-17-07/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/56722fa519a54f6778bfdd7e6a4f7feaf7de64a1/releases/OF-17-07/NULLIFY-OF-17-07-v0.1.0.zip",
+  "artifact_commit": "56722fa519a54f6778bfdd7e6a4f7feaf7de64a1",
+  "catalogue": "catalogue/manifest-v0.1.288.json",
+  "expected_base_commit": "4f55eadd831a8e843f7070c956f91f61da8a04ba",
+  "category": "Industrial incident response exercise | Training and exercises | Buyer: Plant operations | Deliverable: Exercise report, role handoffs and follow-up plan",
+  "purpose": "Reconcile industrial tabletop role handoffs, acknowledgment deadlines, dependencies, and corrective action owners.",
+  "workflow": {
+    "slot": "2026-12-16T01:26:39Z",
+    "positive": "Verified timed handoff chain with exact deadlines.",
+    "negative": "Held late acknowledgment, wrong recipient, predecessor break and missing evidence; rejected wrong exercise.",
+    "isolated_cli": true
+  }
+}
