@@ -4,8 +4,8 @@
 
 ## Start here
 
-- [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.289.json)
-- **Latest indexed release: BrandCase (OF-14-03) v0.1.0.** Reconcile saved brand-impersonation case lifecycles and distinguish open, pending, verified resolution, and reopened cases. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/7f2054a45e99896f2746508e53468ff13f8e001c/releases/OF-14-03/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/7f2054a45e99896f2746508e53468ff13f8e001c/releases/OF-14-03/NULLIFY-OF-14-03-v0.1.0.zip).
+- [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.290.json)
+- **Latest indexed release: CustodyTimeline (OF-24-04) v0.1.0.** Check saved digital-asset incident handoff chronology and reported digests against independent case requirements. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/7a30fe057d29cf7819b327fc2e0f07d50dd1e2e5/releases/OF-24-04/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/7a30fe057d29cf7819b327fc2e0f07d50dd1e2e5/releases/OF-24-04/NULLIFY-OF-24-04-v0.1.0.zip).
 - [Core firmware assurance milestone (planned)](https://github.com/mitty93-lang/NULLIFY/blob/main/README.md#core-firmware-assurance-milestone)
 - [Coverage definitions](https://github.com/mitty93-lang/NULLIFY/blob/main/README.md#scope-of-the-programme): tested pilots and service aids are not full implementations or independent examinations.
 
@@ -1165,3 +1165,7 @@ Both current software tools use the signature-free NULLIFY Attribution License 1
 - **BrandCase (OF-14-03) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/7f2054a45e99896f2746508e53468ff13f8e001c/releases/OF-14-03/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/7f2054a45e99896f2746508e53468ff13f8e001c/releases/OF-14-03/NULLIFY-OF-14-03-v0.1.0.zip) · 1/1 tests passed.
 
 [Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.289.json)
+
+- **CustodyTimeline (OF-24-04) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/7a30fe057d29cf7819b327fc2e0f07d50dd1e2e5/releases/OF-24-04/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/7a30fe057d29cf7819b327fc2e0f07d50dd1e2e5/releases/OF-24-04/NULLIFY-OF-24-04-v0.1.0.zip) · 1/1 tests passed.
+
+[Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.290.json)

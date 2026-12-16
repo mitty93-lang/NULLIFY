@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-24-04",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-16T01:56:08.329Z",
+  "build_tests": {
+    "passed": 1,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "17d5222669b1ad5687186e08b0ebb6254ce6f19ed960b9fec56e263f99d30b6d",
+  "archive_git_blob": "8ff7b502a35d00ba5ec3a1b0fb43b9ddedcef51e",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/7a30fe057d29cf7819b327fc2e0f07d50dd1e2e5/releases/OF-24-04/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/7a30fe057d29cf7819b327fc2e0f07d50dd1e2e5/releases/OF-24-04/NULLIFY-OF-24-04-v0.1.0.zip",
+  "artifact_commit": "7a30fe057d29cf7819b327fc2e0f07d50dd1e2e5",
+  "catalogue": "catalogue/manifest-v0.1.290.json",
+  "expected_base_commit": "f24d0611c77183c173038926ad25cb9b176eddc6",
+  "category": "Digital asset incident response | Professional or incident services | Buyer: Custody and legal | Deliverable: Incident chronology, evidence handoff and recovery coordination",
+  "purpose": "Check saved digital-asset incident handoff chronology and reported digests against independent case requirements.",
+  "workflow": {
+    "slot": "2026-12-16T01:56:39Z",
+    "positive": "Fully reconciled seal, offer and acknowledgment with an independently pinned digest and roles.",
+    "negative": "Held digest mismatch and wrong receiving role; duplicate event rejected.",
+    "isolated_cli": true
+  }
+}
