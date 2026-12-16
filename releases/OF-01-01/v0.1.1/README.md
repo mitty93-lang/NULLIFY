@@ -1,0 +1,8 @@
+# Firmware Retest Worklist · OF-01-01 · v0.1.1
+A platform-security analyst can convert a saved firmware assessment into an ordered worklist without visiting a machine or assigning four duplicate tasks when the device or baseline is wrong. Separate approvals still supply the two expected SHA-256 values. A deterministic ticket ID follows a control from missing evidence into a discrepancy on subsequent reports tied to the same approved baseline.
+
+Quick start: run `python -B -m unittest -q` to replay nine synthetic scenarios. For saved evidence use `python retest_plan.py baseline.json observation.json --baseline-sha256 EXPECTED_BASELINE_SHA --observation-sha256 EXPECTED_OBSERVATION_SHA --as-of YYYY-MM-DD`. The CLI reads version-one baseline and observation schemas from the bundled OF-01-01 evaluator. It emits JSON to stdout with ordered, assigned issues. Return 0 means verified evidence matches the supplied baseline; 1 means retest work remains; 2 means the saved inputs failed admission and no plan was generated. Exact input pins do not certify the platform, vendor, or identity of the independent party. No network, device acquisition, configuration change, or ticket-system write occurs.
+
+Source evaluator lineage: the separately indexed OF-01-01 pilot at https://github.com/mitty93-lang/NULLIFY/tree/c6e0afc93d989b517f16250727e0ebed0e22e853/releases/OF-01-01/v0.1.0. Tested on representative saved examples. Cloud receipt from the parallel CY-01-01 run recorded unavailable native Secure Boot/TPM adapters; this package does not turn that into host validation.
+
+Created by Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. License: LicenseRef-NULLIFY-Attribution-1.0; see LICENSE and NOTICE.
