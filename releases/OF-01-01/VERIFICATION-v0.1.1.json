@@ -1,0 +1,12 @@
+{
+  "artifact_commit": "b998cb28c4e33293a7587171281b8ebb9b399f47",
+  "artifact_sha256": "fdb3ed1fcf8eaff6ca505fcf34f2bba2fb0d1403a24bafcc1cac2cc5a0e83830",
+  "download_url": "https://raw.githubusercontent.com/mitty93-lang/NULLIFY/b998cb28c4e33293a7587171281b8ebb9b399f47/releases/OF-01-01/NULLIFY-OF-01-01-v0.1.1.zip",
+  "quick_start": "https://github.com/mitty93-lang/NULLIFY/tree/b998cb28c4e33293a7587171281b8ebb9b399f47/releases/OF-01-01/v0.1.1",
+  "release": "Firmware Retest Worklist v0.1.1",
+  "assessment_id": "OF-01-01",
+  "as_of": "2026-12-16",
+  "source_portability": "standard library",
+  "test_results": "9 passed on synthetic inputs with clean extraction",
+  "native_hardware_qualification": false
+}
