@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-10-01",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-16T00:14:49.613Z",
+  "build_tests": {
+    "passed": 1,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "9815e11c557f5b56d0bd35359a00b63af157ac3ebc4154f6bfebe213a4d1419f",
+  "archive_git_blob": "0cb9ea1a8e38db9833bb1f254fda0ac49dda05ba",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/ff01d95d5d7ab5fc259975af0384d6bd5562fd08/releases/OF-10-01/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/ff01d95d5d7ab5fc259975af0384d6bd5562fd08/releases/OF-10-01/NULLIFY-OF-10-01-v0.1.0.zip",
+  "artifact_commit": "ff01d95d5d7ab5fc259975af0384d6bd5562fd08",
+  "catalogue": "catalogue/manifest-v0.1.283.json",
+  "expected_base_commit": "680d74b51ce70189587a8248183c131340d7e060",
+  "category": "Cloud posture assessment | Assessment and advisory | Buyer: Cloud security | Deliverable: Misconfiguration evidence and prioritized remediation",
+  "purpose": "Offline cloud storage posture review: explicit store and group public blocking, encryption, audit evidence and same-scope corrective retest.",
+  "workflow": {
+    "slot": "2026-12-16T00:15:00Z",
+    "positive": "both public-block layers with explicit encryption and audit passed; corrected newer export passed",
+    "negative": "unconfirmed parent public block and auditing held; absent group and identical replay rejected",
+    "isolated_cli": true
+  }
+}
