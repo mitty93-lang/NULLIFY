@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-12-04",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-16T02:57:19.091Z",
+  "build_tests": {
+    "passed": 1,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "287195ed0864c4fdaac3e28654dce60a1214b633d2a2fc304b3fc3ad8ad3ba01",
+  "archive_git_blob": "cde0c5751b045ddd58177c375b497d2ee6bcbee2",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/956844dcb2846942eded0db2a0984c3ef4a95555/releases/OF-12-04/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/956844dcb2846942eded0db2a0984c3ef4a95555/releases/OF-12-04/NULLIFY-OF-12-04-v0.1.0.zip",
+  "artifact_commit": "956844dcb2846942eded0db2a0984c3ef4a95555",
+  "catalogue": "catalogue/manifest-v0.1.294.json",
+  "expected_base_commit": "e6acacfe5a10e5bca4de8002b286eec59f935f53",
+  "category": "SOC automation and case integration | Implementation and integration | Buyer: Security engineering | Deliverable: Approved workflows, escalation paths and change history",
+  "purpose": "Replay saved SOC routing-policy changes against independent case expectations and hold uncovered changes.",
+  "workflow": {
+    "slot": "2026-12-16T02:56:39Z",
+    "positive": "Replayed independently approved SOC case route with midnight-crossing deadline.",
+    "negative": "Held wrong queue, deadline and untested route; rejected mismatched policy and ambiguous duplicate.",
+    "isolated_cli": true
+  }
+}
