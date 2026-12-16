@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "OF-10-06",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-16T06:45:53.165Z",
+  "build_tests": {
+    "passed": 1,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "e96cb71956d9f23dfe53cf44f837ddf9203d0f7c1fdd012a21bc942423ee2678",
+  "archive_git_blob": "3bc8f24ca66a723653bb0677bed52a054422f159",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/7c54c3a0b7ba7edf3f1d3ac98af2177ef0efd570/releases/OF-10-06/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/7c54c3a0b7ba7edf3f1d3ac98af2177ef0efd570/releases/OF-10-06/NULLIFY-OF-10-06-v0.1.0.zip",
+  "artifact_commit": "7c54c3a0b7ba7edf3f1d3ac98af2177ef0efd570",
+  "catalogue": "catalogue/manifest-v0.1.303.json",
+  "expected_base_commit": "5ec3b78b30219e1e1ee26e32d259dc34edc8af6e",
+  "category": "Cloud identity and access remediation | Implementation and integration | Buyer: Cloud IAM | Deliverable: Entitlement cleanup, access policies and validation records",
+  "purpose": "Reconcile saved cloud permissions before and after remediation, requiring exact authorized access changes and revision-matched independent retest.",
+  "workflow": {
+    "slot": "2026-12-16T06:26:39Z",
+    "positive": "Verified authorized downgrade, retained unrelated grant.",
+    "negative": "Held residual, unapproved new and lost grants; incomplete coverage, same reviewer and stale evidence tested.",
+    "isolated_cli": true
+  }
+}
