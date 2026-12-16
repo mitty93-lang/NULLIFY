@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "release": "DEMO",
+  "checks": [
+    {
+      "id": "audit-retention",
+      "producer": "BuildTeam",
+      "method": "SavedExport",
+      "minimum": 2
+    },
+    {
+      "id": "audit-redaction",
+      "producer": "BuildTeam",
+      "method": "Redaction",
+      "minimum": 1
+    }
+  ]
+}
