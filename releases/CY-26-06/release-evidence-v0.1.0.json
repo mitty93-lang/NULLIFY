@@ -1,0 +1,25 @@
+{
+  "catalogue_id": "CY-26-06",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-16T00:45:12.892Z",
+  "build_tests": {
+    "passed": 1,
+    "failed": 0,
+    "rerun_from_zip": true
+  },
+  "archive_sha256": "8cb832f48ce35323ebc1fa0960fef22b82e788e4cea5e3f7bfdfe494d912009e",
+  "archive_git_blob": "369a13aab11020f57dd2e23ba76d28d9e423b7a1",
+  "source_url": "https://github.com/mitty93-lang/NULLIFY/tree/79389468d0311af3c16c20aa5f88fed7b6eabe99/releases/CY-26-06/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/79389468d0311af3c16c20aa5f88fed7b6eabe99/releases/CY-26-06/NULLIFY-CY-26-06-v0.1.0.zip",
+  "artifact_commit": "79389468d0311af3c16c20aa5f88fed7b6eabe99",
+  "catalogue": "catalogue/manifest-v0.1.285.json",
+  "expected_base_commit": "99e334ef1337fbc49fd4b943e85fb4b0122c4fb0",
+  "category": "Commercial support for open-source security tools",
+  "purpose": "Offline review of installed defensive software against pinned exact support channels, version ranges and near-expiry commitments; no provider or commerce.",
+  "workflow": {
+    "slot": "2026-12-16T00:45:00Z",
+    "positive": "validated numeric version-specific support boundary and current known support",
+    "negative": "near expiry and unknown channel held, overlap and wrong portfolio rejected",
+    "isolated_cli": true
+  }
+}
