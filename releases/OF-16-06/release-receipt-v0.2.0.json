@@ -1,0 +1,313 @@
+{
+  "product": "NULLIFY Vendor Review Workbench",
+  "catalogue_id": "OF-16-06",
+  "version": "0.2.0",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "base_commit": "c51ddfa3be72672239345c0ff0914b273e1e9727",
+  "artifact_commit": "a3ae62370b74879d52f75d6eca678abe82061841",
+  "source": "https://github.com/mitty93-lang/NULLIFY/tree/a3ae62370b74879d52f75d6eca678abe82061841/releases/OF-16-06/v0.2.0",
+  "package_download": "https://raw.githubusercontent.com/mitty93-lang/NULLIFY/a3ae62370b74879d52f75d6eca678abe82061841/releases/OF-16-06/NULLIFY-Vendor-Review-Workbench-v0.2.0.zip",
+  "package_bytes": 61056,
+  "package_sha256": "6a6a9e51028d85dd5135d1d8b221c9faaa311b86d741e3ca5754b4d0028764d4",
+  "package_git_blob": "4ce2b42d888cb2aa493635dee99a862c063fe860",
+  "tests": "23/23 integrated CLI tests, 26 preserved native checks, 47/47 root manifest hashes; independent corrupt decision/packet and rehashed historical replay controls verified; deterministic repeated ZIP",
+  "scope": "Owner-supplied opaque fictional documentary review: frozen policies, versioned evidence, freshness, score bounds, covenant exceptions, explicit internal disposition and historical review replay. No external purchase, contact, contract, real-target assessment, scanning or active cyber; no real-vendor verification or enterprise platform parity.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "payloads": [
+    {
+      "path": "releases/OF-16-06/v0.2.0/CITATION.cff",
+      "git_blob": "e4867060971cf1f908d2656472442591f3769209",
+      "bytes": 345,
+      "sha256": "f1762c4adff6a0dfd3e853f5c4c8880c4e60d58a0e74d6e8f15c5f60a1a35569"
+    },
+    {
+      "path": "releases/OF-16-06/v0.2.0/LICENSE-SYNTHICSOFT-ATTRIBUTION",
+      "git_blob": "2b2c1c749a61af4c4f1219643cddf56acdf93850",
+      "bytes": 2830,
+      "sha256": "fb6091f117c5125fa93ed3e0587e6004db5436f581e15bcb5dfa4f28b4f0aa43"
+    },
+    {
+      "path": "releases/OF-16-06/v0.2.0/NOTICE",
+      "git_blob": "0ed34774f428759abad397ad632dce91f5a794ac",
+      "bytes": 208,
+      "sha256": "15b8571c13f6fd07debd80c71efbacd62843048819608582437823b809fe5c47"
+    },
+    {
+      "path": "releases/OF-16-06/v0.2.0/PROVENANCE.md",
+      "git_blob": "06bde1d6f5b85d3f86de64b408f0be48e24f7ec3",
+      "bytes": 2234,
+      "sha256": "7f19960e51022242bb844de940e5edc5173f390ba1337d51f301cbd0b8f934ab"
+    },
+    {
+      "path": "releases/OF-16-06/v0.2.0/README.md",
+      "git_blob": "9586f15b8f647f99a1035d6b3e83ce257a0e3364",
+      "bytes": 8055,
+      "sha256": "cfa63f37c0df915f2c52091aebec527ff47feb0d99c66411d82f69115fff503e"
+    },
+    {
+      "path": "releases/OF-16-06/v0.2.0/SHA256SUMS",
+      "git_blob": "83117866b00cacd69b7dba511926ad2637d76141",
+      "bytes": 4302,
+      "sha256": "4df2d579134219aee535c125806a3f7fd7b0cc598e808d6cdc038923e2d90890"
+    },
+    {
+      "path": "releases/OF-16-06/v0.2.0/examples/alpha.json",
+      "git_blob": "e349b674b97a6ad7559a1a016bf98bf5cab63d66",
+      "bytes": 301,
+      "sha256": "a05a12dcae4c02aae69a41e16511f1551df12f926417dd774208bc4c9c663362"
+    },
+    {
+      "path": "releases/OF-16-06/v0.2.0/examples/beta.json",
+      "git_blob": "f2026f3b4685007519d949041d2d43a6fecd0421",
+      "bytes": 406,
+      "sha256": "deb4efed6efa22dfbae2a9712109ad46d84ed258ea673091582291f4d8b8e7de"
+    },
+    {
+      "path": "releases/OF-16-06/v0.2.0/examples/gamma.json",
+      "git_blob": "1b0c6475b20fc558fc2d4f5a8f377da8a32395fe",
+      "bytes": 140,
+      "sha256": "ceb68fe64b3008b923dfa6e707077c36e967ee0efda362b83caef71547f1ac00"
+    },
+    {
+      "path": "releases/OF-16-06/v0.2.0/examples/policy.json",
+      "git_blob": "8048c5296f2ae05953e6d45ff41e88a79513b693",
+      "bytes": 429,
+      "sha256": "dae24856401544e51726b977fa683f9a91721ab238a23ab228b8f44425d5c946"
+    },
+    {
+      "path": "releases/OF-16-06/v0.2.0/package_release.py",
+      "git_blob": "6e3ebc0aa133e93b9afc7e40b225d3d26f88a6ee",
+      "bytes": 999,
+      "sha256": "007a8bcbb4868eb5a01a449fe565f61102ee0c1bac406f4a4ba75425e7f54d46"
+    },
+    {
+      "path": "releases/OF-16-06/v0.2.0/test_workbench.py",
+      "git_blob": "e7af3c5b3c79e0fa6337b23d9b23efb39b25293b",
+      "bytes": 9953,
+      "sha256": "2def74ec3f18b47d1a2040cec2179b094f0e076e10f54478973ef1ae5cf3770b"
+    },
+    {
+      "path": "releases/OF-16-06/v0.2.0/upstream/CY-16-05.zip",
+      "git_blob": "f6ba0a846f5a38ae4d9c036aa507c3d88bbacbd3",
+      "bytes": 13878,
+      "sha256": "18075e09ae9d0805d63e89885c6c2cd3babe6b2e34304382cc1366eff7f4ce69"
+    },
+    {
+      "path": "releases/OF-16-06/v0.2.0/upstream/CY-16-05/AUTHORS",
+      "git_blob": "058fa70560d0b831659f0a9ab5b611b1446362b6",
+      "bytes": 56,
+      "sha256": "419df923826b17fa36a9d4927d5348a41a09d4cca422ff679b4da29c7d7b55d3"
+    },
+    {
+      "path": "releases/OF-16-06/v0.2.0/upstream/CY-16-05/CITATION.cff",
+      "git_blob": "94b9a42283a509424cfca16523b30ea08cca9ea7",
+      "bytes": 210,
+      "sha256": "13bdafd2a5b8536b274c6a32202bf3e5d69e3f774d091f2e2fd86a9e371cf11d"
+    },
+    {
+      "path": "releases/OF-16-06/v0.2.0/upstream/CY-16-05/LICENSE",
+      "git_blob": "2b2c1c749a61af4c4f1219643cddf56acdf93850",
+      "bytes": 2830,
+      "sha256": "fb6091f117c5125fa93ed3e0587e6004db5436f581e15bcb5dfa4f28b4f0aa43"
+    },
+    {
+      "path": "releases/OF-16-06/v0.2.0/upstream/CY-16-05/NOTICE",
+      "git_blob": "079046f937fbab99c95d3ae7cdc48779868f05a3",
+      "bytes": 1113,
+      "sha256": "883d02f0b78877baafb55ca26cf5fcf590715b9f4004aea2294239701e38ecab"
+    },
+    {
+      "path": "releases/OF-16-06/v0.2.0/upstream/CY-16-05/README.md",
+      "git_blob": "8177c2182811943bc4872032752a8ce85691e3c9",
+      "bytes": 1714,
+      "sha256": "ba63e61b94a78e952d3c089370665db7fa637ed34230cfcf78c3cc25e38eeff7"
+    },
+    {
+      "path": "releases/OF-16-06/v0.2.0/upstream/CY-16-05/SHA256SUMS",
+      "git_blob": "3f78b30bc814227ceccf6b4100fe824d178ff449",
+      "bytes": 772,
+      "sha256": "049d1e65d35c482053171c49d687737488ffc41f832bb9156c13a843828a516d"
+    },
+    {
+      "path": "releases/OF-16-06/v0.2.0/upstream/CY-16-05/example.json",
+      "git_blob": "47478c477447199e84695abee88212b9a6f949ca",
+      "bytes": 459,
+      "sha256": "97095d71898cbb2552bcabe641859823956ac7e0f1e330d1ef287650469a4cf7"
+    },
+    {
+      "path": "releases/OF-16-06/v0.2.0/upstream/CY-16-05/metadata.json",
+      "git_blob": "0a133d1ba4cd7e7dab67a8e299f7369409516af9",
+      "bytes": 228,
+      "sha256": "4a41bee9d04dae315fbbfd5851124132015c3774c8990e03e13d1f7877676470"
+    },
+    {
+      "path": "releases/OF-16-06/v0.2.0/upstream/CY-16-05/sbom.cdx.json",
+      "git_blob": "0530c83e793febefc46bba780a3a4fba773430fb",
+      "bytes": 330,
+      "sha256": "2ffd677cc51f5f707df34d23464383d92bf9ee246fdb81394658132ac5799de4"
+    },
+    {
+      "path": "releases/OF-16-06/v0.2.0/upstream/CY-16-05/tests.py",
+      "git_blob": "85aec4cee29f09a8516028e31bd9b8249c08596b",
+      "bytes": 1403,
+      "sha256": "27ecd16b68629802c027965f6e7d2aeef0d2f3afc7ce1251c6b90031f95cf6ed"
+    },
+    {
+      "path": "releases/OF-16-06/v0.2.0/upstream/CY-16-05/vendor_grade.py",
+      "git_blob": "3a20ddefd3b18a10d852ef879387015f3742637b",
+      "bytes": 3681,
+      "sha256": "4181c0ef173af44bb9f5692ad079f31965bc03b002d2837b408b070ea59780d3"
+    },
+    {
+      "path": "releases/OF-16-06/v0.2.0/upstream/OF-16-06.zip",
+      "git_blob": "c5117f17ab114e10045d3981ca71dd59f4976147",
+      "bytes": 11477,
+      "sha256": "11488207a9f6745b3b2b8518cb9b6840397992b4fa047dd7fc1c8a80c58848e8"
+    },
+    {
+      "path": "releases/OF-16-06/v0.2.0/upstream/OF-16-06/AUTHORS",
+      "git_blob": "058fa70560d0b831659f0a9ab5b611b1446362b6",
+      "bytes": 56,
+      "sha256": "419df923826b17fa36a9d4927d5348a41a09d4cca422ff679b4da29c7d7b55d3"
+    },
+    {
+      "path": "releases/OF-16-06/v0.2.0/upstream/OF-16-06/LICENSE",
+      "git_blob": "2b2c1c749a61af4c4f1219643cddf56acdf93850",
+      "bytes": 2830,
+      "sha256": "fb6091f117c5125fa93ed3e0587e6004db5436f581e15bcb5dfa4f28b4f0aa43"
+    },
+    {
+      "path": "releases/OF-16-06/v0.2.0/upstream/OF-16-06/NOTICE",
+      "git_blob": "079046f937fbab99c95d3ae7cdc48779868f05a3",
+      "bytes": 1113,
+      "sha256": "883d02f0b78877baafb55ca26cf5fcf590715b9f4004aea2294239701e38ecab"
+    },
+    {
+      "path": "releases/OF-16-06/v0.2.0/upstream/OF-16-06/README.md",
+      "git_blob": "78c7567efa7c4eabcef1beb27f4c1f004bd4a20d",
+      "bytes": 620,
+      "sha256": "79154245cbb1410f26acf599ed4c969c9e9bcdf3bcd45829c38de6fa57b46888"
+    },
+    {
+      "path": "releases/OF-16-06/v0.2.0/upstream/OF-16-06/SHA256SUMS",
+      "git_blob": "344f0577191731c3e9be05c13136ccc2aca2f7e1",
+      "bytes": 615,
+      "sha256": "04e5c74dc327a75f5cb840c29d9f348a976f78783fc594f3f2df983ff401277f"
+    },
+    {
+      "path": "releases/OF-16-06/v0.2.0/upstream/OF-16-06/covenant_review.py",
+      "git_blob": "37d8580fa56c0896517e204e2d16dd20fc4e1c36",
+      "bytes": 3183,
+      "sha256": "e8a4c08f9153c41f3ee4b4d409ce754df60f89e42c1258fbf78be0d0b8f5151f"
+    },
+    {
+      "path": "releases/OF-16-06/v0.2.0/upstream/OF-16-06/metadata.json",
+      "git_blob": "53c621a3bd594eac97a4d1ee03ee1a0f379dbc49",
+      "bytes": 158,
+      "sha256": "bd457f77510476477531f688feec1d42496f78d2c2da8de00aa599d83388f36e"
+    },
+    {
+      "path": "releases/OF-16-06/v0.2.0/upstream/OF-16-06/tests.py",
+      "git_blob": "f50ea085298dbf58a4f685bfba55d78151801367",
+      "bytes": 554,
+      "sha256": "93e71554d08d904b741eb7c0138f04dd178aed33eca2cc101089d6bc53114934"
+    },
+    {
+      "path": "releases/OF-16-06/v0.2.0/upstream/OF-16-06/workflow.py",
+      "git_blob": "4bd3fecae374afcaf62a8ce258ad6ce6774dfe2a",
+      "bytes": 1464,
+      "sha256": "fc7174c58e45466039f19c0b01a6f0715c38285e1f66b188b48f74dfc7642274"
+    },
+    {
+      "path": "releases/OF-16-06/v0.2.0/upstream/OF-20-05.zip",
+      "git_blob": "50ef4b7c98c15943f9ac3812bc3a9f88416dc2da",
+      "bytes": 14484,
+      "sha256": "3315a6e8fd96c371b15475e2ef61fe9ed97b920d397c1bbb169da5571bcf6479"
+    },
+    {
+      "path": "releases/OF-16-06/v0.2.0/upstream/OF-20-05/AUTHORS",
+      "git_blob": "058fa70560d0b831659f0a9ab5b611b1446362b6",
+      "bytes": 56,
+      "sha256": "419df923826b17fa36a9d4927d5348a41a09d4cca422ff679b4da29c7d7b55d3"
+    },
+    {
+      "path": "releases/OF-16-06/v0.2.0/upstream/OF-20-05/CITATION.cff",
+      "git_blob": "d1b53ca93ad5ec97f29c314e18e10355d1c995ed",
+      "bytes": 266,
+      "sha256": "7377565d6dc7f6150c5585e555b30b8e95b24fc6901d77483710207eb2328b9a"
+    },
+    {
+      "path": "releases/OF-16-06/v0.2.0/upstream/OF-20-05/LICENSE",
+      "git_blob": "2b2c1c749a61af4c4f1219643cddf56acdf93850",
+      "bytes": 2830,
+      "sha256": "fb6091f117c5125fa93ed3e0587e6004db5436f581e15bcb5dfa4f28b4f0aa43"
+    },
+    {
+      "path": "releases/OF-16-06/v0.2.0/upstream/OF-20-05/NOTICE",
+      "git_blob": "079046f937fbab99c95d3ae7cdc48779868f05a3",
+      "bytes": 1113,
+      "sha256": "883d02f0b78877baafb55ca26cf5fcf590715b9f4004aea2294239701e38ecab"
+    },
+    {
+      "path": "releases/OF-16-06/v0.2.0/upstream/OF-20-05/README.md",
+      "git_blob": "128b8ba19c74f4d8ea4dae9e5b9a625f8e5da14a",
+      "bytes": 1444,
+      "sha256": "81355f3bfad71a97455c33b6622c6fe1e51b00bc538266cfebc91939bae6de5f"
+    },
+    {
+      "path": "releases/OF-16-06/v0.2.0/upstream/OF-20-05/SHA256SUMS",
+      "git_blob": "dc6ca598f8a82e56a280bee090afd7ee8a96373a",
+      "bytes": 773,
+      "sha256": "b8f36e17a94a411dbfb2e4410972761f179906f4f4b1565a78c03a3f80432256"
+    },
+    {
+      "path": "releases/OF-16-06/v0.2.0/upstream/OF-20-05/example.json",
+      "git_blob": "db301b3696deb7a5b8978f08e090d861b433f65f",
+      "bytes": 865,
+      "sha256": "bc234c29ca61b2d0adbad7e1c8c6af42f2d2e87e5bcebda3ec31ae22663d3f36"
+    },
+    {
+      "path": "releases/OF-16-06/v0.2.0/upstream/OF-20-05/metadata.json",
+      "git_blob": "ad704e69bcef11b8c29c8762a795282c71a2af12",
+      "bytes": 270,
+      "sha256": "4b2eb949d99d953cd4a1826b427242189c5f351c2471ddc9ffe14ee0efa22734"
+    },
+    {
+      "path": "releases/OF-16-06/v0.2.0/upstream/OF-20-05/procureweave.py",
+      "git_blob": "8f6e4ac9a2d73e276fda4a3e058b476ee5fd234d",
+      "bytes": 3435,
+      "sha256": "1c05f2b224c035b343751069a6220cd4684d19b6749ee0db52b2decabbb7532f"
+    },
+    {
+      "path": "releases/OF-16-06/v0.2.0/upstream/OF-20-05/sbom.spdx.json",
+      "git_blob": "565928a865463df8d432609fd046304dcc07da80",
+      "bytes": 867,
+      "sha256": "814754d3169b41f787f3281a0ed1416d6ba8052c71865e191d3fed59dbf25a74"
+    },
+    {
+      "path": "releases/OF-16-06/v0.2.0/upstream/OF-20-05/tests.py",
+      "git_blob": "550d2c5520df842666c51e27abcec6cf0f4912a8",
+      "bytes": 1481,
+      "sha256": "9a4fbd4db330526ac409942a6aa3af0b7835455aec72dc64c029c77e73f3aa67"
+    },
+    {
+      "path": "releases/OF-16-06/v0.2.0/vendor_workbench.py",
+      "git_blob": "096ecdd23e976d2e243e8fb47361fac0d17b5587",
+      "bytes": 18534,
+      "sha256": "101d8e0760adc33866147e49cdf925991735e3f02716fdcdc20b7b7c01ed4a73"
+    },
+    {
+      "path": "releases/OF-16-06/v0.2.0/verification.json",
+      "git_blob": "11168699f761fb9e1202dfaf968fcc7b17e2cd5c",
+      "bytes": 3632,
+      "sha256": "ad9f9b00e288de91a4b12ddc46eff0080f3a34fd670c5752e657d55d0948fa28"
+    },
+    {
+      "path": "releases/OF-16-06/NULLIFY-Vendor-Review-Workbench-v0.2.0.zip",
+      "git_blob": "4ce2b42d888cb2aa493635dee99a862c063fe860",
+      "bytes": 61056,
+      "sha256": "6a6a9e51028d85dd5135d1d8b221c9faaa311b86d741e3ca5754b4d0028764d4"
+    }
+  ],
+  "note": "Prior v0.1.0 source, ZIP, rights and catalogue retained; independently reviewed exact private candidate published additively. Actual fictional sample: one of three advances for further review, no purchasing authority."
+}
