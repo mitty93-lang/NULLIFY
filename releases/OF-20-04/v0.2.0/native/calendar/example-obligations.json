@@ -1,0 +1,6 @@
+[
+  {"id":"P-001","label":"Review retention schedule","owner":"privacy","due":"2026-12-01","status":"open","receipt":null},
+  {"id":"P-002","label":"Review data inventory, then approve","owner":"privacy","due":"2026-12-12","status":"open","receipt":null},
+  {"id":"P-003","label":"Supplier review; evidence pending","owner":"procurement","due":"2027-04-09","status":"blocked","receipt":null},
+  {"id":"P-004","label":"Review programme report","owner":"governance","due":"2026-12-21","status":"closed","receipt":"review-001"}
+]

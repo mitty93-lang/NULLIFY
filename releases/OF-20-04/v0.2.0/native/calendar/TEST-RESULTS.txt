@@ -1,0 +1,13 @@
+test_cli_formats (test_obligations.Tests.test_cli_formats) ... ok
+test_closed_requires_receipt (test_obligations.Tests.test_closed_requires_receipt) ... ok
+test_duplicate_field_and_ids (test_obligations.Tests.test_duplicate_field_and_ids) ... ok
+test_escalations (test_obligations.Tests.test_escalations) ... ok
+test_finite_windows (test_obligations.Tests.test_finite_windows) ... ok
+test_ics_escapes_and_omits_closed (test_obligations.Tests.test_ics_escapes_and_omits_closed) ... ok
+test_stable_uid_between_reviews (test_obligations.Tests.test_stable_uid_between_reviews) ... ok
+test_utf8_fold_preserves_text (test_obligations.Tests.test_utf8_fold_preserves_text) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.187s
+
+OK
