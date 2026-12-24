@@ -1,0 +1,133 @@
+{
+  "product": "NULLIFY GRC Desk",
+  "catalogue_id": "CY-16-01",
+  "version": "0.1.0",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "base_commit": "15fde816d4314370b74ec3b3bab9c890cae1742f",
+  "artifact_commit": "006a0e242236cd6d51b411c86a4dd54bf75f37fb",
+  "source": "https://github.com/mitty93-lang/NULLIFY/tree/006a0e242236cd6d51b411c86a4dd54bf75f37fb/releases/CY-16-01/v0.1.0",
+  "package_download": "https://raw.githubusercontent.com/mitty93-lang/NULLIFY/006a0e242236cd6d51b411c86a4dd54bf75f37fb/releases/CY-16-01/NULLIFY-GRC-Desk-v0.1.0.zip",
+  "package_bytes": 32136,
+  "package_sha256": "27a95c16c1186a6e5b2e5fc6c25316aeb4de641b933248f729e94c010cbaaee9",
+  "package_git_blob": "3719bee35d9362a653c7d1d8605a0a5e66facfe1",
+  "tests": "21/21 local CLI tests passed from clean extracted source; independently reviewed date-order and case-insensitive evidence identity corrections; deterministic repeated packaging",
+  "scope": "Owner-facing passive offline policy, evidence, risk and action workspace. No active scanning, surveillance, automated compliance certification or enterprise parity.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "payloads": [
+    {
+      "path": "releases/CY-16-01/v0.1.0/CITATION.cff",
+      "git_blob": "d17dde5ed26c210ce66d001425337feccbfef4fa",
+      "bytes": 338,
+      "sha256": "b082fad5b068c56b03f44cdee757c2879efcdbd4fc42feacd14e635a568a4fd4"
+    },
+    {
+      "path": "releases/CY-16-01/v0.1.0/LICENSE-SYNTHICSOFT-ATTRIBUTION",
+      "git_blob": "2b2c1c749a61af4c4f1219643cddf56acdf93850",
+      "bytes": 2830,
+      "sha256": "fb6091f117c5125fa93ed3e0587e6004db5436f581e15bcb5dfa4f28b4f0aa43"
+    },
+    {
+      "path": "releases/CY-16-01/v0.1.0/NOTICE",
+      "git_blob": "19c047f5ed55d7381cbd911400ed8e280795be53",
+      "bytes": 320,
+      "sha256": "ce1ab209b4064c2050096b9df610cc61937ccfde6bf84fe3e946b2173d592c1e"
+    },
+    {
+      "path": "releases/CY-16-01/v0.1.0/PROVENANCE.md",
+      "git_blob": "3ecc93cc54b69faca5c1e7c39728a849eb1d9973",
+      "bytes": 1873,
+      "sha256": "5ff211cb2371ff54418604db7e469997ccb2f609cb169d8fa4e5c0a43e1f56fd"
+    },
+    {
+      "path": "releases/CY-16-01/v0.1.0/README.md",
+      "git_blob": "aa9b4894b7013b022c234775df63bb6a89a72ca1",
+      "bytes": 8730,
+      "sha256": "95b60d85cde84c6bfb82e209c7245ebe0082a4c7b31e5354953c1acda58d5e85"
+    },
+    {
+      "path": "releases/CY-16-01/v0.1.0/catalogue-selection.json",
+      "git_blob": "f3d108a7ff3cfe18bfb4bf7474dfaac8a373f772",
+      "bytes": 6714,
+      "sha256": "a67abed662097450b7d5e4ccf1e18c17ae09fe7fc1a399832fdf479625ccf564"
+    },
+    {
+      "path": "releases/CY-16-01/v0.1.0/demo.py",
+      "git_blob": "5a5d8df2b484744ac1c95e91f8e5a42492e2b49b",
+      "bytes": 1779,
+      "sha256": "db968696968286dfce618fa092f4938b536df12675ddff27be8ae44c77a913d5"
+    },
+    {
+      "path": "releases/CY-16-01/v0.1.0/examples/register.json",
+      "git_blob": "43e786d19698c4021a506e566d808d27ea5daf61",
+      "bytes": 488,
+      "sha256": "69dd342db50853e3f93868f1041d7fed762d011781ef73d862fde15c87062373"
+    },
+    {
+      "path": "releases/CY-16-01/v0.1.0/examples/retention-note.txt",
+      "git_blob": "b79ceff9724dbbca3cfff45bacae3c1f4c4ec51e",
+      "bytes": 75,
+      "sha256": "a4f21e917ef52d851afb822785e2dec8d61b959df49fe75565469dfbe55c2bd2"
+    },
+    {
+      "path": "releases/CY-16-01/v0.1.0/grcdesk.py",
+      "git_blob": "862bb205658798399b58f6a504e74cfe6cfcaee4",
+      "bytes": 25914,
+      "sha256": "b4c0244b43a3c85ff21b7d83e1de7ae49b74a154afec8868bbc2f79902a7eadd"
+    },
+    {
+      "path": "releases/CY-16-01/v0.1.0/package_release.py",
+      "git_blob": "8f0a30cbe4d733218c77c1192251e3847382e42c",
+      "bytes": 1243,
+      "sha256": "4762f676b87689abeeb913e57f27eff7f679291484c513315f3a3458c0ff7d01"
+    },
+    {
+      "path": "releases/CY-16-01/v0.1.0/test_grcdesk.py",
+      "git_blob": "3e4c1581b2aaf15a37b5b2a868824ef6f7830eb4",
+      "bytes": 12491,
+      "sha256": "a590c6d69b3cbad07a725d14767bc360fd62092ec92ac4269b533645dc1d8713"
+    },
+    {
+      "path": "releases/CY-16-01/v0.1.0/upstream/board_pulse.py",
+      "git_blob": "bab936458a70e443773c972aacbd40f5be9d4223",
+      "bytes": 3586,
+      "sha256": "8283474ff6dcf89dcdb0640379189e38525c98539e50db0dc7e3b92ff286a76d"
+    },
+    {
+      "path": "releases/CY-16-01/v0.1.0/upstream/evidence_binder.py",
+      "git_blob": "699bd3f9886d224407a9f3b09be03f070091a915",
+      "bytes": 3216,
+      "sha256": "1ae6dd49c033222dd025f86e65815671fe75fcb74aea98d9352892232f8b75fd"
+    },
+    {
+      "path": "releases/CY-16-01/v0.1.0/upstream/evidence_review.py",
+      "git_blob": "e52838b93bdae901cb6339422b9e5cb4a2ee3868",
+      "bytes": 3801,
+      "sha256": "bc6cc44834ca1d975c114b569828a50c2931afd09d16d5e18c15f2184099971d"
+    },
+    {
+      "path": "releases/CY-16-01/v0.1.0/upstream/policy_line.py",
+      "git_blob": "15d9353ff1938efd39b800334aaba197b2b2165b",
+      "bytes": 3574,
+      "sha256": "706e097088b5596b14c438183f0dc96a700eb0dd4291a60c60ea623afdf932c3"
+    },
+    {
+      "path": "releases/CY-16-01/v0.1.0/verification.json",
+      "git_blob": "c598ba2a7297e573a0e417c98793df23a26fecd7",
+      "bytes": 3596,
+      "sha256": "d6d1a1173ca4fb1a81fd895d712be739039354449ac2f6947aa3fe8378107a2a"
+    },
+    {
+      "path": "releases/CY-16-01/v0.1.0/SHA256SUMS",
+      "git_blob": "f29019c887674e4342a1f7063e84553c1f219841",
+      "bytes": 1450,
+      "sha256": "79eba6c6409e584a4da7e2a00db433b8a7a6fea30088da129a3a05b2bf8e6a9e"
+    },
+    {
+      "path": "releases/CY-16-01/NULLIFY-GRC-Desk-v0.1.0.zip",
+      "git_blob": "3719bee35d9362a653c7d1d8605a0a5e66facfe1",
+      "bytes": 32136,
+      "sha256": "27a95c16c1186a6e5b2e5fc6c25316aeb4de641b933248f729e94c010cbaaee9"
+    }
+  ],
+  "note": "The repository source also exposes LICENSE as an exact alias of the complete attribution license included in the ZIP."
+}

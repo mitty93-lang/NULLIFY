@@ -10,11 +10,13 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest indexed release: RetainerReadiness (CY-20-07) v0.1.0.** Reconcile saved incident response retainer terms, approved capacity and exercised acknowledgment deadlines. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/2e8c8cbe88810c1e54ee614f414a63f805b64ac4/releases/CY-20-07/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/2e8c8cbe88810c1e54ee614f414a63f805b64ac4/releases/CY-20-07/NULLIFY-CY-20-07-v0.1.0.zip).
+**Latest indexed release: GRC Desk (CY-16-01) v0.1.0.** A source-complete local governance, risk and compliance workspace. Manage policy controls, reviewed evidence, risks, action closures, board trends and portable audit reporting in one SQLite project. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/006a0e242236cd6d51b411c86a4dd54bf75f37fb/releases/CY-16-01/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/006a0e242236cd6d51b411c86a4dd54bf75f37fb/releases/CY-16-01/NULLIFY-GRC-Desk-v0.1.0.zip) · 21/21 CLI tests passed. Local offline qualification; no enterprise platform parity or independent assurance claim.
+
+**Previously indexed release: RetainerReadiness (CY-20-07) v0.1.0.** Reconcile saved incident response retainer terms, approved capacity and exercised acknowledgment deadlines. [Source and quick start](https://github.com/mitty93-lang/NULLIFY/tree/2e8c8cbe88810c1e54ee614f414a63f805b64ac4/releases/CY-20-07/v0.1.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/2e8c8cbe88810c1e54ee614f414a63f805b64ac4/releases/CY-20-07/NULLIFY-CY-20-07-v0.1.0.zip).
 
 **[Custom solutions](custom-solutions/):** Original author-contributed solutions are maintained separately from the qualified release catalogue. The Edge AI SUARL contribution is preserved as submitted; qualification is not recorded.
 
-[Find software and downloads](#how-to-obtain-and-use-the-software) · [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.305.json) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
+[Find software and downloads](#how-to-obtain-and-use-the-software) · [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.306.json) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
 ## About this project
 
@@ -93,7 +95,7 @@ Software-oriented entries receive functional tools and components. Service-orien
 
 ### Core firmware assurance milestone
 
-**Planned, not released: integrated firmware evidence and assessment (CY-01-01 / OF-01-01).** The [current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.305.json) calls for expanded read-only acquisition, independent baseline assurance and a complete assessment workflow. The milestone will combine supported-platform firmware inventory, Secure Boot and TPM evidence with a separately sourced baseline pinned to the system under review, and produce an actionable report. Its acceptance checks include genuine read-only acquisition on a supported environment, an end-to-end import/export replay, and explicit failures for absent evidence or an outdated or wrong-system baseline. Existing component releases remain available below.
+**Planned, not released: integrated firmware evidence and assessment (CY-01-01 / OF-01-01).** The [current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.306.json) calls for expanded read-only acquisition, independent baseline assurance and a complete assessment workflow. The milestone will combine supported-platform firmware inventory, Secure Boot and TPM evidence with a separately sourced baseline pinned to the system under review, and produce an actionable report. Its acceptance checks include genuine read-only acquisition on a supported environment, an end-to-end import/export replay, and explicit failures for absent evidence or an outdated or wrong-system baseline. Existing component releases remain available below.
 
 ## How to obtain and use the software
 
@@ -140,7 +142,7 @@ Public source repository: https://github.com/mitty93-lang/NULLIFY
 
 ## Public development releases
 
-Browse the [current machine-readable catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.305.json), or expand the full historical release index below. Each original release row, version, test result, historical catalogue pointer and link is preserved.
+Browse the [current machine-readable catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.306.json), or expand the full historical release index below. Each original release row, version, test result, historical catalogue pointer and link is preserved.
 
 <details>
 <summary>Full release history — expand to browse all releases</summary>
@@ -1685,3 +1687,5 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 - **RetainerReadiness (CY-20-07) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/2e8c8cbe88810c1e54ee614f414a63f805b64ac4/releases/CY-20-07/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/2e8c8cbe88810c1e54ee614f414a63f805b64ac4/releases/CY-20-07/NULLIFY-CY-20-07-v0.1.0.zip) · 1/1 tests passed.
 
 [Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.304.json)
+
+- **GRC Desk (CY-16-01) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/006a0e242236cd6d51b411c86a4dd54bf75f37fb/releases/CY-16-01/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/006a0e242236cd6d51b411c86a4dd54bf75f37fb/releases/CY-16-01/NULLIFY-GRC-Desk-v0.1.0.zip) · 21/21 tests passed; deterministic source ZIP and local CLI end-to-end qualification. [Release catalogue snapshot](catalogue/manifest-v0.1.306.json).
