@@ -1,0 +1,234 @@
+{
+  "product": "NULLIFY Policy Calendar Studio",
+  "catalogue_id": "OF-20-04",
+  "version": "0.2.0",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "base_commit": "cc090b4ad8c70ca29147621af3447c425b892cc9",
+  "artifact_commit": "a63f4d58d00f4e3696584ec99a3bef6702ff5dcb",
+  "source": "https://github.com/mitty93-lang/NULLIFY/tree/a63f4d58d00f4e3696584ec99a3bef6702ff5dcb/releases/OF-20-04/v0.2.0",
+  "package_download": "https://raw.githubusercontent.com/mitty93-lang/NULLIFY/a63f4d58d00f4e3696584ec99a3bef6702ff5dcb/releases/OF-20-04/NULLIFY-Policy-Calendar-Studio-v0.2.0.zip",
+  "package_bytes": 45553,
+  "package_sha256": "335dee87bb8a91ef2847130a24684b753dad98944f5acb657475a76a86ff3368",
+  "package_git_blob": "fb0d9505908b007e42b43af51bf2220761dfe68f",
+  "tests": "7/7 integrated, 3/3 original cadence and 8/8 original calendar tests; 32/32 manifest hashes; 30 independent corruption-surface checks held and deterministic rebuilt ZIP",
+  "scope": "Local fictional document-review calendar only: exact pinned programme revisions, original month-end cadence and obligation buckets, unresolved review omissions, explicit acknowledgment, committed historical records and reproducible local calendar/evidence exports. No external scheduling, real records, enforcement, legal or security controls.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "previous_release": {
+    "version": "0.1.0",
+    "artifact_commit": "da67f8c49d6b337b9cb86e1e0d5d7fee9d65595a",
+    "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/da67f8c49d6b337b9cb86e1e0d5d7fee9d65595a/releases/OF-20-04/NULLIFY-OF-20-04-v0.1.0.zip",
+    "package_sha256": "bcb276443c85c6426c11f1bbf38460b9fcb19ba6613d764196d2156f254c53cd",
+    "public_url": "https://github.com/mitty93-lang/NULLIFY/tree/da67f8c49d6b337b9cb86e1e0d5d7fee9d65595a/releases/OF-20-04/v0.1.0"
+  },
+  "supporting_original": {
+    "catalogue_id": "OF-20-08",
+    "version": "0.1.0",
+    "package_sha256": "763145fae45888f174f5c8a8b9de8da3f9280cf2c34907db043c7e81e1fef29a",
+    "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/78a05381bdc9a294b8ae0cc3d201ea625ea2982b/releases/OF-20-08/NULLIFY-OF-20-08-v0.1.0.zip",
+    "artifact_commit": "78a05381bdc9a294b8ae0cc3d201ea625ea2982b"
+  },
+  "independent_review": "PASS",
+  "independent_corruption_cases": 5,
+  "independent_corruption_surface_checks": 30,
+  "deterministic_rebuild_sha256": "335dee87bb8a91ef2847130a24684b753dad98944f5acb657475a76a86ff3368",
+  "payloads": [
+    {
+      "path": "releases/OF-20-04/v0.2.0/LICENSE-SYNTHICSOFT-ATTRIBUTION",
+      "git_blob": "2b2c1c749a61af4c4f1219643cddf56acdf93850",
+      "bytes": 2830,
+      "sha256": "fb6091f117c5125fa93ed3e0587e6004db5436f581e15bcb5dfa4f28b4f0aa43"
+    },
+    {
+      "path": "releases/OF-20-04/v0.2.0/PROVENANCE.md",
+      "git_blob": "90b20ff5eed3d5e9a07d0e2da30099387de31732",
+      "bytes": 983,
+      "sha256": "4a024da6c6765a703fcd23932090cf10aeadfe9e404cdf3ad5d32e03a63c601d"
+    },
+    {
+      "path": "releases/OF-20-04/v0.2.0/README.md",
+      "git_blob": "33f8f98aeda2ff7d2863d6e6a0900988ec5d1c48",
+      "bytes": 12626,
+      "sha256": "81eeae8ff45382466a900ef0789f3f8b902ea9d9fcd7e5118dee5b55cd86b0b1"
+    },
+    {
+      "path": "releases/OF-20-04/v0.2.0/SHA256SUMS",
+      "git_blob": "210447f59f1955436026674b85df7fc4f41cd40e",
+      "bytes": 2903,
+      "sha256": "a60b761b4d7ae614fa3913138c0c66cc28d34bb37b65cad6c23802dadc5f85c9"
+    },
+    {
+      "path": "releases/OF-20-04/v0.2.0/calendar-upstream.zip",
+      "git_blob": "7cb1fe9bac908320c6ccea5e1ae0922483efeaa7",
+      "bytes": 19555,
+      "sha256": "763145fae45888f174f5c8a8b9de8da3f9280cf2c34907db043c7e81e1fef29a"
+    },
+    {
+      "path": "releases/OF-20-04/v0.2.0/example.json",
+      "git_blob": "ea2ff121516e547427ee6f495ce6b34090c829db",
+      "bytes": 934,
+      "sha256": "c6e6c861142201d250c71ed04e41d072109f65268189bd79b7c36823c0706873"
+    },
+    {
+      "path": "releases/OF-20-04/v0.2.0/native/cadence/AUTHORS",
+      "git_blob": "058fa70560d0b831659f0a9ab5b611b1446362b6",
+      "bytes": 56,
+      "sha256": "419df923826b17fa36a9d4927d5348a41a09d4cca422ff679b4da29c7d7b55d3"
+    },
+    {
+      "path": "releases/OF-20-04/v0.2.0/native/cadence/LICENSE",
+      "git_blob": "2b2c1c749a61af4c4f1219643cddf56acdf93850",
+      "bytes": 2830,
+      "sha256": "fb6091f117c5125fa93ed3e0587e6004db5436f581e15bcb5dfa4f28b4f0aa43"
+    },
+    {
+      "path": "releases/OF-20-04/v0.2.0/native/cadence/NOTICE",
+      "git_blob": "079046f937fbab99c95d3ae7cdc48779868f05a3",
+      "bytes": 1113,
+      "sha256": "883d02f0b78877baafb55ca26cf5fcf590715b9f4004aea2294239701e38ecab"
+    },
+    {
+      "path": "releases/OF-20-04/v0.2.0/native/cadence/README.md",
+      "git_blob": "4ad4b87506f53a6ebf1ae717b1218d83ede44910",
+      "bytes": 556,
+      "sha256": "9a7dd6d48859899fa850a6c9e7d629905d5474b1aa2b52639e3c23d5d11c3fa8"
+    },
+    {
+      "path": "releases/OF-20-04/v0.2.0/native/cadence/SHA256SUMS",
+      "git_blob": "a343db601199206b6221b8d64dc50a1e3b495310",
+      "bytes": 614,
+      "sha256": "1fc44ce3d26f10a9dad4ccefbcbefcfd0c8f724256e1eb6972fea6b5f1c044ae"
+    },
+    {
+      "path": "releases/OF-20-04/v0.2.0/native/cadence/metadata.json",
+      "git_blob": "d69f0ae7f2ec10d672a8d4bd99576721901c7c81",
+      "bytes": 157,
+      "sha256": "0b4494451daad80cc7b1539797924ae95fd11700957c812e609dec491ae43168"
+    },
+    {
+      "path": "releases/OF-20-04/v0.2.0/native/cadence/policy_cadence.py",
+      "git_blob": "8bafa633d48ae0cd046a4443072a7a3e26612ffa",
+      "bytes": 2849,
+      "sha256": "37abed346c833d5f661fc933a410400c4bda63b51fa41c9354575113c003b669"
+    },
+    {
+      "path": "releases/OF-20-04/v0.2.0/native/cadence/tests.py",
+      "git_blob": "caa7172f11a312e3d500b20c11be5e44727d1def",
+      "bytes": 558,
+      "sha256": "fabb58354cc5d9b19640e2dcd8233d7b221ad9f09c1faf9c35a4f2de94a693c1"
+    },
+    {
+      "path": "releases/OF-20-04/v0.2.0/native/cadence/workflow.py",
+      "git_blob": "a6ccda89934242193e4bbd26963b370e237f183b",
+      "bytes": 1314,
+      "sha256": "601ccb65b95f81cd2f8059fb2306fd39cd65be9eeee0c9a128bc0c77fae50a8b"
+    },
+    {
+      "path": "releases/OF-20-04/v0.2.0/native/calendar/AUTHORS",
+      "git_blob": "9fbf94eaaf790293ee3537f45223cba425db44b7",
+      "bytes": 165,
+      "sha256": "dd35f172a94faffc10e18504e11ec6eea9a5dacb245ae0755a9dac8e967dfc01"
+    },
+    {
+      "path": "releases/OF-20-04/v0.2.0/native/calendar/CITATION.cff",
+      "git_blob": "5146ca246a9c1425f15236445e482b43c738538f",
+      "bytes": 245,
+      "sha256": "15fbea7ce2f514d7015fd32c4e037854fdd8590f24e3c1af8f16af6f6f8b0f7d"
+    },
+    {
+      "path": "releases/OF-20-04/v0.2.0/native/calendar/LICENSE",
+      "git_blob": "2b2c1c749a61af4c4f1219643cddf56acdf93850",
+      "bytes": 2830,
+      "sha256": "fb6091f117c5125fa93ed3e0587e6004db5436f581e15bcb5dfa4f28b4f0aa43"
+    },
+    {
+      "path": "releases/OF-20-04/v0.2.0/native/calendar/NOTICE",
+      "git_blob": "079046f937fbab99c95d3ae7cdc48779868f05a3",
+      "bytes": 1113,
+      "sha256": "883d02f0b78877baafb55ca26cf5fcf590715b9f4004aea2294239701e38ecab"
+    },
+    {
+      "path": "releases/OF-20-04/v0.2.0/native/calendar/README.md",
+      "git_blob": "66493b199dc7ce5617349ec83e93300887734dff",
+      "bytes": 1299,
+      "sha256": "fd0a0595b7b6a1c184962ebd1610d2764858dbb38e093def76d9c5ff2bc4a9d6"
+    },
+    {
+      "path": "releases/OF-20-04/v0.2.0/native/calendar/SHA256SUMS",
+      "git_blob": "01b5975e1da11fbc0b014065f2ba40aca69c83de",
+      "bytes": 1042,
+      "sha256": "38a641181a66c3ec3124231f840f64b9826cfd5f7a018093e64f4b27f9e6d923"
+    },
+    {
+      "path": "releases/OF-20-04/v0.2.0/native/calendar/TEST-RESULTS.txt",
+      "git_blob": "d93f910ea991c3b39355819c2a32a52746af65aa",
+      "bytes": 770,
+      "sha256": "c633c33c77f09dccbc78558bff5aca2ecaa6f7f9850d95471527debdf017e0c7"
+    },
+    {
+      "path": "releases/OF-20-04/v0.2.0/native/calendar/example-obligations.json",
+      "git_blob": "7355109d447dce5655e96c159e4ea5d3ff6bfd17",
+      "bytes": 527,
+      "sha256": "5d3196b943cc6c940c9d5272d39cb9193a3f2077039c22addf8c952d066634e8"
+    },
+    {
+      "path": "releases/OF-20-04/v0.2.0/native/calendar/obligations.py",
+      "git_blob": "dab3a899e4533d1f835485378d98542ce9ea10e1",
+      "bytes": 5259,
+      "sha256": "913a914a696e47e4882dd601fcf91b14f105e5c4c50b7caef96c0341fd8a76f4"
+    },
+    {
+      "path": "releases/OF-20-04/v0.2.0/native/calendar/package.py",
+      "git_blob": "cbca7d90d8893ca2d30c62ef2e84e34a0863cb74",
+      "bytes": 799,
+      "sha256": "c69be04b68afcfbc4de6eb16a74429059911fced23e2f7143c4617c7369b8bb2"
+    },
+    {
+      "path": "releases/OF-20-04/v0.2.0/native/calendar/release-metadata.json",
+      "git_blob": "d187a3e9e03982531bc9620e6d5c10b8abd48dad",
+      "bytes": 378,
+      "sha256": "55c06f002b6e81f60ebb15faa3e8dbf9c7df433730bf75919d0604a46ac65f65"
+    },
+    {
+      "path": "releases/OF-20-04/v0.2.0/native/calendar/sbom.cdx.json",
+      "git_blob": "9189489020bdad91890f271ec68d14921c7d6722",
+      "bytes": 389,
+      "sha256": "18ea43e627a2dcdb0e8d6387a1f1a3eaa0dcddff30e238bfed00981802c3cfd5"
+    },
+    {
+      "path": "releases/OF-20-04/v0.2.0/native/calendar/schema.jsonld",
+      "git_blob": "41c504c1e8422c84fa0ed74046239e3b9eb30c70",
+      "bytes": 384,
+      "sha256": "5a9a868d1b63989b655bb411ad96b4e76ae904c48159d2ddb57240719eba073f"
+    },
+    {
+      "path": "releases/OF-20-04/v0.2.0/native/calendar/test_obligations.py",
+      "git_blob": "02d2e9ac218488ae393aa09b0c74383877e6a51c",
+      "bytes": 2907,
+      "sha256": "dc537d2091647f82471bf19cefd6d6f04fa1a7991c6b9daf55b7b5b8ce8e80a9"
+    },
+    {
+      "path": "releases/OF-20-04/v0.2.0/package.py",
+      "git_blob": "77cf10b7d1444687783961c9c64ccf1ba18c6425",
+      "bytes": 734,
+      "sha256": "96f1cae892aa87add8a67740e56a1919eb511dd5cef64251823ac7edb056781b"
+    },
+    {
+      "path": "releases/OF-20-04/v0.2.0/studio.py",
+      "git_blob": "cd85d047510673ede3972fec8c743c2971f22dfa",
+      "bytes": 11400,
+      "sha256": "c69daa3602a93263fe430b63590ac11592c945bfb16e2dbd43c7de4bdebb78f3"
+    },
+    {
+      "path": "releases/OF-20-04/v0.2.0/test_studio.py",
+      "git_blob": "fd9744d1af1ac79009815c1546f3519630bd6ec2",
+      "bytes": 3691,
+      "sha256": "38f27742a3f5b2e7744739a1881cf9d5c5eb13659ca3c71ac02cb513f259696f"
+    },
+    {
+      "path": "releases/OF-20-04/v0.2.0/upstream.zip",
+      "git_blob": "03df72904defa342862177c6dacbfcc9376edce4",
+      "bytes": 10929,
+      "sha256": "bcb276443c85c6426c11f1bbf38460b9fcb19ba6613d764196d2156f254c53cd"
+    }
+  ]
+}

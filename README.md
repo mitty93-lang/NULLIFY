@@ -10,7 +10,9 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest indexed release: CourseReview Studio (OF-21-06) v0.2.0.** Complete local fictional curriculum administration, immutable intake, aggregate review and independently checked historical evidence. Thirteen integrated and thirteen preserved native tests passed, including committed history and stale approval protection. [Quick start](https://github.com/mitty93-lang/NULLIFY/tree/5cc27f3c864b1e2759aef41d855c43c16cc2f980/releases/OF-21-06/v0.2.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/5cc27f3c864b1e2759aef41d855c43c16cc2f980/releases/OF-21-06/NULLIFY-CourseReview-Studio-v0.2.0.zip) · [Receipt](releases/OF-21-06/release-receipt-v0.2.0.json). Fictional educational inputs only; no real-person employment or operational security assessment.
+**Latest indexed release: Policy Calendar Studio (OF-20-04) v0.2.0.** Complete fictional local document-review calendar, immutable programme revisions, month-end recurrence and bucket calculations, explicit acknowledgment and reproducible evidence. Eighteen integrated and original tests passed; 30 independent integrity checks held. [Quick start](https://github.com/mitty93-lang/NULLIFY/tree/a63f4d58d00f4e3696584ec99a3bef6702ff5dcb/releases/OF-20-04/v0.2.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/a63f4d58d00f4e3696584ec99a3bef6702ff5dcb/releases/OF-20-04/NULLIFY-Policy-Calendar-Studio-v0.2.0.zip) · [Receipt](releases/OF-20-04/release-receipt-v0.2.0.json). No actual event scheduled, real records, legal assurance or security enforcement.
+
+**Previously indexed release: CourseReview Studio (OF-21-06) v0.2.0.** Complete local fictional curriculum administration, immutable intake, aggregate review and independently checked historical evidence. Thirteen integrated and thirteen preserved native tests passed, including committed history and stale approval protection. [Quick start](https://github.com/mitty93-lang/NULLIFY/tree/5cc27f3c864b1e2759aef41d855c43c16cc2f980/releases/OF-21-06/v0.2.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/5cc27f3c864b1e2759aef41d855c43c16cc2f980/releases/OF-21-06/NULLIFY-CourseReview-Studio-v0.2.0.zip) · [Receipt](releases/OF-21-06/release-receipt-v0.2.0.json). Fictional educational inputs only; no real-person employment or operational security assessment.
 
 **Previously indexed release: Vendor Review Workbench (OF-16-06) v0.2.0.** Complete local documentary review workflow: frozen scoring policy, versioned opaque evidence packets, coverage and mandatory gates, review report and exact historical disposition replay. All 23 integrated CLI tests and 26 preserved native checks passed. [Quick start](https://github.com/mitty93-lang/NULLIFY/tree/a3ae62370b74879d52f75d6eca678abe82061841/releases/OF-16-06/v0.2.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/a3ae62370b74879d52f75d6eca678abe82061841/releases/OF-16-06/NULLIFY-Vendor-Review-Workbench-v0.2.0.zip) · [Receipt](releases/OF-16-06/release-receipt-v0.2.0.json). Internal review only; no external procurement, scanning, or real-vendor verification.
 
@@ -20,7 +22,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 **[Custom solutions](custom-solutions/):** Original author-contributed solutions are maintained separately from the qualified release catalogue. The Edge AI SUARL contribution is preserved as submitted; qualification is not recorded.
 
-[Find software and downloads](#how-to-obtain-and-use-the-software) · [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.308.json) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
+[Find software and downloads](#how-to-obtain-and-use-the-software) · [Current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.309.json) · [Coverage and roadmap](#scope-of-the-programme) · [Historical release index](#public-development-releases)
 
 ## About this project
 
@@ -99,7 +101,7 @@ Software-oriented entries receive functional tools and components. Service-orien
 
 ### Core firmware assurance milestone
 
-**Planned, not released: integrated firmware evidence and assessment (CY-01-01 / OF-01-01).** The [current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.308.json) calls for expanded read-only acquisition, independent baseline assurance and a complete assessment workflow. The milestone will combine supported-platform firmware inventory, Secure Boot and TPM evidence with a separately sourced baseline pinned to the system under review, and produce an actionable report. Its acceptance checks include genuine read-only acquisition on a supported environment, an end-to-end import/export replay, and explicit failures for absent evidence or an outdated or wrong-system baseline. Existing component releases remain available below.
+**Planned, not released: integrated firmware evidence and assessment (CY-01-01 / OF-01-01).** The [current catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.309.json) calls for expanded read-only acquisition, independent baseline assurance and a complete assessment workflow. The milestone will combine supported-platform firmware inventory, Secure Boot and TPM evidence with a separately sourced baseline pinned to the system under review, and produce an actionable report. Its acceptance checks include genuine read-only acquisition on a supported environment, an end-to-end import/export replay, and explicit failures for absent evidence or an outdated or wrong-system baseline. Existing component releases remain available below.
 
 ## How to obtain and use the software
 
@@ -146,7 +148,7 @@ Public source repository: https://github.com/mitty93-lang/NULLIFY
 
 ## Public development releases
 
-Browse the [current machine-readable catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.308.json), or expand the full historical release index below. Each original release row, version, test result, historical catalogue pointer and link is preserved.
+Browse the [current machine-readable catalogue](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.309.json), or expand the full historical release index below. Each original release row, version, test result, historical catalogue pointer and link is preserved.
 
 <details>
 <summary>Full release history — expand to browse all releases</summary>
@@ -1368,6 +1370,7 @@ Previous featured release: [source and quick start](https://github.com/mitty93-l
 
 [Release catalogue snapshot](https://github.com/mitty93-lang/NULLIFY/blob/main/catalogue/manifest-v0.1.223.json)
 
+- **Policy Calendar Studio (OF-20-04) v0.2.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/a63f4d58d00f4e3696584ec99a3bef6702ff5dcb/releases/OF-20-04/v0.2.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/a63f4d58d00f4e3696584ec99a3bef6702ff5dcb/releases/OF-20-04/NULLIFY-Policy-Calendar-Studio-v0.2.0.zip) · 7/7 integrated, 3/3 original cadence and 8/8 original calendar tests; 32/32 manifest hashes; 30 independent corruption-surface checks held and deterministic rebuilt ZIP. [Release catalogue snapshot](catalogue/manifest-v0.1.309.json).
 - **CourseReview Studio (OF-21-06) v0.2.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/5cc27f3c864b1e2759aef41d855c43c16cc2f980/releases/OF-21-06/v0.2.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/5cc27f3c864b1e2759aef41d855c43c16cc2f980/releases/OF-21-06/NULLIFY-CourseReview-Studio-v0.2.0.zip) · 13/13 integrated tests, 13/13 preserved native tests, 28/28 package manifest checks, 24 independently injected deletion-surface checks held; exact deterministic ZIP rebuild. [Release catalogue snapshot](catalogue/manifest-v0.1.308.json).
 - **Vendor Review Workbench (OF-16-06) v0.2.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/a3ae62370b74879d52f75d6eca678abe82061841/releases/OF-16-06/v0.2.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/a3ae62370b74879d52f75d6eca678abe82061841/releases/OF-16-06/NULLIFY-Vendor-Review-Workbench-v0.2.0.zip) · 23/23 integrated CLI tests, 26 preserved native checks, 47/47 root manifest hashes; independent corrupt decision/packet and rehashed historical replay controls verified; deterministic repeated ZIP. [Release catalogue snapshot](catalogue/manifest-v0.1.307.json).
 - **CovenantReview (OF-16-06) v0.1.0** — [source](https://github.com/mitty93-lang/NULLIFY/tree/23fa9f5b22bee59c445db7bb8385bd9066acb6d1/releases/OF-16-06/v0.1.0) · [ZIP](https://github.com/mitty93-lang/NULLIFY/blob/23fa9f5b22bee59c445db7bb8385bd9066acb6d1/releases/OF-16-06/NULLIFY-OF-16-06-v0.1.0.zip) · 3/3 tests passed.
