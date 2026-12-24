@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: NULLIFY GRC Desk
+message: Cite this version and immutable source location when redistributing.
+version: 0.1.0
+authors:
+  - family-names: Rivers
+    given-names: Adam Joseph
+    affiliation: Synthicsoft Labs LLC
+repository-code: https://github.com/mitty93-lang/NULLIFY
+license: LicenseRef-NULLIFY-Attribution-1.0

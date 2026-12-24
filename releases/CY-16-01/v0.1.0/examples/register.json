@@ -1,0 +1,10 @@
+{
+  "controls": [
+    {"id":"C-DOC","title":"Review retention documentation","owner":"records","state":"active","max_age_days":30},
+    {"id":"C-CAL","title":"Review calendar","owner":null,"state":"active","max_age_days":7}
+  ],
+  "policies":[
+    {"id":"P-DOC","title":"Records and retention policy","owner":"records","next_review":"2027-02-01","controls":["C-DOC"]},
+    {"id":"P-CAL","title":"Review calendar policy","owner":null,"next_review":"2026-12-01","controls":["C-CAL"]}
+  ]
+}

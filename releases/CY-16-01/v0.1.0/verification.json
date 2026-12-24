@@ -1,0 +1,104 @@
+{
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "board_demo_metrics": {
+    "counts": {
+      "met": 1,
+      "missed": 2,
+      "missing": 0,
+      "zero_denominator": 0
+    },
+    "current": "reviewed",
+    "metrics": [
+      {
+        "change_basis_points": 5000.0,
+        "current_basis_points": 5000.0,
+        "current_counts": [
+          1,
+          2
+        ],
+        "direction": "at_least",
+        "id": "fresh_controls",
+        "owner": "programme-owner",
+        "previous_basis_points": 0.0,
+        "previous_counts": [
+          0,
+          2
+        ],
+        "status": "missed",
+        "target_basis_points": 10000
+      },
+      {
+        "change_basis_points": 0.0,
+        "current_basis_points": 5000.0,
+        "current_counts": [
+          1,
+          2
+        ],
+        "direction": "at_least",
+        "id": "policy_clean",
+        "owner": "programme-owner",
+        "previous_basis_points": 5000.0,
+        "previous_counts": [
+          1,
+          2
+        ],
+        "status": "missed",
+        "target_basis_points": 10000
+      },
+      {
+        "change_basis_points": 10000.0,
+        "current_basis_points": 10000.0,
+        "current_counts": [
+          1,
+          1
+        ],
+        "direction": "at_least",
+        "id": "actions_closed",
+        "owner": "programme-owner",
+        "previous_basis_points": 0.0,
+        "previous_counts": [
+          0,
+          1
+        ],
+        "status": "met",
+        "target_basis_points": 10000
+      }
+    ],
+    "previous": "initial"
+  },
+  "catalogue_id": "CY-16-01",
+  "functional_evidence": "Persistent project with two controls, two policies, one approved evidence record, one risk and one remediation action. Exact reviewed evidence survived separate commands. One policy and control remain open; evidence freshness 0/2 to 1/2, remediation 0/1 to 1/1, clean policies 1/2 to 1/2. Approved-byte evidence ZIP verified five outer members, embedded exact evidence, 10 journal events verified.",
+  "independent_review_corrections": [
+    "Risk resolution requires all linked action closure dates to be no later than the resolution date.",
+    "Evidence IDs are unique under ASCII case-insensitive comparison, with canonicalized references and case-safe export."
+  ],
+  "product": "NULLIFY GRC Desk",
+  "qualification": "local offline first-party application; not an independent assurance service or cloud platform parity",
+  "qualification_scope": "fictional example inputs, clean CLI process tests",
+  "tests": [
+    "test_accepted_risk_expiry",
+    "test_case_insensitive_evidence_identity_and_export",
+    "test_complete_risk_action_workflow",
+    "test_concurrent_risk_creation_has_single_winner",
+    "test_database_integrity_tamper_detected",
+    "test_duplicate_evidence_and_bad_rule_rejected",
+    "test_evidence_pending_reject_and_reapprove",
+    "test_exclusive_new_workspace_and_unknown_database",
+    "test_explicit_control_link_preservation",
+    "test_export_deterministic_and_exact_evidence",
+    "test_export_omits_raw_by_default",
+    "test_export_tamper_rejected",
+    "test_freshness_boundary_and_review_date",
+    "test_journal_integrity_tamper_detected",
+    "test_persistence_across_clean_processes",
+    "test_policy_gaps_and_control_freshness",
+    "test_report_html_and_csv_escaping",
+    "test_risk_resolution_cannot_precede_action_closure",
+    "test_rollback_on_bad_import",
+    "test_snapshot_comparison",
+    "test_wrong_control_and_pending_evidence_rejected"
+  ],
+  "tests_passed": 21,
+  "tests_total": 21,
+  "version": "0.1.0"
+}
