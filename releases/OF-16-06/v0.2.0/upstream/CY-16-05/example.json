@@ -1,0 +1,30 @@
+{
+  "criteria": [
+    {
+      "id": "access",
+      "max_age_days": 10,
+      "required": true,
+      "weight": 3
+    },
+    {
+      "id": "recovery",
+      "max_age_days": 10,
+      "required": false,
+      "weight": 1
+    }
+  ],
+  "evidence": [
+    {
+      "criterion": "recovery",
+      "observed": "2026-12-13",
+      "score": 60,
+      "vendor": "vendor-a"
+    }
+  ],
+  "vendors": [
+    {
+      "id": "vendor-a",
+      "owner": "procurement"
+    }
+  ]
+}

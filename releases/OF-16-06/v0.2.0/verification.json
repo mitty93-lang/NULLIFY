@@ -1,0 +1,99 @@
+{
+  "covenant_native_workflow_controls": 16,
+  "independent_review_corrections": [
+    "Validate all historical packet bytes, row identity, exact digest, contiguous revision and strict schemas on every operation.",
+    "Retain exact historical review body by digest and independently replay each recorded portfolio from original packet revisions; validate all strict decision fields and row/packet/review/disposition bindings.",
+    "Refuse old workspace schema without exact historical review binding; prior private package unchanged."
+  ],
+  "new_native_tests": 23,
+  "sample": {
+    "create": {
+      "advance_review_allowed": 1,
+      "review_sha256": "b9fef52338a1b679edd4734e900c7c3fb2931486f4d976857ae8ec7eda3199b8",
+      "vendors": 3
+    },
+    "explicit_decisions": [
+      {
+        "as_of": "2026-12-24",
+        "disposition": "advance_review",
+        "packet_sha256": "80fedc6c358751899badaa7f68ec7649aebbbf13a26bb555a69c68e0a319b446",
+        "review_sha256": "b9fef52338a1b679edd4734e900c7c3fb2931486f4d976857ae8ec7eda3199b8",
+        "revision": 1,
+        "vendor": "Offer-A"
+      },
+      {
+        "as_of": "2026-12-24",
+        "disposition": "defer",
+        "packet_sha256": "bb9b81e81cfaac629bada60a9764a3e75ecfb6180ca0254d5635dfe13ee07b31",
+        "review_sha256": "b9fef52338a1b679edd4734e900c7c3fb2931486f4d976857ae8ec7eda3199b8",
+        "revision": 1,
+        "vendor": "Offer-B"
+      }
+    ],
+    "historical_reviews": [
+      {
+        "as_of": "2026-12-24",
+        "portfolio": [
+          {
+            "packet_sha256": "80fedc6c358751899badaa7f68ec7649aebbbf13a26bb555a69c68e0a319b446",
+            "revision": 1,
+            "vendor": "Offer-A"
+          },
+          {
+            "packet_sha256": "bb9b81e81cfaac629bada60a9764a3e75ecfb6180ca0254d5635dfe13ee07b31",
+            "revision": 1,
+            "vendor": "Offer-B"
+          },
+          {
+            "packet_sha256": "7d097121a31f8f373e5bdddd4f35842d4872a2f9f2e6ad1a10edbb4efa1bccae",
+            "revision": 1,
+            "vendor": "Offer-C"
+          }
+        ],
+        "sha256": "b9fef52338a1b679edd4734e900c7c3fb2931486f4d976857ae8ec7eda3199b8"
+      }
+    ],
+    "report_files": {
+      "report.html": "216901ca5539f4e4d0dc223dad9953834ef40e1c36237fae14c7b29518d73501",
+      "review.json": "b9fef52338a1b679edd4734e900c7c3fb2931486f4d976857ae8ec7eda3199b8",
+      "summary.csv": "7e7d62d03c2909bff5b55faa1ef4dd911fb9cd2d67a3051e24b47572cc6ee0de"
+    },
+    "vendor_results": [
+      {
+        "advance_allowed": true,
+        "coverage_pct": 80.0,
+        "score_max": "89",
+        "score_min": "69",
+        "vendor": "Offer-A"
+      },
+      {
+        "advance_allowed": false,
+        "coverage_pct": 100.0,
+        "score_max": "157/2",
+        "score_min": "157/2",
+        "vendor": "Offer-B"
+      },
+      {
+        "advance_allowed": false,
+        "coverage_pct": 30.0,
+        "score_max": "197/2",
+        "score_min": "57/2",
+        "vendor": "Offer-C"
+      }
+    ],
+    "verify": {
+      "review_sha256": "b9fef52338a1b679edd4734e900c7c3fb2931486f4d976857ae8ec7eda3199b8",
+      "vendors": 3,
+      "verified": true
+    }
+  },
+  "schema": "nullify.vendor-workbench.verification.v1",
+  "scope": "Synthetic offline opaque supplier evidence; no claims of verified vendor facts, purchasing authority, independent assurance, or external operation.",
+  "source_catalogue": "c51ddfa3be72672239345c0ff0914b273e1e9727",
+  "unchanged_upstream_checks": {
+    "CovenantReview_tests": 3,
+    "ProcureWeave_tests": 9,
+    "VendorGrade_assertions": 14
+  },
+  "workspace_schema": "nullify.vendor-review-workbench.v2"
+}
