@@ -1,0 +1,203 @@
+{
+  "product": "NULLIFY CourseReview Studio",
+  "catalogue_id": "OF-21-06",
+  "version": "0.2.0",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "base_commit": "e57dda986787c6ea0861405212701f806f538771",
+  "artifact_commit": "5cc27f3c864b1e2759aef41d855c43c16cc2f980",
+  "source": "https://github.com/mitty93-lang/NULLIFY/tree/5cc27f3c864b1e2759aef41d855c43c16cc2f980/releases/OF-21-06/v0.2.0",
+  "package_download": "https://raw.githubusercontent.com/mitty93-lang/NULLIFY/5cc27f3c864b1e2759aef41d855c43c16cc2f980/releases/OF-21-06/NULLIFY-CourseReview-Studio-v0.2.0.zip",
+  "package_bytes": 41299,
+  "package_sha256": "3983d1b7ebfd72d3bbba644537a496712fea7fc6704cd1c2388da8589fa40aa6",
+  "package_git_blob": "3f7c9f8edbde8a01d9514d13473931e40e3eafd9",
+  "tests": "13/13 integrated tests, 13/13 preserved native tests, 28/28 package manifest checks, 24 independently injected deletion-surface checks held; exact deterministic ZIP rebuild",
+  "scope": "Local synthetic educational administration only: fictional course requirements, exact versioned source intake, aggregate course actions, explicit digest-bound review, retained historical replay and aggregate-only export. No real-employee assessment, operational cyber instruction, live training integration, external service or commerce.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "previous_release": {
+    "version": "0.1.0",
+    "artifact_commit": "d67f98a7d1f98f75256249f850ea0fa03701f413",
+    "package_url": "https://github.com/mitty93-lang/NULLIFY/blob/d67f98a7d1f98f75256249f850ea0fa03701f413/releases/OF-21-06/NULLIFY-OF-21-06-v0.1.0.zip",
+    "package_sha256": "982a3b945e7abd632534ada965c414e1090183bc110d5040803fd7381b36b94f",
+    "public_url": "https://github.com/mitty93-lang/NULLIFY/tree/d67f98a7d1f98f75256249f850ea0fa03701f413/releases/OF-21-06/v0.1.0"
+  },
+  "independent_review": "PASS",
+  "independent_corruption_cases": 4,
+  "independent_corruption_surface_checks": 24,
+  "deterministic_rebuild_sha256": "3983d1b7ebfd72d3bbba644537a496712fea7fc6704cd1c2388da8589fa40aa6",
+  "payloads": [
+    {
+      "path": "releases/OF-21-06/v0.2.0/LICENSE-SYNTHICSOFT-ATTRIBUTION",
+      "git_blob": "2b2c1c749a61af4c4f1219643cddf56acdf93850",
+      "bytes": 2830,
+      "sha256": "fb6091f117c5125fa93ed3e0587e6004db5436f581e15bcb5dfa4f28b4f0aa43"
+    },
+    {
+      "path": "releases/OF-21-06/v0.2.0/PROVENANCE.md",
+      "git_blob": "ba4058219c8c6e7ade0f61bb9edf6cacbcb2754e",
+      "bytes": 714,
+      "sha256": "ec0dfd230f5c7e7d67274dd615f2a4be3b17484f32d594854ae402290b8578cc"
+    },
+    {
+      "path": "releases/OF-21-06/v0.2.0/README.md",
+      "git_blob": "e79b1d1c637662e6139d41d18359f29e6549008b",
+      "bytes": 12908,
+      "sha256": "209de022b49cd36840871c4f81a3e529624fb8f308e2784778804577c6a37ead"
+    },
+    {
+      "path": "releases/OF-21-06/v0.2.0/SHA256SUMS",
+      "git_blob": "df64a042dbbbc3359c925f97c6fdda6b07579504",
+      "bytes": 2416,
+      "sha256": "c8e5e0db1ee6be286c945d79157fa8f12eef17908bfe84402a106dd4582786f7"
+    },
+    {
+      "path": "releases/OF-21-06/v0.2.0/examples/policy.json",
+      "git_blob": "4e26b413ba0855cba9e7238da7fd976bdda3b7c9",
+      "bytes": 577,
+      "sha256": "5720798c77cfad62a778a3d5599bf8e8b3bcd96dde0f800914814c4afa4d2fa6"
+    },
+    {
+      "path": "releases/OF-21-06/v0.2.0/examples/roster.csv",
+      "git_blob": "8680e67d1ce11115f39ca9f1bdcc1ef940820086",
+      "bytes": 92,
+      "sha256": "a5dd21a49e2e4e205cbc939b1b3dc7af896b35da165a28db216f970255996569"
+    },
+    {
+      "path": "releases/OF-21-06/v0.2.0/examples/transcript.csv",
+      "git_blob": "a9d8405062fa7044ce222ee7589367d05bbdb36b",
+      "bytes": 245,
+      "sha256": "b42dd407143089b7d711b0e3ce5431472d41594a6a3eb261a3f7d3a836fb7484"
+    },
+    {
+      "path": "releases/OF-21-06/v0.2.0/native/AUTHORS",
+      "git_blob": "9fbf94eaaf790293ee3537f45223cba425db44b7",
+      "bytes": 165,
+      "sha256": "dd35f172a94faffc10e18504e11ec6eea9a5dacb245ae0755a9dac8e967dfc01"
+    },
+    {
+      "path": "releases/OF-21-06/v0.2.0/native/CITATION.cff",
+      "git_blob": "a2cb0d42de22a050758e19c80cc9af9f081d3d94",
+      "bytes": 225,
+      "sha256": "8cd1c9ff550eca17c51e394104dcf6809b9e73ceee55eb076c471ab47f92120b"
+    },
+    {
+      "path": "releases/OF-21-06/v0.2.0/native/LICENSE",
+      "git_blob": "2b2c1c749a61af4c4f1219643cddf56acdf93850",
+      "bytes": 2830,
+      "sha256": "fb6091f117c5125fa93ed3e0587e6004db5436f581e15bcb5dfa4f28b4f0aa43"
+    },
+    {
+      "path": "releases/OF-21-06/v0.2.0/native/NOTICE",
+      "git_blob": "079046f937fbab99c95d3ae7cdc48779868f05a3",
+      "bytes": 1113,
+      "sha256": "883d02f0b78877baafb55ca26cf5fcf590715b9f4004aea2294239701e38ecab"
+    },
+    {
+      "path": "releases/OF-21-06/v0.2.0/native/PROVENANCE.md",
+      "git_blob": "3dcdc153b48ae8b680396d18ad850e22df357e87",
+      "bytes": 359,
+      "sha256": "647403a1a96897cd2886a745e2f19a69934a197dd4abf2f33a550a1f0f579d61"
+    },
+    {
+      "path": "releases/OF-21-06/v0.2.0/native/README.md",
+      "git_blob": "26a998f35c4e0818d667e3f04d14a0f4423ac1be",
+      "bytes": 2277,
+      "sha256": "9800b95349611de0255080266e93edc8e0d8add5999321bb341bae4d9cbe3d9e"
+    },
+    {
+      "path": "releases/OF-21-06/v0.2.0/native/SHA256SUMS",
+      "git_blob": "4323e61542cd773da365312d8dae84723b109b66",
+      "bytes": 1383,
+      "sha256": "0fdb5292419dc6c1f7dd53e50207396c3cda4ebf0e193f39911ed04964e243ec"
+    },
+    {
+      "path": "releases/OF-21-06/v0.2.0/native/TEST-RESULTS.txt",
+      "git_blob": "208dc9db2150fa04f75200d7ee89373d39687847",
+      "bytes": 1046,
+      "sha256": "faf4021d46149d4f2597b38cbcb919c67446efb17153155285e0c2ad3d4b5eb8"
+    },
+    {
+      "path": "releases/OF-21-06/v0.2.0/native/course_weave.py",
+      "git_blob": "6cc9665aaf9361dc7d946f2c10b855ace16d97ed",
+      "bytes": 6431,
+      "sha256": "bca0291f0ac52f7542525af59d02d43e679b71cb140f01c0e55743d953a57d91"
+    },
+    {
+      "path": "releases/OF-21-06/v0.2.0/native/example-curriculum.json",
+      "git_blob": "17373b141a47c50f89f2939602dadd7f20d68e45",
+      "bytes": 354,
+      "sha256": "a2cc68935c79164416a612a86c31525a245fe94f850f3a6453a8caa9d20eb582"
+    },
+    {
+      "path": "releases/OF-21-06/v0.2.0/native/example-result.json",
+      "git_blob": "16a4461f955bfc2a8168517ee93792d08d31c88b",
+      "bytes": 1595,
+      "sha256": "410a562eb9519705655cad248436393d01e05caa77c988f6c0a9bde566b3e923"
+    },
+    {
+      "path": "releases/OF-21-06/v0.2.0/native/example-roster.csv",
+      "git_blob": "13ee7daa078bfaae570e28ca62f0067e6a5c8886",
+      "bytes": 74,
+      "sha256": "a4082a20fa2cd0390402f81f9966f338b2663c91e622ef704ad65caed6e0f449"
+    },
+    {
+      "path": "releases/OF-21-06/v0.2.0/native/example-transcript.csv",
+      "git_blob": "883628294d7e04b33223d571d30b5fd82e5c6949",
+      "bytes": 162,
+      "sha256": "b041cb1538050fe29cd2dfad4675e2708ecb02212cb828c67442ef74fdbb32d8"
+    },
+    {
+      "path": "releases/OF-21-06/v0.2.0/native/package.py",
+      "git_blob": "619c51919cba9d5387f0ec31cb5dd4d86ebc64a6",
+      "bytes": 1197,
+      "sha256": "0cc8d2349f5f200ca9c9e5738b0a006660b21c70759e91ab6f7d41f24088f853"
+    },
+    {
+      "path": "releases/OF-21-06/v0.2.0/native/release-metadata.json",
+      "git_blob": "1e167b4b66e622cdeb13d46fe5147d2e11d31090",
+      "bytes": 490,
+      "sha256": "0eb8689db7df3f80562cc1f605f4d928b67b8f3d9252c174755c373d990977f3"
+    },
+    {
+      "path": "releases/OF-21-06/v0.2.0/native/sbom.cdx.json",
+      "git_blob": "d32015dd6e9e3e86d4de739708740717ceffc024",
+      "bytes": 369,
+      "sha256": "eeadaaa9064ce850ba89b16133b2f37153922305173292130116e23d557a2d1c"
+    },
+    {
+      "path": "releases/OF-21-06/v0.2.0/native/schema.jsonld",
+      "git_blob": "9b77f2844123cb5e162552e28d7828683cf5c8f9",
+      "bytes": 439,
+      "sha256": "6d70ab97f859a4cb022c47562bf80f6d269a07544ca97c59a65feb90190cccf0"
+    },
+    {
+      "path": "releases/OF-21-06/v0.2.0/native/test_course_weave.py",
+      "git_blob": "4275f41439590a34a752b7720bc69471e6519a81",
+      "bytes": 3577,
+      "sha256": "7f1deb44f013b3aee656fcab54b86336e6a0c43b63afc66edea7430b9b9daf1f"
+    },
+    {
+      "path": "releases/OF-21-06/v0.2.0/package.py",
+      "git_blob": "15b726634e58f7f9f1fae9fb9da5c3345400109c",
+      "bytes": 732,
+      "sha256": "7a59183f87e70e077578ce1d8ce2c56aec2fb98641da9e406f0c96e9ec40015d"
+    },
+    {
+      "path": "releases/OF-21-06/v0.2.0/studio.py",
+      "git_blob": "3bd671a7288926f9bfac3b8e1302fcf3d703b6a3",
+      "bytes": 14442,
+      "sha256": "80b2abf0a9e82a753fce33f32d11b4fa61bec06786f32759abb31b48bf791c81"
+    },
+    {
+      "path": "releases/OF-21-06/v0.2.0/test_studio.py",
+      "git_blob": "831dc6f5ffa5c597e7102d60fd24f90631d8abf8",
+      "bytes": 5435,
+      "sha256": "7a088548553ca0f45f69743e3fb2b3fa4ad7fbcc2c920d69c06c6cdbd3359d94"
+    },
+    {
+      "path": "releases/OF-21-06/v0.2.0/upstream.zip",
+      "git_blob": "486030234bc399162fe1f9b76a8311f9ff30822d",
+      "bytes": 12616,
+      "sha256": "982a3b945e7abd632534ada965c414e1090183bc110d5040803fd7381b36b94f"
+    }
+  ]
+}
