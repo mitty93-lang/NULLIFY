@@ -1,0 +1,31 @@
+{
+  "courses": {
+    "fictional-course-a": {
+      "version": "fictional-v2",
+      "skills": [
+        "fictional-topic-a"
+      ],
+      "passing_score": 80,
+      "valid_days": 365,
+      "minutes": 45
+    },
+    "fictional-course-b": {
+      "version": "fictional-v1",
+      "skills": [
+        "fictional-topic-b"
+      ],
+      "passing_score": 75,
+      "valid_days": 180,
+      "minutes": 30
+    }
+  },
+  "roles": {
+    "fictional-role-a": [
+      "fictional-course-a",
+      "fictional-course-b"
+    ],
+    "fictional-role-b": [
+      "fictional-course-b"
+    ]
+  }
+}

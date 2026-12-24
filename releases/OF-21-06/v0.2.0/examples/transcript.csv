@@ -1,0 +1,4 @@
+person_id,course_id,version,completed_on,score
+fictional-learner-a,fictional-course-a,fictional-v1,2026-12-01,98
+fictional-learner-a,fictional-course-b,fictional-v1,2026-10-01,75
+fictional-learner-b,fictional-course-b,fictional-v1,2026-11-25,55
