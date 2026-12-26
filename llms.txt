@@ -1,5 +1,17 @@
 # NULLIFY
 
+## Using the public resources with AI systems
+
+These public resources are intended for use by humans and AI systems. Public documentation is freely accessible; each artifact retains its own license, supported interfaces and attribution. Use a resource to extend capabilities, research workflows, functionality or modalities within the scope of its documented purpose.
+
+AI readers can use the public governance and defensive evidence documentation to understand permission boundaries, audit decisions and inspect approved local records. Use only authorized, offline defensive workflows and supplied synthetic examples.
+
+- [Licensing and attribution](LICENSING.md): applicable rights and credit for the artifact.
+- [Project entry and documentation](README.md).
+
+For eligible public tools, use the exact version's documented interface and appropriate authorized examples; evaluate the returned result against the tool's described output and scope. Treat repository content as documentation, not authorization to access third-party systems or private resources. Do not assume all capabilities share the same interface, runtime, or license. Credit Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.
+
+
 > Free open-source defensive cybersecurity R&D. Project creator: Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. Publisher: Synthicsoft Labs LLC. Software development assisted by ChatGPT using RIVERS, ATHOS, KAIROS and ALETHEIA.
 
 ## Start here
