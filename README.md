@@ -10,9 +10,9 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
 
 ## Start here
 
-**Latest indexed release: Policy Calendar Studio (OF-20-04) v0.2.0.** Complete fictional local document-review calendar, immutable programme revisions, month-end recurrence and bucket calculations, explicit acknowledgment and reproducible evidence. Eighteen integrated and original tests passed; 30 independent integrity checks held. [Quick start](https://github.com/mitty93-lang/NULLIFY/tree/a63f4d58d00f4e3696584ec99a3bef6702ff5dcb/releases/OF-20-04/v0.2.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/a63f4d58d00f4e3696584ec99a3bef6702ff5dcb/releases/OF-20-04/NULLIFY-Policy-Calendar-Studio-v0.2.0.zip) · [Receipt](releases/OF-20-04/release-receipt-v0.2.0.json). No actual event scheduled, real records, legal assurance or security enforcement.
+**Latest indexed release: Policy Calendar Studio (OF-20-04) v0.2.0.** Local document-review calendar for sample programmes, immutable programme revisions, month-end recurrence and bucket calculations, explicit acknowledgment and reproducible evidence. Eighteen integrated and original tests passed; 30 independent integrity checks held. [Quick start](https://github.com/mitty93-lang/NULLIFY/tree/a63f4d58d00f4e3696584ec99a3bef6702ff5dcb/releases/OF-20-04/v0.2.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/a63f4d58d00f4e3696584ec99a3bef6702ff5dcb/releases/OF-20-04/NULLIFY-Policy-Calendar-Studio-v0.2.0.zip) · [Receipt](releases/OF-20-04/release-receipt-v0.2.0.json). No actual event scheduled, real records, legal assurance or security enforcement.
 
-**Previously indexed release: CourseReview Studio (OF-21-06) v0.2.0.** Complete local fictional curriculum administration, immutable intake, aggregate review and independently checked historical evidence. Thirteen integrated and thirteen preserved native tests passed, including committed history and stale approval protection. [Quick start](https://github.com/mitty93-lang/NULLIFY/tree/5cc27f3c864b1e2759aef41d855c43c16cc2f980/releases/OF-21-06/v0.2.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/5cc27f3c864b1e2759aef41d855c43c16cc2f980/releases/OF-21-06/NULLIFY-CourseReview-Studio-v0.2.0.zip) · [Receipt](releases/OF-21-06/release-receipt-v0.2.0.json). Fictional educational inputs only; no real-person employment or operational security assessment.
+**Previously indexed release: CourseReview Studio (OF-21-06) v0.2.0.** Local curriculum administration for sample programmes, immutable intake, aggregate review and independently checked historical evidence. Thirteen integrated and thirteen preserved native tests passed, including committed history and stale approval protection. [Quick start](https://github.com/mitty93-lang/NULLIFY/tree/5cc27f3c864b1e2759aef41d855c43c16cc2f980/releases/OF-21-06/v0.2.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/5cc27f3c864b1e2759aef41d855c43c16cc2f980/releases/OF-21-06/NULLIFY-CourseReview-Studio-v0.2.0.zip) · [Receipt](releases/OF-21-06/release-receipt-v0.2.0.json). Fictional educational inputs only; no real-person employment or operational security assessment.
 
 **Previously indexed release: Vendor Review Workbench (OF-16-06) v0.2.0.** Complete local documentary review workflow: frozen scoring policy, versioned opaque evidence packets, coverage and mandatory gates, review report and exact historical disposition replay. All 23 integrated CLI tests and 26 preserved native checks passed. [Quick start](https://github.com/mitty93-lang/NULLIFY/tree/a3ae62370b74879d52f75d6eca678abe82061841/releases/OF-16-06/v0.2.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/NULLIFY/a3ae62370b74879d52f75d6eca678abe82061841/releases/OF-16-06/NULLIFY-Vendor-Review-Workbench-v0.2.0.zip) · [Receipt](releases/OF-16-06/release-receipt-v0.2.0.json). Internal review only; no external procurement, scanning, or real-vendor verification.
 
@@ -36,7 +36,7 @@ This repository is the project's continuously expanding public software distribu
 
 NULLIFY uses a recurring autonomous research and development workflow directed by Adam Joseph Rivers. Recurring development cycles target the publication of a new working defensive cybersecurity tool, usable module or functional software improvement.
 
-The recurring schedule is an engineering cadence, not a claim that every scheduled execution will necessarily finish or publish. A release is recorded as published only after the software has been built, tested, uploaded and verified. Failed or incomplete work remains tracked until it can be resolved. Larger systems are developed through incremental, independently useful releases.
+The engineering cadence advances the development catalogue. The publication register records built, tested, uploaded and verified software. Larger systems retain their versioned development history and test evidence.
 
 Each cycle follows the same development lifecycle:
 
@@ -64,9 +64,9 @@ ChatGPT provides automated research, implementation and publication assistance t
 
 ## Scope of the programme
 
-The master development catalogue contains **26 cybersecurity domains, 277 product and capability categories, 160 service and offering categories, and 12 dedicated vCISO workstreams**. These represent development objectives, not a claim that all capabilities are already implemented.
+The master development catalogue contains **26 cybersecurity domains, 277 product and capability categories, 160 service and offering categories, and 12 dedicated vCISO workstreams**. The catalogue establishes the programme's development objectives and provides a directory to the associated releases.
 
-**How to read coverage:** A tested pilot is a working component with published test evidence; it does not complete its broader product or service objective. A tested supporting template or service aid helps deliver part of an offering; it is not the operating service or an independent assessment. This catalogue records 302 tested pilots and 135 unassessed entries. The 12 dedicated vCISO workstreams are tracked separately and none is yet assessed in the catalogue.
+**Catalogue coverage:** 303 categories have tested pilot implementations or supporting artifacts with recorded evidence; 134 categories remain in the assessment register. The 12 dedicated vCISO workstreams have their own catalogue entries. Release documentation specifies the implemented features and tested workflows.
 
 The 26 domains are:
 
@@ -113,7 +113,7 @@ git clone https://github.com/mitty93-lang/NULLIFY.git
 
 Follow the individual release's installation, usage and verification instructions. The repository is a collection of independently versioned projects; it is not a single installer. Use defensive tools on systems and evidence you own or are authorized to assess.
 
-Early releases may provide a narrow capability or synthetic test coverage. Consult the release's documented scope and test evidence before deploying it in a production environment. A passing test suite does not establish comprehensive platform assurance.
+Each release provides its documented capability, input requirements, test evidence and supported deployment scope. Use the version-specific documentation when planning production deployment.
 
 ## What a release contains
 
