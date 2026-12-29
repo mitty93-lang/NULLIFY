@@ -1,0 +1,69 @@
+name: SynthicCellGuard qualification
+on:
+  push:
+    paths:
+      - 'projects/synthic-cell-guard/**'
+      - '.github/workflows/synthiccellguard-qualification.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  windows-contract:
+    runs-on: windows-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - name: Parse PowerShell 5.1 and run simulated device matrix
+        shell: powershell
+        run: |
+          $tokens=$null; $errors=$null
+          [System.Management.Automation.Language.Parser]::ParseFile((Resolve-Path 'projects/synthic-cell-guard/SynthicCellGuard.ps1'),[ref]$tokens,[ref]$errors) | Out-Null
+          if($errors.Count -gt 0){$errors | Format-List; throw 'Parse errors'}
+          & 'projects/synthic-cell-guard/tests/Virtual-Contract.ps1'
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: windows-virtual-results
+          path: projects/synthic-cell-guard/tests/virtual-results.csv
+  aosp-guest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        api: [31, 32, 33, 34, 35, 36]
+    steps:
+      - name: Boot official Google APIs image
+        shell: bash
+        run: |
+          set -e
+          SDK="${ANDROID_SDK_ROOT:-$ANDROID_HOME}"
+          image="system-images;android-${{ matrix.api }};google_apis;x86_64"
+          "$SDK/cmdline-tools/latest/bin/sdkmanager" "platform-tools" "emulator" "$image"
+          echo no | "$SDK/cmdline-tools/latest/bin/avdmanager" create avd -n cellguard-ci -k "$image" --force
+          "$SDK/emulator/emulator" -avd cellguard-ci -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect > "$RUNNER_TEMP/emulator.log" 2>&1 &
+          timeout 540 "$SDK/platform-tools/adb" -e wait-for-device
+          for n in $(seq 1 150); do
+            if [ "$("$SDK/platform-tools/adb" -e shell getprop sys.boot_completed | tr -d '\r')" = 1 ]; then exit 0; fi
+            sleep 4
+          done
+          exit 1
+      - name: Check supported Android guest commands
+        shell: bash
+        run: |
+          set -e
+          SDK="${ANDROID_SDK_ROOT:-$ANDROID_HOME}"
+          ADB="$SDK/platform-tools/adb"
+          "$ADB" -e shell getprop ro.build.version.sdk
+          "$ADB" -e shell getprop ro.product.manufacturer
+          "$ADB" -e shell getenforce
+          "$ADB" -e shell pm list packages -3
+          "$ADB" -e shell settings get global private_dns_mode
+          "$ADB" -e shell settings put global adb_wifi_enabled 0
+          test "$("$ADB" -e shell settings get global adb_wifi_enabled | tr -d '\r')" = 0
+          "$ADB" -e get-state
+      - name: Stop emulator
+        if: always()
+        shell: bash
+        run: adb -e emu kill || true
